@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use CanidSpace, please cite it together with the original studies listed in docs/SOURCES.md."
+title: "CanidSpace"
+abstract: "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves."
+type: dataset
+authors:
+  - name: "CanidSpace contributors"
+version: 1.0.0
+date-released: 2026-12-26
+license: CC-BY-4.0
+repository-code: "https://github.com/EnricoStrona/canidspace"
+url: "https://enricostrona.github.io/canidspace/"

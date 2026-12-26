@@ -1,0 +1,88 @@
+# CanidSpace: method / metodo
+
+*English first; versione italiana sotto.*
+
+## What the picture shows
+
+| Dimension | Meaning | Status |
+|---|---|---|
+| Position on the plane | Genetic relatedness between entries | Computed from public genotypes |
+| Cloud radius | Diversity inside the population (heterozygosity) | Computed |
+| Height | Depth of the lineage | **Estimate**, for every entry |
+
+374 entries: 315 computed on at least 3 animals, 49 computed on 1 or 2 animals ("uncertain"), 10 with no data, placed by hand ("estimate"): Arabian, Indian, Himalayan, Arctic, north-western, Mexican and eastern wolves, New Guinea singing dog, Jack Russell Terrier, Labradoodle.
+
+## Data
+
+Dog10K whole-genome variants (Zenodo 8084059) merged with five GEO series of the 170K CanineHD chip: GSE121027, GSE90441, GSE83160, GSE70454, GSE96736. Chip positions (canFam2) were lifted to canFam4 with the UCSC chain files. Strand-ambiguous sites were removed and allele frequencies compared between platforms in shared breeds. Result: 123,218 markers. After removing 126 animals present in more than one study, unnamed or mixed dogs, jackals and coyotes, and two misplaced samples, 3,145 animals in 364 populations remain.
+
+**Mislabelled samples in GSE121027.** In the genotype table deposited in GEO the column names do not match the animals: only 10% of the dogs had a nearest neighbour of their own breed, and 57 columns were duplicated. Each column was matched again to its sample through the raw intensity files, and the missing genotypes were called from the same files (over 99.9% agreement on held-out genotypes). After the fix, 95% of the dogs have a nearest neighbour of their own breed.
+
+## Distance
+
+1. Identity-by-state distance between every pair of animals, averaged between populations. It is not inflated by inbreeding inside a breed.
+2. Correction: each population has its own typical distance from all dogs (lower for mixed or very diverse populations). Removing it leaves the *excess sharing* of a pair. The corrected distance is a constant minus the excess sharing: `distance = 0.311 − sharing`. It is about 0.31 for unrelated populations and smaller for related ones. `src/data/genetic-affinity.json` stores the sharing multiplied by 10,000; the constant (0.3109) is recovered from the listed closest entries.
+3. The five closest entries listed for each breed use this distance, never the plane. For dogs, wolves are left out of the list, except for the Czechoslovakian and Saarloos wolfdogs.
+
+Splitting the animals of the 225 populations with at least 6 animals into two halves gives the same distances (correlation 0.99); in 96% of cases the closest entry in one half is among the closest three in the other.
+
+## Plane
+
+t-SNE (perplexity 15) started from multidimensional scaling; the best of 20 runs by the measures below. Entries closer than 2.3 units were then pushed apart.
+
+| Measure | Hand-placed plane (110 shared entries) | Computed plane (same 110) | Computed plane (all 364) | Chance (364) |
+|---|---|---|---|---|
+| 5 closest entries that stay among the 5 nearest on the plane | 37% | 57% | 52% | 1% |
+| 10 closest entries that stay among the 10 nearest | 44% | 63% | 53% | 3% |
+| Rank correlation, plane distance vs genetic distance | 0.20 | 0.56 | 0.53 | 0 |
+
+**No flat map can hold all these relations.** Neighbouring clouds are meaningful; the distance between two far groups, and the direction, are not. For a precise question use the listed closest entries.
+
+## Groups
+
+Groups start from known breed families. A breed changes group when its average excess sharing with the four closest members of another group is higher by more than 0.0065. "Village dogs" is a geographic group, "Wolves" a taxonomic one. Continental herders, European livestock guardians and companions are loose groups. The threshold is our choice; borderline breeds could sit elsewhere.
+
+## Diversity
+
+Share of heterozygous sites on three chromosomes (1, 12, 25) of the Dog10K genomes. For breeds known only from the chip the value is predicted from chip heterozygosity (correlation 0.88 over 266 breeds). The scale is relative: 1 = 0.105.
+
+## Links
+
+*Measured*: within the top 5% of all pairs by excess sharing. *Published*: shared haplotypes reported by Talenti et al. 2018; our average distance does not see such recent, small contributions. *Estimate*: no data. One link of the first version (Apennine wolf with European village dogs) was removed because the data do not support it.
+
+## Limits
+
+- The chip markers were chosen in European breeds, so they understate the diversity of wolves and of Asian and African dogs.
+- Similarity between Asian or African breeds and wolves partly reflects the absence of European-breed ancestry, not recent crossing.
+- Breed names follow the source studies; a few dogs represent a whole breed.
+- Countries of origin are descriptive texts, not results. For 244 breeds added in this version they were checked against kennel-club documents and papers: 234 have a source, 10 do not and say "origin not verified" (`analysis/origins_checked.tsv`, one source per row). The fci.be site could not be reached, so FCI origins were read in the publications of its Romanian and French member clubs. For the 120 entries of the first version both origin and period were checked: 1 origin and 6 periods have no source and say "not verified" (`analysis/first_version_checked.tsv`). "Period not verified" marks missing dates.
+
+---
+
+# In italiano
+
+## Che cosa mostra l'immagine
+
+- **Posizione sul piano:** parentela genetica, calcolata da genotipi pubblici.
+- **Raggio della nube:** diversità interna (eterozigosi), calcolata.
+- **Altezza:** profondità del lignaggio. È sempre una **stima**.
+
+374 voci: 315 calcolate su almeno 3 animali, 49 su 1 o 2 ("incerte"), 10 senza dati e messe a mano ("stima").
+
+## Dati e distanza
+
+Varianti Dog10K unite a cinque serie GEO: 123.218 marcatori, 3.145 animali, 364 popolazioni. Nella tabella dei genotipi di GSE121027 i nomi delle colonne non corrispondono ai cani: li abbiamo riabbinati con i file grezzi, e la quota di cani il cui vicino più stretto è della stessa razza è passata dal 10% al 95%.
+
+La distanza è la differenza media fra i genotipi di due popolazioni, corretta per la distanza tipica di ciascuna da tutti i cani. In formula: distanza = 0,311 − condivisione in eccesso (nel file `genetic-affinity.json` la condivisione è moltiplicata per 10.000). Vale circa 0,31 fra popolazioni non imparentate e meno fra quelle affini. Le razze più affini elencate nella scheda usano questa distanza, non il piano.
+
+## Quanto è fedele il piano
+
+Sulle stesse 110 voci, le 5 razze più affini che restano fra le 5 più vicine sono passate dal 37% al 57%. **Nessuna mappa piatta può contenere tutte queste relazioni:** le nubi vicine hanno significato, la distanza fra due gruppi lontani e la direzione no.
+
+## Gruppi, legami, limiti
+
+- Una razza cambia gruppo quando i dati la avvicinano nettamente a un altro. La soglia è una nostra scelta. "Cani di villaggio" è un gruppo geografico.
+- I legami sono *misurati* nei nostri dati, *pubblicati* da Talenti et al. 2018 (aplotipi condivisi, che la distanza media non vede) o *stimati*.
+- I marcatori del chip sono stati scelti su razze europee: sottostimano la diversità di lupi e cani asiatici e africani.
+- Alcune razze sono rappresentate da pochissimi cani.
+- I paesi d'origine sono testi descrittivi. Per 244 razze aggiunte li abbiamo controllati su documenti di club cinofili e articoli: 234 hanno una fonte, 10 no e riportano "origine non verificata" (`analysis/origins_checked.tsv`). Il sito fci.be non era raggiungibile: le origini FCI sono lette nelle pubblicazioni dei club membri rumeno e francese. Per le 120 voci della prima versione sono stati controllati origine e periodo: 1 origine e 6 periodi sono senza fonte e riportano "non verificato" (`analysis/first_version_checked.tsv`).

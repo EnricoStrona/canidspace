@@ -1,0 +1,310 @@
+{
+ "lupo-iberico": [
+  "Popolazione dell'Europa sud-occidentale, geneticamente distinta ma vicina agli altri lupi europei. Qui è rappresentata da due soli lupi del Portogallo.",
+  "Population of south-western Europe, genetically distinct but close to the other European wolves. Represented here by only two wolves from Portugal."
+ ],
+ "cane-villaggio-centroasiatico": [
+  "Cani liberi di Afghanistan, Tagikistan e Uzbekistan. L'Asia centrale è una delle regioni proposte per la domesticazione; il dibattito è aperto. Diversità tra le più alte fra i cani di questo catalogo.",
+  "Free-ranging dogs from Afghanistan, Tajikistan and Uzbekistan. Central Asia is one of the regions proposed for domestication; the debate is still open. Among the most diverse dogs in this catalogue."
+ ],
+ "cane-villaggio-estasiatico": [
+  "Cani liberi di Cina, Sud-est asiatico e Mongolia. È il gruppo di cani con la diversità più alta di questo catalogo, vicino a Kintamani, dingo e Chow Chow.",
+  "Free-ranging dogs from China, South-east Asia and Mongolia. The most diverse group of dogs in this catalogue, close to the Kintamani, the dingo and the Chow Chow."
+ ],
+ "cane-villaggio-africano": [
+  "Cani liberi di Congo, Kenya e Liberia. La razza più affine, nettamente, è il Basenji; poi l'Azawakh.",
+  "Free-ranging dogs from Congo, Kenya and Liberia. By far the closest breed is the Basenji, followed by the Azawakh."
+ ],
+ "cane-villaggio-europeo": [
+  "Due soli cani, campionati in Bulgaria: posizione incerta. Nei dati sono vicini al pastore tedesco. Talenti 2018 ipotizza un comune cane da pastore agrario dell'Europa centrale, precedente alle razze moderne.",
+  "Only two dogs, sampled in Bulgaria: the position is uncertain. In the data they sit near the German Shepherd. Talenti 2018 proposes a common agrarian shepherd dog of Central Europe that predates modern breeds."
+ ],
+ "dingo": [
+  "Cane libero d'Australia, di origine asiatica. Un solo campione, quindi posizione incerta: nei dati è accanto a Kintamani, Shikoku e Chow Chow.",
+  "Free-ranging dog of Australia, of Asian origin. A single sample, so the position is uncertain: in the data it sits beside the Kintamani, the Shikoku and the Chow Chow."
+ ],
+ "ngsd": [
+  "Con il dingo rappresenta il ramo australasiatico. Non è fra i campioni usati qui: la posizione accanto al dingo è una stima. Talenti 2018 ne analizza cinque.",
+  "Together with the dingo it represents the Australasian branch. It is not among the samples used here: its position beside the dingo is an estimate. Talenti 2018 analysed five."
+ ],
+ "basenji": [
+  "Lignaggio africano tra i più separati dalle razze europee. Nei dati è accanto ai cani di villaggio africani e all'Azawakh. L'antichità del lignaggio non implica diversità: qui è tra le più basse.",
+  "African lineage among the most distinct from European breeds. In the data it sits beside African village dogs and the Azawakh. An old lineage does not imply diversity: here it is among the lowest."
+ ],
+ "xolo": [
+  "Il nome è precolombiano, ma nei dati la razza è vicina al gruppo del pastore tedesco. Talenti 2018 la colloca, con il Cane nudo peruviano, accanto al pastore tedesco.",
+  "The name is pre-Columbian, but in the data the breed sits near the German Shepherd group. Talenti 2018 places it, with the Peruvian Hairless Dog, beside the German Shepherd."
+ ],
+ "sharpei": [
+  "Ramo asiatico profondo, vicino a Chow Chow e Kintamani. Nei campioni analizzati la diversità è tra le più alte fra le razze.",
+  "Deep Asian branch, close to the Chow Chow and the Kintamani. In the samples analysed its diversity is among the highest of any breed."
+ ],
+ "akita": [
+  "Spitz giapponese di radice asiatica. Qui sono i cani di linea giapponese; l'Akita americano è una voce a parte, la più affine.",
+  "Japanese spitz of Asian root. These are Japanese-line dogs; the American Akita is a separate entry, and its closest relative."
+ ],
+ "afghan": [
+  "Vicino a Tazi e Saluki, con diversità più bassa di entrambi.",
+  "Close to the Tazi and the Saluki, with lower diversity than either."
+ ],
+ "azawakh": [
+  "Levriero saheliano. Nei dati è vicino al Basenji, al Levriero meridionale e allo Sloughi. Talenti 2018 lo mette col Levriero meridionale, non col Cirneco.",
+  "Sahelian sighthound. In the data it is close to the Basenji, the Levriero Meridionale and the Sloughi. Talenti 2018 groups it with the Levriero Meridionale, not with the Cirneco."
+ ],
+ "greyhound": [
+  "Tipo antico specializzato nella corsa. Le razze più affini nei dati sono Magyar Agár, Whippet e Deerhound.",
+  "Old type specialised for racing. The closest breeds in the data are the Magyar Agár, the Whippet and the Scottish Deerhound."
+ ],
+ "borzoi": [
+  "Levriero russo da vista. Nei dati sta con Silken Windhound, Levriero polacco e Chortaja.",
+  "Russian sighthound. In the data it sits with the Silken Windhound, the Polish Greyhound and the Hortaya Borzaya."
+ ],
+ "greenland": [
+  "Cane da slitta artico di radice profonda, vicino ad Alaskan Malamute, Husky e cani di villaggio dell'Alaska.",
+  "Arctic sled dog of deep root, close to the Alaskan Malamute, the Siberian Husky and Alaskan village dogs."
+ ],
+ "husky": [
+  "Cane da slitta di radice asiatica e artica. Nei dati sta con Groenlandia e Malamute, non con gli spitz europei.",
+  "Sled dog of Asian and Arctic root. In the data it sits with the Greenland Dog and the Malamute, not with the European spitz."
+ ],
+ "malamute": [
+  "Vicino al Cane della Groenlandia e all'Husky. Nei campioni analizzati è più vario dell'Husky.",
+  "Close to the Greenland Dog and the Siberian Husky. In the samples analysed it is more diverse than the Husky."
+ ],
+ "finnish-spitz": [
+  "Accanto al Norrbottenspitz. Conserva più affinità con i cani asiatici e artici degli altri spitz scandinavi.",
+  "Beside the Norrbottenspitz. It keeps more affinity with Asian and Arctic dogs than the other Scandinavian spitz."
+ ],
+ "lundehund": [
+  "Diversità quasi azzerata: la razza è passata da una manciata di fondatori. Due soli campioni e una deriva estrema rendono incerti posizione e gruppo.",
+  "Diversity almost erased: the breed went through a handful of founders. Only two samples and extreme drift make both position and group uncertain."
+ ],
+ "keeshond": [
+  "Spitz da chiatta. Nei dati è vicino a Eurasier e Spitz tedesco grande.",
+  "Barge spitz. In the data it is close to the Eurasier and the German Giant Spitz."
+ ],
+ "cattle-dog": [
+  "Pastore australiano dell'Ottocento, con apporto di dingo secondo la storia della razza. La razza più affine nei dati è il Kelpie.",
+  "Nineteenth-century Australian herding dog, with dingo input according to breed history. The closest breed in the data is the Australian Kelpie."
+ ],
+ "beauceron": [
+  "Pastore francese continentale. La razza più affine è il Briard.",
+  "Continental French herding dog. The closest breed is the Briard."
+ ],
+ "briard": [
+  "La razza più affine è il Beauceron. Talenti 2018 trova aplotipi condivisi anche col Pastore bergamasco.",
+  "The closest breed is the Beauceron. Talenti 2018 also finds haplotypes shared with the Bergamasco."
+ ],
+ "sheltie": [
+  "La razza più affine è il Collie.",
+  "The closest breed is the Collie."
+ ],
+ "rhodesian": [
+  "Razza dell'Africa meridionale. Tre soli campioni: nei dati è più vicina a bulldog, Boxer e Alano che ai segugi o ai cani africani.",
+  "Breed from southern Africa. Only three samples: in the data it is closer to bulldogs, the Boxer and the Great Dane than to scent hounds or African dogs."
+ ],
+ "basset": [
+  "Segugio basso. Nei dati è accanto al Basset artésien normand e al Bloodhound.",
+  "Low-set scent hound. In the data it sits beside the Basset Artésien Normand and the Bloodhound."
+ ],
+ "beagle": [
+  "Segugio da muta, accanto a Foxhound inglese e Harrier. Diversità intermedia fra le razze.",
+  "Pack hound, beside the English Foxhound and the Harrier. Intermediate diversity among breeds."
+ ],
+ "dachshund": [
+  "Cane da tana. Nei dati ha legami deboli con tutti i gruppi: i meno lontani sono i segugi dell'Europa centrale.",
+  "Earth dog. In the data its ties to every group are weak: the least distant are the scent hounds of Central Europe."
+ ],
+ "coonhound": [
+  "Segugio americano, vicino a Otterhound e Foxhound. Un solo campione: posizione incerta.",
+  "American scent hound, close to the Otterhound and the foxhounds. A single sample: the position is uncertain."
+ ],
+ "airedale": [
+  "Per funzione è un terrier. Nei dati è più vicino ai cani di tipo bull, con legami moderati: per questo sta al bordo di quel gruppo.",
+  "A terrier by function. In the data it is closer to the bull-type dogs, with moderate ties, which is why it sits at the edge of that group."
+ ],
+ "fox-terrier": [
+  "Fox Terrier a pelo liscio. Accanto a quello a pelo ruvido, al Lakeland e allo Jagdterrier.",
+  "Smooth Fox Terrier. Beside the Wire Fox Terrier, the Lakeland and the Jagdterrier."
+ ],
+ "jrt": [
+  "Terrier da lavoro dai registri aperti a lungo. Non è fra i campioni usati: la posizione accanto al Parson Russell Terrier è una stima.",
+  "Working terrier with long-open registries. It is not among the samples used: its position beside the Parson Russell Terrier is an estimate."
+ ],
+ "scottish": [
+  "Vicino a Westie, Terrier ceco e Cairn. Diversità più bassa del Cairn.",
+  "Close to the Westie, the Cesky Terrier and the Cairn. Lower diversity than the Cairn."
+ ],
+ "staffordshire": [
+  "Terrier di nome, ma nei dati è nel gruppo di bulldog e molossi, accanto a Bull Terrier e Bulldog inglese.",
+  "A terrier by name, but in the data it belongs with the bulldogs and mastiffs, beside the Bull Terrier and the English Bulldog."
+ ],
+ "bull-terrier": [
+  "Modellato nell'Ottocento. Nei dati sta con Staffordshire e Bulldog, non con i terrier. Diversità tra le più basse.",
+  "Shaped in the nineteenth century. In the data it sits with the Staffordshire and the Bulldog, not with the terriers. Among the lowest diversity."
+ ],
+ "poodle": [
+  "Qui il barbone grande. È accanto al Barbet e alle altre taglie di barbone, vicino al gruppo dei bichon più che ai retriever.",
+  "This is the Standard Poodle. It sits beside the Barbet and the smaller poodles, nearer to the bichon group than to the retrievers."
+ ],
+ "portuguese-water": [
+  "La razza più affine nei dati è il Barbet, ma i legami con tutti i gruppi sono deboli.",
+  "The closest breed in the data is the Barbet, but its ties to every group are weak."
+ ],
+ "irish-water": [
+  "Spaniel d'acqua. Nei dati è con American Water Spaniel, Pont-Audemer e Boykin, non coi barboni.",
+  "Water spaniel. In the data it sits with the American Water Spaniel, the Pont-Audemer and the Boykin, not with the poodles."
+ ],
+ "springer": [
+  "Spaniel da lavoro, accanto a Clumber, Cocker e Field Spaniel.",
+  "Working spaniel, beside the Clumber, the Cocker and the Field Spaniel."
+ ],
+ "labrador": [
+  "Retriever dell'Ottocento, popolazione enorme. Nei dati è accanto a Flat Coated e Golden, poi al Terranova.",
+  "Nineteenth-century retriever with a huge population. In the data it sits beside the Flat-Coated and the Golden, then the Newfoundland."
+ ],
+ "flatcoat": [
+  "Retriever vittoriano, accanto a Golden e Labrador, con diversità più bassa di entrambi.",
+  "Victorian retriever, beside the Golden and the Labrador, with lower diversity than either."
+ ],
+ "golden": [
+  "Accanto a Flat Coated e Labrador. Nei campioni analizzati è un po' meno vario del Labrador.",
+  "Beside the Flat-Coated and the Labrador. In the samples analysed it is slightly less diverse than the Labrador."
+ ],
+ "labradoodle": [
+  "Incrocio recente fra Barbone e Labrador, non una razza chiusa. Non è fra i campioni: è messo a metà fra le due razze d'origine, come stima. Vale per il primo incrocio: il Labradoodle australiano è in gran parte Barbone.",
+  "Recent cross between Poodle and Labrador, not a closed breed. It is not among the samples: it is placed halfway between the two parent breeds, as an estimate. This fits a first cross: Australian Labradoodles are mostly Poodle."
+ ],
+ "chesapeake": [
+  "Retriever americano. Nei dati ha legami deboli sia con gli altri retriever sia con i cani di tipo bull.",
+  "American retriever. In the data it has weak ties both to the other retrievers and to the bull-type dogs."
+ ],
+ "cocker": [
+  "Spaniel da selvaggina minuta, accanto a Field Spaniel e Cocker americano.",
+  "Spaniel for small game, beside the Field Spaniel and the American Cocker."
+ ],
+ "toller": [
+  "Retriever canadese. Nei dati i legami sono deboli con tutti i gruppi; i meno lontani sono Collie e Shetland.",
+  "Canadian retriever. In the data its ties to every group are weak; the least distant are the Collie and the Shetland Sheepdog."
+ ],
+ "mastiff": [
+  "Molosso britannico, accanto al Bullmastiff. Non confonderlo col mastino tibetano, che sta con i cani asiatici.",
+  "British mastiff, beside the Bullmastiff. Not to be confused with the Tibetan Mastiff, which sits with the Asian dogs."
+ ],
+ "rottweiler": [
+  "Nei dati la razza più affine è il Terrier nero russo. Studi di aplotipi trovano legami col Cane Corso americano e col Pastore della Sila (Talenti 2018).",
+  "In the data the closest breed is the Black Russian Terrier. Haplotype studies find ties to the American Cane Corso and to the Pastore della Sila (Talenti 2018)."
+ ],
+ "dogue": [
+  "Accanto a Boxer e bulldog.",
+  "Beside the Boxer and the bulldogs."
+ ],
+ "saint-bernard": [
+  "Cane alpino. Nei dati sta con Landseer, Grande bovaro svizzero e Leonberger, non con i mastini.",
+  "Alpine dog. In the data it sits with the Landseer, the Greater Swiss Mountain Dog and the Leonberger, not with the mastiffs."
+ ],
+ "bernese": [
+  "Accanto agli altri bovari svizzeri. Diversità bassa. Talenti 2018 trova anche aplotipi condivisi col Pastore bergamasco.",
+  "Beside the other Swiss mountain dogs. Low diversity. Talenti 2018 also finds haplotypes shared with the Bergamasco."
+ ],
+ "boxer": [
+  "Molosso tedesco dell'Ottocento, accanto ai bulldog. Diversità tra le più basse. Talenti 2018 trova aplotipi condivisi col Cane Paratore.",
+  "Nineteenth-century German mastiff, beside the bulldogs. Among the lowest diversity. Talenti 2018 finds haplotypes shared with the Cane Paratore."
+ ],
+ "bulldog": [
+  "Il tipo è ottocentesco. Accanto a Continental Bulldog, Olde English Bulldogge e Ca de Bou. Diversità bassa.",
+  "The type is nineteenth-century. Beside the Continental Bulldog, the Olde English Bulldogge and the Ca de Bou. Low diversity."
+ ],
+ "french-bulldog": [
+  "Accanto al Bulldog inglese e al Boston Terrier. Espansione recentissima, diversità bassa.",
+  "Beside the English Bulldog and the Boston Terrier. Very recent expansion, low diversity."
+ ],
+ "pekingese": [
+  "Toy cinese. Nei dati forma un gruppo netto con Shih Tzu, Tibetan Spaniel e Lhasa Apso, dentro il ramo asiatico.",
+  "Chinese toy. In the data it forms a clear group with the Shih Tzu, the Tibetan Spaniel and the Lhasa Apso, inside the Asian branch."
+ ],
+ "shih-tzu": [
+  "Toy sino-tibetano, accanto a Pechinese e Lhasa Apso, dentro il ramo asiatico.",
+  "Sino-Tibetan toy, beside the Pekingese and the Lhasa Apso, inside the Asian branch."
+ ],
+ "chihuahua": [
+  "La storia è legata al Messico, ma nei dati i legami sono deboli con tutti i gruppi. Diversità alta fra le razze.",
+  "Its history is tied to Mexico, but in the data its ties to every group are weak. High diversity among breeds."
+ ],
+ "pug": [
+  "Le razze più affini sono Griffone di Bruxelles e Pechinese. Diversità tra le più basse.",
+  "The closest breeds are the Brussels Griffon and the Pekingese. Among the lowest diversity."
+ ],
+ "maltese": [
+  "Cane da compagnia, accanto a Bichon havanais, Bolognese e Coton de Tuléar.",
+  "Companion dog, beside the Havanese, the Bolognese and the Coton de Tuléar."
+ ],
+ "papillon": [
+  "Accanto al Phalène, la varietà con le orecchie pendenti. Nei dati è con i cani da compagnia, non con gli spaniel.",
+  "Beside the Phalène, the drop-eared variety. In the data it sits with the companion dogs, not with the spaniels."
+ ],
+ "italian-greyhound": [
+  "F 0,25 in Italia e 0,29 negli Stati Uniti (Talenti 2018). Nei dati è con i levrieri europei: il più affine è il Whippet. Il campione americano condivide aplotipi col Toy Manchester Terrier.",
+  "F 0.25 in Italy and 0.29 in the United States (Talenti 2018). In the data it sits with the European sighthounds: the closest is the Whippet. The American sample shares haplotypes with the Toy Manchester Terrier."
+ ],
+ "yorkshire": [
+  "Terrier diventato toy nell'Ottocento, accanto a Biewer e Silky Terrier.",
+  "Terrier turned toy in the nineteenth century, beside the Biewer and the Silky Terrier."
+ ],
+ "cavalier": [
+  "Ricomposto nel Novecento. Accanto al King Charles Spaniel, nel gruppo degli spaniel. Diversità bassa.",
+  "Re-created in the twentieth century. Beside the King Charles Spaniel, in the spaniel group. Low diversity."
+ ],
+ "cane-corso": [
+  "F italiana 0,14: più vario del Mastino napoletano, che è la razza più affine. Molosso, non guardiano da gregge. Il campione americano condivide aplotipi col Rottweiler (Talenti 2018).",
+  "Italian F 0.14: more diverse than the Neapolitan Mastiff, its closest breed. A mastiff, not a livestock guardian. The American sample shares haplotypes with the Rottweiler (Talenti 2018)."
+ ],
+ "lagotto": [
+  "Cane d'acqua, F 0,17. Nei dati i legami sono deboli con tutti i gruppi: i meno lontani sono bracchi e setter, non gli altri cani d'acqua.",
+  "Water dog, F 0.17. In the data its ties to every group are weak: the least distant are pointers and setters, not the other water dogs."
+ ],
+ "cane-paratore": [
+  "Stato di razza contestato e due soli cani, F 0,08: posizione incerta, nel gruppo del pastore tedesco. Talenti 2018 trova aplotipi condivisi col Boxer.",
+  "Contested breed status and only two dogs, F 0.08: the position is uncertain, within the German Shepherd group. Talenti 2018 finds haplotypes shared with the Boxer."
+ ],
+ "levriero-meridionale": [
+  "Campione di due cani, F 0,22: posizione incerta. Nei dati è con Azawakh e Sloughi, non col Cirneco.",
+  "Sample of two dogs, F 0.22: the position is uncertain. In the data it sits with the Azawakh and the Sloughi, not with the Cirneco."
+ ],
+ "westie": [
+  "Accanto al Cairn e allo Scottish Terrier.",
+  "Beside the Cairn and the Scottish Terrier."
+ ],
+ "mannara": [
+  "Capolinea siciliano dei tratturi. Varietà parafiletica al Maremmano, con cui condivide aplotipi; nessun legame forte con Sila o Abruzzo. Condivide aplotipi anche col pastore tedesco (Talenti 2018).",
+  "Sicilian end of the drove roads. A variety paraphyletic to the Maremma, with which it shares haplotypes; no strong links to Sila or Abruzzo. It also shares haplotypes with the German Shepherd (Talenti 2018)."
+ ],
+ "neapolitan": [
+  "Molosso italiano da presa. F 0,32 nel campione italiano (Talenti 2018): nube stretta. Italia e Stati Uniti sono la stessa popolazione. Il Cane Corso italiano se ne stacca negli anni Trenta, quello americano dopo la guerra: date stimate dagli aplotipi.",
+  "Italian catch mastiff. F 0.32 in the Italian sample (Talenti 2018): narrow cloud. Italy and the United States are the same population. The Italian Cane Corso splits from it in the 1930s, the American one after the war: dates estimated from haplotypes."
+ ],
+ "pharaoh": [
+  "Nome antico, popolazione moderna. Gli aplotipi condivisi col Cirneco dell'Etna risalgono al 1950 circa. La FCI ha riconosciuto il Cirneco nel 1956 e il Cane dei faraoni nel 1963 (Talenti 2018).",
+  "Ancient name, modern population. Haplotypes shared with the Cirneco dell'Etna date to about 1950. The FCI recognised the Cirneco in 1956 and the Pharaoh Hound in 1963 (Talenti 2018)."
+ ],
+ "lupo-indiano": [
+  "Lupo delle pianure indiane. Linea antica: gli studi sul genoma lo collocano alla base degli altri lupi grigi. Se sia più antico anche del lupo himalayano è discusso.",
+  "Wolf of the Indian plains. An ancient lineage: genome studies place it at the base of the other grey wolves. Whether it is also older than the Himalayan wolf is debated."
+ ],
+ "lupo-orientale": [
+  "Lupo del Canada orientale. Si discute se sia una specie a sé, una sottospecie o il frutto di incroci col coyote. I lupi dei Grandi Laghi occidentali sono considerati incroci fra lupo grigio e lupo orientale.",
+  "Wolf of eastern Canada. Whether it is a separate species, a subspecies or the result of crossing with coyotes is debated. Western Great Lakes wolves are regarded as crosses between grey and eastern wolves."
+ ],
+ "gsd": [
+  "Standard 1899, ma gli aplotipi che condivide con diverse razze europee e mediterranee risalgono al 1859–1867, prima della razza (Talenti 2018). Il Lupo Italiano gli sta addosso e non ha traccia di lupo appenninico.",
+  "Standard from 1899, but the haplotypes it shares with several European and Mediterranean breeds date to 1859–1867, before the breed existed (Talenti 2018). The Lupo Italiano sits right next to it and carries no trace of Apennine wolf."
+ ],
+ "lupo-euroasiatico": [
+  "La sottospecie nominale del lupo grigio. Il cane discende da lupi del Pleistocene oggi estinti: qui il lupo attuale fa da riferimento. Popolazioni selvatiche larghe e ancora molto diverse.",
+  "The nominate subspecies of the grey wolf. Dogs descend from Pleistocene wolves that are now extinct: today's wolf stands in as the reference here. Large wild populations, still highly diverse."
+ ],
+ "whippet": [
+  "Razza inglese vicina al levriero inglese: sta nello stesso gruppo, ma più in basso.",
+  "English breed close to the Greyhound: it is in the same group, but lower down."
+ ]
+}

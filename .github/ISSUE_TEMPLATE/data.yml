@@ -1,0 +1,24 @@
+name: Data correction or new breed / Correzione o nuova razza
+description: Something is wrong or missing in the atlas / Qualcosa è sbagliato o manca nell'atlante
+labels: [data]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Breed or population / Razza o popolazione
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change? / Che cosa va cambiato?
+      description: What the atlas says now and what it should say / Che cosa dice ora e che cosa dovrebbe dire
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source / Fonte
+      description: Link or reference (kennel club, breed club, scientific paper) / Link o riferimento (club cinofilo, club di razza, articolo)
+    validations:
+      required: true

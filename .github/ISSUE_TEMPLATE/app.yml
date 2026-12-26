@@ -1,0 +1,15 @@
+name: Problem with the app / Problema con l'app
+description: Something does not work or is hard to use / Qualcosa non funziona o è scomodo
+labels: [bug]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened? / Che cosa è successo?
+      description: What you did, what you expected, what you saw / Che cosa hai fatto, che cosa ti aspettavi, che cosa hai visto
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser / Dispositivo e browser
