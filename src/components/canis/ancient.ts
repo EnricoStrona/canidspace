@@ -7,7 +7,7 @@ import { ANTIQUITY_BASE, ANTIQUITY_SPAN, BREEDS, ageHeight, breedPosition, type 
  * Gli antenati disegnati. Non sono voci del catalogo: non hanno DNA, quindi niente distanze né
  * razze affini. Le quote sono in unità sopra la base, con la scala delle altezze a 1.
  */
-export type Ancient = "ancestor";
+export type Ancient = "ancestor" | "mosbach";
 
 /** Il testo che si apre al clic. */
 export type Note = {
@@ -37,8 +37,8 @@ function median(values: number[]): number {
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
 
-/** Centro di un gruppo. */
-function cladeCentre(clade: CladeId, scale: number): [number, number, number] {
+/** Centro di un gruppo: dove arrivano le linee di parentela. */
+export function cladeCentre(clade: CladeId, scale: number): [number, number, number] {
   const points = BREEDS.filter((breed) => breed.clade === clade).map((breed) => breedPosition(breed, scale));
   return [median(points.map((p) => p[0])), median(points.map((p) => p[1])), median(points.map((p) => p[2]))];
 }
@@ -49,7 +49,8 @@ export const Z = cladeCentre("selvatico", 1)[2];
 
 /**
  * Progenitore di cane e lupo: da 15 a 40 mila anni, sulla scala delle età, più largo a 30 mila
- * (Koch et al. 2019: fra 25 e 33 mila).
+ * (Koch et al. 2019: fra 25 e 33 mila). Lupo di Mosbach (Canis mosbachensis): da 1,4 milioni a
+ * 400 mila anni, fuori scala, oltre un’interruzione dell’asse, perché a occhio si veda quanto è più antico.
  */
 export const SHAPES: Record<Ancient, { low: number; widest: number; high: number; radius: number }> = {
   ancestor: {
@@ -58,6 +59,7 @@ export const SHAPES: Record<Ancient, { low: number; widest: number; high: number
     high: ageHeight(40_000) * ANTIQUITY_SPAN,
     radius: 2,
   },
+  mosbach: { low: ANTIQUITY_SPAN + 28, widest: ANTIQUITY_SPAN + 40, high: ANTIQUITY_SPAN + 52, radius: 2.4 },
 };
 
 export function markPoint(mark: { x: number; z: number }, height: number, scale: number): THREE.Vector3 {
@@ -67,7 +69,7 @@ export function markPoint(mark: { x: number; z: number }, height: number, scale:
 /** Punto in più per inquadrare anche gli antenati quando si inquadrano i lupi. */
 export function ancestorFramePoint(indices: readonly number[], scale: number): [number, number, number] | null {
   if (!indices.some((index) => BREEDS[index]!.clade === "selvatico")) return null;
-  return [X, ANTIQUITY_BASE + SHAPES.ancestor.high * scale + 2, Z];
+  return [X, ANTIQUITY_BASE + SHAPES.mosbach.high * scale + 4, Z];
 }
 
 /** Con una razza selezionata resta in vista solo il tipo antico da cui viene. */

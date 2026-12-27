@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.10.0",
+    date: "2026-12-27",
+    it: ["Il lupo di Mosbach, antenato probabile del lupo grigio secondo i fossili, molto in alto oltre un’interruzione dell’asse."],
+    en: ["The Mosbach wolf, a likely ancestor of the grey wolf according to fossils, high above a break in the axis."],
+  },
+  {
     version: "1.9.0",
     date: "2026-12-27",
     it: ["Tre tipi antichi come sagome dorate: cani bianchi da gregge, levrieri d’Oriente e vertragus. Scegliendone uno si vedono le razze che ne discendono.", "Del progenitore di cane e lupo si vede solo il nome: le note si aprono con un clic."],
