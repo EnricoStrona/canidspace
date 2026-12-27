@@ -11,7 +11,8 @@
 
 import { BREEDS, CLADES, CLADE_ORDER, BRIDGES, INSIGHTS, BREED_INDEX } from "../src/data/breeds.ts";
 import { GENETIC_NEIGHBOURS, SOURCES, BRIDGE_INFO, ageHeight, planeDistance } from "../src/data/breeds.ts";
-import { readFileSync } from "node:fs";
+import { PHOTOS } from "../src/data/photos.ts";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { BREEDS_EN, CLADES_EN, INSIGHTS_EN } from "../src/data/breeds.en.ts";
 
 let errors = 0;
@@ -187,6 +188,24 @@ for (const [a, b] of BRIDGES) {
   else if (info.status === "published" && !SOURCES[info.source]) err(`ponte ${a}–${b} pubblicato ma senza fonte`);
 }
 ok("stati, fonti, vicine genetiche e prove dei ponti controllati");
+
+// ── Foto: file, autore e licenza ─────────────────────────────────
+console.log("Foto");
+const photoDir = new URL("../public/photos/", import.meta.url);
+const credits = readFileSync(new URL("CREDITS.md", photoDir), "utf8");
+for (const [id, p] of Object.entries(PHOTOS)) {
+  if (!ids.has(id)) err(`foto di una voce che non esiste: "${id}"`);
+  if (!existsSync(new URL(`${id}.webp`, photoDir))) err(`${id}: manca il file della foto`);
+  if (!p.author.trim()) err(`${id}: foto senza autore`);
+  if (!/^(CC BY(-SA)? \d|CC0|Public domain|Copyrighted free use|FAL)/.test(p.license)) err(`${id}: licenza della foto non ammessa: "${p.license}"`);
+  if (p.license.startsWith("CC BY") && !p.licenseUrl) err(`${id}: manca il link alla licenza della foto`);
+  if (!p.page.startsWith("https://commons.wikimedia.org/wiki/File:")) err(`${id}: la foto non rimanda a Wikimedia Commons`);
+  if (!credits.includes(`| ${id}.webp |`)) err(`${id}: foto assente da CREDITS.md`);
+}
+for (const f of readdirSync(photoDir)) {
+  if (f.endsWith(".webp") && !PHOTOS[f.slice(0, -5)]) err(`foto senza autore e licenza: ${f}`);
+}
+ok(`${Object.keys(PHOTOS).length} voci con foto su ${BREEDS.length}, tutte con autore, licenza e pagina d'origine`);
 
 // ── Riepilogo ───────────────────────────────────────────────────
 console.log("");

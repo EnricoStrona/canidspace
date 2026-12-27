@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.13.0",
+    date: "2026-12-27",
+    it: ["Schede riscritte per chi lavora con i cani: più ricche, con i termini tecnici spiegati. Ogni scheda distingue ciò che è misurato o documentato da ciò che è ipotesi.", "Una foto nella scheda per 359 voci su 374, da Wikimedia Commons, con autore, licenza e link. Dove non c’è una foto sicura, la scheda lo dice.", "Riviste anche le spiegazioni di gruppi, tipi antichi e antenato."],
+    en: ["Profiles rewritten for people who work with dogs: richer, with technical terms explained. Each profile separates what is measured or documented from what is hypothesis.", "A photo in the profile for 359 of the 374 entries, from Wikimedia Commons, with author, licence and link. Where there is no reliable photo, the profile says so.", "Group, ancient type and ancestor explanations revised too."],
+  },
+  {
     version: "1.12.0",
     date: "2026-12-27",
     it: ["Le età vengono da fonti storiche per tutti i gruppi: cani da ferma, segugi, terrier, molossi, cani da slitta, cani da compagnia e razze asiatiche.", "La scheda separa due certezze: quanto la fonte descrive quel tipo di cane e quanto è sicura la continuità con la razza di oggi.", "Otto nuovi tipi antichi. Le sagome sono larghe come i cani di villaggio di oggi, perché non avevano registri chiusi: è una stima.", "Corretto: la separazione di una linea nel DNA non è più usata come età di una razza. Mastino tibetano, Chow Chow, Akita, Basenji e altri scendono.", "Controllo di un secondo revisore indipendente (un agente di IA): corrette le età di lupi, Bassotto e razze ricostruite. L’età di un tipo ora è scritta come minimo."],

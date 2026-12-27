@@ -47,6 +47,8 @@ Corrections are welcome, also from people who do not write code: [open an issue]
 
 Code: [MIT](LICENSE). Texts and derived values in `src/data/`, `analysis/`, `export/` and `docs/`: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). If you reuse them, cite CanidSpace and the original studies in [docs/SOURCES.md](docs/SOURCES.md). The original genotypes are not included and keep their own terms.
 
+The breed photos in `public/photos/` are **not** covered by these licences: they come from Wikimedia Commons and each keeps its author's licence. Credits: [public/photos/CREDITS.md](public/photos/CREDITS.md).
+
 ---
 
 # In italiano
@@ -69,4 +71,4 @@ Le nubi vicine hanno significato, la distanza fra due gruppi lontani no. Per una
 
 Le correzioni sono benvenute, anche da chi non programma: [apri una segnalazione](https://github.com/EnricoStrona/canidspace/issues/new/choose) indicando una fonte. Per modificare il progetto leggi [CONTRIBUTING.md](CONTRIBUTING.md#in-italiano).
 
-Codice con licenza [MIT](LICENSE); testi e valori derivati con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it).
+Codice con licenza [MIT](LICENSE); testi e valori derivati con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.it). Le foto delle razze in `public/photos/` **non** rientrano in queste licenze: vengono da Wikimedia Commons e ognuna resta con la licenza del suo autore. Crediti: [public/photos/CREDITS.md](public/photos/CREDITS.md).

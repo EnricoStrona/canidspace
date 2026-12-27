@@ -15,6 +15,7 @@ import {
 } from "@/data/breeds";
 import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES } from "@/components/canis/catalog";
 import { isHidden, isMatch } from "@/components/canis/filter";
+import { BreedPhoto } from "@/components/canis/BreedPhoto";
 import { useGeneticDistance } from "@/components/canis/genetic";
 import { ProfileText } from "@/components/canis/ProfileText";
 import { flightStick } from "@/components/canis/input";
@@ -626,6 +627,7 @@ function Dossier({ open }: { open: boolean }) {
           <p className="meta">
             {text.origin} · {text.formed}
           </p>
+          <BreedPhoto id={breed.id} name={text.name} />
           <ProfileText breed={breed} index={selected} onAncient={showAncient} />
           <div className="compare">
             <h4>

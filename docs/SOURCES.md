@@ -19,6 +19,10 @@ Czechoslovakian Wolfdog, wolf ancestry / ascendenza lupina: Caniglia R., et al. 
 
 CanidSpace publishes only derived values (distances between populations, positions, diversity), not individual genotypes. "None stated" means the GEO record gives no licence: it neither grants nor forbids reuse. / CanidSpace pubblica solo valori derivati, non i genotipi dei singoli cani. "Non indicata" significa che la scheda GEO non riporta una licenza: non concede né vieta il riuso.
 
+## Photos / Foto
+
+Breed photos come from Wikimedia Commons, each under its author's licence, listed in [public/photos/CREDITS.md](../public/photos/CREDITS.md). They illustrate the entries and are not evidence for ages, positions or links. / Le foto vengono da Wikimedia Commons, ognuna con la licenza del suo autore. Illustrano le voci: non sono una prova di età, posizioni o legami.
+
 ## Countries of origin / Paesi d'origine
 
 One source per breed is in `analysis/origins_checked.tsv`. / Una fonte per razza è in `analysis/origins_checked.tsv`.
