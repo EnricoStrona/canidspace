@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.7.0",
+    date: "2026-12-27",
+    it: ["Il progenitore ipotetico è un ovoide verticale che copre l’intervallo delle stime, da 15 a 40 mila anni.", "Le note spiegano perché è vicino ai lupi."],
+    en: ["The hypothetical ancestor is a vertical ovoid spanning the range of estimates, 15 to 40 thousand years.", "The notes explain why it is close to the wolves."],
+  },
+  {
     version: "1.6.0",
     date: "2026-12-27",
     it: ["Le razze non collegate restano visibili sullo sfondo durante una selezione.", "L’app mostra la versione e l’elenco delle modifiche."],

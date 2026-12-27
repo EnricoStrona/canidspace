@@ -10,12 +10,15 @@ import { useT } from "@/lib/i18n";
 /**
  * Progenitore ipotetico di cane e lupo. È un disegno, non una voce del catalogo:
  * il suo DNA non è mai stato sequenziato, quindi non ha distanze, vicini né
- * legami. Sta accanto ai lupi, sulla scala delle età: la sagoma a 30 mila anni (Koch et
- * al. 2019: fra 25 e 33 mila), la riga verticale su tutto l'intervallo delle stime.
+ * legami. È un ovoide verticale accanto ai lupi, sulla scala delle età: va da 15 a 40 mila
+ * anni fa, l'intervallo delle stime, ed è più largo a 30 mila (Koch et al. 2019: fra 25 e
+ * 33 mila). L'altezza dell'ovoide è incertezza, non durata.
  */
 const HEIGHT = ageHeight(30_000);
-const RANGE = [ageHeight(15_000), ageHeight(40_000)] as const;
-const RADIUS = 2.4;
+/** Quanto sale e quanto scende dal punto più largo, con la scala delle altezze a 1. */
+const UP = (ageHeight(40_000) - HEIGHT) * ANTIQUITY_SPAN;
+const DOWN = (HEIGHT - ageHeight(15_000)) * ANTIQUITY_SPAN;
+const RADIUS = 2;
 
 const WOLVES = BREEDS.map((breed, index) => ({ breed, index })).filter(({ breed }) => breed.clade === "selvatico");
 
@@ -32,37 +35,29 @@ const Z = median(WOLVES.map(({ breed }) => breedPosition(breed, 1)[2]));
 /** Punto in più per inquadrare la sagoma e la sua etichetta quando si inquadrano i lupi. */
 export function ancestorFramePoint(indices: readonly number[], scale: number): [number, number, number] | null {
   if (!indices.some((index) => BREEDS[index]!.clade === "selvatico")) return null;
-  return [X, ANTIQUITY_BASE + HEIGHT * ANTIQUITY_SPAN * scale + RADIUS * 2, Z];
+  return [X, ANTIQUITY_BASE + HEIGHT * ANTIQUITY_SPAN * scale + UP * scale + RADIUS, Z];
 }
 
-/** Tre cerchi tratteggiati: una sagoma vuota, diversa dalle nubi di dati. */
+/** Quattro meridiani e tre paralleli tratteggiati: una sagoma vuota, diversa dalle nubi di dati. */
 function outline(): THREE.LineSegments {
   const points: number[] = [];
-  const steps = 48;
-  for (let plane = 0; plane < 3; plane++) {
-    for (let i = 0; i < steps; i += 2) {
-      for (const j of [i, i + 1]) {
-        const a = (j / steps) * Math.PI * 2;
-        const c = Math.cos(a) * RADIUS;
-        const s = Math.sin(a) * RADIUS;
-        points.push(...(plane === 0 ? [c, 0, s] : plane === 1 ? [c, s, 0] : [0, s, c]));
-      }
+  const steps = 64;
+  const dash = (at: (angle: number) => [number, number, number], count: number) => {
+    for (let i = 0; i < count; i += 2) {
+      points.push(...at((i / count) * Math.PI * 2), ...at(((i + 1) / count) * Math.PI * 2));
     }
+  };
+  for (let k = 0; k < 4; k++) {
+    const turn = (k / 4) * Math.PI;
+    dash((a) => [Math.cos(a) * Math.cos(turn) * RADIUS, Math.sin(a) * (Math.sin(a) > 0 ? UP : DOWN), Math.cos(a) * Math.sin(turn) * RADIUS], steps);
+  }
+  for (const level of [-0.7, -0.35, 0]) {
+    const radius = RADIUS * Math.sqrt(1 - level * level);
+    dash((a) => [Math.cos(a) * radius, level * DOWN, Math.sin(a) * radius], steps / 2);
   }
   const geometry = new THREE.BufferGeometry();
   geometry.setAttribute("position", new THREE.Float32BufferAttribute(points, 3));
   return new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ color: "#d9d3c6", transparent: true, opacity: 0.8 }));
-}
-
-/** Intervallo delle stime dell'età, con un trattino a ogni estremo. */
-function rangeLine(material: THREE.Material): THREE.LineSegments {
-  const top = (RANGE[1] - RANGE[0]) * ANTIQUITY_SPAN;
-  const geometry = new THREE.BufferGeometry();
-  geometry.setAttribute(
-    "position",
-    new THREE.Float32BufferAttribute([0, 0, 0, 0, top, 0, -0.7, 0, 0, 0.7, 0, 0, -0.7, top, 0, 0.7, top, 0], 3),
-  );
-  return new THREE.LineSegments(geometry, material);
 }
 
 export function Ancestor() {
@@ -71,14 +66,12 @@ export function Ancestor() {
   const groups = useCanis((state) => state.groups);
   const query = useCanis((state) => state.query);
   const shape = useMemo(outline, []);
-  const range = useMemo(() => rangeLine(shape.material as THREE.Material), [shape]);
   useEffect(
     () => () => {
       shape.geometry.dispose();
-      range.geometry.dispose();
       (shape.material as THREE.Material).dispose();
     },
-    [shape, range],
+    [shape],
   );
 
   // Con una voce selezionata svanisce come tutto ciò che non le è collegato.
@@ -93,14 +86,13 @@ export function Ancestor() {
   const y = ANTIQUITY_BASE + HEIGHT * ANTIQUITY_SPAN * scale;
   return (
     <group position={[X, y, Z]}>
-      <primitive object={shape} />
-      <primitive object={range} position={[0, (RANGE[0] - HEIGHT) * ANTIQUITY_SPAN * scale, 0]} scale={[1, Math.max(scale, 0.001), 1]} />
+      <primitive object={shape} scale={[1, Math.max(scale, 0.001), 1]} />
       <ScreenLabel
         text={t.ancestorLabel}
         color="#f3f1ec"
-        position={[0, 0, 0]}
+        position={[0, UP * scale, 0]}
         anchor="above"
-        clearance={RADIUS}
+        clearance={0.4}
         size={14}
         priority={3}
         opacity={idle ? 1 : 0}
