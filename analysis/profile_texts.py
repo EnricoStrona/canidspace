@@ -138,10 +138,12 @@ SLED = ("Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da
 SPLIT = {
     "basenji": ("Uno studio colloca la separazione dal ramo del Boxer circa 12.000 anni fa. La data però cambia molto secondo la velocità con cui si suppone che muti il DNA.", "One study places the split from the Boxer's branch about 12,000 years ago. The date, though, changes a lot with the speed at which DNA is assumed to mutate."),
     "dingo": ("Uno studio del DNA stima l'arrivo in Australia circa 8.300 anni fa, molto prima delle ossa più vecchie trovate finora.", "A DNA study puts the arrival in Australia about 8,300 years ago, long before the oldest bones found so far."),
+    "ngsd": ("Uno studio mostra che la sua linea esisteva già 10.900 anni fa.", "One study shows that its lineage already existed 10,900 years ago."),
     "chow": ("Uno studio su nove cani stima la separazione dagli altri cani cinesi circa 8.300 anni fa.", "A study of nine dogs puts the split from other Chinese dogs about 8,300 years ago."),
     "husky": SLED, "malamute": SLED, "greenland": SLED,
 }
 SPLIT_SOURCE = {"basenji": ("Freedman et al. 2014, PLOS Genetics", "10.1371/journal.pgen.1004016"), "dingo": ("Zhang et al. 2020, Nature Communications", "10.1038/s41467-020-14515-6"),
+                "ngsd": ("Bergström et al. 2020, Science", "10.1126/science.aba9572"),
                 "chow": ("Yang et al. 2017, BMC Genomics", "10.1186/s12864-017-3525-9"), **{i: ("Sinding et al. 2020, Science", "10.1126/science.aaz8599") for i in ("husky", "malamute", "greenland")}}
 TREE_SOURCE = {"10.1038/nature08837": "vonHoldt et al. 2010, Nature", "10.1073/pnas.1203005109": "Larson et al. 2012, PNAS"}
 
@@ -149,13 +151,17 @@ TREE_SOURCE = {"10.1038/nature08837": "vonHoldt et al. 2010, Nature", "10.1073/p
 def lineage(i, row):
     """A lineage long separate from the European breeds (lineages.tsv): text and sources."""
     if row["evidence"] == "study":
-        lead = ("Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano studi pubblicati e, in modo meno netto, il nostro DNA." if i == "finnish-spitz" else "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA.",
-                "Its branch has long been separate from those of the European breeds: published studies show it and, less clearly, so does our DNA." if i == "finnish-spitz" else "Its branch has long been separate from those of the European breeds: both published studies and our DNA show it.")
+        long = ("Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano", "Its branch has long been separate from those of the European breeds:")
+        proof = {"finnish-spitz": ("studi pubblicati e, in modo meno netto, il nostro DNA.", "published studies show it and, less clearly, so does our DNA."),
+                 "dingo": ("studi pubblicati. Il nostro DNA concorda, ma viene da un solo cane.", "published studies show it. Our DNA agrees, but comes from a single dog."),
+                 "ngsd": ("studi pubblicati. Noi non abbiamo il suo DNA.", "published studies show it. We have no DNA of it."),
+                 }.get(i, ("sia gli studi pubblicati sia il nostro DNA.", "both published studies and our DNA show it."))
+        lead = tuple(a + " " + b for a, b in zip(long, proof))
     else:
         lead = ("Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro.",
                 "In our data its branch is as separate from those of the European breeds as the breeds that studies call the most distinct. For this breed the result is only ours.")
     when = SPLIT.get(i) or ("Non abbiamo trovato uno studio che dica da quando.", "We found no study that says since when.")
-    end = ("Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.", "Separate does not mean older as a breed: it means that it has mixed little with the others.")
+    end = ("Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.", "Separate does not mean older as a breed: it means that it has mixed little with the European breeds.")
     links = [(TREE_SOURCE[row["doi"]], row["doi"])] if row["doi"] else []
     links += [SPLIT_SOURCE[i]] if i in SPLIT_SOURCE else []
     return both(lead, when, end), [dict(label=a, url="https://doi.org/" + b) for a, b in links]

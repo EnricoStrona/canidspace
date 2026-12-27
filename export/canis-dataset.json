@@ -1114,7 +1114,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Kintamani, Shikoku e Chow Chow. Abbiamo il DNA di un solo cane: può non rappresentare tutti gli altri, quindi il risultato è incerto. Un solo animale è troppo poco per misurare quanto è varia la popolazione: il valore molto basso indicato qui va letto con prudenza.",
       "eta_documentata": "Le ossa di dingo più antiche datate in Australia hanno circa 3.200 anni e vengono dalla grotta di Madura. Il legame con i cani di oggi è sostenuto anche dal DNA antico. per circa gli ultimi 2,700 anni.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio del DNA stima l'arrivo in Australia circa 8.300 anni fa, molto prima delle ossa più vecchie trovate finora. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano studi pubblicati. Il nostro DNA concorda, ma viene da un solo cane. Uno studio del DNA stima l'arrivo in Australia circa 8.300 anni fa, molto prima delle ossa più vecchie trovate finora. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1165,6 +1165,18 @@
       },
       "nota": "Non era tra i campioni che abbiamo usato: è messo accanto al dingo perché gli studi pubblicati li considerano parenti stretti.",
       "eta_documentata": "Le ossa di dingo più antiche datate in Australia hanno circa 3.200 anni e vengono dalla grotta di Madura.",
+      "ramo_separato": "study",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano studi pubblicati. Noi non abbiamo il suo DNA. Uno studio mostra che la sua linea esisteva già 10.900 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
+      "ramo_fonti": [
+        {
+          "label": "vonHoldt et al. 2010, Nature",
+          "url": "https://doi.org/10.1038/nature08837"
+        },
+        {
+          "label": "Bergström et al. 2020, Science",
+          "url": "https://doi.org/10.1126/science.aba9572"
+        }
+      ],
       "eta_ipotesi": "Tra quei cani e quelli di oggi una continuità è possibile, ma non dimostrata: sappiamo che il mestiere esisteva, non chi discende da chi.",
       "nota_diversita": "È una stima nostra: di questa voce non abbiamo misure.",
       "stato_posizione": "estimate",
@@ -1204,7 +1216,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Kintamani, Dingo e Chow Chow.",
       "eta_documentata": "Le tombe cinesi della dinastia Han, finita nel 220 d.C., contengono molte statuette di cani da guardia.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1253,7 +1265,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Dingo, Kintamani e Shikoku.",
       "eta_documentata": "Le tombe cinesi della dinastia Han, finita nel 220 d.C., contengono molte statuette di cani da guardia.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio su nove cani stima la separazione dagli altri cani cinesi circa 8.300 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio su nove cani stima la separazione dagli altri cani cinesi circa 8.300 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1307,7 +1319,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Akita americano, Dingo e Shikoku. I cani analizzati sono solo 4: con più campioni il quadro può cambiare.",
       "eta_documentata": "Le statuette giapponesi di terracotta chiamate haniwa, del V e VI secolo, raffigurano anche cani.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1355,7 +1367,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Dingo, Shikoku e Kintamani. I cani analizzati sono solo 3: con più campioni il quadro può cambiare.",
       "eta_documentata": "Le statuette giapponesi di terracotta chiamate haniwa, del V e VI secolo, raffigurano anche cani.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "Larson et al. 2012, PNAS",
@@ -1403,7 +1415,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Kintamani, Chow Chow e Dingo.",
       "eta_documentata": "Verso il 1298 Marco Polo racconta di mastini tibetani «grandi come asini». Esagera sulla taglia, ma il cane è quello.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "La sua linea si sarebbe separata dalle altre circa 6.000 anni fa, ma la stima cambia molto con il metodo usato (Ahn e colleghi, 2023) e non dice quando nacque questo tipo di cane.",
       "nota_diversita": "È più varia della media: supera circa 78 razze su 100.",
@@ -1448,7 +1460,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Alaskan Malamute, Husky siberiano e Cane di villaggio dell'Alaska. I cani analizzati sono solo 3: con più campioni il quadro può cambiare.",
       "eta_documentata": "A Zhokhov, nell'Artico siberiano, gli scavi hanno trovato resti di slitte e di cani di circa 9.500 anni fa. Il legame con i cani di oggi è sostenuto anche dal DNA antico. per circa gli ultimi 9,500 anni.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "Sinding et al. 2020, Science",
@@ -1497,7 +1509,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Cane della Groenlandia, Alaskan Malamute e Dingo.",
       "eta_documentata": "A Zhokhov, nell'Artico siberiano, gli scavi hanno trovato resti di slitte e di cani di circa 9.500 anni fa. Il legame con i cani di oggi è sostenuto anche dal DNA antico. per circa gli ultimi 9,500 anni.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1551,7 +1563,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Cane della Groenlandia, Husky siberiano e Cane di villaggio dell'Alaska.",
       "eta_documentata": "A Zhokhov, nell'Artico siberiano, gli scavi hanno trovato resti di slitte e di cani di circa 9.500 anni fa. Il legame con i cani di oggi è sostenuto anche dal DNA antico. per circa gli ultimi 9,500 anni.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio sul DNA di un cane siberiano mostra che la linea dei cani da slitta era già distinta 9.500 anni fa. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1600,7 +1612,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Cane della Groenlandia, Husky siberiano e Kintamani.",
       "eta_documentata": "Resti di cani da slitta di circa 2.000 anni fa vengono da Ust'-Poluj, nella stessa regione.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -1915,7 +1927,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Dingo, Kintamani e Chow Chow. I cani analizzati sono solo 3: con più campioni il quadro può cambiare.",
       "eta_documentata": "A Nanguanli, sull'isola di Taiwan, sono state trovate ossa di cane del 2850 a.C. circa.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Le ossa provano che c'erano cani, non che somigliassero a questo. Il legame con i cani di oggi resta quindi un'ipotesi debole.",
       "nota_diversita": "È tra le razze più varie: supera circa 97 razze su 100. Di solito vuol dire molti antenati diversi, o registri aperti a lungo.",
@@ -2034,7 +2046,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Dingo, Kintamani e Chow Chow.",
       "eta_documentata": "Le statuette giapponesi di terracotta chiamate haniwa, del V e VI secolo, raffigurano anche cani.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Quelle statuette non mostrano un cane riconoscibile come questo, o vengono da un'altra zona del Giappone. Il legame con i cani di oggi resta quindi un'ipotesi debole.",
       "nota_diversita": "È tra le razze più varie: supera circa 96 razze su 100. Di solito vuol dire molti antenati diversi, o registri aperti a lungo.",
@@ -2113,7 +2125,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Dingo, Shikoku e Kintamani. I cani analizzati sono solo 3: con più campioni il quadro può cambiare.",
       "eta_documentata": "Le statuette giapponesi di terracotta chiamate haniwa, del V e VI secolo, raffigurano anche cani.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Tra quei cani e quelli di oggi una continuità è possibile, ma non dimostrata: sappiamo che il mestiere esisteva, non chi discende da chi.",
       "nota_diversita": "È più varia della media: supera circa 73 razze su 100.",
@@ -2268,7 +2280,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Kintamani, Dingo e Chow Chow.",
       "eta_documentata": "In Thailandia, a Khok Phanom Di, sono state trovate ossa di cane di circa 3.700 anni fa.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Le ossa non dicono se quei cani avessero la cresta: il legame con la razza è incerto.",
       "nota_diversita": "È tra le razze più varie: supera circa 95 razze su 100. Di solito vuol dire molti antenati diversi, o registri aperti a lungo.",
@@ -2311,7 +2323,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Pechinese, Kintamani e Shih Tzu.",
       "eta_documentata": "Uno studioso del Novecento ritiene che piccoli cani tibetani fossero donati agli imperatori cinesi già prima del 1722.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Nessun documento datato lo conferma, e la prima descrizione certa che abbiamo trovato è del 1890. Il legame con i cani di oggi resta quindi un'ipotesi debole.",
       "nota_diversita": "È più varia della media: supera circa 79 razze su 100.",
@@ -2396,7 +2408,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Kintamani, Dingo e Chow Chow.",
       "eta_documentata": "I rilievi della dinastia Han, finita nel 220 d.C., mostrano anche levrieri.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Il lavoro è lo stesso e la zona è vicina, quindi la discendenza è credibile. Manca però una prova, per esempio dal DNA antico.",
       "nota_diversita": "È meno varia della media: circa 69 razze su 100 lo sono di più.",
@@ -2435,7 +2447,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Azawakh, Cane di villaggio africano e Kintamani.",
       "eta_documentata": "Intorno al 1600 Andrew Battell, prigioniero in Africa centrale, descrive cani da caccia piccoli, con le orecchie dritte e rossicci, che non abbaiano e portano battagli di legno al collo. Il testo esce nel 1617. In Europa il primo riconoscibile è in un dipinto del 1843.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio colloca la separazione dal ramo del Boxer circa 12.000 anni fa. La data però cambia molto secondo la velocità con cui si suppone che muti il DNA. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Uno studio colloca la separazione dal ramo del Boxer circa 12.000 anni fa. La data però cambia molto secondo la velocità con cui si suppone che muti il DNA. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -2487,7 +2499,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Basenji, Mastino tibetano e Kintamani. Abbiamo il DNA di due soli cani: il risultato è incerto.",
       "eta_documentata": "Nel cimitero di cani di Ascalona, del V secolo a.C., gli scheletri somigliano a quelli dei cani liberi della regione.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -2535,7 +2547,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Tazi, Levriero afgano e Basenji.",
       "eta_documentata": "Cani snelli da corsa compaiono in Siria e nelle tombe egizie intorno al 2000 a.C.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -2584,7 +2596,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Basenji, Tazi e Saluki.",
       "eta_documentata": "Cani snelli da corsa compaiono in Siria e nelle tombe egizie intorno al 2000 a.C.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano sia gli studi pubblicati sia il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "vonHoldt et al. 2010, Nature",
@@ -2633,7 +2645,7 @@
       "nota": "Ha parenti molto stretti. In ordine: Basenji, Levriero meridionale e Sloughi.",
       "eta_documentata": "Cani snelli da corsa compaiono in Siria e nelle tombe egizie intorno al 2000 a.C.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "Tra quei cani e quelli di oggi una continuità è possibile, ma non dimostrata: sappiamo che il mestiere esisteva, non chi discende da chi.",
       "nota_diversita": "È più varia della media: supera circa 67 razze su 100.",
@@ -2880,7 +2892,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Mastino tibetano, Kintamani e Thai Ridgeback. Nessuna di queste è del suo stesso gruppo: sulla mappa un cane può stare in un posto solo, e qualche parentela resta lontana.",
       "eta_documentata": "Aristotele, verso il 350 a.C., parla dei grandi cani da gregge dell'Epiro, tra Grecia e Albania, che affrontano le bestie feroci.",
       "ramo_separato": "data",
-      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [],
       "eta_ipotesi": "L'Epiro non è la regione di questa razza. Il legame con i cani di oggi resta quindi un'ipotesi debole.",
       "nota_diversita": "È tra le razze più varie: supera circa 99 razze su 100. Di solito vuol dire molti antenati diversi, o registri aperti a lungo.",
@@ -3314,7 +3326,7 @@
       "nota": "I parenti più vicini nel DNA sono, in ordine, Norrbottenspitz, Cane della Groenlandia e Chow Chow. Rispetto agli altri spitz scandinavi conserva più affinità con i cani asiatici e artici.",
       "eta_documentata": "Nel 1555 lo svedese Olao Magno descrive i grandi cani che in Scandinavia cacciavano l'alce.",
       "ramo_separato": "study",
-      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano studi pubblicati e, in modo meno netto, il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le altre.",
+      "ramo_nota": "Il suo ramo è separato da molto tempo da quelli delle razze europee: lo mostrano studi pubblicati e, in modo meno netto, il nostro DNA. Non abbiamo trovato uno studio che dica da quando. Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.",
       "ramo_fonti": [
         {
           "label": "Larson et al. 2012, PNAS",
