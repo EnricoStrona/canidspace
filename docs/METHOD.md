@@ -30,6 +30,10 @@ The dashed ovoid beside the wolves is a drawing, not an entry. No published geno
 
 It is only a little above the wolves, and this is expected. The 25,000 years of the wolves are not the age of the species, which is far older, but the time when living wolf populations began to separate from a common population. [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) found that the wolf lineage went through a sharp bottleneck soon after it diverged from dogs, so the two events should be close, with the ancestor slightly older. The lower part of the ovoid falls below the wolves only because the dates come from different studies with different calibrations; it does not mean that the ancestor may be younger than the wolves drawn here.
 
+## The Mosbach wolf
+
+The dashed octahedron above a break in the age axis is *Canis mosbachensis*, a drawing and not an entry. It lived in Eurasia from about 1.4 million to 400 thousand years ago (dates as summarised by [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). It is widely taken to be the ancestor of the grey wolf, on the shape of its fossils only: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) treat it as the likely ancestor and also question whether it is a distinct species. Its height is off the age scale and its position on the plane is symbolic.
+
 ## Data
 
 Dog10K whole-genome variants (Zenodo 8084059) merged with five GEO series of the 170K CanineHD chip: GSE121027, GSE90441, GSE83160, GSE70454, GSE96736. Chip positions (canFam2) were lifted to canFam4 with the UCSC chain files. Strand-ambiguous sites were removed and allele frequencies compared between platforms in shared breeds. Result: 123,218 markers. After removing 126 animals present in more than one study, unnamed or mixed dogs, jackals and coyotes, and two misplaced samples, 3,145 animals in 364 populations remain.
@@ -138,6 +142,10 @@ Queste date non misurano tutte lo stesso evento, e quelle dal DNA dipendono dall
 L'ovoide tratteggiato accanto ai lupi è un disegno, non una voce. Nessun genoma pubblicato è stato riconosciuto come progenitore diretto di cane e lupo, e i lupi antichi analizzati da [Bergström et al. 2022](https://doi.org/10.1038/s41586-022-04824-9) non sono antenati diretti dei cani. Non ha quindi distanze, razze affini né legami, non compare nei dati esportati. La posizione sul piano è simbolica. L'altezza invece è sulla scala delle età: l'ovoide è più largo a 30.000 anni, dentro i 25.000–33.000 preferiti da [Koch et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234), e copre l'intervallo indicativo delle stime, da 15.000 a 40.000. L'estensione è l'incertezza della data, non la durata della popolazione.
 
 È solo poco sopra i lupi, ed è quello che ci si aspetta. I 25.000 anni dei lupi non sono l'età della specie, molto più antica, ma il momento in cui i lupi di oggi hanno cominciato a separarsi da una popolazione comune. Secondo [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) la linea dei lupi si è ridotta bruscamente poco dopo la separazione dai cani: i due eventi dovrebbero quindi essere vicini, col progenitore un po' più antico. La parte bassa dell'ovoide scende sotto i lupi solo perché le date vengono da studi con tarature diverse; non vuol dire che il progenitore possa essere più giovane dei lupi disegnati qui.
+
+## Il lupo di Mosbach
+
+L'ottaedro tratteggiato sopra l'interruzione dell'asse delle età è *Canis mosbachensis*, un disegno e non una voce. Visse in Eurasia da circa 1,4 milioni a 400 mila anni fa (date riassunte da [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). È considerato da molti l'antenato del lupo grigio, solo in base alla forma dei fossili: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) lo trattano come antenato probabile e insieme dubitano che sia una specie distinta. La quota è fuori scala e la posizione sul piano è simbolica.
 
 ## Gruppi, legami, limiti
 

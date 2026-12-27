@@ -19,7 +19,7 @@ import {
 } from "@/data/breeds";
 import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
 import { connected, reachable, visibility } from "@/components/canis/focus";
-import { Ancestor, ancestorFramePoint } from "@/components/canis/Ancestor";
+import { Ancestor, Mosbach, ancestorFramePoint } from "@/components/canis/Ancestor";
 import {
   FRAGMENT_SHADER,
   VERTEX_SHADER,
@@ -1082,6 +1082,7 @@ function Scene() {
       <Particles />
       <AntiquityAxis />
       <Ancestor />
+      <Mosbach />
       <CladeLabels />
       <NearbyNames />
       <Markers />
