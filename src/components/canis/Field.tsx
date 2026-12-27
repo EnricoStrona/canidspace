@@ -377,6 +377,67 @@ function Descent() {
   return <primitive object={line} />;
 }
 
+const BRANCHES = BREEDS.flatMap(({ branch }, index) => (branch ? [index] : []));
+/** Lunghezza uguale per tutte: non indica una data. */
+const BRANCH_LENGTH = 7;
+/** Sottile e tenue nell'insieme; un fascio largo, diverso dai legami, per la razza scelta o puntata. */
+const BRANCH_STYLE = { discreto: { width: 1.3, light: 0.5 }, attivo: { width: 26, light: 0.55 } } as const;
+
+/** Rami genetici separati da molto tempo: una luce che sale dalla nube e sfuma, senza arrivare a una data. */
+function Branches() {
+  const signature = useRef("");
+  const lines = useMemo(
+    () =>
+      (["discreto", "attivo"] as const).map((tier) => {
+        const line = fatLines("continuo");
+        // I colori si sommano allo sfondo: il nero è trasparente, e la linea sfuma davvero.
+        line.material.blending = THREE.AdditiveBlending;
+        line.material.linewidth = BRANCH_STYLE[tier].width;
+        return { tier, line };
+      }),
+    [],
+  );
+  useEffect(
+    () => () => {
+      for (const { line } of lines) {
+        line.geometry.dispose();
+        line.material.dispose();
+      }
+    },
+    [lines],
+  );
+  useFrame(() => {
+    const snapshot = useCanis.getState();
+    const scale = snapshot.antiquityScale;
+    const active = snapshot.selected ?? snapshot.hovered;
+    const levels = visibility(snapshot);
+    const next = [scale, active, ...BRANCHES.map((index) => levels[index])].join("|");
+    if (next === signature.current) return;
+    signature.current = next;
+    for (const { tier, line } of lines) {
+      const positions: number[] = [];
+      const colors: number[] = [];
+      for (const index of BRANCHES) {
+        const level = levels[index]! * BRANCH_STYLE[tier].light;
+        if (level === 0 || scale <= 0.22 || (tier === "attivo") !== (index === active)) continue;
+        const breed = BREEDS[index]!;
+        const [x, y, z] = breedPosition(breed, scale);
+        const color = new THREE.Color(CLADES[breed.clade].color);
+        positions.push(x, y, z, x, y + BRANCH_LENGTH * scale, z);
+        colors.push(...color.multiplyScalar(level).toArray(), 0, 0, 0);
+      }
+      fillFatLines(line, { positions: new Float32Array(positions), colors: new Float32Array(colors) }, 1);
+    }
+  });
+  return (
+    <group>
+      {lines.map(({ tier, line }) => (
+        <primitive key={tier} object={line} />
+      ))}
+    </group>
+  );
+}
+
 const middle = new THREE.Vector3();
 /** Centro delle linee, per dare ai puntini la stessa grandezza a ogni zoom. */
 function spotOf(line: FatLines): THREE.Vector3 {
@@ -1151,6 +1212,7 @@ function Scene() {
       <Ancestors />
       <AncientTypes />
       <Descent />
+      <Branches />
       <CladeLabels />
       <NearbyNames />
       <Markers />

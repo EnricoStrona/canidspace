@@ -25,6 +25,15 @@ The age is that of the **type of dog** a breed belongs to, not the date on which
 
 **The split of a lineage is not the age of a type.** Until version 1.11.0 some breeds took their age from a genetic split: 8,300 years for Chow Chow, Akita and Shar-Pei, about 6,000 for the Tibetan Mastiff, 8,300 for the dingo. This was wrong for two reasons. The split says when two populations separated, not when a dog had that work or shape. And reading the papers again, [Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9) date only the Chow Chow, from 9 dogs, and [Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982) give no date for the Japanese, Taiwanese, Thai and Balinese dogs. These entries now follow the same rule as all the others, so several are lower than before: the Tibetan Mastiff stands at Marco Polo, about 1298. Sled dogs keep their 9,500 years, because at Zhokhov there are dogs together with sled parts.
 
+**Documented late does not mean recent.** A breed can stand low because nobody described it earlier, while its genetic branch has long been separate. This is the case of the Basenji. The atlas marks such branches with a light that rises from the cloud and fades. It never reaches a date and does not change the height. `analysis/separate_lineages.py` applies the same two rules to all entries and writes `analysis/lineages.tsv` (23 entries):
+
+- *published* (13): highly divergent in the trees of [vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) or among the 14 breeds of [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109). The New Guinea singing dog is in both lists but not in the atlas.
+- *our data only* (10): traditional types with at least 3 dogs that share no more DNA with 188 European breeds, measured from the wolves, than the Samoyed does. The Samoyed is the published breed with the highest value except the Finnish Spitz, which in our data is less separate. Little sharing can also come from wolf ancestry, and chip markers were chosen in European breeds, so these are marked as less certain.
+
+Separate does not mean older. Larson et al. conclude that these breeds look distinct because they were isolated and mixed little, not because they are closer to the first dogs. Published dates of the splits are quoted in the profiles only: Basenji and Boxer branches about 12,100 years (10,900 to 13,100, [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016)), which depends on the assumed mutation rate; [Liu et al. 2018](https://doi.org/10.1093/molbev/msx258) put the ancestors of Nigerian dogs in Africa about 14,000 years ago, while [Bergström et al. 2020](https://doi.org/10.1126/science.aba9572) derive sub-Saharan dogs from the Levant of about 7,000 years ago.
+
+The Basenji itself is now documented from 1617 and not from 1843: Andrew Battell, a captive in Angola and Loango about 1600, described small prick-eared hunting dogs, "red and dun", that cannot bark and wear wooden clappers ([Ravenstein's edition of 1901](https://archive.org/details/strangeadventure00battrich), p. 55-56 and 74).
+
 **Two separate certainties.** Each entry with the age of a type has two. The profile puts them in words, under *Documented* and *Hypothesis*; the values are in the exported data:
 
 1. *How well the source describes this type of dog* (well, in part, poorly): work, shape and region.
@@ -257,6 +266,15 @@ L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in 
 - **Ipotesi** (6 voci): non abbiamo trovato nulla. Carolina Dog 500 anni, Zerdava e Çatalburun 150, Hälleforshund 60. Ci sono anche il lupo indiano e quello himalayano: sono linee molto più antiche degli altri lupi ([Hennelly e colleghi, 2021](https://doi.org/10.1111/mec.16127)), lo studio usato per gli altri li ha esclusi, e stanno a 25.000 anni solo per semplicità. Per il lupo orientale, incrociato col coyote, i 25.000 anni sono solo indicativi.
 
 **La separazione di una linea non è l'età di un tipo.** Fino alla versione 1.11.0 alcune razze avevano l'età di una separazione genetica: 8.300 anni per Chow Chow, Akita e Shar-Pei, circa 6.000 per il Mastino tibetano. Era sbagliato: la separazione dice quando due popolazioni si sono divise, non quando un cane aveva quel lavoro o quella forma. Inoltre, riletti gli studi, gli 8.300 anni riguardano solo il Chow Chow (9 cani), e per i cani giapponesi, taiwanesi, thailandesi e balinesi non c'è una data. Ora vale la stessa regola per tutti, e alcune voci scendono: il Mastino tibetano sta a Marco Polo, 1298 circa. I cani da slitta restano a 9.500 anni, perché a Zhokhov ci sono cani insieme a parti di slitte.
+
+**Documentato tardi non vuol dire recente.** Una razza può stare in basso perché nessuno l'ha descritta prima, mentre il suo ramo genetico è separato da molto tempo. È il caso del Basenji. L'atlante segna questi rami con una luce che sale dalla nube e sfuma: non arriva a una data e non cambia l'altezza. Le stesse due regole valgono per tutte le voci (`analysis/separate_lineages.py`, 23 voci in `analysis/lineages.tsv`):
+
+- *secondo studi pubblicati* (13): molto divergenti in [vonHoldt e colleghi, 2010](https://doi.org/10.1038/nature08837) o fra le 14 razze di [Larson e colleghi, 2012](https://doi.org/10.1073/pnas.1203005109);
+- *solo secondo i nostri dati* (10): tipi tradizionali con almeno 3 cani che hanno in comune con 188 razze europee non più DNA del Samoiedo. È un risultato meno certo: può dipendere anche da antenati lupi e dai marcatori, scelti su razze europee.
+
+Separato non vuol dire più antico: secondo Larson queste razze appaiono distinte perché sono rimaste isolate, non perché siano più vicine ai primi cani. Le date pubblicate delle separazioni compaiono solo nelle schede. Quella del Basenji, circa 12.100 anni ([Freedman e colleghi, 2014](https://doi.org/10.1371/journal.pgen.1004016)), dipende dal ritmo di mutazione supposto.
+
+Il Basenji ora è documentato dal 1617 e non dal 1843: Andrew Battell, prigioniero in Angola e nel Loango intorno al 1600, descrive piccoli cani da caccia rossicci con le orecchie dritte, che non abbaiano e portano battagli di legno.
 
 **Due certezze separate.** Ogni voce con l'età di un tipo ne ha due. La scheda le dice a parole, sotto *Documentato* e *Ipotesi*; i valori sono nei dati esportati:
 

@@ -21,6 +21,7 @@ export function ProfileText({ breed, index, onAncient }: { breed: Breed; index: 
   const sources = [
     { title: t.sourceAbout, ...breed.aboutSource },
     ...(breed.ageSource ? [{ title: t.sourceAge, ...breed.ageSource }] : []),
+    ...(breed.branchSources ?? []).map((source) => ({ title: t.sourceBranch, ...source })),
     ...(info.sources ?? []).flatMap((key) => (SOURCES[key] ? [{ title: t.sourceDna, ...SOURCES[key] }] : [])),
   ];
 
@@ -32,7 +33,7 @@ export function ProfileText({ breed, index, onAncient }: { breed: Breed; index: 
         <p>{text.note}</p>
       </Part>
 
-      <Part title={t.lineageAntiquity} aside={ageText(breed, t)} bar={{ value: breed.antiquity, color }}>
+      <Part title={breed.ageKind === "type" ? t.documentedSince : t.lineageAntiquity} aside={ageText(breed, t)} bar={{ value: breed.antiquity, color }}>
         <p className="profile-kind">
           <b className={`status is-${AGE_TAG[breed.ageKind]}`}>{t.ageKind[breed.ageKind]}</b>
         </p>
@@ -57,6 +58,12 @@ export function ProfileText({ breed, index, onAncient }: { breed: Breed; index: 
           </p>
         ) : null}
       </Part>
+
+      {text.branchNote ? (
+        <Part title={t.branch} aside={t.branchSeparate} status={breed.branch === "data" ? "uncertain" : "measured"}>
+          <p>{text.branchNote}</p>
+        </Part>
+      ) : null}
 
       <Part title={t.internalDiversity} aside={breed.diversity.toLocaleString(t.locale, { minimumFractionDigits: 2 })} bar={{ value: breed.diversity, color }} status={info.diversityStatus}>
         <p>{text.divNote}</p>

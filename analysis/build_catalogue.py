@@ -84,6 +84,7 @@ def age_of(i):
     if r and r["event"] == "born": return dict(age=YEAR - int(r["value"]), ageKind="founding", ageCertainty="high", **club, **link(r))
     return dict(age=ASSUMED[i], ageKind="assumed", **club)
 rows, ens = [], {}
+LINEAGES = {r["id"]: r for r in csv.DictReader(open(f"{src}/lineages.tsv"), delimiter="\t")}   # from separate_lineages.py
 PROFILES, TYPE_TEXTS = pt.load_profiles(src), pt.load_types(src)
 MEDIAN = st.median(d["div"] for d in D.values() if d["n"] >= 3 and d["group"] not in ("selvatico", "villaggio"))
 cen = {}
@@ -110,13 +111,15 @@ for i in allid:
     kin = pt.kin(i, d, near, [D[x]["group"] == g for x in d["near"][:3]] if d else [], text["dna"])
     known, guess = pt.age(i, dict(age, clade=g), text, TYPE_TEXTS); varied = pt.diversity(i, d, div, MEDIAN)
     form = pt.formed(dict(age, clade=g))
+    (branch_it, branch_en), branch_src = pt.lineage(i, LINEAGES[i]) if i in LINEAGES else (("", ""), [])
+    branch = dict(branch=LINEAGES[i]["evidence"], branchNote=branch_it, branchSources=branch_src) if branch_it else {}
     said = " ".join((*kin, *guess, *varied, *text["about"]))
     if "Talenti" in said and "talenti2018" not in so: so.append("talenti2018")
     if "Caniglia" in said: so.append("caniglia2018")
     rows.append(dict(id=i, name=ni, clade=g, antiquity=height(age["age"]), **age, diversity=div, origin=oi, formed=form[0], ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2),
-        about=text["about"][0], aboutSource=text["source"], note=kin[0], ageKnown=known[0], ageGuess=guess[0], divNote=varied[0],
+        about=text["about"][0], aboutSource=text["source"], note=kin[0], ageKnown=known[0], ageGuess=guess[0], divNote=varied[0], **branch,
         positionStatus=st_, diversityStatus="uncertain" if d and d.get("divU") else st_, samples=d["n"] if d else 0, sources=so))
-    ens[i] = dict(name=ne, origin=oe, formed=form[1], about=text["about"][1], note=kin[1], ageKnown=known[1], ageGuess=guess[1], divNote=varied[1])
+    ens[i] = dict(name=ne, origin=oe, formed=form[1], about=text["about"][1], note=kin[1], ageKnown=known[1], ageGuess=guess[1], divNote=varied[1], **(dict(branchNote=branch_en) if branch_en else {}))
 rows.sort(key=lambda r: order.index(r["clade"]))
 SRC = {
 "ali2020": ("Ali et al. 2020, PLOS Genetics", "https://doi.org/10.1371/journal.pgen.1008956"),
@@ -223,6 +226,10 @@ export type Breed = {{
   ageKnown: string;
   /** Età: cosa resta un'ipotesi. */
   ageGuess: string;
+  /** Ramo separato da molto tempo dalle razze europee: study = secondo studi pubblicati, data = solo secondo i nostri dati. */
+  branch?: "study" | "data";
+  branchNote?: string;
+  branchSources?: readonly {{ label: string; url: string }}[];
   /** Quanto la razza è varia rispetto alle altre. */
   divNote: string;
   positionStatus: Status;
@@ -259,7 +266,7 @@ open(f"{out}/breeds.ts", "w").write(o)
 e = '''// File generato da analysis/build_catalogue.py. Generated: do not edit by hand.
 import type { CladeId } from "./breeds";
 
-export type BreedText = { name: string; origin: string; formed: string; about: string; note: string; ageKnown: string; ageGuess: string; divNote: string };
+export type BreedText = { name: string; origin: string; formed: string; about: string; note: string; ageKnown: string; ageGuess: string; divNote: string; branchNote?: string };
 
 export const BREEDS_EN: Readonly<Record<string, BreedText>> = {
 ''' + "".join(f"  {q(r['id'])}: {ts(ens[r['id']])},\n" for r in rows) + "};\n\nexport const CLADES_EN: Readonly<Partial<Record<CladeId, { label: string; hint: string }>>> = {\n" + "".join(f"  {g}: {ts(dict(label=G[g][1], hint=G[g][3]))},\n" for g in order) + "};\n\nexport const INSIGHTS_EN: Readonly<Record<string, { label: string; detail: string }>> = {\n" + "".join(f"  {q(k)}: {ts(dict(label=v[2], detail=v[3]))},\n" for k, v in INS.items()) + "};\n"
