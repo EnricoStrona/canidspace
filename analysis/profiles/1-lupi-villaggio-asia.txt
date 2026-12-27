@@ -103,8 +103,6 @@ It lives in the highlands of New Guinea and is known for its modulated howl, hen
 @sharpei|Shar Pei
 Cane da guardia della Cina meridionale, quasi scomparso nel Novecento. Le rughe profonde che lo hanno reso famoso sono della forma occidentale: a Hong Kong ne resta una tradizionale, meno rugosa.
 A guard dog from southern China, almost lost in the 20th century. The deep wrinkles that made it famous belong to the western form: a traditional, less wrinkled one survives in Hong Kong.
-?Quelle figure non hanno rughe: la somiglianza riguarda solo il mestiere di guardiano.
-?Those figures have no wrinkles: the resemblance is only in the work of guarding.
 @chow|Chow Chow
 Spitz robusto della Cina settentrionale, con il pelo molto fitto. È una delle razze più lontane da quelle europee.
 A sturdy spitz from northern China, with a very dense coat. It is one of the breeds most distant from the European ones.
@@ -156,7 +154,7 @@ Cane di taglia media trovato a vivere libero nei boschi e nelle paludi del sud-e
 A medium-sized dog found living free in the woods and swamps of the south-eastern United States. Only recently was it registered as a breed.
 ?Si dice spesso che discenda dai primi cani delle Americhe. Le prove sono incerte.
 ?It is often said to descend from the first dogs of the Americas. The evidence is uncertain.
-@elo|Elo (dog)
+@elo|Wisdom Panel, Elo|https://www.wisdompanel.com/en-us/dog-breeds/elo
 Cane da compagnia tedesco nato da incroci programmati tra razze diverse, tra cui Eurasier e Bobtail.
 A German companion dog born from planned crosses between breeds, among them the Eurasier and the Old English Sheepdog.
 @eurasier|Eurasier

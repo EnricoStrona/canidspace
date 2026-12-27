@@ -141,9 +141,9 @@ A Croatian hound from the Sava valley. A bishop of Đakovo is said to mention it
 @redbone|Redbone Coonhound
 Segugio americano dal mantello rosso, per procioni e selvaggina grande.
 An American hound with a red coat, used for raccoon and large game.
-@russian-hound|Russian Hound
-Segugio russo, scelto come razza solo dagli anni Settanta dell'Ottocento.
-A Russian hound, bred as a breed only from the 1870s.
+@russian-hound|Wisdom Panel, Russian Hound|https://www.wisdompanel.com/en-us/dog-breeds/russian-hound
+Segugio russo che cacciava insieme al Borzoi: lui trovava la selvaggina e la spingeva all'aperto, il levriero la inseguiva.
+A Russian hound that hunted together with the Borzoi: it found the game and drove it into the open, and the sighthound chased it.
 @slovensky-kopov|Slovenský kopov
 Segugio slovacco nero e focato, per cinghiali e cervi.
 A black-and-tan Slovak hound for boar and deer.
@@ -159,8 +159,8 @@ An American raccoon hound, descended from foxhounds. A stolen dog called Tenness
 @bracco|Bracco Italiano
 Il cane da ferma italiano a pelo corto. «Fermare» vuol dire bloccarsi e indicare la selvaggina senza inseguirla.
 The short-haired Italian pointing dog. "Pointing" means freezing to show where the game is, without chasing it.
-!È chiuso agli incroci da tempo: il primo cane iscritto al registro italiano, nato nel 1882, era un bracco.
-!It has long been closed to crosses: the first dog entered in the Italian register, founded in 1882, was a Bracco.
+!I suoi cani hanno in comune tratti di DNA molto lunghi: è il segno di una razza chiusa agli incroci da tempo (Talenti e colleghi, 2018).
+!Its dogs share very long stretches of DNA: the sign of a breed long closed to crosses (Talenti and colleagues, 2018).
 @spinone|Spinone Italiano
 Cane italiano da ferma e da riporto, dal pelo ruvido. Il mestiere lo avvicina al Bracco, ma nel DNA è una razza ben distinta (Talenti e colleghi, 2018).
 A rough-coated Italian dog that points and retrieves. Its job brings it close to the Bracco, but in its DNA it is a clearly separate breed (Talenti and colleagues, 2018).
@@ -189,9 +189,9 @@ A pointing dog from the south of France. There are two breeds, one from Gascony 
 @brittany|Brittany Spaniel
 Piccolo cane da caccia per uccelli della Bretagna, nel nord-ovest della Francia. È stato riconosciuto come razza all'inizio del Novecento.
 A small bird dog from Brittany, in north-western France. It was recognised as a breed in the early 20th century.
-@catalburun|Turkish Pointer
-Cane da ferma turco dal naso diviso in due, una caratteristica molto rara. Il nome vuol dire «naso a forchetta».
-A Turkish pointing dog with a split nose, a very rare trait. The name means "fork nose".
+@catalburun|Wikipedia (en), "Tarsus çatalburun"|https://en.wikipedia.org/wiki/Tarsus_%C3%A7atalburun
+Cane da ferma turco della zona di Tarso, usato per la pernice. Ha il naso diviso in due, un tratto raro: il nome vuol dire «naso a forchetta».
+A Turkish pointing dog from the area of Tarsus, used for partridge. It has a split nose, a rare trait: the name means "forked nose".
 @cesky-fousek|Český Fousek
 Cane da caccia ceco a pelo duro, con barba e baffi. Ferma e riporta la selvaggina.
 A Czech wire-haired hunting dog with beard and moustache. It points and retrieves game.

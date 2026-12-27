@@ -25,7 +25,7 @@ The age is that of the **type of dog** a breed belongs to, not the date on which
 
 **The split of a lineage is not the age of a type.** Until version 1.11.0 some breeds took their age from a genetic split: 8,300 years for Chow Chow, Akita and Shar-Pei, about 6,000 for the Tibetan Mastiff, 8,300 for the dingo. This was wrong for two reasons. The split says when two populations separated, not when a dog had that work or shape. And reading the papers again, [Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9) date only the Chow Chow, from 9 dogs, and [Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982) give no date for the Japanese, Taiwanese, Thai and Balinese dogs. These entries now follow the same rule as all the others, so several are lower than before: the Tibetan Mastiff stands at Marco Polo, about 1298. Sled dogs keep their 9,500 years, because at Zhokhov there are dogs together with sled parts.
 
-**Two separate certainties.** Each entry with the age of a type has two, shown in its profile:
+**Two separate certainties.** Each entry with the age of a type has two. The profile puts them in words, under *Documented* and *Hypothesis*; the values are in the exported data:
 
 1. *How well the source describes this type of dog* (well, in part, poorly): work, shape and region.
 2. *Continuity up to today's breed*: `dna`, supported by ancient DNA for the last part of the way, with the number of years (8 entries); `plausible`, same work and region, not proven (147); `weak`, little evidence, a source from another region, or a line known to be broken or remade (99).
@@ -210,7 +210,15 @@ Everything else is dashed and *not confirmed*: links published by other studies 
 
 ---
 
+## Profile texts
+
+Written for dog trainers, not for geneticists. Each profile says, in this order: what the dog is (source: the breed's Wikipedia page unless another is named), its closest relatives in the DNA, its age, its diversity. Under age, *Documented* is what a text, a find or a study says; *Hypothesis* is what is plausible but not proven. Words such as "very close" follow fixed thresholds on the shared DNA (`kin` in `analysis/profile_texts.py`): above 459 (×10,000) very close, 159 to 458 close, below 159 light. These are, in round terms, the upper quarter, the middle and the lower quarter of the breeds.
+
 # In italiano
+
+## Testi delle schede
+
+Sono scritti per educatori cinofili, non per genetisti. Ogni scheda dice, in quest'ordine: che cane è (fonte: la pagina di Wikipedia, se non ne è indicata un'altra), i parenti più vicini nel DNA, l'età, la diversità. Sotto l'età, *Documentato* è ciò che dice un testo, un reperto o uno studio; *Ipotesi* è ciò che è plausibile ma non dimostrato. Parole come "parenti molto stretti" seguono soglie fisse sul DNA in comune (`kin` in `analysis/profile_texts.py`): da 459 (×10.000) molto stretti, da 159 a 458 vicini, sotto 159 legami leggeri.
 
 ## Che cosa mostra l'immagine
 
@@ -250,7 +258,7 @@ L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in 
 
 **La separazione di una linea non è l'età di un tipo.** Fino alla versione 1.11.0 alcune razze avevano l'età di una separazione genetica: 8.300 anni per Chow Chow, Akita e Shar-Pei, circa 6.000 per il Mastino tibetano. Era sbagliato: la separazione dice quando due popolazioni si sono divise, non quando un cane aveva quel lavoro o quella forma. Inoltre, riletti gli studi, gli 8.300 anni riguardano solo il Chow Chow (9 cani), e per i cani giapponesi, taiwanesi, thailandesi e balinesi non c'è una data. Ora vale la stessa regola per tutti, e alcune voci scendono: il Mastino tibetano sta a Marco Polo, 1298 circa. I cani da slitta restano a 9.500 anni, perché a Zhokhov ci sono cani insieme a parti di slitte.
 
-**Due certezze separate.** Ogni voce con l'età di un tipo ne ha due, scritte nella scheda:
+**Due certezze separate.** Ogni voce con l'età di un tipo ne ha due. La scheda le dice a parole, sotto *Documentato* e *Ipotesi*; i valori sono nei dati esportati:
 
 1. *Quanto la fonte descrive questo tipo di cane* (bene, in parte, poco): lavoro, forma, regione.
 2. *Continuità fino alla razza di oggi*: sostenuta dal DNA antico per l'ultimo tratto, con il numero di anni (8 voci); plausibile, cioè stesso lavoro e stessa regione, ma non dimostrata (147); incerta, con prove scarse, una fonte di un'altra regione o una linea interrotta o ricostruita (99).

@@ -24,7 +24,9 @@
 | Ancient types drawn as outlines, and their descendants | `src/data/ancient-types.ts` |
 | Links | `analysis/confirm_links.py` (the test) and `analysis/state.json` (hand-picked pairs); run the script, then `npm run catalogue` |
 | Name of a breed | `analysis/new_entries.txt`, or `old_it.json` and `old_en.json` |
-| Description | `analysis/edits.json` (Italian first, then English) |
+| Text of a profile | `analysis/profiles/*.txt` (Italian line, then English line; the format is explained in `analysis/profile_texts.py`) |
+| What the oldest source says about a type of dog | `analysis/type_texts.txt` |
+| Sentences on kinship, age and diversity | composed from the data by `analysis/profile_texts.py`, so they always match it |
 | Positions, distances, diversity | `analysis/state.json`, produced by the genetic calculation |
 
 Then, with Node.js 22.12 or later and Python 3.8 or later:

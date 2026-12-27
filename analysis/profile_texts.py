@@ -21,6 +21,12 @@ TALENTI_F = {
     "segugio-forte": .088, "segugio-raso": .117, "spinone": .136, "volpino": .213,
 }
 BASE = .3109  # distance of an unrelated pair: sharing = BASE - distance
+# The same caution in a few wordings, so that browsing many profiles is not tedious.
+PLAUSIBLE = [
+    ("Che i cani di oggi discendano proprio da quelli è plausibile: stesso lavoro e zone vicine. Nessuno però l'ha dimostrato.", "That today's dogs descend from those is plausible: same work and nearby areas. But nobody has proven it."),
+    ("Il lavoro è lo stesso e la zona è vicina, quindi la discendenza è credibile. Manca però una prova, per esempio dal DNA antico.", "The work is the same and the area is close, so descent is credible. There is no proof, though, for example from ancient DNA."),
+    ("Tra quei cani e quelli di oggi una continuità è possibile, ma non dimostrata: sappiamo che il mestiere esisteva, non chi discende da chi.", "Continuity between those dogs and today's is possible but not proven: we know that the job existed, not who descends from whom."),
+]
 MARK = {"~": "age", "?": "guess", "!": "dna"}
 
 
@@ -94,8 +100,8 @@ def age(i, r, p, types):
         if sure == "high":
             if not known: known.append((f"L'anno di partenza è documentato: {year}.", f"The starting year is documented: {year}."))
         elif sure == "medium": known.insert(0, (f"La razza è nata intorno al {year}. L'anno può essere arrotondato.", f"The breed was made about {year}. The year may be rounded."))
-        else: guess.append((f"L'anno {year} è solo indicativo: le fonti non danno una data precisa.", f"The year {year} is only indicative: the sources give no precise date."))
-        known.append(("L'età conta da qui, non dagli antenati, che sono più vecchi.", "The age counts from here, not from its ancestors, which are older."))
+        else: guess.append((f"L'anno {year} è solo indicativo: le fonti non danno una data precisa. L'età conta da lì, non dagli antenati, che sono più vecchi.", f"The year {year} is only indicative: the sources give no precise date. The age counts from there, not from its ancestors, which are older."))
+        if sure in ("high", "medium"): known.append(("L'età conta da qui, non dagli antenati, che sono più vecchi.", "The age counts from here, not from its ancestors, which are older."))
     elif kind == "type":
         t = types.get(r.get("ageType"))
         if t: known.insert(0, t["says"])
@@ -107,7 +113,7 @@ def age(i, r, p, types):
         elif r["ageContinuity"] == "plausible" and r["clade"] == "villaggio":
             if not p["guess"]: guess.append(("Dice da quando ci sono cani in questa parte del mondo. Che quelli di oggi ne discendano è plausibile, non dimostrato.", "It tells since when there have been dogs in this part of the world. That today's dogs descend from them is plausible, not proven."))
         elif r["ageContinuity"] == "plausible":
-            if not p["guess"]: guess.append(("Che i cani di oggi discendano proprio da quelli è plausibile: stesso lavoro e zone vicine. Nessuno però l'ha dimostrato.", "That today's dogs descend from those is plausible: same work and nearby areas. But nobody has proven it."))
+            if not p["guess"]: guess.append(PLAUSIBLE[sum(map(ord, i)) % len(PLAUSIBLE)])
         else:
             if t: guess.append(t["weak"])
             if not p["guess"]: guess.append(("Il legame con i cani di oggi resta quindi un'ipotesi debole.", "The tie with today's dogs is therefore a weak hypothesis."))

@@ -82,6 +82,8 @@ Wolf notes / Note sui lupi: [Hennelly et al. 2021](https://doi.org/10.1111/mec.1
 
 Ancient, medieval and archaeological sources are in `analysis/types.tsv` and `analysis/breed_types.tsv`, DNA and kennel club dates in `analysis/ages.tsv`, one source per row; the genetic studies are discussed in [METHOD.md](METHOD.md). Dates of modern breeds come mostly from English Wikipedia articles (facts only, no text copied), read on 27 December 2026. / Le fonti antiche, medievali e archeologiche sono in `analysis/types.tsv` e `analysis/breed_types.tsv`, le date dal DNA e dei registri in `analysis/ages.tsv`, una fonte per riga; gli studi genetici sono discussi in [METHOD.md](METHOD.md). Le date delle razze moderne vengono in gran parte dalle voci inglesi di Wikipedia (solo i fatti, nessun testo copiato), lette il 27 dicembre 2026.
 
+The short descriptions in the profiles are written in our own words from the facts in the Wikipedia article named under *Sources* in each profile, or from the study named there. / Le brevi descrizioni nelle schede sono scritte con parole nostre a partire dai fatti della voce di Wikipedia indicata nelle *Fonti* di ogni scheda, o dallo studio indicato lì.
+
 ## Background reading / Letture di contesto
 
 - Bergström A., Stanton D.W.G., Taron U.H., et al., Skoglund P. (2022). *Grey wolf genomic history reveals a dual ancestry of dogs.* Nature 607:313–320. [doi:10.1038/s41586-022-04824-9](https://doi.org/10.1038/s41586-022-04824-9)

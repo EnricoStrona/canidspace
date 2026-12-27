@@ -99,9 +99,9 @@ Spitz a zampe corte usato per muovere le mucche. Nel 1942 era quasi estinto e fu
 A short-legged spitz used to move cows. In 1942 it was almost extinct and was recovered from a few farm dogs.
 !Somiglia ai corgi gallesi per le zampe corte, ma nei dati sta con gli spitz scandinavi.
 !Its short legs recall the Welsh corgis, but in the data it sits with the Scandinavian spitz.
-@white-elkhound|Swedish White Elkhound
-Spitz svedese da alce, bianco. Il colore è una scelta recente dentro la vecchia famiglia dei cani da alce.
-A white Swedish elk-hunting spitz. The colour is a recent choice within the old family of elk dogs.
+@white-elkhound|Svenska Kennelklubben, Svensk vit älghund|https://www.skk.se/en/swedish-dog-breeds/svensk-vit-alghund/
+Spitz svedese da alce, bianco. Nasce nel Novecento da cuccioli molto chiari comparsi tra i cani da alce grigi; il Kennel Club svedese lo riconosce nel 1993.
+A white Swedish elk-hunting spitz. It began in the 20th century with very pale puppies born among grey elk dogs; the Swedish Kennel Club recognised it in 1993.
 @keeshond|Keeshond
 Spitz grigio noto un tempo come «cane da chiatta», perché viaggiava sulle barche dei canali olandesi.
 A grey spitz once known as the Dutch Barge Dog, because it travelled on the boats of the Dutch canals.
