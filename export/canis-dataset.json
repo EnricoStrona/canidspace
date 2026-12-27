@@ -3588,12 +3588,12 @@
       "nome": "Australian Cattle Dog",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.3245,
-      "eta_anni": 194,
+      "antichita": 0.3122,
+      "eta_anni": 176,
       "tipo_eta": "founding",
       "evento_eta": "born",
-      "anno": 1832,
-      "certezza_fonte": "medium",
+      "anno": 1850,
+      "certezza_fonte": "low",
       "fonte_eta": {
         "label": "Wikipedia, Australian Cattle Dog",
         "url": "https://en.wikipedia.org/wiki/Australian_Cattle_Dog"
@@ -3926,7 +3926,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.62,
@@ -3991,7 +3991,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.54,
@@ -4024,7 +4024,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.7,
@@ -4056,7 +4056,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.62,
@@ -4088,7 +4088,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.67,
@@ -4120,7 +4120,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.67,
@@ -4182,7 +4182,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.65,
@@ -4216,7 +4216,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.48,
@@ -4250,7 +4250,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.44,
@@ -4286,7 +4286,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.51,
@@ -4320,7 +4320,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.47,
@@ -4505,7 +4505,7 @@
       "certezza_fonte": "low",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.5,
@@ -4593,7 +4593,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.57,
@@ -4625,7 +4625,7 @@
       "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.32,
@@ -4770,9 +4770,9 @@
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1587,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.59,
@@ -4805,9 +4805,9 @@
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1783,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.5,
@@ -4843,7 +4843,7 @@
       "certezza_fonte": "low",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.57,
@@ -4912,7 +4912,7 @@
       "certezza_fonte": "low",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.65,
@@ -4944,7 +4944,7 @@
       "certezza_fonte": "low",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.51,
@@ -4976,7 +4976,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.57,
@@ -5009,7 +5009,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.61,
@@ -5043,7 +5043,7 @@
       "certezza_fonte": "medium",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.67,
@@ -5078,7 +5078,7 @@
       "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.57,
@@ -5112,7 +5112,7 @@
       "certezza_fonte": "low",
       "continuita": "weak",
       "fonte_eta": {
-        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
+        "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. VIII and XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
       },
       "diversita": 0.54,
@@ -7781,11 +7781,11 @@
       "nome": "Dobermann",
       "clade": "pinscher",
       "clade_label": "Pinscher e schnauzer",
-      "antichita": 0.284,
-      "eta_anni": 141,
+      "antichita": 0.2885,
+      "eta_anni": 146,
       "tipo_eta": "founding",
       "evento_eta": "born",
-      "anno": 1885,
+      "anno": 1880,
       "certezza_fonte": "medium",
       "fonte_eta": {
         "label": "Wikipedia, Dobermann",
@@ -7793,7 +7793,7 @@
       },
       "diversita": 0.41,
       "origine": "Germania",
-      "formazione": "Nascita della razza, 1885",
+      "formazione": "Nascita della razza, 1880",
       "x": -6.66,
       "z": 39.44,
       "nota": "17 cani analizzati. Nei dati le voci più affini sono Manchester Terrier, Pinscher medio e Lundehund. Diversità interna tra le più basse fra le razze.",
@@ -8400,10 +8400,10 @@
       "tipo_eta": "founding",
       "evento_eta": "born",
       "anno": 1785,
-      "certezza_fonte": "medium",
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Wikipedia, Grand Bleu de Gascogne",
-        "url": "https://en.wikipedia.org/wiki/Grand_Bleu_de_Gascogne"
+        "label": "Wikipedia, American Foxhound",
+        "url": "https://en.wikipedia.org/wiki/American_Foxhound"
       },
       "diversita": 0.59,
       "origine": "Stati Uniti",
@@ -9247,7 +9247,7 @@
         2000
       ],
       "tipo_antico": "harrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of York, The Master of Game (1406-1413)",
@@ -9997,11 +9997,11 @@
       "nome": "Cesky Fousek",
       "clade": "ferma",
       "clade_label": "Cani da ferma",
-      "antichita": 0.2418,
-      "eta_anni": 101,
+      "antichita": 0.2479,
+      "eta_anni": 106,
       "tipo_eta": "founding",
       "evento_eta": "born",
-      "anno": 1925,
+      "anno": 1920,
       "certezza_fonte": "low",
       "fonte_eta": {
         "label": "Wikipedia, Bohemian Wirehaired Pointing Griffon",
@@ -10009,7 +10009,7 @@
       },
       "diversita": 0.62,
       "origine": "Repubblica Ceca",
-      "formazione": "Nascita della razza, 1925",
+      "formazione": "Nascita della razza, 1920",
       "x": 36.949999999999996,
       "z": -26.560000000000002,
       "nota": "4 cani analizzati. Nei dati le voci più affini sono Bracco tedesco a pelo duro (Drahthaar), Bracco slovacco a pelo ruvido e Pudelpointer.",
@@ -10521,7 +10521,7 @@
       "tipo_eta": "founding",
       "evento_eta": "born",
       "anno": 1950,
-      "certezza_fonte": "medium",
+      "certezza_fonte": "low",
       "fonte_eta": {
         "label": "Swedish Kennel Club, breeding strategy for Slovenský hrubosrstý stavač",
         "url": "https://skk.se/contentassets/3670c9304b4943d594ca1ae57d5415f4/ras-slovensky-hrubosrsty-stavac.pdf"

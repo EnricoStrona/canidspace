@@ -9,7 +9,7 @@ american-akita			1945	Wikipedia, Akita (dog breed)	https://en.wikipedia.org/wiki
 american-bulldog			1945	Wikipedia, American Bulldog	https://en.wikipedia.org/wiki/American_Bulldog	low			Farm bulldogs nearly extinct after World War II and rebuilt by Johnson and Scott. Year approximate.
 american-cocker			1920	Wikipedia, American Cocker Spaniel	https://en.wikipedia.org/wiki/American_Cocker_Spaniel	medium			Visibly different from the English Cocker by the 1920s. Year approximate.
 american-eskimo			1900	Wikipedia, American Eskimo Dog	https://en.wikipedia.org/wiki/American_Eskimo_Dog	low			German spitz taken to the USA in the early 1900s. Year approximate.
-american-foxhound			1785	Wikipedia, Grand Bleu de Gascogne	https://en.wikipedia.org/wiki/Grand_Bleu_de_Gascogne	medium			Washington crossed Brooke's English hounds (brought 1650) with French hounds given by Lafayette in 1785
+american-foxhound			1785	Wikipedia, American Foxhound	https://en.wikipedia.org/wiki/American_Foxhound	low			The page describes the cross of Brooke's English hounds (1650) with French hounds given by Lafayette, without a year; 1785 is the year of the gift in Wikipedia, Grand Bleu de Gascogne.
 american-hairless			1972	Wikipedia, American Hairless Terrier	https://en.wikipedia.org/wiki/American_Hairless_Terrier	high			First hairless pup, 1972.
 american-water			1800	Wikipedia, American Water Spaniel	https://en.wikipedia.org/wiki/American_Water_Spaniel	low			Made in Wisconsin from other spaniels; source says only 'early 19th century', year is the start of that range
 amstaff			1822	Wikipedia, Bull and terrier	https://en.wikipedia.org/wiki/Bull_and_terrier	medium			Same British bull-and-terrier crosses, taken to the USA; no separate starting year found.
@@ -29,7 +29,7 @@ basset-artesien	basset					high	plausible
 basset-fauve	basset					high	plausible		
 bavarian-hound			1875	Wikipedia (de), Bayerischer Gebirgsschweißhund	https://de.wikipedia.org/wiki/Bayerischer_Gebirgsschweißhund	medium			Karg-Bebenburg crossed Hanover hounds with local Bracken 'at the end of the 19th c.'; year approximate, start of the last quarter
 beagle	hound-britain					medium	weak		Same work, size and region; continuity over 1,200 years not proven. Safer date: small hounds ('kenets') in The Master of Game, about 1410. Modern pack 1830s
-beauceron	shepherd-europe	1587		Wikipedia, Beauceron	https://en.wikipedia.org/wiki/Beauceron	medium	plausible		
+beauceron	shepherd-europe	1587		Wikipedia, Beauceron	https://en.wikipedia.org/wiki/Beauceron	medium	weak		The dog of 1379 is a large mastiff set on wolves, not clearly the ancestor of this breed.
 bedlington	terrier	1782		Wikipedia, Bedlington Terrier	https://en.wikipedia.org/wiki/Bedlington_Terrier	medium	plausible		Standardised from old British working terriers. Local records of the single breed are later.
 bergamasco	shepherd-europe	1781		Wikipedia, Bergamasco Shepherd Dog	https://en.wikipedia.org/wiki/Bergamasco_Shepherd_Dog	medium	weak		French source for a dog of another region.
 berger-picard	shepherd-europe					medium	plausible		
@@ -60,13 +60,13 @@ braque-auvergne	bird-dog					high	plausible
 braque-bourbonnais	bird-dog					high	plausible		
 braque-francais	bird-dog					high	plausible		
 brazilian-terrier			1850	Wikipedia, Brazilian Terrier	https://en.wikipedia.org/wiki/Brazilian_Terrier	low			European terriers taken to Brazil in the 1800s: middle of the century used. Year approximate.
-briard	shepherd-europe	1783		Wikipedia, Briard	https://en.wikipedia.org/wiki/Briard	medium	plausible		
+briard	shepherd-europe	1783		Wikipedia, Briard	https://en.wikipedia.org/wiki/Briard	medium	weak		The dog of 1379 is a large mastiff set on wolves, not clearly the ancestor of this breed.
 briquet-griffon	hound-celtic					high	plausible		
 brittany	spaniel					medium	plausible		French spaniel type; Breton dogs described in 1875 (Wikipedia)
 broholmer	mastiff					low	weak		German source for a Danish dog. A yellow mastiff-like dog appears with King Frederick II (1559-88), but Beckmann rejects it as an ancestor.
 bruno-jura	hound-celtic					medium	plausible		Celtic region; individual varieties defined only in the 1880s
 brussels-griffon	small-griffon					low	weak		The rough-coated type; the breed was made in the 19th c. with pug and toy spaniel crosses, start unknown.
-buhund	spitz-nordic					low	weak		Farm and herding dog not described.
+buhund	spitz-nordic					low	weak		Farm and herding dog not described. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 bull-terrier			1850	Wikipedia, Bull Terrier	https://en.wikipedia.org/wiki/Bull_Terrier	medium			James Hinks, "mid-19th century": year rounded; his dogs are documented in 1862.
 bulldog	bulldog	1631		Wikipedia, Bulldog	https://en.wikipedia.org/wiki/Bulldog	medium	plausible		The present shape is a 19th-c. result; name and bull-baiting work are older.
 bullmastiff			1850	Wikipedia, Bullmastiff	https://en.wikipedia.org/wiki/Bullmastiff	low			Only "nineteenth century" is given: nominal mid-century. Mastiff x Bulldog crosses are said to be common already in the 18th c.
@@ -82,11 +82,11 @@ cane-villaggio-pacifico		-1300		Greig et al. 2018, Scientific Reports	https://pm
 cardigan	shepherd-britain					medium	plausible		
 catahoula			1750	Wikipedia, Catahoula Leopard Dog	https://en.wikipedia.org/wiki/Catahoula_Leopard_Dog	low			Source says mid-1700s crosses of settlers' and local dogs; no period document
 catalan-sheepdog	shepherd-europe					low	weak		Neighbouring French source; no Catalan document found.
-cattle-dog			1832	Wikipedia, Australian Cattle Dog	https://en.wikipedia.org/wiki/Australian_Cattle_Dog	medium			Correction of 1840: Hall's dogs "started around 1832, stabilised in 1840". Collies x dingoes.
+cattle-dog			1850	Wikipedia, Australian Cattle Dog	https://en.wikipedia.org/wiki/Australian_Cattle_Dog	low			"During the mid 1800s": year rounded. Hall worked cattle from the 1820s. Collies x dingoes.
 caucasian	guardian-east					low	weak		Source from Epirus, far from this region.
 cavalier			1926	Wikipedia, Cavalier King Charles Spaniel	https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel	high			Rebuilt by selection from 1926 to look like 17th-c. toy spaniels; club 1928
 central-asian	guardian-east					low	weak		Source from Epirus, far from this region.
-cesky-fousek			1925	Wikipedia, Bohemian Wirehaired Pointing Griffon	https://en.wikipedia.org/wiki/Bohemian_Wirehaired_Pointing_Griffon	low			Almost extinct in the 1920s and rebuilt with German Shorthaired and Wirehaired Pointers. Year approximate.
+cesky-fousek			1920	Wikipedia, Bohemian Wirehaired Pointing Griffon	https://en.wikipedia.org/wiki/Bohemian_Wirehaired_Pointing_Griffon	low			Almost extinct in the 1920s and rebuilt with German Shorthaired and Wirehaired Pointers. Year approximate.
 chart-polski	sighthound-europe	1250		Wikipedia, Polish Greyhound	https://en.wikipedia.org/wiki/Polish_Greyhound	medium	weak		Celtic source for an eastern European dog.
 chesapeake			1807	Wikipedia, Chesapeake Bay Retriever	https://en.wikipedia.org/wiki/Chesapeake_Bay_Retriever	medium			Traced to two pups rescued from a ship in 1807; account written in 1845
 chihuahua	lapdog-mexico					medium	weak		Maternal continuity with ancient Mexico (van Asch 2013), but only about 4% pre-contact ancestry (Bergstrom 2020). Ancient American ancestry is a small trace today: Ní Leathlobhair et al. 2018 (10.1126/science.aao4776).
@@ -107,7 +107,7 @@ dalmatian	dalmatian					medium	plausible		Original not seen; painted 1600-1630 a
 dandie-dinmont	terrier	1720		Wikipedia, Dandie Dinmont Terrier	https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier	medium	plausible		Standardised from old British working terriers. Local records of the single breed are later.
 deerhound	sighthound-europe	1527		Boece 1527, in Chest of Books	https://chestofbooks.com/animals/dogs/Sporting/Chapter-VIII-The-Deerhound.html	medium	plausible		
 dingo	dingo					high	dna	2700	Oldest bones; the 8,300 y DNA figure is the lineage split. Ancient DNA: Souilmi et al. 2024 (10.1073/pnas.2407584121), over 2,000 years of dingo population structure.
-dobermann			1885	Wikipedia, Dobermann	https://en.wikipedia.org/wiki/Dobermann	medium			
+dobermann			1880	Wikipedia, Dobermann	https://en.wikipedia.org/wiki/Dobermann	medium			"In the 1880s" in the history section, "about 1890" in the introduction: first year of the decade used.
 dogo-argentino			1920	Wikipedia, Dogo Argentino	https://en.wikipedia.org/wiki/Dogo_Argentino	high			"In the 1920s": decade, not an exact year. Antonio Nores Martinez.
 dogo-canario		1342		Libro de la Montería of Alfonso XI (ed. 1877); described in Beckmann 1895	https://archive.org/details/librodelamonter01alfogoog	medium	plausible		Spanish catch dogs (alanos) of Castile, 1342-50, used on wild boar. No island document was read; the 16th-c. Canary by-laws were not found. Later mixed with British dogs.
 dogue		1387		The Master of Game, translating Phébus 1387	https://www.gutenberg.org/ebooks/43452	high	plausible		Phébus wrote in Gascony, close to Bordeaux: alaunts with great head and great lips, used on bull and boar.
@@ -133,7 +133,7 @@ farmdog	pinscher					low	weak		Denmark and southern Sweden; FCI text calls it an
 field-spaniel			1870	Wikipedia, Field Spaniel	https://en.wikipedia.org/wiki/Field_Spaniel	medium			Bred for shows by crossing with Sussex and English Water Spaniel; source says 1870s
 fila-sao-miguel		1820		Wikipedia, Saint Miguel Cattle Dog	https://en.wikipedia.org/wiki/Saint_Miguel_Cattle_Dog	low	weak		'Since the early 19th century': 1820 is approximate; article has weak sources.
 finnish-hound			1889	Finnish Hound, history, Nordic Kennel Union / Swedish Kennel Club	https://www.skk.se/en/NKU-home/nordic-dog-breeds/finland/finnish-hound/	medium			Year systematic selection began, not a recognition date; Wikipedia says 'in the 1800s'
-finnish-spitz	spitz-nordic					low	weak		Barking bird dog not described by Olaus; neighbour region.
+finnish-spitz	spitz-nordic					low	weak		Barking bird dog not described by Olaus; neighbour region. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 flatcoat			1860	Wikipedia, Flat-coated Retriever	https://en.wikipedia.org/wiki/Flat-coated_Retriever	medium			First examples about 1860, type fixed 20 years later
 fonnese	shepherd-europe	1850		Wikipedia, Cane Fonnese	https://en.wikipedia.org/wiki/Cane_Fonnese	medium	weak		French source for a dog of another region.
 formosan	dog-southeast-asia					medium	weak		Same island, but bones only; Ahn 2023 does not date this breed.
@@ -163,7 +163,7 @@ griffon-nivernais	hound-celtic					high	plausible
 groenendael	shepherd-europe					medium	weak		Varieties sorted by Reul in 1891 from local sheepdogs (Groenendael line from 1885). Neighbouring French source; Caius 1570 says Flemish sheep followed the shepherd.
 hamilton			1886	Wikipedia, Hamiltonstövare	https://en.wikipedia.org/wiki/Hamiltonstövare	medium			First two dogs shown 1886; result of 19th-c. crosses with foxhound, harrier and Swiss hounds
 hanoverian	limehound					medium	plausible		Direct heir in work (leashed tracking hound); Bavarian text for a north German breed
-harrier	harrier					high	plausible		Named and described; in 1410 it hunted all game
+harrier	harrier					medium	plausible		Named and described; in 1410 it hunted all game
 havanese	lapdog					low	weak		Cuba; no pre-1900 record found except the name in Beckmann 1895. European ancestors.
 hellenic-hound	hound-greek					high	plausible		
 hokkaido	dog-japan					low	weak		Haniwa come from Honshu and nearby, not Hokkaido; neighbouring-region source.
@@ -171,7 +171,7 @@ hortaya	sighthound-europe	1829		Wikipedia, Chortai	https://en.wikipedia.org/wiki
 hovawart			1922	Wikipedia, Hovawart	https://en.wikipedia.org/wiki/Hovawart	high			First registered litter; the attempt began about 1915. The old name is solid: 'hovawarth' in the Lex Baiuvariorum XIX.9 (743-749) and 'hovewart' in the Schwabenspiegel (13th c.), a yard dog, not this breed.
 husky	sled-dog					medium	dna	9500	Type only: the breed comes from dogs imported to Alaska in 1908-1930 (doi 10.1093/gbe/evae190). Ancient DNA for sled dogs as a group: Sinding et al. 2020 (10.1126/science.aaz8599). The breed is of the 20th c. and partly mixed.
 ibizan	podengo					low	weak		Portuguese source, neighbouring region; no Balearic source found. Separate breed only in the last 200 years, although its genetic foundations may be older: Perini et al. 2023 (10.1016/j.rvsc.2023.01.010), citing Talenti et al. 2018 (10.1002/ece3.3842).
-icelandic	spitz-nordic	1570		Caius, Of Englishe Dogges (Latin 1570)	https://gutenberg.org/ebooks/27050	medium	plausible		Describes Iceland dogs 'curled & rough al ouer'. 1492 is only a note of dog trading.
+icelandic	spitz-nordic	1570		Caius, Of Englishe Dogges (Latin 1570)	https://gutenberg.org/ebooks/27050	medium	plausible		Describes Iceland dogs 'curled & rough al ouer'. 1492 is only a note of dog trading. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 irish-red-white	setter					medium	plausible		Red-and-white strains from the mid-18th c.; revived in the 20th c.
 irish-setter	setter					medium	plausible		Irish strains documented from the 18th c.
 irish-terrier	terrier					medium	weak		Irish farm terriers; the type source is English and no older Irish text was found.
@@ -206,7 +206,7 @@ leonberger			1846	Wikipedia, Leonberger	https://en.wikipedia.org/wiki/Leonberger
 levriero-meridionale	sighthound-europe					low	weak		Existing type kept; Arrian speaks of Celtic dogs, not southern Italy.
 lhasa	lapdog-tibet					low	weak		Certainly older than 1890, but no earlier dated description found.
 lowchen	lapdog	1755		Buffon and Daubenton, Histoire naturelle V (chien-lion)	https://archive.org/details/A298162	medium	weak		Described as the bichon with short hair on the body and a mane. Lion-clipped dogs in pictures of 1505 and 1514 are listed in Wikipedia captions (Löwchen), not verified. Modern breed rebuilt from 1944. Little or no documented line to the ancient lapdogs.
-lundehund	spitz-nordic	1591		Schonnebol 1591, cited in Wikipedia	https://en.wikipedia.org/wiki/Norwegian_Lundehund	medium	plausible		Puffin dog described. Querini 1432 is often cited, but the account as quoted does not mention dogs.
+lundehund	spitz-nordic	1591		Schonnebol 1591, cited in Wikipedia	https://en.wikipedia.org/wiki/Norwegian_Lundehund	medium	plausible		Puffin dog described. Querini 1432 is often cited, but the account as quoted does not mention dogs. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 lupino-gigante	shepherd-europe					medium	weak		French source for a dog of another region.
 magyar-agar	sighthound-europe					medium	weak		Celtic source for an eastern European dog.
 malamute	sled-dog					medium	dna	9500	Type only: mtDNA ambiguous (van Asch 2013); American Arctic dogs are Thule, about 1,000 y, or gold-rush imports (Ni Leathlobhair 2018). Ancient DNA for sled dogs as a group: Sinding et al. 2020 (10.1126/science.aaz8599), Ameen et al. 2019 (10.1098/rspb.2019.1929). The breed is of the 20th c. and partly mixed.
@@ -226,7 +226,7 @@ neapolitan	molosser-italy					medium	plausible		Large Italian farm guard dogs, s
 newfoundland	newfoundland					medium	plausible		Name attested 1766
 ngsd	dingo					medium	plausible		Same lineage, neighbour-region bones. First written description in New Guinea 1606 (Prado y Tovar, cited in Wikipedia).
 norfolk			1880	Wikipedia, Norwich Terrier	https://en.wikipedia.org/wiki/Norwich_Terrier	medium			"In the 1880s": decade. Small ratters of Charles Lawrence, Cambridge; both varieties share this origin.
-norrbotten	spitz-nordic					low	weak		Small bird dog not described.
+norrbotten	spitz-nordic					low	weak		Small bird dog not described. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 norwich			1880	Wikipedia, Norwich Terrier	https://en.wikipedia.org/wiki/Norwich_Terrier	medium			"In the 1880s": decade. Small ratters of Charles Lawrence, Cambridge; both varieties share this origin.
 old-german	shepherd-europe					medium	weak		French source for a dog of another region.
 olde-bulldogge			1971	Wikipedia, Olde English Bulldogge	https://en.wikipedia.org/wiki/Olde_English_Bulldogge	high			David Leavitt.
@@ -294,7 +294,7 @@ silky			1890	Wikipedia, Australian Silky Terrier	https://en.wikipedia.org/wiki/A
 skye	terrier					medium	plausible		Standardised from old British working terriers. Local records of the single breed are later.
 sloughi	sighthound-east					medium	plausible		
 slovak-cuvac	guardian-west					medium	weak		Italian source for a Carpathian dog.
-slovak-pointer			1950	Swedish Kennel Club, breeding strategy for Slovenský hrubosrstý stavač	https://skk.se/contentassets/3670c9304b4943d594ca1ae57d5415f4/ras-slovensky-hrubosrsty-stavac.pdf	medium			Source says 1950s (then called rough-haired Weimaraner), year is start of the decade; cross confirmed by the FCI standard text
+slovak-pointer			1950	Swedish Kennel Club, breeding strategy for Slovenský hrubosrstý stavač	https://skk.se/contentassets/3670c9304b4943d594ca1ae57d5415f4/ras-slovensky-hrubosrsty-stavac.pdf	low			In the 1950s it was registered as rough-haired Weimaraner: the year is that of a registration, the breeding may have begun earlier. First year of the decade used.
 slovensky-kopov	hound-celtic					medium	weak		Celtic source for a dog of another region.
 small-munsterlander			1900	Wikipedia, Small Münsterländer	https://en.wikipedia.org/wiki/Small_Münsterländer	low			Re-established from surviving local dogs around the turn of the century. Year approximate.
 small-swiss-hound			1905	Wikipedia, Schweizerischer Niederlaufhund	https://en.wikipedia.org/wiki/Schweizerischer_Niederlaufhund	medium			New shorter-legged hound bred on purpose from Swiss hounds; 1905 is the only date given, so creation is slightly earlier
@@ -309,7 +309,7 @@ stabyhoun	spaniel					medium	plausible		The Frisian breed itself is named only f
 staffordshire			1822	Wikipedia, Bull and terrier	https://en.wikipedia.org/wiki/Bull_and_terrier	medium			Bull-and-terrier crosses are of the early 1800s; 1822 is the first use of the name (Pierce Egan). DNA paper cited there dates the crosses to 1860-70.
 standard-schnauzer	pinscher	1842		Wikipedia, Standard Schnauzer (Gotthelf 1842)	https://en.wikipedia.org/wiki/Standard_Schnauzer	medium	plausible		1842 is the first use of the word "schnauzer". The Durer and Rembrandt claims were not found on a page that could be opened.
 sussex	spaniel	1795		Wikipedia, Sussex Spaniel	https://en.wikipedia.org/wiki/Sussex_Spaniel	medium	plausible		The breed itself is recorded in 1792-1795 (Wikipedia)
-swedish-lapphund	spitz-nordic	1674		Scheffer, History of Lapland (English 1674)	https://gutenberg.org/ebooks/59695	medium	plausible		Sami dogs that watch houses and cattle and hunt; the Latin original is of 1673.
+swedish-lapphund	spitz-nordic	1674		Scheffer, History of Lapland (English 1674)	https://gutenberg.org/ebooks/59695	medium	plausible		Sami dogs that watch houses and cattle and hunt; the Latin original is of 1673. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 swiss-hound	hound-celtic	1785		Wikipedia, Schweizer Laufhund	https://en.wikipedia.org/wiki/Schweizer_Laufhund	medium	plausible		Celtic region; Bernese hound painted in 1785; hunting dogs in Roman mosaics of Avenches (Wikipedia)
 tamaskan			1980	Wikipedia, Tamaskan Dog	https://en.wikipedia.org/wiki/Tamaskan_Dog	medium			Founding dogs imported "in the 1980s".
 tatra	guardian-west					medium	weak		Italian source for a Carpathian dog.
@@ -325,7 +325,7 @@ tosa			1872	Wikipedia, Tosa (dog breed)	https://en.wikipedia.org/wiki/Tosa_(dog_
 toy-fox			1900	Wikipedia, Toy Fox Terrier	https://en.wikipedia.org/wiki/Toy_Fox_Terrier	low			Source says "early 1900s".
 treeing-walker			1852	Wikipedia, Treeing Walker Coonhound	https://en.wikipedia.org/wiki/Treeing_Walker_Coonhound	medium			The dog Tennessee Lead crossed into Walker hounds, 1852
 turkish-mastiff	guardian-east					medium	weak		
-vallhund	spitz-nordic					low	weak		No source for the short legs; breed rescued in 1942 from a few farm dogs.
+vallhund	spitz-nordic					low	weak		No source for the short legs; breed rescued in 1942 from a few farm dogs. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 vizsla	bird-dog					medium	plausible		Wikipedia gives a 1357 mention in the Illustrated Vienna Chronicle: not confirmed, do not use as proof
 volpino		1502		Wikipedia, Volpino Italiano (Carpaccio, St Augustine in His Study)	https://en.wikipedia.org/wiki/Volpino_Italiano	medium	plausible		Small white spitz-like dog in a Venetian painting; the page says "possibly earliest". Better evidence than the German 1450 word.
 weimaraner	bird-dog					medium	plausible		Breed history documented only from the 19th c.; treated as a Kurzhaar variant until about 1890
