@@ -20,7 +20,6 @@ import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
 import { connected, reachable, visibility } from "@/components/canis/focus";
 import { Ancestor, ancestorFramePoint } from "@/components/canis/Ancestor";
 import {
-  CATALOG_LINK_COLOR,
   FRAGMENT_SHADER,
   VERTEX_SHADER,
   createLinkBuffers,
@@ -29,7 +28,7 @@ import {
 } from "@/components/canis/geometry";
 import { flightStick, hasKey, injectionActive, physicalKeys, setInjectedKeys } from "@/components/canis/input";
 import { LabelLayout, ScreenLabel } from "@/components/canis/labels";
-import { LINKS, type Link } from "@/components/canis/links";
+import { LINKS, isConfirmed, type Link } from "@/components/canis/links";
 import type { ControlsProbe } from "@/components/canis/probe";
 import { useCanis } from "@/components/canis/store";
 import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
@@ -198,36 +197,33 @@ function Particles() {
   return <points geometry={field.geometry} material={material} frustumCulled={false} />;
 }
 
-type Tier = "puntato" | "attivo" | "evidente";
+type Tier = "discreto" | "evidente" | "attivo" | "puntato";
 
-const TIER_STYLE: Record<Tier, { width: number; opacity: number }> = {
-  evidente: { width: 2.2, opacity: 0.75 },
-  attivo: { width: 5, opacity: 1 },
-  puntato: { width: 7, opacity: 1 },
+/** Continuo = legame confermato dai nostri dati; a tratti, più sottile e tenue = non confermato. */
+type Stroke = "continuo" | "tratti";
+
+const TIER_STYLE: Record<Tier, Record<Stroke, { width: number; opacity: number }>> = {
+  discreto: { continuo: { width: 1.6, opacity: 0.45 }, tratti: { width: 1, opacity: 0.22 } },
+  evidente: { continuo: { width: 3, opacity: 0.95 }, tratti: { width: 1.3, opacity: 0.5 } },
+  attivo: { continuo: { width: 5, opacity: 1 }, tratti: { width: 2, opacity: 0.6 } },
+  puntato: { continuo: { width: 7, opacity: 1 }, tratti: { width: 3, opacity: 0.9 } },
 };
+const TIERS = Object.keys(TIER_STYLE) as Tier[];
+const STROKES: readonly Stroke[] = ["tratti", "continuo"];
+
+/** Distanza dalla camera a cui i tratti hanno la lunghezza indicata nel materiale. */
+const DASH_DISTANCE = 40;
 
 type FatLines = LineSegments2 & { material: LineMaterial };
-
-/** Continuo = catalogo, a punti = catalogo ma stimato, a tratti = vicinanza. */
-type Stroke = "continuo" | "punti" | "tratti";
-const DASH: Record<Stroke, { dashSize: number; gapSize: number } | null> = {
-  continuo: null,
-  punti: { dashSize: 0.14, gapSize: 0.42 },
-  tratti: { dashSize: 0.55, gapSize: 0.38 },
-};
-
-function strokeOf(link: Link): Stroke {
-  if (link.kind === "vicinanza") return "tratti";
-  return link.status === "estimate" ? "punti" : "continuo";
-}
 
 function fatLines(stroke: Stroke): FatLines {
   const material = new LineMaterial({
     vertexColors: true,
     transparent: true,
     depthWrite: false,
-    dashed: DASH[stroke] != null,
-    ...DASH[stroke],
+    dashed: stroke === "tratti",
+    dashSize: 0.55,
+    gapSize: 0.38,
   });
   const line = new LineSegments2(new LineSegmentsGeometry(), material);
   line.frustumCulled = false;
@@ -237,7 +233,7 @@ function fatLines(stroke: Stroke): FatLines {
   return line as FatLines;
 }
 
-function fillFatLines(line: FatLines, buffers: LinkBuffers, width: number, opacity: number): void {
+function fillFatLines(line: FatLines, buffers: LinkBuffers, opacity: number): void {
   line.visible = buffers.positions.length > 0;
   if (!line.visible) return;
   // La geometria istanziata non si ridimensiona: a ogni cambio se ne crea una nuova.
@@ -246,53 +242,43 @@ function fillFatLines(line: FatLines, buffers: LinkBuffers, width: number, opaci
   line.geometry.setPositions(buffers.positions);
   line.geometry.setColors(buffers.colors);
   line.computeLineDistances();
-  line.material.linewidth = width;
   line.material.opacity = opacity;
 }
 
-/**
- * Legami sottili di fondo, più quelli in evidenza disegnati spessi: continui o a
- * punti se indicati nel catalogo, a tratti se sono solo vicinanze.
- */
+/** Tutti i legami, in due stili (confermati e no) e più o meno in evidenza. */
 function Links() {
-  const geometry = useMemo(() => new THREE.BufferGeometry(), []);
-  const material = useMemo(
-    () => new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.4 }),
-    [],
-  );
   const fat = useMemo(
     () =>
-      (Object.keys(TIER_STYLE) as Tier[]).flatMap((tier) =>
-        (Object.keys(DASH) as Stroke[]).map((stroke) => ({ tier, stroke, line: fatLines(stroke) })),
+      TIERS.flatMap((tier) =>
+        STROKES.map((stroke) => ({ tier, stroke, line: fatLines(stroke) })),
       ),
     [],
   );
-  const ref = useRef<THREE.LineSegments>(null);
   const signature = useRef("");
   const spot = useRef(new THREE.Vector3());
 
   useEffect(
     () => () => {
-      geometry.dispose();
-      material.dispose();
       for (const { line } of fat) {
         line.geometry.dispose();
         line.material.dispose();
       }
     },
-    [geometry, material, fat],
+    [fat],
   );
 
   useFrame(({ camera }) => {
-    const line = ref.current;
-    if (!line) return;
     const snapshot = useCanis.getState();
-    // Da lontano i legami si assottigliano, altrimenti coprirebbero le razze che uniscono.
     const pivot = BREEDS[snapshot.selected ?? snapshot.hovered ?? -1];
-    if (pivot) {
-      const distance = spot.current.set(...breedPosition(pivot, snapshot.antiquityScale)).distanceTo(camera.position);
-      const slim = clamp(80 / distance, 0.5, 1);
-      for (const { line: target, tier } of fat) target.material.linewidth = TIER_STYLE[tier].width * slim;
+    if (pivot) spot.current.set(...breedPosition(pivot, snapshot.antiquityScale));
+    else spot.current.set(0, ANTIQUITY_BASE + ANTIQUITY_SPAN / 2, 0);
+    const distance = Math.max(1, spot.current.distanceTo(camera.position));
+    for (const { line, tier, stroke } of fat) {
+      // Da lontano i legami in primo piano si assottigliano, per non coprire le razze che uniscono.
+      const slim = tier === "attivo" || tier === "puntato" ? clamp(80 / distance, 0.5, 1) : 1;
+      line.material.linewidth = TIER_STYLE[tier][stroke].width * slim;
+      // I tratti restano distinguibili a ogni zoom.
+      line.material.dashScale = DASH_DISTANCE / distance;
     }
     const { selected, hovered, antiquityScale, linkMode } = snapshot;
     const next = [
@@ -310,42 +296,30 @@ function Links() {
     // Con una razza selezionata, il legame verso quella sotto il puntatore spicca sugli altri.
     const active = selected ?? hovered;
     const pointed = selected != null && hovered !== selected ? hovered : null;
-    const tiers: Record<Tier, Link[]> = { puntato: [], attivo: [], evidente: [] };
-    const thin: Link[] = [];
+    const tiers: Record<Tier, Link[]> = { discreto: [], evidente: [], attivo: [], puntato: [] };
     if (linkMode !== "nascosti") {
       for (const link of LINKS) {
         if (active != null && (link.a === active || link.b === active)) {
           if (isHidden(link.a, snapshot) || isHidden(link.b, snapshot)) continue;
           tiers[pointed != null && (link.a === pointed || link.b === pointed) ? "puntato" : "attivo"].push(link);
         } else if (selected == null && isMatch(link.a, snapshot) && isMatch(link.b, snapshot)) {
-          (linkMode === "evidenti" ? tiers.evidente : thin).push(link);
+          tiers[linkMode === "evidenti" ? "evidente" : "discreto"].push(link);
         }
       }
     }
 
-    line.visible = thin.length > 0;
-    if (line.visible) {
-      const buffers = createLinkBuffers(thin, antiquityScale, (link, index) =>
-        link.kind === "catalogo" ? CATALOG_LINK_COLOR : CLADES[BREEDS[index]!.clade].color,
-      );
-      geometry.setAttribute("position", new THREE.BufferAttribute(buffers.positions, 3));
-      geometry.setAttribute("color", new THREE.BufferAttribute(buffers.colors, 3));
-      geometry.setDrawRange(0, thin.length * 2);
-    }
-
     for (const { line: target, tier, stroke } of fat) {
-      const chosen = tiers[tier].filter((link) => strokeOf(link) === stroke);
-      const buffers = createLinkBuffers(chosen, antiquityScale, (link, index) => {
+      const chosen = tiers[tier].filter((link) => isConfirmed(link) === (stroke === "continuo"));
+      const buffers = createLinkBuffers(chosen, antiquityScale, (_, index) => {
         if (tier === "puntato") return "#ffffff";
-        return link.kind === "catalogo" ? "#f3ead6" : CLADES[BREEDS[index]!.clade].color;
+        return stroke === "continuo" ? "#f3ead6" : CLADES[BREEDS[index]!.clade].color;
       });
-      fillFatLines(target, buffers, TIER_STYLE[tier].width, TIER_STYLE[tier].opacity);
+      fillFatLines(target, buffers, TIER_STYLE[tier][stroke].opacity);
     }
   });
 
   return (
     <group>
-      <lineSegments ref={ref} geometry={geometry} material={material} frustumCulled={false} />
       {fat.map(({ tier, stroke, line }) => (
         <primitive key={`${tier}-${stroke}`} object={line} />
       ))}

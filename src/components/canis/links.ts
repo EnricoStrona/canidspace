@@ -60,8 +60,13 @@ function buildLinks(): Link[] {
 }
 
 export const LINKS: readonly Link[] = buildLinks();
-export const HAS_LINK_STATUS = LINKS.some((link) => link.status);
-export const HAS_ESTIMATED_LINKS = LINKS.some((link) => link.status === "estimate");
+/**
+ * Confermato = supera la prova nei nostri dati. I legami di altri studi, della
+ * storia o della sola vicinanza nel gruppo non bastano: si disegnano più deboli.
+ */
+export function isConfirmed({ status }: { status?: LinkStatus }): boolean {
+  return status === "measured";
+}
 
 export type LinkedBreed = { index: number; kind: LinkKind; status?: LinkStatus };
 
@@ -71,9 +76,11 @@ for (const { a, b, kind, status } of LINKS) {
   LINKED.set(b, [...(LINKED.get(b) ?? []), { index: a, kind, status }]);
 }
 
+for (const list of LINKED.values()) list.sort((a, b) => Number(isConfirmed(b)) - Number(isConfirmed(a)));
+
 const NONE: readonly LinkedBreed[] = [];
 
-/** Razze collegate a `index`, prima quelle indicate nel catalogo. */
+/** Razze collegate a `index`, prima quelle con un legame confermato. */
 export function linkedBreeds(index: number): readonly LinkedBreed[] {
   return LINKED.get(index) ?? NONE;
 }

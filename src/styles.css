@@ -497,15 +497,11 @@ input[type="range"]::-moz-range-thumb {
   width: 24px;
   height: 0;
   margin-top: 0.62em;
-  border-top: 2px solid #d9d3c6;
+  border-top: 3px solid #f3ead6;
 }
 
 .line-key.is-dashed {
-  border-top-style: dashed;
-}
-
-.line-key.is-dotted {
-  border-top-style: dotted;
+  border-top: 1px dashed var(--color-muted);
 }
 
 .lang-switch button {

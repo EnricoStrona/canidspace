@@ -127,8 +127,6 @@ export type LinkBuffers = {
   colors: Float32Array;
 };
 
-export const CATALOG_LINK_COLOR = "#9a958c";
-
 /** `colorOf` sceglie la tinta di un'estremità. */
 export function createLinkBuffers(
   links: readonly Link[],

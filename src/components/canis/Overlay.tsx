@@ -19,7 +19,7 @@ import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES, provenance, type Status }
 import { isHidden, isMatch } from "@/components/canis/filter";
 import { useGeneticDistance } from "@/components/canis/genetic";
 import { flightStick } from "@/components/canis/input";
-import { HAS_ESTIMATED_LINKS, HAS_LINK_STATUS, linkedBreeds, type LinkedBreed } from "@/components/canis/links";
+import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
 import { APP_NAME, REPO_URL } from "@/lib/app-info";
 import {
   LANGS,
@@ -395,16 +395,10 @@ function Atlas({ open }: { open: boolean }) {
           </div>
           <ul className="link-legend">
             <li>
-              <i className="line-key" /> {HAS_LINK_STATUS ? t.legendDocumented : t.legendCatalog}
+              <i className="line-key" /> {t.legendConfirmed}
             </li>
-            {HAS_ESTIMATED_LINKS ? (
-              <li>
-                <i className="line-key is-dotted" /> {t.legendEstimate}
-              </li>
-            ) : null}
             <li>
-              <i className="line-key is-dashed" />{" "}
-              {GENETIC_NEIGHBOURS ? t.legendNearGenetic : t.legendNearPlane}
+              <i className="line-key is-dashed" /> {t.legendUnconfirmed}
             </li>
           </ul>
           <p className="caption">{t.linksHint}</p>
@@ -700,8 +694,7 @@ function Dossier({ open }: { open: boolean }) {
 }
 
 function linkNote(item: LinkedBreed, t: Dictionary): string {
-  if (item.kind === "vicinanza") return GENETIC_NEIGHBOURS ? t.linkNearGenetic : t.linkNearPlane;
-  return item.status ? t.linkStatus[item.status] : t.linkInCatalog;
+  return t.linkStatus[item.status ?? "estimate"];
 }
 
 function StatusTag({ status }: { status: Status }) {

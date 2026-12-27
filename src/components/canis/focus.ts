@@ -1,11 +1,13 @@
 import { BREEDS } from "@/data/breeds";
 import { isHidden, isMatch, type ViewFilter } from "@/components/canis/filter";
-import { linkedBreeds } from "@/components/canis/links";
+import { isConfirmed, linkedBreeds } from "@/components/canis/links";
 
 /** Quanto si vede una razza, da 0 (non disegnata) a 1. */
 const FULL = 1;
 /** Collegata a quella selezionata: evidente, ma meno. */
-const LINKED = 0.42;
+const LINKED = 0.5;
+/** Collegata, ma con un legame non confermato. */
+const LINKED_WEAK = 0.3;
 /** Fuori dai gruppi o dalla ricerca, con gli altri attenuati. */
 const DIM = 0.26;
 /** Né selezionata né collegata: appena un'ombra. */
@@ -28,11 +30,20 @@ export function connected(state: Omit<FocusState, "hovered" | "query">): number[
 /** Visibilità di ogni razza, nell'ordine di BREEDS. Senza una selezione si vede tutto l'insieme. */
 export function visibility(state: FocusState): number[] {
   const near = new Set(connected(state));
+  const sure = new Set(
+    state.selected == null
+      ? []
+      : linkedBreeds(state.selected)
+          .filter(isConfirmed)
+          .map(({ index }) => index),
+  );
   return BREEDS.map((_, index) => {
     if (isHidden(index, state)) return 0;
     if (index === state.selected) return FULL;
     if (state.selected == null) return index === state.hovered || isMatch(index, state) ? FULL : DIM;
-    return near.has(index) || index === state.hovered ? LINKED : FADED;
+    if (index === state.hovered) return LINKED;
+    if (!near.has(index)) return FADED;
+    return sure.has(index) ? LINKED : LINKED_WEAK;
   });
 }
 
