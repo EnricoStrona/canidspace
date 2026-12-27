@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
+import { AGE_TYPES, CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
 import { BREEDS_EN, CLADES_EN, INSIGHTS_EN, type BreedText } from "@/data/breeds.en";
 import { APP_DESCRIPTION, APP_NAME } from "@/lib/app-info";
 
@@ -26,11 +26,11 @@ const it = {
   diversityIntro:
     "Il raggio è l’eterozigosi: una nube larga è una popolazione varia, un punto è un collo di bottiglia.",
   antiquityIntro:
-    "La quota è l’età in anni, su scala compressa: ogni tacca vale circa tre volte quella sotto. In basso le razze nate da poco, in alto i cani antichi, poi i lupi e il loro progenitore comune.",
+    "La quota è l’età in anni, su scala compressa: ogni tacca vale circa tre volte quella sotto. In basso le razze create da poco, più in alto i tipi antichi come guardiani e levrieri, poi i lupi e il loro progenitore comune.",
   introDraft:
     "Versione provvisoria. Le posizioni nel piano e l’antichità sono stime inserite a mano, non calcolate da dati genetici. La diversità deriva da un valore misurato, la consanguineità F di Talenti et al. (Ecology and Evolution, 2018), solo per 22 razze italiane; per le altre è una stima. Studi di riferimento: Parker et al. (Cell Reports, 2017), Talenti et al. (2018), Bergström et al. (Nature, 2022; Science, 2020), Wang et al. (2016) e Shannon et al. (PNAS, 2015).",
   introCounts: (measured: number, uncertain: number, estimate: number) =>
-    `Posizioni nel piano: ${measured} calcolate da dati genetici, ${uncertain} incerte (meno di 3 cani analizzati), ${estimate} stimate. Le età hanno una data documentata, una stima pubblicata o, se manca tutto, un valore ipotetico: la scheda dice quale.`,
+    `Posizioni nel piano: ${measured} calcolate da dati genetici, ${uncertain} incerte (meno di 3 cani analizzati), ${estimate} stimate. L’età è quella del tipo di cane, da fonti storiche o dal DNA, o l’anno di creazione; se manca tutto è un’ipotesi. La scheda dice quale.`,
   planeLimits:
     "Il piano è affidabile soprattutto da vicino: conserva circa metà delle 10 voci più affini a ciascuna. Due nubi lontane non sono sempre le più distanti: per confrontarle usa la distanza genetica nella scheda.",
   introTotal: (breeds: number, particles: string) => `${breeds} voci, ${particles} particelle.`,
@@ -77,7 +77,7 @@ const it = {
   noResults: "Nessuna razza con questo filtro.",
   ancestorLabel: ["Progenitore ipotetico di cane e lupo", "DNA mai sequenziato, circa 15–40 mila anni fa", "l’ovoide copre l’incertezza sull’età"],
   atlasNote:
-    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. La diversità è un indice da 0 a 1. L’altezza è l’età in anni su scala logaritmica: salire della stessa distanza vuol dire moltiplicare l’età per lo stesso numero. Così stanno insieme i 37 anni del Labradoodle, i 127 del Pastore tedesco, i circa 6.000 del Mastino tibetano e i circa 25.000 dei lupi di oggi. Per le razze moderne conta la prima data documentata (standard, club o registro), non l’antichità della tradizione; dove non abbiamo trovato una data l’età è un’ipotesi, ed è scritto nella scheda. I lupi stanno tutti all’età del loro antenato comune; alcune popolazioni, come quella italiana, si sono separate dopo, circa 10.500 anni fa. Sono linee piene i legami confermati dai nostri dati: almeno 3 cani analizzati per parte e una parentela molto sopra il livello abituale di entrambe le razze. Le linee tratteggiate non superano questa prova. Un legame indica DNA in comune, non chi discende da chi. Accanto ai lupi, l’ovoide tratteggiato è il progenitore ipotetico di cane e lupo: nessuno ha mai sequenziato il suo DNA, i lupi antichi analizzati finora non sono suoi antenati diretti (Bergström et al., Nature, 2022) e le stime sulla sua età vanno all’incirca da 15 a 40 mila anni fa. L’ovoide copre tutto l’intervallo ed è più largo a 30 mila anni, poco sopra i lupi. La sua altezza è l’incertezza delle stime, non quanto è vissuta quella popolazione. I 25 mila anni dei lupi non sono l’età della specie, molto più antica: dicono quando i lupi di oggi hanno cominciato a separarsi tra loro, poco dopo la separazione dai cani. Per questo le due quote sono vicine. La posizione sul piano è simbolica.",
+    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. La diversità è un indice da 0 a 1. L’altezza è l’età in anni su scala logaritmica: salire della stessa distanza vuol dire moltiplicare l’età per lo stesso numero. Così stanno insieme i 37 anni del Labradoodle, i 127 del Pastore tedesco, i circa 6.000 del Mastino tibetano e i circa 25.000 dei lupi di oggi. Conta l’età del tipo di cane, non la data dei registri come ENCI e FCI: i guardiani italiani stanno a circa 2.060 anni perché Varrone descrive già cani bianchi da gregge nel 37 a.C., i levrieri europei a circa 1.880 per la descrizione di Arriano. È un’età minima: il tipo può essere più antico. Che le razze di oggi discendano senza interruzioni da quei cani è plausibile, ma non è dimostrato per ognuna. Le razze create di recente contano dall’anno di creazione; dove non abbiamo trovato nulla l’età è un’ipotesi, ed è scritto nella scheda. I lupi stanno tutti all’età del loro antenato comune; alcune popolazioni, come quella italiana, si sono separate dopo, circa 10.500 anni fa. Sono linee piene i legami confermati dai nostri dati: almeno 3 cani analizzati per parte e una parentela molto sopra il livello abituale di entrambe le razze. Le linee tratteggiate non superano questa prova. Un legame indica DNA in comune, non chi discende da chi. Accanto ai lupi, l’ovoide tratteggiato è il progenitore ipotetico di cane e lupo: nessuno ha mai sequenziato il suo DNA, i lupi antichi analizzati finora non sono suoi antenati diretti (Bergström et al., Nature, 2022) e le stime sulla sua età vanno all’incirca da 15 a 40 mila anni fa. L’ovoide copre tutto l’intervallo ed è più largo a 30 mila anni, poco sopra i lupi. La sua altezza è l’incertezza delle stime, non quanto è vissuta quella popolazione. I 25 mila anni dei lupi non sono l’età della specie, molto più antica: dicono quando i lupi di oggi hanno cominciato a separarsi tra loro, poco dopo la separazione dai cani. Per questo le due quote sono vicine. La posizione sul piano è simbolica.",
   dossier: "Scheda",
   position: "Posizione nel piano",
   lineageAntiquity: "Età",
@@ -111,8 +111,10 @@ const it = {
   ageTimes: (n: string) => `${n} volte`,
   ageSame: "circa uguali",
   ageEvent: { std: "primo standard", club: "primo club", book: "libro genealogico", reg: "primo riconoscimento trovato", born: "nascita della razza" },
-  ageKind: { founding: "data documentata", lineage: "stima dal DNA", assumed: "ipotesi, età non documentata" },
+  ageKind: { founding: "anno di creazione", type: "età del tipo di cane", lineage: "stima dal DNA", assumed: "ipotesi, età non documentata" },
   ageSource: "Fonte dell’età",
+  papers: "Riconoscimento ufficiale (non conta per l’altezza)",
+  firstRecord: (year: number) => `prima testimonianza trovata di questa razza: ${year}`,
 };
 
 export type Dictionary = typeof it;
@@ -133,11 +135,11 @@ const en: Dictionary = {
   distanceIntro: "On the plane, nearby clouds are usually genetically close breeds.",
   diversityIntro: "The radius is heterozygosity: a wide cloud is a diverse population, a point is a bottleneck.",
   antiquityIntro:
-    "Height is age in years on a compressed scale: each tick is about three times the one below. Newly made breeds are at the bottom, old dog lineages higher, then the wolves and the ancestor they share with dogs.",
+    "Height is age in years on a compressed scale: each tick is about three times the one below. Newly made breeds are at the bottom, old types such as livestock guardians and sighthounds higher, then the wolves and the ancestor they share with dogs.",
   introDraft:
     "Provisional version. Positions on the plane and antiquity are estimates entered by hand, not computed from genetic data. Diversity derives from a measured value, the inbreeding coefficient F of Talenti et al. (Ecology and Evolution, 2018), for only 22 Italian breeds; for the others it is an estimate. Reference studies: Parker et al. (Cell Reports, 2017), Talenti et al. (2018), Bergström et al. (Nature, 2022; Science, 2020), Wang et al. (2016) and Shannon et al. (PNAS, 2015).",
   introCounts: (measured, uncertain, estimate) =>
-    `Positions on the plane: ${measured} computed from genetic data, ${uncertain} uncertain (fewer than 3 dogs analysed), ${estimate} estimated. Ages rest on a documented date, a published estimate or, where nothing was found, an assumed value: the profile says which.`,
+    `Positions on the plane: ${measured} computed from genetic data, ${uncertain} uncertain (fewer than 3 dogs analysed), ${estimate} estimated. The age is that of the type of dog, from historical sources or DNA, or the year the breed was made; where nothing was found it is an assumption. The profile says which.`,
   planeLimits:
     "The plane is reliable mainly at close range: it keeps about half of each entry's 10 closest relatives. Two distant clouds are not always the most different: to compare them, use the genetic distance in the profile.",
   introTotal: (breeds, particles) => `${breeds} entries, ${particles} particles.`,
@@ -184,7 +186,7 @@ const en: Dictionary = {
   noResults: "No breed matches this filter.",
   ancestorLabel: ["Hypothetical ancestor of dogs and wolves", "DNA never sequenced, about 15–40 thousand years ago", "the ovoid spans the uncertainty of its age"],
   atlasNote:
-    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Diversity is an index from 0 to 1. Height is age in years on a logarithmic scale: rising by the same distance multiplies the age by the same number. This fits together the 37 years of the Labradoodle, the 127 of the German Shepherd, the roughly 6,000 of the Tibetan Mastiff and the roughly 25,000 of living wolves. For modern breeds the first documented date counts (standard, club or registry), not the age of the tradition; where no date was found the age is an assumption, and the profile says so. All wolves stand at the age of their common ancestor; some populations, such as the Italian one, split later, about 10,500 years ago. Solid lines are links confirmed by our data: at least 3 animals analysed on each side and kinship far above the usual level of both entries. Dashed lines do not pass this test. A link means shared DNA, not who descends from whom. Beside the wolves, the dashed ovoid is the hypothetical ancestor of dogs and wolves: its DNA has never been sequenced, the ancient wolves analysed so far are not its direct ancestors (Bergström et al., Nature, 2022) and estimates of its age run from roughly 15 to 40 thousand years ago. The ovoid covers the whole range and is widest at 30 thousand years, just above the wolves. Its height is the uncertainty of the estimates, not how long that population lived. The 25 thousand years of the wolves are not the age of the species, which is far older: they say when living wolves began to separate from each other, soon after they separated from dogs. This is why the two heights are close. Its position on the plane is symbolic.",
+    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Diversity is an index from 0 to 1. Height is age in years on a logarithmic scale: rising by the same distance multiplies the age by the same number. This fits together the 37 years of the Labradoodle, the 127 of the German Shepherd, the roughly 6,000 of the Tibetan Mastiff and the roughly 25,000 of living wolves. What counts is the age of the type of dog, not the date of registries such as ENCI and FCI: the Italian guardians stand at about 2,060 years because Varro already describes white flock-guarding dogs in 37 BC, the European sighthounds at about 1,880 from Arrian’s description. It is a minimum age: the type may be older. That today’s breeds descend from those dogs without a break is plausible but not proven for each. Breeds made recently count from the year they were made; where nothing was found the age is an assumption, and the profile says so. All wolves stand at the age of their common ancestor; some populations, such as the Italian one, split later, about 10,500 years ago. Solid lines are links confirmed by our data: at least 3 animals analysed on each side and kinship far above the usual level of both entries. Dashed lines do not pass this test. A link means shared DNA, not who descends from whom. Beside the wolves, the dashed ovoid is the hypothetical ancestor of dogs and wolves: its DNA has never been sequenced, the ancient wolves analysed so far are not its direct ancestors (Bergström et al., Nature, 2022) and estimates of its age run from roughly 15 to 40 thousand years ago. The ovoid covers the whole range and is widest at 30 thousand years, just above the wolves. Its height is the uncertainty of the estimates, not how long that population lived. The 25 thousand years of the wolves are not the age of the species, which is far older: they say when living wolves began to separate from each other, soon after they separated from dogs. This is why the two heights are close. Its position on the plane is symbolic.",
   dossier: "Profile",
   position: "Position on the plane",
   lineageAntiquity: "Age",
@@ -217,8 +219,10 @@ const en: Dictionary = {
   ageTimes: (n) => `${n} times`,
   ageSame: "about the same",
   ageEvent: { std: "first standard", club: "first club", book: "studbook", reg: "earliest recognition found", born: "breed created" },
-  ageKind: { founding: "documented date", lineage: "estimate from DNA", assumed: "assumption, age not documented" },
+  ageKind: { founding: "year it was created", type: "age of the dog type", lineage: "estimate from DNA", assumed: "assumption, age not documented" },
   ageSource: "Source of the age",
+  papers: "Official recognition (does not count for the height)",
+  firstRecord: (year: number) => `earliest record found of this breed: ${year}`,
 };
 
 export const DICTIONARIES: Record<Lang, Dictionary> = { it, en };
@@ -242,11 +246,14 @@ export function ageText(breed: Breed, t: Dictionary): string {
 }
 
 /** Come sappiamo l'età: l'evento con l'anno, l'intervallo delle stime, o che è un'ipotesi. */
-export function ageDetail(breed: Breed, t: Dictionary): string {
+export function ageDetail(breed: Breed, t: Dictionary, lang: Lang): string {
   const event = breed.ageEvent && breed.ageYear ? `${t.ageEvent[breed.ageEvent]} ${breed.ageYear}` : "";
   const [low, high] = breed.ageRange ?? [];
   const range = low && high ? t.between(low.toLocaleString(t.locale), t.years(high)) : "";
-  return [event, range].filter(Boolean).join(" · ");
+  if (breed.ageKind === "founding") return event;
+  const type = breed.ageType ? AGE_TYPES[breed.ageType]?.[lang] : "";
+  const record = breed.ageRecord ? t.firstRecord(breed.ageRecord) : "";
+  return [type, record, type ? "" : range].filter(Boolean).join(" · ");
 }
 
 export function word(value: string, lang: Lang): string {

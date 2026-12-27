@@ -1,0 +1,27 @@
+type	year	oldest	label_it	label_en	source_name	source_url
+guardian-italy	-37	6000	cani bianchi da gregge descritti da Varrone, 37 a.C.	white flock-guarding dogs described by Varro, 37 BC	Varrone, De re rustica II, 9	https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html
+guardian-west	-37	6000	cani bianchi da gregge descritti da Varrone (37 a.C.) e Columella (I secolo)	white flock-guarding dogs described by Varro (37 BC) and Columella (1st century)	Varrone e Columella, in Encyclopaedia Romana	https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html
+guardian-east	-350	6000	grandi cani da gregge dell'Epiro descritti da Aristotele, circa 350 a.C.	large flock-guarding dogs of Epirus described by Aristotle, about 350 BC	Aristotele, Historia animalium IX, 1	https://classics.mit.edu/Aristotle/history_anim.9.ix.html
+sighthound-east	-2000	6000	cani snelli da corsa in Siria e nelle tombe egizie, circa 2000 a.C.	slender running dogs in Syria and in Egyptian tombs, about 2000 BC	Clutton-Brock 1989 e Allsen 2006, citati in Wikipedia	https://en.wikipedia.org/wiki/Saluki
+sighthound-europe	150	4000	vertragus, il levriero dei Celti descritto da Arriano, circa 150 d.C.	vertragus, the Celtic greyhound described by Arrian, about AD 150	Arriano, Cynegeticus	https://gutenberg.org/ebooks/78013
+hound-celtic	150	2400	segugi celtici «segusi» descritti da Arriano, circa 150 d.C.	Celtic Segusian scent hounds described by Arrian, about AD 150	Arriano, Cynegeticus	https://gutenberg.org/ebooks/78013
+hound-greek	-390	4000	segugi di Creta e di Laconia nominati da Senofonte, circa 390 a.C.	hounds of Crete and Laconia named by Xenophon, about 390 BC	Senofonte, Cynegeticus X	https://gutenberg.org/ebooks/1180
+hound-sicily	-450	4000	cane da caccia sulle monete di Segesta, circa 450 a.C.	hunting dog on the coins of Segesta, about 450 BC	KBR, didramme di Segesta	https://silver.kbr.be/Segesta,_silver,_didrachms_(dog/Aigeste)_(455-440_BCE)
+podengo	1400	2500	cani da caccia portoghesi chiamati «podengos» nel Medioevo	Portuguese hunting dogs called "podengos" in the Middle Ages	Wikipedia, Portuguese Podengo	https://en.wikipedia.org/wiki/Portuguese_Podengo
+limehound	1387	2000	cani da traccia al guinzaglio nel trattato di Gaston Phébus, 1387	leashed tracking hounds in the treatise of Gaston Phébus, 1387	The Master of Game, da Phébus	https://gutenberg.org/ebooks/43452
+mastiff	1387	2400	mastini e alani nel trattato di Gaston Phébus, 1387	mastiffs and alaunts in the treatise of Gaston Phébus, 1387	The Master of Game, da Phébus	https://gutenberg.org/ebooks/43452
+bird-dog	1387	1000	cani da penna e spaniel nel trattato di Gaston Phébus, 1387	bird dogs and spaniels in the treatise of Gaston Phébus, 1387	The Master of Game, da Phébus	https://gutenberg.org/ebooks/43452
+shepherd	1570	2000	cane da pastore descritto da John Caius, 1570	shepherd's dog described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+setter	1570	640	setter descritto da John Caius, 1570	setter described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+harrier	1570	2000	harrier descritto da John Caius, 1570	harrier described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+bloodhound	1570	1300	bloodhound descritto da John Caius, 1570	bloodhound described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+terrier	1570	1000	terrier da tana descritti da John Caius, 1570	earth-going terriers described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+water-dog	1570	1000	cane da acqua descritto da John Caius, 1570	water spaniel described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+lapdog	1570	2530	cagnolini da grembo descritti da John Caius, 1570	lapdogs described by John Caius, 1570	Caius, De canibus Britannicis	https://gutenberg.org/ebooks/27050
+lapdog-melita	-500	2530	cagnolino «di Melita» su un'anfora greca, circa 500 a.C.	small "Melitaean" dog on a Greek amphora, about 500 BC	Wikipedia, Maltese dog	https://en.wikipedia.org/wiki/Maltese_dog
+basset	1585	1000	basset descritti da Jacques du Fouilloux, 1585	bassets described by Jacques du Fouilloux, 1585	Wikipedia, Basset Hound	https://en.wikipedia.org/wiki/Basset_Hound
+spitz-german	1450	2000	spitz citati nella letteratura tedesca dal 1450	spitz dogs mentioned in German literature from 1450	Wikipedia, German Spitz	https://en.wikipedia.org/wiki/German_Spitz
+spitz-nordic	1492	1200	cane d'Islanda descritto nel 1492, il cane nordico con la prima descrizione trovata	Iceland dog described in 1492, the earliest description found of a Nordic dog	Wikipedia, Icelandic Sheepdog	https://en.wikipedia.org/wiki/Icelandic_Sheepdog
+farm-alps	1853	2000	cane da cascina svizzero descritto da Tschudi, 1853	Swiss farm dog described by Tschudi, 1853	Wikipedia, Appenzeller Sennenhund	https://en.wikipedia.org/wiki/Appenzeller_Sennenhund
+hairless-mexico	200	3500	cani nudi nelle ceramiche di Colima, entro il 200 d.C.	hairless dogs in Colima ceramics, by AD 200	Manin et al. 2018	https://eprints.whiterose.ac.uk/135572/
+hairless-peru	826	3500	cani nudi a Castillo de Huarmey, almeno 1.200 anni fa	hairless dogs at Castillo de Huarmey, at least 1,200 years ago	Dartmouth, studio di Tomczyk et al. 2026	https://fas.dartmouth.edu/news/2026/05/peruvian-hairless-dogs-discovered-ancient-site

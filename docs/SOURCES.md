@@ -80,7 +80,7 @@ Wolf notes / Note sui lupi: [Hennelly et al. 2021](https://doi.org/10.1111/mec.1
 
 ## Ages / Età
 
-One source per row is in `analysis/ages.tsv`; the genetic studies are discussed in [METHOD.md](METHOD.md). Dates of modern breeds come mostly from English Wikipedia articles (facts only, no text copied), read on 27 December 2026. / Una fonte per riga è in `analysis/ages.tsv`; gli studi genetici sono discussi in [METHOD.md](METHOD.md). Le date delle razze moderne vengono in gran parte dalle voci inglesi di Wikipedia (solo i fatti, nessun testo copiato), lette il 27 dicembre 2026.
+Ancient, medieval and archaeological sources are in `analysis/types.tsv` and `analysis/breed_types.tsv`, DNA and kennel club dates in `analysis/ages.tsv`, one source per row; the genetic studies are discussed in [METHOD.md](METHOD.md). Dates of modern breeds come mostly from English Wikipedia articles (facts only, no text copied), read on 27 December 2026. / Le fonti antiche, medievali e archeologiche sono in `analysis/types.tsv` e `analysis/breed_types.tsv`, le date dal DNA e dei registri in `analysis/ages.tsv`, una fonte per riga; gli studi genetici sono discussi in [METHOD.md](METHOD.md). Le date delle razze moderne vengono in gran parte dalle voci inglesi di Wikipedia (solo i fatti, nessun testo copiato), lette il 27 dicembre 2026.
 
 ## Background reading / Letture di contesto
 

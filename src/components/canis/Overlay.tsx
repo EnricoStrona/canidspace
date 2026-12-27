@@ -611,10 +611,15 @@ function Dossier({ open }: { open: boolean }) {
             label={t.lineageAntiquity}
             value={breed.antiquity}
             shown={ageText(breed, t)}
-            word={ageDetail(breed, t)}
+            word={ageDetail(breed, t, lang)}
             tag={<b className={`status is-${AGE_TAG[breed.ageKind]}`}>{t.ageKind[breed.ageKind]}</b>}
             color={CLADES[breed.clade].color}
           />
+          {breed.ageKind !== "founding" && breed.ageEvent && breed.ageYear ? (
+            <p className="provenance">
+              {t.papers}: {t.ageEvent[breed.ageEvent]} {breed.ageYear}
+            </p>
+          ) : null}
           {breed.ageSource ? (
             <p className="provenance">
               {t.ageSource}: <a href={breed.ageSource.url} target="_blank" rel="noreferrer">{breed.ageSource.label}</a>
@@ -746,7 +751,7 @@ function linkNote(item: LinkedBreed, t: Dictionary): string {
 }
 
 /** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
-const AGE_TAG = { founding: "measured", lineage: "uncertain", assumed: "estimate" } as const;
+const AGE_TAG = { founding: "measured", type: "uncertain", lineage: "uncertain", assumed: "estimate" } as const;
 
 function ageRatio(a: number, b: number, t: Dictionary): string {
   const ratio = Math.max(a, b) / Math.min(a, b);

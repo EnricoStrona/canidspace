@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.8.0",
+    date: "2026-12-27",
+    it: ["L’altezza è l’età del tipo di cane, da fonti storiche o dal DNA: guardiani, levrieri e altri tipi antichi salgono.", "Le date di ENCI, FCI e altri registri restano solo nella scheda."],
+    en: ["Height is the age of the type of dog, from historical sources or DNA: guardians, sighthounds and other old types move up.", "Kennel club dates are shown in the profile only."],
+  },
+  {
     version: "1.7.0",
     date: "2026-12-27",
     it: ["Il progenitore ipotetico è un ovoide verticale che copre l’intervallo delle stime, da 15 a 40 mila anni.", "Le note spiegano perché è vicino ai lupi."],

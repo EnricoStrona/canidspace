@@ -8,7 +8,7 @@
 |---|---|---|
 | Position on the plane | Genetic relatedness between entries | Computed from public genotypes |
 | Cloud radius | Diversity inside the population (heterozygosity) | Computed |
-| Height | Age in years, on a logarithmic scale | Documented for 142 entries, estimated from DNA by published studies for 45, **assumed** for 187 |
+| Height | Age in years, on a logarithmic scale | Age of the dog type from historical sources for 194 entries, from DNA for 43, year the breed was made for 63, **assumed** for 74 |
 
 374 entries: 315 computed on at least 3 animals, 49 computed on 1 or 2 animals ("uncertain"), 10 with no data, placed by hand ("estimate"): Arabian, Indian, Himalayan, Arctic, north-western, Mexican and eastern wolves, New Guinea singing dog, Jack Russell Terrier, Labradoodle.
 
@@ -16,11 +16,43 @@
 
 Ages run from 37 years (Labradoodle) to about 25,000 (living wolves), so a plain scale would flatten all modern breeds into one sheet. Height is therefore the logarithm of the age: `(ln age − ln 15) / (ln 40,000 − ln 15)`. Rising by the same distance multiplies the age by the same number; two ticks of the axis are a factor of ten.
 
-"Age" means how long a population has been separate from the others, by the best evidence we found. It is one of three kinds, shown in every profile (`analysis/ages.tsv`, one source per row):
+The age is that of the **type of dog** a breed belongs to, not the date on which a kennel club recognised it. Until version 1.7.0 club dates decided the height of many breeds. That was wrong: it put the Maremmano at 102 years and the Greyhound at 150. Club dates are now shown in the profile only. The age is one of four kinds:
 
-- **Documented date** (142): the first dated cross, breed standard, club, studbook or recognition. Many of these dates come from English Wikipedia articles read on 27 December 2026; they were not checked against the original documents. The date is that of the breed, not of the tradition behind it: working dogs like the Maremmano are older than their standard, but nothing we found dates their separation.
-- **Estimate from DNA** (45): the split of that population or of its lineage in a published study. Living wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329)); dingo and New Guinea singing dog 8,300 ([Zhang et al. 2020](https://doi.org/10.1038/s41467-020-14515-6)); sled dogs 9,500 ([Sinding et al. 2020](https://doi.org/10.1126/science.aaz8599)); Chow Chow 8,300, used also for Shar-Pei and Akita, which that study groups with it ([Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9)); Tibetan Mastiff about 6,000 ([Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982)); other village dogs 11,000 (Bergström et al. 2020), European ones 10,000 ([Wang et al. 2016](https://doi.org/10.1038/cr.2015.147)); African dogs between 7,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)) and 14,000 ([Liu et al. 2018](https://www.documentation.ird.fr/hor/fdi:010072064)). Where only an interval exists we use its geometric middle: 2,000 to 11,000 for native East Asian dogs (Ahn et al. 2023), 500 to 11,000 for Saluki, Afghan Hound, Canaan Dog and Samoyed ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) for the lower end, Bergström et al. 2020 for the upper).
-- **Assumed** (187): no date found. Modern breeds are put at 150 years, because most were made in the Victorian era or later ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837); [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109)); breeds known to be recent at 60 or 20; undated populations of Asia, Africa and the Middle East at 2,300, the middle of 500 to 11,000. For 31 traditional breeds recognised only after 1950 the recognition is shown but not used as an age.
+- **Age of the type** (194): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself when that is all we found. The types are in `analysis/types.tsv`, the breeds assigned to them in `analysis/breed_types.tsv`. It is a **minimum**: a type is older than its first description.
+- **Estimate from DNA** (43): the split of that population or of its lineage in a published study. Living wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329)); dingo and New Guinea singing dog 8,300 ([Zhang et al. 2020](https://doi.org/10.1038/s41467-020-14515-6)); sled dogs 9,500 ([Sinding et al. 2020](https://doi.org/10.1126/science.aaz8599)); Chow Chow 8,300, used also for Shar-Pei and Akita, which that study groups with it ([Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9)); Tibetan Mastiff about 6,000 ([Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982)); other village dogs 11,000 (Bergström et al. 2020), European ones 10,000 ([Wang et al. 2016](https://doi.org/10.1038/cr.2015.147)); African dogs between 7,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)) and 14,000 ([Liu et al. 2018](https://www.documentation.ird.fr/hor/fdi:010072064)). Where only an interval exists we use its geometric middle: 2,000 to 11,000 for native East Asian dogs (Ahn et al. 2023), 500 to 11,000 for Canaan Dog and Samoyed ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) for the lower end, Bergström et al. 2020 for the upper).
+- **Year the breed was made** (63): breeds from known crosses or planned selection, such as the Labradoodle or the German Shepherd. For some of them the first standard or club of the time stands in for the year. Dates come mostly from English Wikipedia articles read on 27 December 2026.
+- **Assumed** (74): nothing found. Modern breeds are put at 150 years, because most were made in the Victorian era or later ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837); [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109)); breeds known to be recent at 60 or 20; undated populations of Asia, Africa and the Middle East at 2,300, the middle of 500 to 11,000.
+
+| Type | Entries | Age | Oldest possible |
+|---|---|---|---|
+| [White flock-guarding dogs described by Varro, 37 BC](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html) | 4 | 2,062 | 6,000 |
+| [White flock-guarding dogs described by Varro (37 BC) and Columella (1st century)](https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html) | 7 | 2,062 | 6,000 |
+| [Large flock-guarding dogs of Epirus described by Aristotle, about 350 BC](https://classics.mit.edu/Aristotle/history_anim.9.ix.html) | 9 | 2,375 | 6,000 |
+| [Slender running dogs in Syria and in Egyptian tombs, about 2000 BC](https://en.wikipedia.org/wiki/Saluki) | 6 | 4,025 | 6,000 |
+| [Vertragus, the Celtic greyhound described by Arrian, about AD 150](https://gutenberg.org/ebooks/78013) | 9 | 1,876 | 4,000 |
+| [Celtic Segusian scent hounds described by Arrian, about AD 150](https://gutenberg.org/ebooks/78013) | 17 | 1,876 | 2,400 |
+| [Hounds of Crete and Laconia named by Xenophon, about 390 BC](https://gutenberg.org/ebooks/1180) | 2 | 2,415 | 4,000 |
+| [Hunting dog on the coins of Segesta, about 450 BC](https://silver.kbr.be/Segesta,_silver,_didrachms_(dog/Aigeste)_(455-440_BCE)) | 1 | 2,475 | 4,000 |
+| [Portuguese hunting dogs called "podengos" in the Middle Ages](https://en.wikipedia.org/wiki/Portuguese_Podengo) | 3 | 626 | 2,500 |
+| [Leashed tracking hounds in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 1 | 639 | 2,000 |
+| [Mastiffs and alaunts in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 9 | 639 | 2,400 |
+| [Bird dogs and spaniels in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 19 | 639 | 1,000 |
+| [Shepherd's dog described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 25 | 456 | 2,000 |
+| [Setter described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 4 | 456 | 640 |
+| [Harrier described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 2,000 |
+| [Bloodhound described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 1,300 |
+| [Earth-going terriers described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 15 | 456 | 1,000 |
+| [Water spaniel described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 7 | 456 | 1,000 |
+| [Lapdogs described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 8 | 456 | 2,530 |
+| [Small "Melitaean" dog on a Greek amphora, about 500 BC](https://en.wikipedia.org/wiki/Maltese_dog) | 1 | 2,525 | 2,530 |
+| [Bassets described by Jacques du Fouilloux, 1585](https://en.wikipedia.org/wiki/Basset_Hound) | 5 | 441 | 1,000 |
+| [Spitz dogs mentioned in German literature from 1450](https://en.wikipedia.org/wiki/German_Spitz) | 5 | 576 | 2,000 |
+| [Iceland dog described in 1492, the earliest description found of a Nordic dog](https://en.wikipedia.org/wiki/Icelandic_Sheepdog) | 9 | 534 | 1,200 |
+| [Swiss farm dog described by Tschudi, 1853](https://en.wikipedia.org/wiki/Appenzeller_Sennenhund) | 4 | 173 | 2,000 |
+| [Hairless dogs in Colima ceramics, by AD 200](https://eprints.whiterose.ac.uk/135572/) | 1 | 1,826 | 3,500 |
+| [Hairless dogs at Castillo de Huarmey, at least 1,200 years ago](https://fas.dartmouth.edu/news/2026/05/peruvian-hairless-dogs-discovered-ancient-site) | 1 | 1,200 | 3,500 |
+
+**What the type does not prove.** That white dogs guarded flocks in Roman Italy is documented. That the Maremmano descends from them without a break is plausible and widely accepted, but no DNA study we found dates it. Genetics gives partial support: [Coutinho-Lima et al. 2024](https://doi.org/10.1016/j.isci.2024.110396) find that European livestock guardians fit the ancestry of a 4,700-year-old dog from Germany, that guardian lineages evolved separately for millennia, and that there was no single ancestor. Sighthounds too arose more than once ([study of 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10401622)). In a few cases genetics points to recent remaking: the present Maltese and its relatives may go back to a bottleneck about two centuries ago, and the Irish Wolfhound was rebuilt in the 19th century largely from the Deerhound. The assignment of a breed to a type is our judgement.
 
 **Limits.** These dates do not measure the same event, and the DNA dates depend on the mutation rate and on the calibration: the Tibetan Mastiff figure becomes about 13,900 years if dogs and wolves are taken to have split 35,000 rather than 15,000 years ago. All wolves are drawn at the age of their common ancestor, although some populations split later (the Italian, Iberian and Balkan ones about 10,500 years ago, [Silva et al. 2020](https://doi.org/10.1098/rspb.2020.1206)). A breed far apart in a genetic tree is not necessarily old: isolation and few founders have the same effect (Larson et al. 2012).
 
@@ -100,7 +132,7 @@ Everything else is dashed and *not confirmed*: links published by other studies 
 
 - **Posizione sul piano:** parentela genetica, calcolata da genotipi pubblici.
 - **Raggio della nube:** diversità interna (eterozigosi), calcolata.
-- **Altezza:** età in anni, su scala logaritmica. Per 142 voci è una data documentata, per 45 una stima dal DNA, per 187 un'**ipotesi**.
+- **Altezza:** età in anni, su scala logaritmica. Per 194 voci è l'età del tipo di cane da fonti storiche, per 43 una stima dal DNA, per 63 l'anno di creazione, per 74 un'**ipotesi**.
 
 374 voci: 315 calcolate su almeno 3 animali, 49 su 1 o 2 ("incerte"), 10 senza dati e messe a mano ("stima").
 
@@ -125,11 +157,43 @@ Sulle stesse 110 voci, le 5 razze più affini che restano fra le 5 più vicine s
 
 Le età vanno dai 37 anni del Labradoodle ai circa 25.000 dei lupi di oggi. Su una scala normale tutte le razze moderne sarebbero schiacciate in un solo strato, quindi l'altezza è il logaritmo dell'età: salire della stessa distanza moltiplica l'età per lo stesso numero, e ogni due tacche l'età diventa dieci volte più grande.
 
-"Età" vuol dire da quanto tempo una popolazione è separata dalle altre, secondo la prova migliore che abbiamo trovato. La scheda dice sempre di che tipo è (`analysis/ages.tsv`, una fonte per riga):
+L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in cui un registro come ENCI o FCI l'ha riconosciuta. Fino alla versione 1.7.0 quelle date decidevano l'altezza di molte razze. Era sbagliato: il Maremmano risultava di 102 anni e il Greyhound di 150. Ora le date dei registri si leggono solo nella scheda. L'età è di quattro tipi:
 
-- **Data documentata** (142 voci): il primo incrocio, standard, club, libro genealogico o riconoscimento con un anno. Molte date vengono dalle voci inglesi di Wikipedia lette il 27 dicembre 2026 e non sono state controllate sui documenti originali. È la data della razza, non della tradizione: cani da lavoro come il Maremmano sono più antichi del loro standard, ma non abbiamo trovato nulla che dati la loro separazione.
-- **Stima dal DNA** (45 voci): la separazione di quella popolazione o della sua linea in uno studio pubblicato. Le fonti e i valori sono nella sezione inglese.
-- **Ipotesi** (187 voci): nessuna data trovata. Le razze moderne sono messe a 150 anni, quelle note come recenti a 60 o 20, le popolazioni non datate di Asia, Africa e Medio Oriente a 2.300. Per 31 razze tradizionali riconosciute solo dopo il 1950 il riconoscimento è riportato ma non usato come età.
+- **Età del tipo** (194 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, quando non c'è altro. È un'età **minima**: un tipo è più antico della sua prima descrizione.
+- **Stima dal DNA** (43 voci): la separazione di quella popolazione o della sua linea in uno studio pubblicato. Le fonti sono nella sezione inglese.
+- **Anno di creazione** (63 voci): razze nate da incroci noti o da una selezione programmata, come il Labradoodle o il Pastore tedesco. Per alcune vale il primo standard o club dell'epoca.
+- **Ipotesi** (74 voci): non abbiamo trovato nulla. Le razze moderne sono messe a 150 anni, quelle note come recenti a 60 o 20, le popolazioni non datate di Asia, Africa e Medio Oriente a 2.300.
+
+| Tipo | Voci | Età | Al massimo |
+|---|---|---|---|
+| [Cani bianchi da gregge descritti da Varrone, 37 a.C.](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html) | 4 | 2.062 | 6.000 |
+| [Cani bianchi da gregge descritti da Varrone (37 a.C.) e Columella (I secolo)](https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html) | 7 | 2.062 | 6.000 |
+| [Grandi cani da gregge dell'Epiro descritti da Aristotele, circa 350 a.C.](https://classics.mit.edu/Aristotle/history_anim.9.ix.html) | 9 | 2.375 | 6.000 |
+| [Cani snelli da corsa in Siria e nelle tombe egizie, circa 2000 a.C.](https://en.wikipedia.org/wiki/Saluki) | 6 | 4.025 | 6.000 |
+| [Vertragus, il levriero dei Celti descritto da Arriano, circa 150 d.C.](https://gutenberg.org/ebooks/78013) | 9 | 1.876 | 4.000 |
+| [Segugi celtici «segusi» descritti da Arriano, circa 150 d.C.](https://gutenberg.org/ebooks/78013) | 17 | 1.876 | 2.400 |
+| [Segugi di Creta e di Laconia nominati da Senofonte, circa 390 a.C.](https://gutenberg.org/ebooks/1180) | 2 | 2.415 | 4.000 |
+| [Cane da caccia sulle monete di Segesta, circa 450 a.C.](https://silver.kbr.be/Segesta,_silver,_didrachms_(dog/Aigeste)_(455-440_BCE)) | 1 | 2.475 | 4.000 |
+| [Cani da caccia portoghesi chiamati «podengos» nel Medioevo](https://en.wikipedia.org/wiki/Portuguese_Podengo) | 3 | 626 | 2.500 |
+| [Cani da traccia al guinzaglio nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 1 | 639 | 2.000 |
+| [Mastini e alani nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 9 | 639 | 2.400 |
+| [Cani da penna e spaniel nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 19 | 639 | 1.000 |
+| [Cane da pastore descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 25 | 456 | 2.000 |
+| [Setter descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 4 | 456 | 640 |
+| [Harrier descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 2.000 |
+| [Bloodhound descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 1.300 |
+| [Terrier da tana descritti da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 15 | 456 | 1.000 |
+| [Cane da acqua descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 7 | 456 | 1.000 |
+| [Cagnolini da grembo descritti da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 8 | 456 | 2.530 |
+| [Cagnolino «di Melita» su un'anfora greca, circa 500 a.C.](https://en.wikipedia.org/wiki/Maltese_dog) | 1 | 2.525 | 2.530 |
+| [Basset descritti da Jacques du Fouilloux, 1585](https://en.wikipedia.org/wiki/Basset_Hound) | 5 | 441 | 1.000 |
+| [Spitz citati nella letteratura tedesca dal 1450](https://en.wikipedia.org/wiki/German_Spitz) | 5 | 576 | 2.000 |
+| [Cane d'Islanda descritto nel 1492, il cane nordico con la prima descrizione trovata](https://en.wikipedia.org/wiki/Icelandic_Sheepdog) | 9 | 534 | 1.200 |
+| [Cane da cascina svizzero descritto da Tschudi, 1853](https://en.wikipedia.org/wiki/Appenzeller_Sennenhund) | 4 | 173 | 2.000 |
+| [Cani nudi nelle ceramiche di Colima, entro il 200 d.C.](https://eprints.whiterose.ac.uk/135572/) | 1 | 1.826 | 3.500 |
+| [Cani nudi a Castillo de Huarmey, almeno 1.200 anni fa](https://fas.dartmouth.edu/news/2026/05/peruvian-hairless-dogs-discovered-ancient-site) | 1 | 1.200 | 3.500 |
+
+**Che cosa il tipo non dimostra.** Che cani bianchi facessero la guardia alle greggi nell'Italia romana è documentato. Che il Maremmano discenda da loro senza interruzioni è plausibile e largamente accettato, ma non abbiamo trovato uno studio del DNA che lo dati. La genetica dà un sostegno parziale: secondo [Coutinho-Lima e colleghi, 2024](https://doi.org/10.1016/j.isci.2024.110396) i guardiani europei sono compatibili con l'ascendenza di un cane di 4.700 anni fa trovato in Germania, le linee di guardiani si sono evolute separate per millenni e non c'è un antenato unico. Anche i levrieri sono nati più di una volta. In pochi casi il DNA o la storia indicano una ricostruzione recente, come per il Maltese e per l'Irish Wolfhound. L'assegnazione di una razza a un tipo è un nostro giudizio.
 
 Queste date non misurano tutte lo stesso evento, e quelle dal DNA dipendono dalla taratura: i circa 6.000 anni del Mastino tibetano diventano circa 13.900 se la separazione tra cane e lupo si pone a 35.000 anni fa invece che a 15.000. I lupi stanno tutti all'età del loro antenato comune, anche se alcune popolazioni, come quella italiana, si sono separate dopo.
 

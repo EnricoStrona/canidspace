@@ -47,27 +47,46 @@ newid = {r[1]: r for r in NEW}; en_name = lambda r: r[5] or r[0]
 name_it = lambda i: ov[i]["name"] if i in ov else newid[i][2]
 name_en = lambda i: en_old[i]["name"] if i in ov else en_name(newid[i])
 # Height = age on a logarithmic scale in years: each step of the same height multiplies the age by the same factor.
-# "founding": first standard, club, studbook or cross with a documented year. "lineage": split of the population dated from
-# DNA by a published study. "recognised": a traditional breed that got its papers after 1950; the year is shown but says
-# nothing about its age, so the age is assumed. "assumed": nothing found, so the typical age of the kind of population is used and said so.
+# The age is that of the TYPE a breed belongs to, never the date of a kennel club, which is only shown in the profile:
+# "type": oldest source found that describes this type of dog, or this breed (types.tsv, breed_types.tsv).
+# "lineage": split of the population dated from DNA by a published study.
+# "founding": the year in which a breed was made, by known crosses or planned selection.
+# "assumed": nothing found, so the typical age of the kind of population is used and said so.
 YEAR, AGE_MIN, AGE_MAX = 2026, 15, 40000
 ages = {r["id"]: r for r in csv.DictReader(open(f"{src}/ages.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 height = lambda years: round(math.log(years / AGE_MIN) / math.log(AGE_MAX / AGE_MIN), 4)
 EVENT = {"std": ("Primo standard", "First standard"), "club": ("Primo club", "First club"), "book": ("Libro genealogico", "Studbook"),
          "reg": ("Primo riconoscimento trovato", "Earliest recognition found"), "born": ("Nascita della razza", "Breed created")}
+TYPES = {r["type"]: r for r in csv.DictReader(open(f"{src}/types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
+breed_types = {r["id"]: r for r in csv.DictReader(open(f"{src}/breed_types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
+since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
+# Breeds made in the kennel club era: for these the first standard, club or register is close to the making of the breed.
+MADE = set("""amstaff black-russian boston-terrier bullmastiff cavalier cesky-terrier continental-bulldog dogo-argentino dutch-shepherd
+malinois laekenois groenendael tervuren jagdterrier kromfohrlander norfolk norwich olde-bulldogge russian-toy silky tamaskan
+teddy-roosevelt toy-fox white-swiss american-hairless large-munsterlander weimaraner kurzhaar small-swiss-hound epagneul-bleu
+mini-schnauzer giant-schnauzer english-foxhound american-akita""".split())
 def age_of(i, g, rec):
-    if (r := ages.get(i)) and r["kind"] == "recognised":
-        return dict(age=150, ageKind="assumed", ageRange=[YEAR - int(r["value"]), 500], ageEvent=r["event"], ageYear=int(r["value"]), ageSource=dict(label=r["source_name"], url=r["source_url"]))
-    if r:
-        src_ = dict(label=r["source_name"], url=r["source_url"])
-        if r["kind"] == "founding":
-            return dict(age=YEAR - int(r["value"]), ageKind="founding", ageEvent=r["event"], ageYear=int(r["value"]), ageSource=src_)
+    r, k = ages.get(i), breed_types.get(i)
+    paper = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}
+    if k and k["created_year"]:
+        y = int(k["created_year"])
+        return dict(age=YEAR - y, ageKind="founding", ageEvent="born", ageYear=y, ageSource=dict(label=k["source_name"], url=k["source_url"]))
+    if r and r["kind"] == "lineage" and not (k and k["type"]):
         span = dict(ageRange=[int(r["low"]), int(r["high"])]) if r["low"] else {}
-        return dict(age=int(r["value"]), ageKind="lineage", **span, ageSource=src_)
+        return dict(age=int(r["value"]), ageKind="lineage", **span, ageSource=dict(label=r["source_name"], url=r["source_url"]))
+    if k and k["type"]:
+        q = TYPES[k["type"]]; age = since(int(q["year"])); own = since(int(k["record_year"])) if k["record_year"] else 0
+        extra = dict(ageRecord=int(k["record_year"])) if k["record_year"] else {}
+        return dict(age=max(age, own), ageKind="type", ageType=k["type"], ageRange=[min(age, own or 150), max(int(q["oldest"]), own)], **extra, **paper, ageSource=dict(label=q["source_name"], url=q["source_url"]))
+    if k:
+        y = int(k["record_year"])
+        return dict(age=since(y), ageKind="type", ageRecord=y, **paper, ageSource=dict(label=k["source_name"], url=k["source_url"]))
+    if r and (r["event"] == "born" or i in MADE):
+        return dict(age=YEAR - int(r["value"]), ageKind="founding", **paper, ageSource=dict(label=r["source_name"], url=r["source_url"]))
     if rec: return dict(age=20 if rec == "21" else 60, ageKind="assumed", ageRange=[15, 26] if rec == "21" else [26, 126])
-    if i == "cane-villaggio-americano": return dict(age=500, ageKind="assumed")   # mostly dogs brought after 1492
-    if g in ("basale", "oriente", "villaggio") and i != "lundehund": return dict(age=2300, ageKind="assumed", ageRange=[500, 11000])
-    return dict(age=150, ageKind="assumed", ageRange=[100, 500])
+    if i in ("cane-villaggio-americano", "carolina-dog"): return dict(age=500, ageKind="assumed", **paper)   # mostly dogs brought after 1492
+    if g in ("basale", "oriente", "villaggio"): return dict(age=2300, ageKind="assumed", ageRange=[500, 11000], **paper)
+    return dict(age=150, ageKind="assumed", ageRange=[60, 500], **paper)
 join = lambda a, w: a[0] if len(a) == 1 else ", ".join(a[:-1]) + f" {w} " + a[-1]
 def auto(i, d):
     e = d["near"][:3]; k = d["n"]
@@ -115,6 +134,8 @@ for i in allid:
     age = age_of(i, g, rec)
     if fi.startswith("Epoca non verificata") and "ageYear" in age:
         fi, fe = (f"{e}, {age['ageYear']}" for e in EVENT[age["ageEvent"]])
+    elif fi.startswith("Epoca non verificata") and age["ageKind"] == "type":
+        fi, fe = "Tipo tradizionale", "Traditional type"
     elif fi.startswith("Epoca non verificata") and age["ageKind"] == "lineage":
         fi, fe = "Linea antica, datata dal DNA", "Old lineage, dated from DNA"
     div = d["div"] if d else ov[i]["diversity"]
@@ -170,7 +191,7 @@ export type CladeId = {ids};
 /** measured = calcolato su almeno 3 animali; uncertain = su 1 o 2; estimate = nessun dato, valore stimato. */
 export type Status = "measured" | "uncertain" | "estimate";
 
-export type AgeKind = "founding" | "lineage" | "assumed";
+export type AgeKind = "founding" | "type" | "lineage" | "assumed";
 
 /** std = standard; club = club di razza; book = libro genealogico; reg = riconoscimento; born = nascita. */
 export type AgeEvent = "std" | "club" | "book" | "reg" | "born";
@@ -183,12 +204,16 @@ export type Breed = {{
   antiquity: number;
   /** Anni da quando la popolazione è distinta dalle altre, per la via più solida disponibile. */
   age: number;
-  /** founding = anno documentato; lineage = separazione stimata dal DNA in uno studio; assumed = nessun dato, età tipica. */
+  /** founding = anno in cui la razza è stata creata; type = prima fonte che descrive questo tipo di cane; lineage = separazione stimata dal DNA in uno studio; assumed = nessun dato, età tipica. */
   ageKind: AgeKind;
   /** Intervallo pubblicato, o plausibile se l'età è assunta. */
   ageRange?: readonly [number, number];
   ageEvent?: AgeEvent;
   ageYear?: number;
+  /** Tipo di cane da cui viene l'età: chiave di AGE_TYPES. */
+  ageType?: string;
+  /** Anno della prima testimonianza trovata di questa razza. */
+  ageRecord?: number;
   ageSource?: {{ label: string; url: string }};
   /** Eterozigosi relativa: 1 = 0,105 dei siti variabili eterozigoti. */
   diversity: number;
@@ -219,6 +244,7 @@ export const CLADES: Record<CladeId, Clade> = {{
 '''
 for g in order: o += f"  {g}: " + ts(dict(id=g, label=G[g][0], hint=G[g][2], x=cen[g][0], z=cen[g][1], color=G[g][4])) + ",\n"
 o += "};\n\nexport const CLADE_ORDER: CladeId[] = [" + ", ".join(q(g) for g in order) + "];\n\n"
+o += "/** Tipi di cane da cui viene l'età delle razze: come li descrive la fonte più antica trovata. */\nexport const AGE_TYPES: Readonly<Record<string, { it: string; en: string; year: number; oldest: number }>> = {\n" + "".join(f"  {q(k)}: {ts(dict(it=v['label_it'], en=v['label_en'], year=int(v['year']), oldest=int(v['oldest'])))},\n" for k, v in TYPES.items()) + "};\n\n"
 o += "export const SOURCES: Readonly<Record<string, { label: string; url: string }>> = {\n" + "".join(f"  {k}: {ts(dict(label=v[0], url=v[1]))},\n" for k, v in SRC.items()) + "};\n\n"
 o += "export const BREEDS: Breed[] = [\n" + "".join("  " + ts(r) + ",\n" for r in rows) + "];\n\n"
 o += old_ts[old_ts.index("const idSet"):old_ts.index("export const BRIDGES")]
