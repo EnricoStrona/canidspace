@@ -13,10 +13,10 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
-    version: "1.8.0",
+    version: "1.9.0",
     date: "2026-12-27",
-    it: ["Il lupo di Mosbach, antenato probabile del lupo grigio secondo i fossili, sopra un’interruzione dell’asse delle età."],
-    en: ["The Mosbach wolf, a likely ancestor of the grey wolf according to fossils, above a break in the age axis."],
+    it: ["Il lupo di Mosbach, antenato probabile del lupo grigio secondo i fossili, molto in alto oltre un’interruzione dell’asse.", "Degli antenati si vede solo il nome: le note si aprono con un clic."],
+    en: ["The Mosbach wolf, a likely ancestor of the grey wolf according to fossils, high above a break in the axis.", "Ancestors show only their name: notes open with a click."],
   },
   {
     version: "1.7.0",

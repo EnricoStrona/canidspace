@@ -32,7 +32,7 @@ It is only a little above the wolves, and this is expected. The 25,000 years of 
 
 ## The Mosbach wolf
 
-The dashed octahedron above a break in the age axis is *Canis mosbachensis*, a drawing and not an entry. It lived in Eurasia from about 1.4 million to 400 thousand years ago (dates as summarised by [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). It is widely taken to be the ancestor of the grey wolf, on the shape of its fossils only: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) treat it as the likely ancestor and also question whether it is a distinct species. Its height is off the age scale and its position on the plane is symbolic.
+The dashed ovoid high above a break in the age axis is *Canis mosbachensis*, a drawing and not an entry. It lived in Eurasia from about 1.4 million to 400 thousand years ago (dates as summarised by [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). It is widely taken to be the ancestor of the grey wolf, on the shape of its fossils only: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) treat it as the likely ancestor and also question whether it is a distinct species. The ovoid covers that time span; a dashed line, meaning unconfirmed kinship, joins it to the hypothetical ancestor. Its height is off the age scale and its position on the plane is symbolic.
 
 ## Data
 
@@ -145,7 +145,7 @@ L'ovoide tratteggiato accanto ai lupi è un disegno, non una voce. Nessun genoma
 
 ## Il lupo di Mosbach
 
-L'ottaedro tratteggiato sopra l'interruzione dell'asse delle età è *Canis mosbachensis*, un disegno e non una voce. Visse in Eurasia da circa 1,4 milioni a 400 mila anni fa (date riassunte da [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). È considerato da molti l'antenato del lupo grigio, solo in base alla forma dei fossili: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) lo trattano come antenato probabile e insieme dubitano che sia una specie distinta. La quota è fuori scala e la posizione sul piano è simbolica.
+L'ovoide tratteggiato molto sopra l'interruzione dell'asse delle età è *Canis mosbachensis*, un disegno e non una voce. Visse in Eurasia da circa 1,4 milioni a 400 mila anni fa (date riassunte da [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). È considerato da molti l'antenato del lupo grigio, solo in base alla forma dei fossili: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) lo trattano come antenato probabile e insieme dubitano che sia una specie distinta. L'ovoide copre quell'intervallo di tempo; una linea tratteggiata, cioè parentela non confermata, lo unisce al progenitore ipotetico. La quota è fuori scala e la posizione sul piano è simbolica.
 
 ## Gruppi, legami, limiti
 

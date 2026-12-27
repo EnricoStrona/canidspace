@@ -19,7 +19,8 @@ import {
 } from "@/data/breeds";
 import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
 import { connected, reachable, visibility } from "@/components/canis/focus";
-import { Ancestor, Mosbach, ancestorFramePoint } from "@/components/canis/Ancestor";
+import { Ancestors } from "@/components/canis/Ancestor";
+import { ancestorFramePoint, ancientAt } from "@/components/canis/ancient";
 import {
   FRAGMENT_SHADER,
   VERTEX_SHADER,
@@ -715,6 +716,11 @@ function CameraRig() {
           } else {
             const hit = snapshot.hovered;
             snapshot.select(hit, false);
+            if (hit == null) {
+              const rect = element.getBoundingClientRect();
+              const ancient = ancientAt(event.clientX - rect.left, event.clientY - rect.top, rect.width, rect.height, perspective, snapshot.antiquityScale);
+              if (ancient) snapshot.setAncient(ancient);
+            }
             if (hit != null) {
               const position = breedPosition(BREEDS[hit]!, snapshot.antiquityScale);
               scratch.current.desiredTarget.set(position[0], position[1], position[2]);
@@ -950,7 +956,7 @@ function CameraRig() {
       bag.velocity.lerp(bag.desired, blend);
       bag.flyPos.addScaledVector(bag.velocity, dt);
       bag.flyPos.x = clamp(bag.flyPos.x, -170, 170);
-      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 46);
+      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 80);
       bag.flyPos.z = clamp(bag.flyPos.z, -170, 170);
       perspective.position.copy(bag.flyPos);
       bag.target.copy(bag.flyPos).add(bag.forward);
@@ -984,7 +990,7 @@ function CameraRig() {
         desiredTheta.current += dt * 0.045;
       }
       bag.desiredTarget.x = clamp(bag.desiredTarget.x, -140, 140);
-      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
+      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 60);
       bag.desiredTarget.z = clamp(bag.desiredTarget.z, -140, 140);
       const damp = 1 - Math.exp(-dt * (reduced.current ? 14 : 5.5));
       theta.current += angleDelta(desiredTheta.current, theta.current) * damp;
@@ -1081,8 +1087,7 @@ function Scene() {
       <Links />
       <Particles />
       <AntiquityAxis />
-      <Ancestor />
-      <Mosbach />
+      <Ancestors />
       <CladeLabels />
       <NearbyNames />
       <Markers />
