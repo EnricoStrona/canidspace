@@ -8,7 +8,7 @@
 |---|---|---|
 | Position on the plane | Genetic relatedness between entries | Computed from public genotypes |
 | Cloud radius | Diversity inside the population (heterozygosity) | Computed |
-| Height | Age in years, on a logarithmic scale | Age of the dog type from historical sources for 194 entries, from DNA for 43, year the breed was made for 63, **assumed** for 74 |
+| Height | Age in years, on a logarithmic scale | Age of the dog type from historical sources for 195 entries, from DNA for 43, year the breed was made for 63, **assumed** for 73 |
 
 374 entries: 315 computed on at least 3 animals, 49 computed on 1 or 2 animals ("uncertain"), 10 with no data, placed by hand ("estimate"): Arabian, Indian, Himalayan, Arctic, north-western, Mexican and eastern wolves, New Guinea singing dog, Jack Russell Terrier, Labradoodle.
 
@@ -18,10 +18,10 @@ Ages run from 37 years (Labradoodle) to about 25,000 (living wolves), so a plain
 
 The age is that of the **type of dog** a breed belongs to, not the date on which a kennel club recognised it. Until version 1.7.0 club dates decided the height of many breeds. That was wrong: it put the Maremmano at 102 years and the Greyhound at 150. Club dates are now shown in the profile only. The age is one of four kinds:
 
-- **Age of the type** (194): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself when that is all we found. The types are in `analysis/types.tsv`, the breeds assigned to them in `analysis/breed_types.tsv`. It is a **minimum**: a type is older than its first description. "Oldest possible" in the table is our own estimate of an upper limit and does not affect the height.
+- **Age of the type** (195): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself when that is all we found. The types are in `analysis/types.tsv`, the breeds assigned to them in `analysis/breed_types.tsv`. It is a **minimum**: a type is older than its first description. "Oldest possible" in the table is our own estimate of an upper limit and does not affect the height.
 - **Estimate from DNA** (43): the split of that population or of its lineage in a published study. Living wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329)); dingo and New Guinea singing dog 8,300 ([Zhang et al. 2020](https://doi.org/10.1038/s41467-020-14515-6)); sled dogs 9,500 ([Sinding et al. 2020](https://doi.org/10.1126/science.aaz8599)); Chow Chow 8,300, used also for Shar-Pei and Akita, which that study groups with it ([Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9)); Tibetan Mastiff about 6,000 ([Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982)); other village dogs 11,000 (Bergström et al. 2020), European ones 10,000 ([Wang et al. 2016](https://doi.org/10.1038/cr.2015.147)); African dogs between 7,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)) and 14,000 ([Liu et al. 2018](https://www.documentation.ird.fr/hor/fdi:010072064)). Where only an interval exists we use its geometric middle: 2,000 to 11,000 for native East Asian dogs (Ahn et al. 2023), 500 to 11,000 for Canaan Dog and Samoyed ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) for the lower end, Bergström et al. 2020 for the upper).
 - **Year the breed was made** (63): breeds from known crosses or planned selection, such as the Labradoodle or the German Shepherd. For some of them the first standard or club of the time stands in for the year. Dates come mostly from English Wikipedia articles read on 27 December 2026.
-- **Assumed** (74): nothing found. Modern breeds are put at 150 years, because most were made in the Victorian era or later ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837); [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109)); breeds known to be recent at 60 or 20; undated populations of Asia, Africa and the Middle East at 2,300, the middle of 500 to 11,000.
+- **Assumed** (73): nothing found. Modern breeds are put at 150 years, because most were made in the Victorian era or later ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837); [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109)); breeds known to be recent at 60 or 20; undated populations of Asia, Africa and the Middle East at 2,300, the middle of 500 to 11,000.
 
 | Type | Entries | Age | Oldest possible |
 |---|---|---|---|
@@ -37,7 +37,9 @@ The age is that of the **type of dog** a breed belongs to, not the date on which
 | [Leashed tracking hounds in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 1 | 639 | 2,000 |
 | [Mastiffs and alaunts in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 9 | 639 | 2,400 |
 | [Bird dogs and spaniels in the treatise of Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 19 | 639 | 1,000 |
-| [Shepherd's dog described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 25 | 456 | 2,000 |
+| [Shepherd dog in the medieval Welsh laws, manuscript of about 1285](https://archive.org/details/welshmedievallaw00howeuoft) | 5 | 741 | 1,080 |
+| [Flock-driving dogs of the Splügen described by Albertini, 1781](https://en.wikipedia.org/wiki/Bergamasco_Shepherd) | 20 | 245 | 721 |
+| [Small dogs of the Aztecs mentioned by Hernán Cortés, 1520](https://en.wikipedia.org/wiki/Chihuahua_(dog)) | 1 | 506 | 1,520 |
 | [Setter described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 4 | 456 | 640 |
 | [Harrier described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 2,000 |
 | [Bloodhound described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 1,300 |
@@ -58,27 +60,31 @@ The age is that of the **type of dog** a breed belongs to, not the date on which
 
 ## Ancient types and descent
 
-Three dashed golden outlines among the breeds are types of dog known from historical sources. They are drawings, not entries: they have no DNA, no distances and are not counted.
+Seven dashed golden outlines among the breeds are types of dog known from historical or archaeological sources. They are drawings, not entries: they have no DNA, no distances and are not counted.
 
 | Type | Breeds shown as its descendants | Source |
 |---|---|---|
 | White flock guardians | Maremma, Abruzzese, Sila, Mannara | [Varro, De re rustica II, 9](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html); Columella, through [Encyclopaedia Romana](https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html) |
 | Eastern sighthounds | Saluki, Sloughi, Afghan Hound, Tazi | Clutton-Brock 1989 and Allsen 2006, through [Wikipedia](https://en.wikipedia.org/wiki/Saluki) |
 | Vertragus, the Celtic greyhound | Greyhound, Galgo, Deerhound, Irish Wolfhound | [Arrian, On Coursing](https://gutenberg.org/ebooks/78013) |
+| Mesopotamian shepherds' dogs | Kangal, Anatolian, Akbash, Kars | [Dumuzid's dream](https://etcsl.orinst.ox.ac.uk/section1/tr143.htm), lines 95 to 109; [tablet from Ur, 1900 to 1600 BC](https://cdli.earth/artifacts/346103) |
+| British herding dogs | Border Collie, Rough Collie, Old English Sheepdog, Cardigan and Pembroke Corgi | [Welsh Medieval Law](https://archive.org/details/welshmedievallaw00howeuoft), Harleian MS 4353, about 1285; [Caius 1570](https://gutenberg.org/ebooks/27050); DNA support in [Barrios et al. 2022](https://doi.org/10.1371/journal.pgen.1010160) |
+| Continental herding dogs | Bergamasco, Briard, Beauceron, Berger Picard | Albertini 1781, through [Wikipedia](https://en.wikipedia.org/wiki/Bergamasco_Shepherd); [Daubenton 1782](https://herdingontheweb.com/training18thfrance.shtml), in English translation; de Crescentiis, about 1305, through [Krause et al. 2023](https://doi.org/10.3390/ani13233698) |
+| Native American dogs | Chihuahua, Xoloitzcuintle, Peruvian Hairless | [Ní Leathlobhair et al. 2018](https://doi.org/10.1126/science.aao4776), [van Asch et al. 2013](https://doi.org/10.1098/rspb.2013.1142), [Manin et al. 2025](https://doi.org/10.1098/rspb.2024.2443) |
 
-The golden dotted lines mean descent according to these sources: same work and same region. **They are not a result of our DNA data**, which measure kinship and not who descends from whom, and we found no DNA study that dates an unbroken descent. The choice is ours and deliberately short: other breeds share the age of a type (see above) without a line, because the region differs or the source is weaker. The Irish Wolfhound was rebuilt in the 19th century, largely from the Deerhound.
+**Driving and guarding are different jobs.** Caius wrote in 1570 that the English dog moved the sheep, while in France, Flanders and Syria the sheep followed the shepherd. We therefore no longer use his book for continental breeds: their age is now that of the first description we found of dogs driving flocks there, which is recent. Dogs surely worked with continental flocks long before. For the Middle East we found old evidence of shepherds' dogs but none of driving, so the lines lead to today's guardians of nearby Anatolia, and this is the weakest connection.
 
-The base of an outline is the first description found; the top is the "oldest possible" age of the table above, our estimate and not a date from a source. Its place on the plane is the mean of its descendants.
+**Native American dogs** left very little: van Asch et al. found pre-Columbian maternal lineages in the three breeds, but later genome studies put native ancestry at about 3 to 4% at most in the Chihuahua and the Xoloitzcuintle. Arctic breeds are left out because their history is separate, and the Carolina Dog because the evidence is uncertain.
+
+Except for the Native American dogs, whose lines rest on published maternal DNA, the golden dotted lines mean descent according to historical sources: same work and same region. **They are not a result of our DNA data**, which measure kinship and not who descends from whom. We found no DNA study that dates an unbroken descent. The choice is ours and deliberately short: other breeds share the age of a type (see above) without a line, because the region differs or the source is weaker. The Irish Wolfhound was rebuilt in the 19th century, largely from the Deerhound.
+
+The base of an outline is the first evidence found. The top is the "oldest possible" age of the table above, our estimate, except in three cases: British dogs (mid-10th century, when by tradition the laws were collected), continental dogs (de Crescentiis) and Native American dogs (common ancestor from DNA, 14,600 years). Its place on the plane is the mean of its descendants, moved slightly aside where two outlines would overlap.
 
 ## The hypothetical ancestor
 
 The dashed ovoid beside the wolves is a drawing, not an entry. No published genome has been identified as the direct ancestor of dogs and wolves, and the ancient wolves analysed by [Bergström et al. 2022](https://doi.org/10.1038/s41586-022-04824-9) are not direct ancestors of dogs. It therefore has no distances, closest entries or links and is not in the exported data. Its position on the plane is symbolic. Its height is on the age scale: the ovoid is widest at 30,000 years, within the 25,000 to 33,000 favoured by [Koch et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234), and spans the rough range of published estimates, 15,000 to 40,000. That span is the uncertainty of the date, not the lifetime of the population.
 
 It is only a little above the wolves, and this is expected. The 25,000 years of the wolves are not the age of the species, which is far older, but the time when living wolf populations began to separate from a common population. [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) found that the wolf lineage went through a sharp bottleneck soon after it diverged from dogs, so the two events should be close, with the ancestor slightly older. The lower part of the ovoid falls below the wolves only because the dates come from different studies with different calibrations; it does not mean that the ancestor may be younger than the wolves drawn here.
-
-## The Mosbach wolf
-
-The dashed ovoid high above a break in the age axis is *Canis mosbachensis*, a drawing and not an entry. It lived in Eurasia from about 1.4 million to 400 thousand years ago (dates as summarised by [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). It is widely taken to be the ancestor of the grey wolf, on the shape of its fossils only: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) treat it as the likely ancestor and also question whether it is a distinct species. The ovoid covers that time span; a dashed line, meaning unconfirmed kinship, joins it to the hypothetical ancestor. Its height is off the age scale and its position on the plane is symbolic.
 
 ## Data
 
@@ -150,7 +156,7 @@ Everything else is dashed and *not confirmed*: links published by other studies 
 
 - **Posizione sul piano:** parentela genetica, calcolata da genotipi pubblici.
 - **Raggio della nube:** diversità interna (eterozigosi), calcolata.
-- **Altezza:** età in anni, su scala logaritmica. Per 194 voci è l'età del tipo di cane da fonti storiche, per 43 una stima dal DNA, per 63 l'anno di creazione, per 74 un'**ipotesi**.
+- **Altezza:** età in anni, su scala logaritmica. Per 195 voci è l'età del tipo di cane da fonti storiche, per 43 una stima dal DNA, per 63 l'anno di creazione, per 73 un'**ipotesi**.
 
 374 voci: 315 calcolate su almeno 3 animali, 49 su 1 o 2 ("incerte"), 10 senza dati e messe a mano ("stima").
 
@@ -177,10 +183,10 @@ Le età vanno dai 37 anni del Labradoodle ai circa 25.000 dei lupi di oggi. Su u
 
 L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in cui un registro come ENCI o FCI l'ha riconosciuta. Fino alla versione 1.7.0 quelle date decidevano l'altezza di molte razze. Era sbagliato: il Maremmano risultava di 102 anni e il Greyhound di 150. Ora le date dei registri si leggono solo nella scheda. L'età è di quattro tipi:
 
-- **Età del tipo** (194 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, quando non c'è altro. È un'età **minima**: un tipo è più antico della sua prima descrizione. "Al massimo", nella tabella, è una nostra stima del limite superiore e non cambia l'altezza.
+- **Età del tipo** (195 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, quando non c'è altro. È un'età **minima**: un tipo è più antico della sua prima descrizione. "Al massimo", nella tabella, è una nostra stima del limite superiore e non cambia l'altezza.
 - **Stima dal DNA** (43 voci): la separazione di quella popolazione o della sua linea in uno studio pubblicato. Le fonti sono nella sezione inglese.
 - **Anno di creazione** (63 voci): razze nate da incroci noti o da una selezione programmata, come il Labradoodle o il Pastore tedesco. Per alcune vale il primo standard o club dell'epoca.
-- **Ipotesi** (74 voci): non abbiamo trovato nulla. Le razze moderne sono messe a 150 anni, quelle note come recenti a 60 o 20, le popolazioni non datate di Asia, Africa e Medio Oriente a 2.300.
+- **Ipotesi** (73 voci): non abbiamo trovato nulla. Le razze moderne sono messe a 150 anni, quelle note come recenti a 60 o 20, le popolazioni non datate di Asia, Africa e Medio Oriente a 2.300.
 
 | Tipo | Voci | Età | Al massimo |
 |---|---|---|---|
@@ -196,7 +202,9 @@ L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in 
 | [Cani da traccia al guinzaglio nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 1 | 639 | 2.000 |
 | [Mastini e alani nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 9 | 639 | 2.400 |
 | [Cani da penna e spaniel nel trattato di Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 19 | 639 | 1.000 |
-| [Cane da pastore descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 25 | 456 | 2.000 |
+| [Cane da pastore delle leggi medievali gallesi, manoscritto del 1285 circa](https://archive.org/details/welshmedievallaw00howeuoft) | 5 | 741 | 1.080 |
+| [Cani che guidano il gregge sullo Spluga descritti da Albertini, 1781](https://en.wikipedia.org/wiki/Bergamasco_Shepherd) | 20 | 245 | 721 |
+| [Piccoli cani degli Aztechi citati da Hernán Cortés, 1520](https://en.wikipedia.org/wiki/Chihuahua_(dog)) | 1 | 506 | 1.520 |
 | [Setter descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 4 | 456 | 640 |
 | [Harrier descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 2.000 |
 | [Bloodhound descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 1 | 456 | 1.300 |
@@ -217,27 +225,31 @@ Queste date non misurano tutte lo stesso evento, e quelle dal DNA dipendono dall
 
 ## Tipi antichi e discendenza
 
-Le tre sagome dorate e tratteggiate fra le razze sono tipi di cane noti da fonti storiche. Sono disegni, non voci: non hanno DNA né distanze e non entrano nel conteggio.
+Le sette sagome dorate e tratteggiate fra le razze sono tipi di cane noti da fonti storiche o archeologiche. Sono disegni, non voci: non hanno DNA né distanze e non entrano nel conteggio.
 
 | Tipo | Razze indicate come discendenti |
 |---|---|
 | Cani bianchi da gregge | Maremmano, Abruzzese, Sila, Mannara |
 | Levrieri d'Oriente | Saluki, Sloughi, Levriero afgano, Tazi |
 | Vertragus, levriero dei Celti | Greyhound, Galgo, Deerhound, Irish Wolfhound |
+| Cani dei pastori mesopotamici | Kangal, Pastore dell'Anatolia, Akbash, Kars |
+| Cani da conduzione britannici | Border Collie, Collie, Bobtail, Corgi Cardigan e Pembroke |
+| Cani da conduzione europei | Bergamasco, Briard, Beauceron, Berger Picard |
+| Cani dei nativi americani | Chihuahua, Xoloitzcuintle, Cane nudo peruviano |
 
-Le fonti sono nella sezione inglese. Le linee a puntini dorati indicano la discendenza secondo quelle fonti: stesso lavoro e stessa regione. **Non sono un risultato dei nostri dati genetici**, che misurano la parentela e non chi discende da chi, e non abbiamo trovato uno studio del DNA che dati una discendenza continua. La scelta è nostra ed è volutamente breve: altre razze hanno l'età di un tipo senza una linea, perché la regione è diversa o la fonte è più debole. L'Irish Wolfhound è stato ricostruito nell'Ottocento, in gran parte dal Deerhound.
+**Guidare e difendere sono lavori diversi.** Nel 1570 Caius scrive che il cane inglese muoveva le pecore, mentre in Francia, nelle Fiandre e in Siria erano le pecore a seguire il pastore. Per questo il suo libro non vale più per le razze del continente: la loro età è quella della prima descrizione trovata di cani che guidano le greggi in Europa, che è recente. Cani accanto alle greggi ce n'erano di certo da molto prima. Per il Medio Oriente abbiamo trovato prove antiche di cani da pastore, ma non che guidassero il gregge: le linee portano ai guardiani della vicina Anatolia, ed è il collegamento più debole.
 
-La base della sagoma è la prima descrizione trovata; la cima è l'età "al massimo" della tabella sopra, una nostra stima e non una data presa da una fonte. La posizione sul piano è la media delle razze discendenti.
+**Dei cani dei nativi americani è rimasto pochissimo:** nelle tre razze ci sono linee materne precedenti a Colombo, ma nel Chihuahua e nello Xoloitzcuintle l'ascendenza nativa è al massimo il 3–4% circa del genoma. Le razze artiche restano fuori perché hanno una storia separata, il Carolina Dog perché le prove sono incerte.
+
+Le fonti sono nella sezione inglese. Le linee a puntini dorati indicano la discendenza secondo le fonti storiche, cioè stesso lavoro e stessa regione; solo per i cani dei nativi americani si basano sul DNA materno pubblicato. **Non sono un risultato dei nostri dati genetici**, che misurano la parentela e non chi discende da chi, e non abbiamo trovato uno studio del DNA che dati una discendenza continua. La scelta è nostra ed è volutamente breve: altre razze hanno l'età di un tipo senza una linea, perché la regione è diversa o la fonte è più debole. L'Irish Wolfhound è stato ricostruito nell'Ottocento, in gran parte dal Deerhound.
+
+La base della sagoma è la prima testimonianza trovata. La cima è l'età "al massimo" della tabella sopra, una nostra stima, tranne in tre casi: cani britannici (metà del X secolo, quando secondo la tradizione le leggi furono raccolte), cani europei (de' Crescenzi) e cani dei nativi americani (antenato comune dal DNA, 14.600 anni). La posizione sul piano è la media delle razze discendenti, spostata di poco dove due sagome si coprirebbero.
 
 ## Il progenitore ipotetico
 
 L'ovoide tratteggiato accanto ai lupi è un disegno, non una voce. Nessun genoma pubblicato è stato riconosciuto come progenitore diretto di cane e lupo, e i lupi antichi analizzati da [Bergström et al. 2022](https://doi.org/10.1038/s41586-022-04824-9) non sono antenati diretti dei cani. Non ha quindi distanze, razze affini né legami, non compare nei dati esportati. La posizione sul piano è simbolica. L'altezza invece è sulla scala delle età: l'ovoide è più largo a 30.000 anni, dentro i 25.000–33.000 preferiti da [Koch et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234), e copre l'intervallo indicativo delle stime, da 15.000 a 40.000. L'estensione è l'incertezza della data, non la durata della popolazione.
 
 È solo poco sopra i lupi, ed è quello che ci si aspetta. I 25.000 anni dei lupi non sono l'età della specie, molto più antica, ma il momento in cui i lupi di oggi hanno cominciato a separarsi da una popolazione comune. Secondo [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) la linea dei lupi si è ridotta bruscamente poco dopo la separazione dai cani: i due eventi dovrebbero quindi essere vicini, col progenitore un po' più antico. La parte bassa dell'ovoide scende sotto i lupi solo perché le date vengono da studi con tarature diverse; non vuol dire che il progenitore possa essere più giovane dei lupi disegnati qui.
-
-## Il lupo di Mosbach
-
-L'ovoide tratteggiato molto sopra l'interruzione dell'asse delle età è *Canis mosbachensis*, un disegno e non una voce. Visse in Eurasia da circa 1,4 milioni a 400 mila anni fa (date riassunte da [Wikipedia](https://en.wikipedia.org/wiki/Canis_mosbachensis)). È considerato da molti l'antenato del lupo grigio, solo in base alla forma dei fossili: [Iurino et al. 2022](https://iris.uniroma1.it/retrieve/e383532e-1e10-15e8-e053-a505fe0a3de9/Iurino_A%20Middle%20Pleistocene_2022.pdf) lo trattano come antenato probabile e insieme dubitano che sia una specie distinta. L'ovoide copre quell'intervallo di tempo; una linea tratteggiata, cioè parentela non confermata, lo unisce al progenitore ipotetico. La quota è fuori scala e la posizione sul piano è simbolica.
 
 ## Gruppi, legami, limiti
 

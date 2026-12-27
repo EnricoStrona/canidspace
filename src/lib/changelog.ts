@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.11.0",
+    date: "2026-12-27",
+    it: ["Quattro nuovi tipi antichi: i cani dei pastori mesopotamici, i cani da conduzione britannici ed europei e i cani dei nativi americani.", "Le età dei cani da conduzione vengono da fonti della loro regione.", "Il lupo di Mosbach esce: tornerà se si aggiungeranno gli altri canidi."],
+    en: ["Four new ancient types: Mesopotamian shepherds’ dogs, British and continental herding dogs, and Native American dogs.", "Ages of herding dogs come from sources of their own region.", "The Mosbach wolf is removed: it will return if the other canids are added."],
+  },
+  {
     version: "1.10.0",
     date: "2026-12-27",
     it: ["Il lupo di Mosbach, antenato probabile del lupo grigio secondo i fossili, molto in alto oltre un’interruzione dell’asse."],

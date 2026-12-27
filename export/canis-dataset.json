@@ -3335,16 +3335,16 @@
       "nome": "Border Collie",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.4944,
+      "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        1080
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
+        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
       },
       "diversita": 0.58,
       "origine": "Gran Bretagna",
@@ -3364,16 +3364,16 @@
       "nome": "Collie",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.4944,
+      "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        1080
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
+        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
       },
       "diversita": 0.32,
       "origine": "Scozia",
@@ -3479,18 +3479,18 @@
       "nome": "Welsh Corgi Cardigan",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.4944,
+      "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        1080
       ],
       "evento_eta": "club",
       "anno": 1925,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
+        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
       },
       "diversita": 0.54,
       "origine": "Galles",
@@ -3538,16 +3538,16 @@
       "nome": "Bobtail",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.4944,
+      "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        1080
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
+        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
       },
       "diversita": 0.53,
       "origine": "Inghilterra",
@@ -3568,18 +3568,18 @@
       "nome": "Welsh Corgi Pembroke",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.4944,
+      "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        1080
       ],
       "evento_eta": "club",
       "anno": 1925,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
+        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
       },
       "diversita": 0.51,
       "origine": "Galles",
@@ -3656,18 +3656,18 @@
       "nome": "Pastore bergamasco",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         245,
-        2000
+        721
       ],
       "evento_eta": "reg",
       "anno": 1898,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.54,
       "origine": "Alpi bergamasche",
@@ -3688,16 +3688,16 @@
       "nome": "Pastore d'Oropa",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.7,
       "origine": "Piemonte (Biella) / Lombardia",
@@ -3717,16 +3717,16 @@
       "nome": "Lupino del Gigante",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.62,
       "origine": "Emilia-Romagna",
@@ -3746,16 +3746,16 @@
       "nome": "Pastore della Lessinia e del Lagorai",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.67,
       "origine": "Nord-est",
@@ -3775,16 +3775,16 @@
       "nome": "Cane Paratore",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.67,
       "origine": "Abruzzo",
@@ -3832,16 +3832,16 @@
       "nome": "Cane Fonnese",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         176,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.65,
       "origine": "Sardegna",
@@ -3946,16 +3946,16 @@
       "nome": "Pastore boemo (Chodský pes)",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.47,
       "origine": "Repubblica Ceca",
@@ -4190,16 +4190,16 @@
       "nome": "Altdeutscher Schäferhund",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.57,
       "origine": "Germania (origine non verificata)",
@@ -4219,16 +4219,16 @@
       "nome": "Pastore di Piccardia",
       "clade": "lupino",
       "clade_label": "Pastore tedesco e affini",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.32,
       "origine": "Francia",
@@ -4354,18 +4354,18 @@
       "nome": "Beauceron",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.428,
+      "eta_anni": 439,
       "tipo_eta": "type",
       "intervallo_eta": [
-        439,
-        2000
+        245,
+        721
       ],
       "evento_eta": "club",
       "anno": 1911,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.59,
       "origine": "Francia",
@@ -4385,18 +4385,18 @@
       "nome": "Briard",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         243,
-        2000
+        721
       ],
       "evento_eta": "reg",
       "anno": 1885,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.5,
       "origine": "Francia",
@@ -4418,18 +4418,18 @@
       "nome": "Pastore catalano",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "evento_eta": "std",
       "anno": 1929,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.57,
       "origine": "Spagna",
@@ -4453,14 +4453,14 @@
       "eta_anni": 652,
       "tipo_eta": "type",
       "intervallo_eta": [
-        456,
-        2000
+        245,
+        721
       ],
       "evento_eta": "std",
       "anno": 1951,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.66,
       "origine": "Croazia",
@@ -4480,18 +4480,18 @@
       "nome": "Mudi",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "evento_eta": "reg",
       "anno": 1966,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.65,
       "origine": "Ungheria",
@@ -4511,16 +4511,16 @@
       "nome": "Pastore polacco di pianura",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.51,
       "origine": "Polonia",
@@ -4540,16 +4540,16 @@
       "nome": "Pastore della Serra de Aires",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.57,
       "origine": "Portogallo",
@@ -4569,16 +4569,16 @@
       "nome": "Puli",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.61,
       "origine": "Ungheria",
@@ -4599,16 +4599,16 @@
       "nome": "Pumi",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.67,
       "origine": "Ungheria",
@@ -4629,18 +4629,18 @@
       "nome": "Pastore dei Pirenei",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "evento_eta": "reg",
       "anno": 1926,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.57,
       "origine": "Francia",
@@ -4660,18 +4660,18 @@
       "nome": "Schapendoes",
       "clade": "pastoreEU",
       "clade_label": "Pastori continentali",
-      "antichita": 0.4328,
-      "eta_anni": 456,
+      "antichita": 0.3541,
+      "eta_anni": 245,
       "tipo_eta": "type",
       "intervallo_eta": [
         150,
-        2000
+        721
       ],
       "evento_eta": "reg",
       "anno": 1952,
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Albertini 1781, citato in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Bergamasco_Shepherd"
       },
       "diversita": 0.54,
       "origine": "Paesi Bassi",
@@ -10370,13 +10370,17 @@
       "nome": "Chihuahua",
       "clade": "compagnia",
       "clade_label": "Compagnia e barboni",
-      "antichita": 0.2919,
-      "eta_anni": 150,
-      "tipo_eta": "assumed",
+      "antichita": 0.446,
+      "eta_anni": 506,
+      "tipo_eta": "type",
       "intervallo_eta": [
-        60,
-        500
+        150,
+        1520
       ],
+      "fonte_eta": {
+        "label": "Cortés, seconda lettera, citata in Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Chihuahua_(dog)"
+      },
       "diversita": 0.65,
       "origine": "Messico",
       "formazione": "Precoloniale e moderno",

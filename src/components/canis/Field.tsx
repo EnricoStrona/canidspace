@@ -1017,7 +1017,7 @@ function CameraRig() {
       bag.velocity.lerp(bag.desired, blend);
       bag.flyPos.addScaledVector(bag.velocity, dt);
       bag.flyPos.x = clamp(bag.flyPos.x, -170, 170);
-      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 80);
+      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 46);
       bag.flyPos.z = clamp(bag.flyPos.z, -170, 170);
       perspective.position.copy(bag.flyPos);
       bag.target.copy(bag.flyPos).add(bag.forward);
@@ -1051,7 +1051,7 @@ function CameraRig() {
         desiredTheta.current += dt * 0.045;
       }
       bag.desiredTarget.x = clamp(bag.desiredTarget.x, -140, 140);
-      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 60);
+      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
       bag.desiredTarget.z = clamp(bag.desiredTarget.z, -140, 140);
       const damp = 1 - Math.exp(-dt * (reduced.current ? 14 : 5.5));
       theta.current += angleDelta(desiredTheta.current, theta.current) * damp;
@@ -1082,7 +1082,7 @@ function freeSpan(canvas: HTMLElement): { center: number; width: number } {
   const stage = canvas.getBoundingClientRect();
   let left = stage.left;
   let right = stage.right;
-  for (const panel of document.querySelectorAll(".panel-atlas, .panel-dossier")) {
+  for (const panel of document.querySelectorAll(".panel-atlas, .panel-dossier, .ancient-card")) {
     const rect = panel.getBoundingClientRect();
     // Assente o a tutta larghezza (foglio sul telefono): non è una colonna laterale.
     if (rect.width === 0 || rect.width > stage.width * 0.6) continue;

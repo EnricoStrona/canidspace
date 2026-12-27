@@ -12,17 +12,17 @@ basset	basset
 basset-artesien	basset				
 basset-fauve	basset				
 beagle			1830	Wikipedia, Beagle	https://en.wikipedia.org/wiki/Beagle
-beauceron	shepherd	1587		Wikipedia, Beauceron	https://en.wikipedia.org/wiki/Beauceron
+beauceron	shepherd-europe	1587		Wikipedia, Beauceron	https://en.wikipedia.org/wiki/Beauceron
 bedlington	terrier	1782		Wikipedia, Bedlington Terrier	https://en.wikipedia.org/wiki/Bedlington_Terrier
-bergamasco	shepherd	1781		Wikipedia, Bergamasco Shepherd Dog	https://en.wikipedia.org/wiki/Bergamasco_Shepherd_Dog
-berger-picard	shepherd				
+bergamasco	shepherd-europe	1781		Wikipedia, Bergamasco Shepherd Dog	https://en.wikipedia.org/wiki/Bergamasco_Shepherd_Dog
+berger-picard	shepherd-europe				
 bernese	farm-alps				
 bichon-frise	lapdog				
 bloodhound	bloodhound				
-bobtail	shepherd				
-bohemian-shepherd	shepherd				
+bobtail	shepherd-britain				
+bohemian-shepherd	shepherd-europe				
 bolognese	lapdog				
-border-collie	shepherd				
+border-collie	shepherd-britain				
 border-terrier	terrier				
 borzoi		1550		Wikipedia, Borzoi	https://en.wikipedia.org/wiki/Borzoi
 boston-terrier			1870	Wikipedia, Boston Terrier	https://en.wikipedia.org/wiki/Boston_Terrier
@@ -31,7 +31,7 @@ braque-ariege	bird-dog
 braque-auvergne	bird-dog				
 braque-bourbonnais	bird-dog				
 braque-francais	bird-dog				
-briard	shepherd	1783		Wikipedia, Briard	https://en.wikipedia.org/wiki/Briard
+briard	shepherd-europe	1783		Wikipedia, Briard	https://en.wikipedia.org/wiki/Briard
 briquet-griffon	hound-celtic				
 brittany	bird-dog				
 broholmer	mastiff				
@@ -41,20 +41,21 @@ bulldog		1632		Wikipedia, Bulldog	https://en.wikipedia.org/wiki/Bulldog
 ca-de-bou	mastiff				
 cairn	terrier				
 cane-corso	mastiff				
-cane-paratore	shepherd				
-cardigan	shepherd				
+cane-paratore	shepherd-europe				
+cardigan	shepherd-britain				
 catahoula			1750	Wikipedia, Catahoula Leopard Dog	https://en.wikipedia.org/wiki/Catahoula_Leopard_Dog
-catalan-sheepdog	shepherd				
+catalan-sheepdog	shepherd-europe				
 catalburun	bird-dog				
 cattle-dog			1840	Wikipedia, Australian Cattle Dog	https://en.wikipedia.org/wiki/Australian_Cattle_Dog
 caucasian	guardian-east				
 central-asian	guardian-east				
 chart-polski	sighthound-europe	1250		Wikipedia, Polish Greyhound	https://en.wikipedia.org/wiki/Polish_Greyhound
+chihuahua	lapdog-mexico				
 cirneco	hound-sicily				
 cocker	bird-dog				
 coton	lapdog				
 cretan	hound-greek				
-croatian-sheepdog	shepherd	1374		Wikipedia, Croatian Shepherd Dog	https://en.wikipedia.org/wiki/Croatian_Shepherd_Dog
+croatian-sheepdog	shepherd-europe	1374		Wikipedia, Croatian Shepherd Dog	https://en.wikipedia.org/wiki/Croatian_Shepherd_Dog
 dachshund		1719		Wikipedia, Dachshund	https://en.wikipedia.org/wiki/Dachshund
 dalmatian		1600		Wikipedia, Dalmatian	https://en.wikipedia.org/wiki/Dalmatian_(dog)
 dandie-dinmont	terrier	1720		Wikipedia, Dandie Dinmont Terrier	https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier
@@ -72,7 +73,7 @@ epagneul-picard	bird-dog
 estrela	guardian-west				
 fila-sao-miguel		1820		Wikipedia, Saint Miguel Cattle Dog	https://en.wikipedia.org/wiki/Saint_Miguel_Cattle_Dog
 finnish-spitz	spitz-nordic				
-fonnese	shepherd	1850		Wikipedia, Cane Fonnese	https://en.wikipedia.org/wiki/Cane_Fonnese
+fonnese	shepherd-europe	1850		Wikipedia, Cane Fonnese	https://en.wikipedia.org/wiki/Cane_Fonnese
 galgo	sighthound-europe				
 gbgv	basset				
 german-hound	hound-celtic				
@@ -119,7 +120,7 @@ landseer		1766		Wikipedia, Newfoundland dog	https://en.wikipedia.org/wiki/Newfou
 levriero-meridionale	sighthound-europe				
 lowchen	lapdog				
 lundehund		1591		Wikipedia, Norwegian Lundehund	https://en.wikipedia.org/wiki/Norwegian_Lundehund
-lupino-gigante	shepherd				
+lupino-gigante	shepherd-europe				
 magyar-agar	sighthound-europe				
 maltese	lapdog-melita				
 manchester	terrier				
@@ -127,20 +128,20 @@ mannara	guardian-italy
 maremma	guardian-italy				
 mastiff	mastiff				
 mastino-abruzzese	guardian-italy				
-mudi	shepherd				
+mudi	shepherd-europe				
 neapolitan	mastiff				
 newfoundland		1766		Wikipedia, Newfoundland dog	https://en.wikipedia.org/wiki/Newfoundland_dog
 norrbotten	spitz-nordic				
-old-german	shepherd				
+old-german	shepherd-europe				
 otterhound		1800		Wikipedia, Otterhound	https://en.wikipedia.org/wiki/Otterhound
 papillon	lapdog				
 parson-russell			1819	Wikipedia, Parson Russell Terrier	https://en.wikipedia.org/wiki/Parson_Russell_Terrier
-pastore-lessinia	shepherd				
-pastore-oropa	shepherd				
+pastore-lessinia	shepherd-europe				
+pastore-oropa	shepherd-europe				
 pastore-sila	guardian-italy				
 patterdale	terrier				
 pbgv	basset				
-pembroke	shepherd				
+pembroke	shepherd-britain				
 perdigueiro	bird-dog				
 peruvian	hairless-peru				
 petit-bleu	hound-celtic				
@@ -151,7 +152,7 @@ podengo	podengo
 podengo-pequeno	podengo				
 pointer		1713		Wikipedia, Pointer (dog breed)	https://en.wikipedia.org/wiki/Pointer_(dog_breed)
 pomeranian	spitz-german				
-pon	shepherd				
+pon	shepherd-europe				
 poodle	water-dog				
 poodle-small	water-dog				
 porcelaine	hound-celtic	1845		Wikipedia, Porcelaine	https://en.wikipedia.org/wiki/Porcelaine
@@ -160,24 +161,24 @@ posavac	hound-celtic	1719		Wikipedia, Posavac Hound	https://en.wikipedia.org/wik
 prague-ratter		1377		Wikipedia, Prague Ratter	https://en.wikipedia.org/wiki/Prague_Ratter
 pudelpointer			1881	Wikipedia, Pudelpointer	https://en.wikipedia.org/wiki/Pudelpointer
 pug		1688		Wikipedia, Pug	https://en.wikipedia.org/wiki/Pug
-puli	shepherd				
-pumi	shepherd				
+puli	shepherd-europe				
+pumi	shepherd-europe				
 pyrenean-mastiff	guardian-west	1400		Wikipedia, Pyrenean Mastiff	https://en.wikipedia.org/wiki/Pyrenean_Mastiff
-pyrenean-shepherd	shepherd				
+pyrenean-shepherd	shepherd-europe				
 redbone			1840	Wikipedia, Redbone Coonhound	https://en.wikipedia.org/wiki/Redbone_Coonhound
 rottweiler	mastiff				
-rough-collie	shepherd				
+rough-collie	shepherd-britain				
 saint-bernard		1695		Fondation Barry	https://www.fondation-barry.ch/en/breeding/history-53
 saint-usuge	bird-dog				
 saluki	sighthound-east				
 sarabi	guardian-east				
 sarplaninac	guardian-east				
-schapendoes	shepherd				
+schapendoes	shepherd-europe				
 scottish	terrier				
 sealyham			1850	Wikipedia, Sealyham Terrier	https://en.wikipedia.org/wiki/Sealyham_Terrier
 segugio-forte	hound-celtic				
 segugio-raso	hound-celtic				
-serra-aires	shepherd				
+serra-aires	shepherd-europe				
 skye	terrier				
 sloughi	sighthound-east				
 slovak-cuvac	guardian-west				

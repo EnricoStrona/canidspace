@@ -5,12 +5,12 @@ import { ANCIENT_TYPES, descendants, type AncientType, DESCENT_COLOR } from "@/d
 import { ANTIQUITY_SPAN, BREEDS, ageHeight, breedPosition } from "@/data/breeds";
 
 /** Sopra le razze derivate: la base è la prima descrizione, la cima il limite più antico. */
-function shapeOf({ id, youngest, oldest }: AncientType) {
+function shapeOf({ id, youngest, oldest, aside = [0, 0] }: AncientType) {
   const points = descendants(id).map((index) => breedPosition(BREEDS[index]!, 1));
   const mean = (axis: 0 | 2) => points.reduce((sum, point) => sum + point[axis], 0) / points.length;
   const low = ageHeight(youngest) * ANTIQUITY_SPAN;
   const high = ageHeight(oldest) * ANTIQUITY_SPAN;
-  return { x: mean(0), z: mean(2), low, widest: low + (high - low) * 0.45, high, radius: 1.3 };
+  return { x: mean(0) + aside[0], z: mean(2) + aside[1], low, widest: low + (high - low) * 0.45, high, radius: 1.3 };
 }
 
 const SHAPES = ANCIENT_TYPES.map((type) => ({ type, shape: shapeOf(type) }));
