@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.14.0",
+    date: "2026-12-27",
+    it: ["Tutte le 374 voci sono state confrontate una per una con la loro fonte. Corrette 23 schede; per altre 6 l’età ora è dichiarata come ipotesi.", "L’età segue una regola sola: conta la fonte più antica del tipo di cane, anche se il legame con la razza è debole, e la scheda lo dice. Cambiano così, fra gli altri, Basenji, Borzoi e Whippet.", "Una luce che sale segna 24 voci con un ramo genetico separato da molto tempo da quelli europei. Non indica una data: separato non vuol dire più antico."],
+    en: ["All 374 entries were compared one by one with their source. 23 profiles corrected; for 6 more the age is now declared as an assumption.", "Age follows a single rule: the oldest source for the type of dog counts, even if the link with the breed is weak, and the profile says so. This changes Basenji, Borzoi and Whippet, among others.", "A rising light marks 24 entries whose genetic branch has long been separate from the European ones. It does not give a date: separate does not mean older."],
+  },
+  {
     version: "1.13.0",
     date: "2026-12-27",
     it: ["Schede riscritte per chi lavora con i cani: più ricche, con i termini tecnici spiegati. Ogni scheda distingue ciò che è misurato o documentato da ciò che è ipotesi.", "Una foto nella scheda per 359 voci su 374, da Wikimedia Commons, con autore, licenza e link. Dove non c’è una foto sicura, la scheda lo dice.", "Riviste anche le spiegazioni di gruppi, tipi antichi e antenato."],

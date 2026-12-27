@@ -21,8 +21,8 @@ The smallest of the four Swiss mountain dogs. It comes from the Entlebuch valley
 Il più grande dei bovari svizzeri, a pelo corto. Lavorava nelle fattorie e tirava i carretti.
 The largest of the Swiss mountain dogs, with a short coat. It worked on farms and pulled carts.
 @landseer|Landseer dog
-È il Terranova bianco e nero, che nell'Europa continentale è considerato una razza a sé.
-The black-and-white Newfoundland, which in continental Europe counts as a breed of its own.
+Somiglia al Terranova bianco e nero dipinto da Edwin Landseer. Fu ricreato con incroci dagli anni Trenta, e nell'Europa continentale è una razza a sé.
+It looks like the black-and-white Newfoundland painted by Edwin Landseer. It was recreated with crosses from the 1930s, and in continental Europe it is a breed of its own.
 @leonberger|Leonberger
 Cane gigante che prende il nome da Leonberg, in Germania. Secondo la tradizione della razza nasce da incroci tra Terranova, San Bernardo e cane da montagna dei Pirenei.
 A giant dog named after Leonberg, in Germany. According to the breed's own tradition it comes from crosses between Newfoundland, St. Bernard and Pyrenean mountain dog.
@@ -57,10 +57,10 @@ A catch and guard dog of southern Italy, also used for big game and with cattle.
 @dogue|Dogue de Bordeaux
 Mastino francese della zona di Bordeaux, potente e dal muso corto.
 A French mastiff from the Bordeaux area, powerful and short-muzzled.
-~Il libro di caccia di Gaston Phébus, del 1387, descrive cani da presa francesi di questo tipo.
-~The hunting book of Gaston Phébus, of 1387, describes French catch dogs of this type.
-?Che il Dogue di oggi discenda proprio da quei cani è plausibile, ma non dimostrato.
-?That today's Dogue descends from those very dogs is plausible, but not proven.
+~In Guascogna, vicino a Bordeaux, il libro di caccia di Gaston Phébus descrive nel 1387 cani da presa dalla testa grossa e dalle grandi labbra.
+~In Gascony, near Bordeaux, the hunting book of Gaston Phébus describes in 1387 catch dogs with a great head and great lips.
+?La legge degli Alamanni viene dalla Germania: con quei cani il legame è debole. Che il Dogue di oggi discenda dai cani di Phébus è plausibile, ma non dimostrato.
+?The law of the Alamans comes from Germany: the tie with those dogs is weak. That today's Dogue descends from the dogs of Phébus is plausible, but not proven.
 @great-dane|Great Dane
 Nonostante il nome inglese («grande danese») è una razza tedesca. I suoi antenati cacciavano cinghiali, orsi e cervi per i nobili.
 Despite its name it is a German breed, not a Danish one. Its ancestors hunted boar, bear and deer for the nobility.
@@ -100,23 +100,25 @@ An Argentine breed made in Córdoba in the early 20th century, starting from fig
 @dogo-canario|Presa Canario
 Cane da presa delle Canarie. Faceva la guardia, muoveva il bestiame e, finché era legale, combatteva.
 A catch dog of the Canary Islands. It guarded, moved cattle and, while it was legal, fought.
-~I cani da presa spagnoli, gli «alanos», sono descritti nel Trecento nel Libro de la Montería.
-~Spanish catch dogs, the "alanos", are described in the 14th century in the Libro de la Montería.
-?La fonte parla della Spagna continentale, non delle isole: il legame con il cane di oggi è possibile, non provato.
-?The source is about mainland Spain, not the islands: the tie with today's dog is possible, not proven.
+~In Spagna i cani da presa, gli «alanos», sono descritti nel Trecento nel Libro de la Montería.
+~In Spain catch dogs, the "alanos", are described in the 14th century in the Libro de la Montería.
+?Le fonti parlano della Germania e della Spagna continentale, non delle isole: il legame con il cane di oggi è debole.
+?The sources are about Germany and mainland Spain, not the islands: the tie with today's dog is weak.
 @glen-imaal|Glen of Imaal Terrier
 Terrier irlandese a zampe corte, che prende il nome dalla valle di Imaal, nella contea di Wicklow.
 A short-legged Irish terrier named after the Glen of Imaal, in County Wicklow.
 @ca-de-bou|Ca de Bou
 Mastino di Maiorca, usato un tempo contro i tori e nei combattimenti. Con i divieti del Novecento è quasi scomparso.
 A mastiff of Majorca, once used against bulls and in fights. With the bans of the 20th century it nearly vanished.
-~I cani da presa spagnoli, gli «alanos», sono descritti nel Trecento nel Libro de la Montería.
-~Spanish catch dogs, the "alanos", are described in the 14th century in the Libro de la Montería.
-?La fonte parla della Spagna continentale, non di Maiorca: il legame con il cane di oggi è possibile, non provato.
-?The source is about mainland Spain, not Majorca: the tie with today's dog is possible, not proven.
+~In Spagna i cani da presa, gli «alanos», sono descritti nel Trecento nel Libro de la Montería.
+~In Spain catch dogs, the "alanos", are described in the 14th century in the Libro de la Montería.
+?Le fonti parlano della Germania e della Spagna continentale, non di Maiorca: il legame con il cane di oggi è debole.
+?The sources are about Germany and mainland Spain, not Majorca: the tie with today's dog is weak.
 @mini-bull|Miniature Bull Terrier
 Versione piccola del Bull Terrier. All'inizio la differenza tra le due razze era decisa solo dal peso.
 The small version of the Bull Terrier. At first the difference between the two was decided only by weight.
+?Non abbiamo trovato un anno di partenza per la forma piccola: il valore è vicino a quello del Bull Terrier.
+?We found no starting year for the small form: the value is close to that of the Bull Terrier.
 @olde-bulldogge|Olde English Bulldogge
 Razza americana recente, creata con incroci programmati per somigliare al bulldog inglese di un tempo.
 A recent American breed, made with planned crosses to look like the English bulldog of the past.
@@ -221,6 +223,8 @@ An Irish farm terrier with a soft, wheat-coloured coat.
 @teddy-roosevelt|Teddy Roosevelt Terrier
 Terrier americano a zampe corte, un tempo considerato una forma del Rat Terrier.
 A short-legged American terrier, once counted as a form of the Rat Terrier.
+?Il valore si basa sul Rat Terrier, con cui un tempo formava una sola razza, comune nelle fattorie americane negli anni Venti.
+?The value rests on the Rat Terrier, with which it once formed a single breed, common on American farms in the 1920s.
 @toy-fox|Toy Fox Terrier
 Piccolo terrier americano nato dal Fox Terrier a pelo liscio, registrato come razza a sé dal 1936.
 A small American terrier descended from the Smooth Fox Terrier, registered as a breed of its own since 1936.

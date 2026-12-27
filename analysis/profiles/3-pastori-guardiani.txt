@@ -98,8 +98,8 @@ An American sled dog from New Hampshire. The whole breed starts from one male, C
 Segugio dell'isola di Creta, usato per cacciare la lepre su terreni sassosi.
 A hound of the island of Crete, used to hunt hare on stony ground.
 @clc|Czechoslovakian Wolfdog
-Nasce nel 1955 da un esperimento in Cecoslovacchia, che incrociò Pastori tedeschi e lupi dei Carpazi.
-It began in 1955 as an experiment in Czechoslovakia that crossed German Shepherds with Carpathian wolves.
+Nasce nel 1958 da un esperimento in Cecoslovacchia, che incrociò Pastori tedeschi e lupi dei Carpazi.
+It began in 1958 with an experiment in Czechoslovakia that crossed German Shepherds with Carpathian wolves.
 !Circa il 30% del suo DNA viene dal lupo, secondo la stima di Caniglia e colleghi (2018). È molto più vicino ai lupi delle altre razze del suo gruppo, Saarloos a parte.
 !About 30% of its DNA comes from the wolf, according to the estimate of Caniglia and colleagues (2018). It is much closer to wolves than the other breeds of its group, apart from the Saarloos.
 @dutch-shepherd|Dutch Shepherd
@@ -205,9 +205,9 @@ A large guardian from Aragon, in Spain. It went with the flocks on their seasona
 Cane da mucche dell'isola di São Miguel, nelle Azzorre. Conduce le vacche e sorveglia la fattoria.
 A cattle dog of the island of São Miguel, in the Azores. It drives cows and watches the farm.
 ~Sull'isola è segnalato dall'inizio dell'Ottocento.
-~It is reported on the island from the early 19th century.
-?La data è approssimativa e la fonte è debole. Da quali cani discenda non è documentato.
-?The date is approximate and the source is weak. Which dogs it descends from is not documented.
+~On the island it is reported from the early 19th century.
+?Phébus parla della Francia, non delle Azzorre: il mestiere è lo stesso, ma il legame è debole. Da quali cani discenda non è documentato.
+?Phébus writes of France, not of the Azores: the job is the same, but the tie is weak. Which dogs it descends from is not documented.
 @slovak-cuvac|Slovak Cuvac
 Cane bianco da guardiania dei monti slovacchi, molto vicino al Kuvasz ungherese per aspetto e per lavoro.
 A white livestock guardian of the Slovak mountains, very close to the Hungarian Kuvasz in look and work.

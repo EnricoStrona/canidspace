@@ -99,6 +99,8 @@ The largest of the rough-coated hounds of the Vendée. The others in the family 
 @anglo-francais-tricolore|Grand Anglo-Français Tricolore
 Grande segugio da muta, nato incrociando segugi francesi e Foxhound inglesi.
 A large pack hound, made by crossing French hounds with English Foxhounds.
+?Il valore si basa sulla razza sorella, il Grand anglo-français bianco e arancio, di fine Ottocento.
+?The value rests on its sister breed, the white and orange Grand Anglo-Français, of the late 19th century.
 @anglo-francais-orange|Grand Anglo-Français Blanc et Orange
 Grande segugio bianco e arancio da muta, anch'esso nato da segugi francesi e Foxhound inglesi.
 A large white-and-orange pack hound, also made from French hounds and English Foxhounds.
@@ -181,8 +183,8 @@ A pointing dog from the Auvergne, in central France, descended from local huntin
 Cane da ferma della Piccardia dal mantello blu-grigio, nato all'inizio del Novecento da spaniel locali e Setter inglesi.
 A pointing spaniel from Picardy, made in the early 20th century from Picardy Spaniels and English Setters.
 @braque-bourbonnais|Braque du Bourbonnais
-Cane da ferma francese che a volte nasce con la coda corta. Quasi scomparso, si riprese dopo la prima guerra mondiale.
-A French pointing dog sometimes born with a short tail. Close to disappearing, it recovered after the First World War.
+Cane da ferma francese che a volte nasce con la coda corta. Dal 1963 al 1973 nessun cane fu registrato: Michel Comte lo ricostruì partendo da incroci che ne conservavano alcuni tratti.
+A French pointing dog sometimes born with a short tail. From 1963 to 1973 no dog was registered: Michel Comte rebuilt it from crossbred dogs that kept some of its traits.
 @braque-francais|Braque Français
 Cane da ferma del sud della Francia. Ne esistono due razze, una di Guascogna e una dei Pirenei.
 A pointing dog from the south of France. There are two breeds, one from Gascony and one from the Pyrenees.
@@ -240,6 +242,8 @@ A German hunting dog born from a planned cross: 7 water poodles and about 90 Poi
 @saint-usuge|Saint-Usuge Spaniel
 Piccolo spaniel della Bresse, in Francia. Quasi estinto dopo la seconda guerra mondiale, fu recuperato da un prete, Robert Billard.
 A small spaniel from the Bresse, in France. Nearly extinct after the Second World War, it was recovered by a priest, Robert Billard.
+?Fu ricostituito dal 1950 con pochi cani e un incrocio con il Piccolo Münsterländer: il legame con gli spaniel medievali è debole.
+?It was restored from 1950 with a few dogs and one cross with the Small Münsterländer: the tie with medieval spaniels is weak.
 @slovak-pointer|Slovak Rough-haired Pointer
 Cane da ferma slovacco a pelo ruvido, sviluppato dopo la seconda guerra mondiale.
 A rough-haired Slovak pointing dog, developed after the Second World War.

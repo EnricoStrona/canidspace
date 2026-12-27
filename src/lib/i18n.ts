@@ -92,7 +92,7 @@ const it = {
   },
   atlasNote: [
     ["Che cosa vuol dire età", "Contiamo da quando esiste quel tipo di cane, non da quando esiste la razza sui registri. Un tipo è un insieme di cani con lo stesso lavoro e una forma simile, come i guardiani del gregge. L’età parte dal documento più vecchio che abbiamo trovato, quindi è quasi sempre un minimo: il tipo può essere più antico."],
-    ["Documentato tardi non vuol dire recente", "Il Basenji è descritto solo dal 1617, ma il suo ramo genetico è separato dagli altri da molto più tempo. Una luce che sale e sfuma segna le razze come lui. Non arriva a una data, perché le stime dal DNA sono molto incerte e non dicono quando è nato quel tipo di cane."],
+    ["Documentato tardi non vuol dire recente", "Nell’Africa centrale il Basenji è descritto solo dal 1617, ma il suo ramo genetico è separato dagli altri da molto più tempo. Una luce che sale e sfuma segna le razze come lui. Non arriva a una data, perché le stime dal DNA sono molto incerte e non dicono quando è nato quel tipo di cane."],
     ["E le razze recenti", "Le razze create con incroci voluti, ricostruite o nate in un altro continente contano dall’anno di creazione. Le date dei registri, come ENCI e FCI, compaiono nella scheda ma non decidono l’altezza."],
     ["Perché la scala è compressa", "Se ogni anno avesse lo stesso spazio, il Pastore tedesco (127 anni) e i guardiani italiani (almeno 2.060) sarebbero schiacciati in basso, sotto i lupi. Per questo ogni salto uguale in altezza moltiplica gli anni per lo stesso numero."],
     ["Antico non vuol dire puro", "Che le razze di oggi discendano senza interruzioni dai cani antichi non è quasi mai dimostrato. Quando c’è una prova, o quando manca, la scheda lo dice."],
@@ -245,7 +245,7 @@ const en: Dictionary = {
   },
   atlasNote: [
     ["What age means", "We count from when that type of dog existed, not from when the breed entered the registers. A type is a set of dogs with the same work and a similar shape, such as flock guardians. The age starts from the oldest document we found, so it is nearly always a minimum: the type may be older."],
-    ["Documented late does not mean recent", "The Basenji is described only from 1617, but its genetic branch has been separate from the others for far longer. A light that rises and fades marks breeds like it. It does not reach a date, because estimates from DNA are very uncertain and do not say when that type of dog appeared."],
+    ["Documented late does not mean recent", "In central Africa the Basenji is described only from 1617, but its genetic branch has been separate from the others for far longer. A light that rises and fades marks breeds like it. It does not reach a date, because estimates from DNA are very uncertain and do not say when that type of dog appeared."],
     ["And recent breeds", "Breeds made by planned crosses, rebuilt, or born on another continent count from the year they were made. The dates of registers such as ENCI and FCI appear in the profile but do not decide the height."],
     ["Why the scale is compressed", "If every year took the same space, the German Shepherd (127 years) and the Italian guardians (at least 2,060) would be squashed at the bottom, far below the wolves. So each equal step in height multiplies the years by the same number."],
     ["Ancient does not mean pure", "That today’s breeds descend from ancient dogs without a break is hardly ever proven. The profile says when there is evidence and when there is none."],

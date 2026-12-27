@@ -5,12 +5,9 @@ lupo-iberico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	h
 lupo-arabo	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-artico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-nordoccidentale	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
-lupo-messicano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
-lupo-orientale	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-balcanico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-scandinavo	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-iraniano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
-lupo-pamir	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 lupo-cinese	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 cane-villaggio-centroasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
 cane-villaggio-estasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
@@ -54,7 +51,7 @@ groenendael	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wi
 tervuren	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wikipedia.org/wiki/Belgian_Shepherd
 bouvier-ardennes	founding	std	1923			Wikipedia (en), "Bouvier des Ardennes"	https://en.wikipedia.org/wiki/Bouvier_des_Ardennes
 bouvier-flandres	founding	std	1912			Wikipedia (en), "Bouvier des Flandres"	https://en.wikipedia.org/wiki/Bouvier_des_Flandres
-clc	founding	born	1955			Wikipedia (en), "Czechoslovakian Wolfdog"	https://en.wikipedia.org/wiki/Czechoslovakian_Wolfdog
+clc	founding	born	1958			Caniglia et al. 2018, BMC Genomics	https://doi.org/10.1186/s12864-018-4916-2
 dutch-shepherd	founding	std	1898			Wikipedia (en), "Dutch Shepherd"	https://en.wikipedia.org/wiki/Dutch_Shepherd
 hovawart	founding	reg	1937			Wikipedia (en), "Hovawart"	https://en.wikipedia.org/wiki/Hovawart
 saarloos	founding	born	1935			Wikipedia (en), "Saarloos wolfdog"	https://en.wikipedia.org/wiki/Saarloos_wolfdog

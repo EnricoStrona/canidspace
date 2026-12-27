@@ -63,7 +63,11 @@ since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
 # Nothing found: a plausible order of magnitude, declared as an assumption.
 ASSUMED = {"carolina-dog": 500, "zerdava": 150, "catalburun": 150, "hallefors": 60,
            # far older than the other wolves (Hennelly et al. 2021, 10.1111/mec.16127): drawn beside them, the notes say so
-           "lupo-indiano": 25000, "lupo-tibetano": 25000}
+           "lupo-indiano": 25000, "lupo-tibetano": 25000,
+           # not covered by Loog et al. 2020, which dates the other wolves
+           "lupo-messicano": 25000, "lupo-orientale": 25000, "lupo-pamir": 25000,
+           # no year of their own in any source: that of the breed they come from, or of the sister breed
+           "mini-bull": 175, "teddy-roosevelt": 105, "anglo-francais-tricolore": 150}
 def age_of(i):
     r, k = ages.get(i), breed_types.get(i)
     club = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}

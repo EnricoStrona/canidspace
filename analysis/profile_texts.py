@@ -106,7 +106,7 @@ def age(i, r, p, types):
         t = types.get(r.get("ageType"))
         if t: known.insert(0, t["says"])
         else: assert p["age"], f"{i}: no type and no ~ sentence"
-        if t and r.get("ageRecord"): known.append((f"Di questa razza in particolare la prima traccia trovata è del {abs(r['ageRecord'])}.", f"For this very breed the first trace we found is from {abs(r['ageRecord'])}."))
+        if t and r.get("ageRecord") and not p["age"]: known.append((f"Di questa razza in particolare la prima traccia trovata è del {abs(r['ageRecord'])}.", f"For this very breed the first trace we found is from {abs(r['ageRecord'])}."))
         if r["ageContinuity"] == "dna":
             known.append((f"Il legame con i cani di oggi è sostenuto anche dal DNA antico, per circa gli ultimi {r['ageDnaYears']:,} anni.".replace(",", ".", 1) if r["ageDnaYears"] >= 1000 else f"Il legame con i cani di oggi è sostenuto anche dal DNA antico, per circa gli ultimi {r['ageDnaYears']} anni.",
                           f"The tie with today's dogs is also supported by ancient DNA, for about the last {r['ageDnaYears']:,} years."))
@@ -115,7 +115,9 @@ def age(i, r, p, types):
         elif r["ageContinuity"] == "plausible":
             if not p["guess"]: guess.append(PLAUSIBLE[sum(map(ord, i)) % len(PLAUSIBLE)])
         else:
-            if t: guess.append(t["weak"])
+            # an entry with its own "~" and "?" lines explains the weak link itself
+            if t and t["weak"] and not (p["age"] and p["guess"]): guess.append(t["weak"])
+            assert guess or p["guess"], f"{i}: weak link without a reason"
             if not p["guess"]: guess.append(("Il legame con i cani di oggi resta quindi un'ipotesi debole.", "The tie with today's dogs is therefore a weak hypothesis."))
         if year and r["ageEvent"] != "born":
             what = {"std": ("Il primo standard ufficiale è del", "The first official standard dates to"), "club": ("Il primo club di razza è del", "The first breed club dates to"),
@@ -126,8 +128,13 @@ def age(i, r, p, types):
             known.insert(0, ("È una stima dal DNA: circa 25.000 anni fa i lupi di oggi hanno cominciato a separarsi tra loro.", "It is an estimate from DNA: about 25,000 years ago today's wolves began to separate from each other."))
             guess.append(("Non è l'età della specie, che è molto più antica.", "It is not the age of the species, which is far older."))
         else:
-            known.insert(0, ("È una stima dal DNA: dice da quando questa popolazione è separata dalle altre.", "It is an estimate from DNA: it tells how long this population has been separate from the others."))
+            known.insert(0, ("È una stima dal DNA: circa 4.000 anni fa, dopo un incrocio tra antenati occidentali e orientali, si è stabilizzata la linea europea da cui vengono molti cani di oggi.", "It is an estimate from DNA: about 4,000 years ago, after western and eastern ancestors had mixed, the European lineage from which many of today's dogs come became stable.") if i == "cane-villaggio-europeo" else
+                         ("È una stima dal DNA: 11.000 anni fa le grandi linee dei cani erano già divise in almeno cinque rami.", "It is an estimate from DNA: 11,000 years ago the great lineages of dogs had already split into at least five branches."))
+            guess.append(("Lo studio non data questa popolazione in particolare.", "The study does not date this population in particular."))
             guess.append(("Le stime di questo tipo hanno margini ampi, di migliaia di anni.", "Estimates of this kind have wide margins, of thousands of years."))
+    elif i.startswith("lupo"):
+        out = ("non dice se vale anche per questa popolazione", "does not say whether they hold for this population too") if i == "lupo-pamir" else ("non comprende questa popolazione", "does not include this population")
+        guess.append((f"Mostriamo i 25.000 anni degli altri lupi, ma lo studio che li stima {out[0]}: per lei il valore è solo un ordine di grandezza.", f"We show the 25,000 years of the other wolves, but the study that estimates them {out[1]}: here the value is only an order of magnitude."))
     else:
         guess.append(("Non abbiamo trovato né un documento né uno studio che ne dia l'età. Il valore mostrato è solo un ordine di grandezza, scelto da noi.", "We found neither a document nor a study that gives its age. The value shown is only an order of magnitude, chosen by us."))
     return both(*known), both(*guess, *p["guess"])
@@ -158,9 +165,11 @@ def lineage(i, row):
                  }.get(i, ("sia gli studi pubblicati sia il nostro DNA.", "both published studies and our DNA show it."))
         lead = tuple(a + " " + b for a, b in zip(long, proof))
     else:
-        lead = ("Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza è un risultato solo nostro.",
-                "In our data its branch is as separate from those of the European breeds as the breeds that studies call the most distinct. For this breed the result is only ours.")
+        lead = ("Nei nostri dati il suo ramo è separato da quelli delle razze europee quanto le razze che gli studi indicano come più distinte. Per questa razza ci basiamo solo sui nostri dati.",
+                "In our data its branch is as separate from those of the European breeds as the breeds that studies call the most distinct. For this breed we rely on our data alone.")
     when = SPLIT.get(i) or ("Non abbiamo trovato uno studio che dica da quando.", "We found no study that says since when.")
+    if i in ("azawakh", "tibetan-spaniel", "central-asian"):   # within 0.002 of the limit, which is a convention
+        lead = lead[0] + " Il valore è però al limite della soglia che abbiamo scelto.", lead[1] + " The value, though, is at the edge of the threshold we chose."
     end = ("Separato non vuol dire più antico come razza: vuol dire che si è mescolato poco con le razze europee.", "Separate does not mean older as a breed: it means that it has mixed little with the European breeds.")
     links = [(TREE_SOURCE[row["doi"]], row["doi"])] if row["doi"] else []
     links += [SPLIT_SOURCE[i]] if i in SPLIT_SOURCE else []

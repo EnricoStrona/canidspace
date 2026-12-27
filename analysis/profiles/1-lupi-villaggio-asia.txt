@@ -7,8 +7,8 @@ This is the wolf of the Italian peninsula. In the 1970s fewer than a hundred wer
 !Talenti e colleghi (2018) hanno cercato tratti di DNA in comune tra questi lupi e il Lupo Italiano, la razza che secondo il suo creatore ne discende: non ne hanno trovati in modo significativo.
 !Talenti and colleagues (2018) looked for stretches of DNA shared by these wolves and the Lupo Italiano, the breed said by its creator to descend from them: they found no significant sharing.
 @lupo-iberico|Iberian wolf
-Vive nel nord-ovest della Spagna e nel nord del Portogallo, separato da oltre un secolo dagli altri lupi europei.
-It lives in north-western Spain and northern Portugal, cut off from the other European wolves for more than a century.
+Vive nel nord-ovest della Spagna e nel nord del Portogallo, a lungo isolato dagli altri lupi europei.
+It lives in north-western Spain and northern Portugal, long isolated from the other European wolves.
 !I due lupi del nostro campione vengono dal Portogallo.
 !The two wolves in our sample come from Portugal.
 @lupo-arabo|Arabian wolf
@@ -169,10 +169,10 @@ The dog of the Ainu people, in northern Japan. It is thought to come from dogs t
 @japanese-chin|Japanese Chin
 Piccolo cane da compagnia, da tenere in braccio. Lo chiamano anche spaniel giapponese, ma nei dati non è vicino agli spaniel.
 A small lap and companion dog. It is also called the Japanese Spaniel, but in the data it is not close to spaniels.
-~Una cronaca giapponese ricorda nel 732 un cane donato alla corte dal regno coreano di Silla.
-~A Japanese chronicle records for 732 a dog given to the court by the Korean kingdom of Silla.
-?Che fosse piccolo e antenato del Chin lo hanno dedotto autori successivi.
-?That it was small, and an ancestor of the Chin, was inferred by later authors.
+~In Giappone una cronaca ricorda nel 732 un cane donato alla corte dal regno coreano di Silla.
+~In Japan a chronicle records for 732 a dog given to the court by the Korean kingdom of Silla.
+?Che il cane del 732 fosse piccolo, venisse da quelli cinesi e fosse antenato del Chin lo hanno dedotto autori successivi: il legame è debole.
+?That the dog of 732 was small, came from the Chinese ones and was an ancestor of the Chin was inferred by later authors: the tie is weak.
 @kai-ken|Kai Ken
 Cane tigrato di taglia media delle montagne di Kai, in Giappone, dove è protetto come monumento nazionale. È raro anche in patria.
 A medium-sized brindle dog from the mountains of Kai, in Japan, where it is protected as a national monument. It is rare even at home.
