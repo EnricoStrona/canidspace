@@ -10,6 +10,8 @@ export type Sheet = "none" | "atlas" | "dossier";
 type CanisState = {
   mode: NavMode;
   selected: number | null;
+  /** Antenato di cui sono aperte le note. */
+  ancient: string | null;
   hovered: number | null;
   query: string;
   groups: CladeId[];
@@ -27,6 +29,7 @@ type CanisState = {
   setMode: (mode: NavMode) => void;
   setHovered: (index: number | null) => void;
   select: (index: number | null, frame?: boolean) => void;
+  setAncient: (ancient: string | null) => void;
   setQuery: (query: string) => void;
   toggleGroup: (clade: CladeId) => void;
   clearGroups: () => void;
@@ -61,6 +64,7 @@ function applyFilter(state: CanisState, next: Partial<Pick<CanisState, "groups" 
 export const useCanis = create<CanisState>((set) => ({
   mode: "orbit",
   selected: null,
+  ancient: null,
   hovered: null,
   query: "",
   groups: [],
@@ -80,10 +84,13 @@ export const useCanis = create<CanisState>((set) => ({
   select: (selected, frame) =>
     set((state) => ({
       selected,
+      ancient: null,
       focusToken: frame && selected != null ? state.focusToken + 1 : state.focusToken,
       mode: frame && selected != null ? "orbit" : state.mode,
       sheet: selected == null && state.sheet === "dossier" ? "none" : state.sheet,
     })),
+  // Si apre senza razze selezionate, così la sagoma è in vista.
+  setAncient: (ancient) => set((state) => (ancient ? { ancient, selected: null, sheet: state.sheet === "dossier" ? "none" : state.sheet } : { ancient })),
   setQuery: (query) => set({ query }),
   toggleGroup: (clade) =>
     set((state) =>

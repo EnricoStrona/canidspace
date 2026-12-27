@@ -65,7 +65,10 @@ const it = {
   legendConfirmed: "confermato dai nostri dati genetici",
   legendUnconfirmed:
     "non confermato: da altri studi, da pochi campioni, dalla storia o solo perché è la più affine del suo gruppo",
-  linksHint: "Scegli una razza per mettere in evidenza solo i suoi legami.",
+  legendDescent: "discendenza da un tipo antico, secondo le fonti storiche",
+  descendsFrom: "Discende da",
+  ancientTypes: "Tipi antichi",
+  linksHint: "Scegli una razza o un tipo antico per mettere in evidenza solo i suoi legami.",
   groupsTitle: "Isola uno o più gruppi",
   all: "Tutti",
   dimOthers: "Mostra gli altri attenuati",
@@ -75,9 +78,19 @@ const it = {
   sort: "Ordina",
   sortName: "Nome",
   noResults: "Nessuna razza con questo filtro.",
-  ancestorLabel: ["Progenitore ipotetico di cane e lupo", "DNA mai sequenziato, circa 15–40 mila anni fa", "l’ovoide copre l’incertezza sull’età"],
+  ancients: {
+    ancestor: {
+      name: "Progenitore di cane e lupo",
+      when: "Ipotetico. Circa 15–40 mila anni fa.",
+      notes: [
+        "Il suo DNA non è mai stato sequenziato e i lupi antichi analizzati finora non sono suoi antenati diretti. Per questo non ha razze affini né distanze.",
+        "L’ovoide copre l’incertezza delle stime, non quanto è vissuta quella popolazione. La posizione sul piano è simbolica.",
+      ],
+      source: { label: "Bergström et al., Nature, 2022", url: "https://doi.org/10.1038/s41586-022-04824-9" },
+    },
+  },
   atlasNote:
-    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. La diversità è un indice da 0 a 1. L’altezza è l’età in anni su scala logaritmica: salire della stessa distanza vuol dire moltiplicare l’età per lo stesso numero. Così stanno insieme i 37 anni del Labradoodle, i 127 del Pastore tedesco, i circa 6.000 del Mastino tibetano e i circa 25.000 dei lupi di oggi. Conta l’età del tipo di cane, non la data dei registri come ENCI e FCI: i guardiani italiani stanno a circa 2.060 anni perché Varrone descrive già cani bianchi da gregge nel 37 a.C., i levrieri europei a circa 1.880 per la descrizione di Arriano. È un’età minima: il tipo può essere più antico. Che le razze di oggi discendano senza interruzioni da quei cani è plausibile, ma non è dimostrato per ognuna. Le razze create di recente contano dall’anno di creazione; dove non abbiamo trovato nulla l’età è un’ipotesi, ed è scritto nella scheda. I lupi stanno tutti all’età del loro antenato comune; alcune popolazioni, come quella italiana, si sono separate dopo, circa 10.500 anni fa. Sono linee piene i legami confermati dai nostri dati: almeno 3 cani analizzati per parte e una parentela molto sopra il livello abituale di entrambe le razze. Le linee tratteggiate non superano questa prova. Un legame indica DNA in comune, non chi discende da chi. Accanto ai lupi, l’ovoide tratteggiato è il progenitore ipotetico di cane e lupo: nessuno ha mai sequenziato il suo DNA, i lupi antichi analizzati finora non sono suoi antenati diretti (Bergström et al., Nature, 2022) e le stime sulla sua età vanno all’incirca da 15 a 40 mila anni fa. L’ovoide copre tutto l’intervallo ed è più largo a 30 mila anni, poco sopra i lupi. La sua altezza è l’incertezza delle stime, non quanto è vissuta quella popolazione. I 25 mila anni dei lupi non sono l’età della specie, molto più antica: dicono quando i lupi di oggi hanno cominciato a separarsi tra loro, poco dopo la separazione dai cani. Per questo le due quote sono vicine. La posizione sul piano è simbolica.",
+    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. La diversità è un indice da 0 a 1. L’altezza è l’età in anni su scala logaritmica: salire della stessa distanza vuol dire moltiplicare l’età per lo stesso numero. Così stanno insieme i 37 anni del Labradoodle, i 127 del Pastore tedesco, i circa 6.000 del Mastino tibetano e i circa 25.000 dei lupi di oggi. Conta l’età del tipo di cane, non la data dei registri come ENCI e FCI: i guardiani italiani stanno a circa 2.060 anni perché Varrone descrive già cani bianchi da gregge nel 37 a.C., i levrieri europei a circa 1.880 per la descrizione di Arriano. È un’età minima: il tipo può essere più antico. Che le razze di oggi discendano senza interruzioni da quei cani è plausibile, ma non è dimostrato per ognuna. Le razze create di recente contano dall’anno di creazione; dove non abbiamo trovato nulla l’età è un’ipotesi, ed è scritto nella scheda. I lupi stanno tutti all’età del loro antenato comune; alcune popolazioni, come quella italiana, si sono separate dopo, circa 10.500 anni fa. Sono linee piene i legami confermati dai nostri dati: almeno 3 cani analizzati per parte e una parentela molto sopra il livello abituale di entrambe le razze. Le linee tratteggiate non superano questa prova. Un legame indica DNA in comune, non chi discende da chi. Le tre sagome tratteggiate fra le razze sono tipi antichi descritti da fonti storiche: i cani bianchi da gregge, i levrieri d’Oriente e il vertragus, il levriero dei Celti. Scegliendone una compaiono, a puntini dorati, le linee verso le razze che ne discendono secondo quelle fonti. Accanto ai lupi, l’ovoide tratteggiato è il progenitore ipotetico di cane e lupo: nessuno ha mai sequenziato il suo DNA, i lupi antichi analizzati finora non sono suoi antenati diretti (Bergström et al., Nature, 2022) e le stime sulla sua età vanno all’incirca da 15 a 40 mila anni fa. L’ovoide copre tutto l’intervallo ed è più largo a 30 mila anni, poco sopra i lupi. La sua altezza è l’incertezza delle stime, non quanto è vissuta quella popolazione. I 25 mila anni dei lupi non sono l’età della specie, molto più antica: dicono quando i lupi di oggi hanno cominciato a separarsi tra loro, poco dopo la separazione dai cani. Per questo le due quote sono vicine. La posizione sul piano è simbolica.",
   dossier: "Scheda",
   position: "Posizione nel piano",
   lineageAntiquity: "Età",
@@ -174,7 +187,10 @@ const en: Dictionary = {
   legendConfirmed: "confirmed by our genetic data",
   legendUnconfirmed:
     "not confirmed: from other studies, few samples, history, or only the closest breed in its group",
-  linksHint: "Choose a breed to highlight only its links.",
+  legendDescent: "descent from an ancient type, by historical sources",
+  descendsFrom: "Descends from",
+  ancientTypes: "Ancient types",
+  linksHint: "Choose a breed or an ancient type to highlight only its links.",
   groupsTitle: "Isolate one or more groups",
   all: "All",
   dimOthers: "Show the others dimmed",
@@ -184,9 +200,19 @@ const en: Dictionary = {
   sort: "Sort",
   sortName: "Name",
   noResults: "No breed matches this filter.",
-  ancestorLabel: ["Hypothetical ancestor of dogs and wolves", "DNA never sequenced, about 15–40 thousand years ago", "the ovoid spans the uncertainty of its age"],
+  ancients: {
+    ancestor: {
+      name: "Ancestor of dogs and wolves",
+      when: "Hypothetical. About 15–40 thousand years ago.",
+      notes: [
+        "Its DNA has never been sequenced and the ancient wolves analysed so far are not its direct ancestors. It therefore has no closest breeds and no distances.",
+        "The ovoid spans the uncertainty of the estimates, not how long that population lived. Its position on the plane is symbolic.",
+      ],
+      source: { label: "Bergström et al., Nature, 2022", url: "https://doi.org/10.1038/s41586-022-04824-9" },
+    },
+  },
   atlasNote:
-    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Diversity is an index from 0 to 1. Height is age in years on a logarithmic scale: rising by the same distance multiplies the age by the same number. This fits together the 37 years of the Labradoodle, the 127 of the German Shepherd, the roughly 6,000 of the Tibetan Mastiff and the roughly 25,000 of living wolves. What counts is the age of the type of dog, not the date of registries such as ENCI and FCI: the Italian guardians stand at about 2,060 years because Varro already describes white flock-guarding dogs in 37 BC, the European sighthounds at about 1,880 from Arrian’s description. It is a minimum age: the type may be older. That today’s breeds descend from those dogs without a break is plausible but not proven for each. Breeds made recently count from the year they were made; where nothing was found the age is an assumption, and the profile says so. All wolves stand at the age of their common ancestor; some populations, such as the Italian one, split later, about 10,500 years ago. Solid lines are links confirmed by our data: at least 3 animals analysed on each side and kinship far above the usual level of both entries. Dashed lines do not pass this test. A link means shared DNA, not who descends from whom. Beside the wolves, the dashed ovoid is the hypothetical ancestor of dogs and wolves: its DNA has never been sequenced, the ancient wolves analysed so far are not its direct ancestors (Bergström et al., Nature, 2022) and estimates of its age run from roughly 15 to 40 thousand years ago. The ovoid covers the whole range and is widest at 30 thousand years, just above the wolves. Its height is the uncertainty of the estimates, not how long that population lived. The 25 thousand years of the wolves are not the age of the species, which is far older: they say when living wolves began to separate from each other, soon after they separated from dogs. This is why the two heights are close. Its position on the plane is symbolic.",
+    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Diversity is an index from 0 to 1. Height is age in years on a logarithmic scale: rising by the same distance multiplies the age by the same number. This fits together the 37 years of the Labradoodle, the 127 of the German Shepherd, the roughly 6,000 of the Tibetan Mastiff and the roughly 25,000 of living wolves. What counts is the age of the type of dog, not the date of registries such as ENCI and FCI: the Italian guardians stand at about 2,060 years because Varro already describes white flock-guarding dogs in 37 BC, the European sighthounds at about 1,880 from Arrian’s description. It is a minimum age: the type may be older. That today’s breeds descend from those dogs without a break is plausible but not proven for each. Breeds made recently count from the year they were made; where nothing was found the age is an assumption, and the profile says so. All wolves stand at the age of their common ancestor; some populations, such as the Italian one, split later, about 10,500 years ago. Solid lines are links confirmed by our data: at least 3 animals analysed on each side and kinship far above the usual level of both entries. Dashed lines do not pass this test. A link means shared DNA, not who descends from whom. The three dashed outlines among the breeds are ancient types described by historical sources: the white flock guardians, the eastern sighthounds and the vertragus, the Celtic greyhound. Choosing one shows, in gold dots, the lines to the breeds that descend from it according to those sources. Beside the wolves, the dashed ovoid is the hypothetical ancestor of dogs and wolves: its DNA has never been sequenced, the ancient wolves analysed so far are not its direct ancestors (Bergström et al., Nature, 2022) and estimates of its age run from roughly 15 to 40 thousand years ago. The ovoid covers the whole range and is widest at 30 thousand years, just above the wolves. Its height is the uncertainty of the estimates, not how long that population lived. The 25 thousand years of the wolves are not the age of the species, which is far older: they say when living wolves began to separate from each other, soon after they separated from dogs. This is why the two heights are close. Its position on the plane is symbolic.",
   dossier: "Profile",
   position: "Position on the plane",
   lineageAntiquity: "Age",

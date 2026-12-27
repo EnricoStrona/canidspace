@@ -19,7 +19,10 @@ import {
 } from "@/data/breeds";
 import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
 import { connected, reachable, visibility } from "@/components/canis/focus";
-import { Ancestor, ancestorFramePoint } from "@/components/canis/Ancestor";
+import { Ancestors } from "@/components/canis/Ancestor";
+import { AncientTypes } from "@/components/canis/AncientTypes";
+import { DESCENT_COLOR, ancientTypeOf, descendants } from "@/data/ancient-types";
+import { MARKS, ancestorFramePoint, ancientAt, markPoint } from "@/components/canis/ancient";
 import {
   FRAGMENT_SHADER,
   VERTEX_SHADER,
@@ -168,7 +171,7 @@ function Particles() {
     uniforms.uMotion!.value = reduced.current ? 0 : 1;
     const { now, goal } = levels.current;
     const { selected, hovered } = snapshot;
-    const key = [selected, hovered, snapshot.linkMode, snapshot.groups, snapshot.hideOthers, snapshot.query].join("|");
+    const key = [selected, snapshot.ancient, hovered, snapshot.linkMode, snapshot.groups, snapshot.hideOthers, snapshot.query].join("|");
     if (key !== levels.current.key) {
       levels.current.key = key;
       visibility(snapshot).forEach((level, index) => {
@@ -284,6 +287,7 @@ function Links() {
       snapshot.hideOthers,
       normalizeQuery(snapshot.query),
       selected,
+      snapshot.ancient,
       hovered,
     ].join("|");
     if (next === signature.current) return;
@@ -293,7 +297,9 @@ function Links() {
     const active = selected ?? hovered;
     const pointed = selected != null && hovered !== selected ? hovered : null;
     const tiers: Record<Tier, Link[]> = { discreto: [], evidente: [], attivo: [], puntato: [] };
-    if (linkMode !== "nascosti") {
+    // Con un tipo antico aperto si vede solo la sua discendenza (Descent).
+    const descent = selected == null && descendants(snapshot.ancient).length > 0;
+    if (linkMode !== "nascosti" && !descent) {
       for (const link of LINKS) {
         if (active != null && (link.a === active || link.b === active)) {
           if (isHidden(link.a, snapshot) || isHidden(link.b, snapshot)) continue;
@@ -321,6 +327,61 @@ function Links() {
       ))}
     </group>
   );
+}
+
+/** Discendenza dai tipi antichi: puntini dorati, solo per il tipo aperto o per la razza selezionata. */
+function Descent() {
+  const scale = useCanis((state) => state.antiquityScale);
+  const selected = useCanis((state) => state.selected);
+  const ancient = useCanis((state) => state.ancient);
+  const groups = useCanis((state) => state.groups);
+  const hideOthers = useCanis((state) => state.hideOthers);
+  const linkMode = useCanis((state) => state.linkMode);
+  const line = useMemo(() => {
+    const dotted = fatLines("tratti");
+    dotted.material.vertexColors = false;
+    dotted.material.color.set(DESCENT_COLOR);
+    dotted.material.linewidth = 3;
+    dotted.material.dashSize = 0.16;
+    dotted.material.gapSize = 0.26;
+    return dotted;
+  }, []);
+  useEffect(
+    () => () => {
+      line.geometry.dispose();
+      line.material.dispose();
+    },
+    [line],
+  );
+  useEffect(() => {
+    const id = selected == null ? ancient : ancientTypeOf(selected)?.id;
+    const mark = id ? MARKS.get(id) : undefined;
+    const ends = selected == null ? descendants(ancient) : [selected];
+    const positions: number[] = [];
+    if (mark && (selected == null || linkMode !== "nascosti")) {
+      for (const index of ends) {
+        if (isHidden(index, { groups, hideOthers })) continue;
+        positions.push(...markPoint(mark, mark.widest, scale).toArray(), ...breedPosition(BREEDS[index]!, scale));
+      }
+    }
+    line.visible = positions.length > 0;
+    if (!line.visible) return;
+    line.geometry.dispose();
+    line.geometry = new LineSegmentsGeometry();
+    line.geometry.setPositions(positions);
+    line.computeLineDistances();
+  }, [line, scale, selected, ancient, groups, hideOthers, linkMode]);
+  useFrame(({ camera }) => {
+    if (line.visible) line.material.dashScale = DASH_DISTANCE / Math.max(1, camera.position.distanceTo(spotOf(line)));
+  });
+  return <primitive object={line} />;
+}
+
+const middle = new THREE.Vector3();
+/** Centro delle linee, per dare ai puntini la stessa grandezza a ogni zoom. */
+function spotOf(line: FatLines): THREE.Vector3 {
+  if (!line.geometry.boundingSphere) line.geometry.computeBoundingSphere();
+  return middle.copy(line.geometry.boundingSphere?.center ?? middle.set(0, 0, 0));
 }
 
 function AntiquityAxis() {
@@ -392,8 +453,8 @@ function CladeLabels() {
   const scale = useCanis((state) => state.antiquityScale);
   const groups = useCanis((state) => state.groups);
   const query = useCanis((state) => state.query);
-  // Con una razza selezionata contano i nomi delle razze collegate.
-  const idle = useCanis((state) => state.selected == null);
+  // Con una razza o un tipo antico in primo piano contano i nomi delle razze collegate.
+  const idle = useCanis((state) => state.selected == null && descendants(state.ancient).length === 0);
   const visible = new Set(
     BREEDS.filter((_, index) => isMatch(index, { groups, query })).map((breed) => breed.clade),
   );
@@ -430,7 +491,7 @@ function NearbyNames() {
     wait.current = 0.2;
     const state = useCanis.getState();
     const near: { index: number; score: number }[] = [];
-    if (state.selected == null && !state.intro) {
+    if (state.selected == null && descendants(state.ancient).length === 0 && !state.intro) {
       BREEDS.forEach((breed, index) => {
         const point = spot.current.set(...breedPosition(breed, state.antiquityScale));
         const distance = point.distanceTo(camera.position);
@@ -528,7 +589,8 @@ function Markers() {
   const groups = useCanis((state) => state.groups);
   const hideOthers = useCanis((state) => state.hideOthers);
   const linkMode = useCanis((state) => state.linkMode);
-  const names = connected({ selected, groups, hideOthers, linkMode });
+  const ancient = useCanis((state) => state.ancient);
+  const names = connected({ selected, ancient, groups, hideOthers, linkMode });
   if (hovered != null && hovered !== selected && !names.includes(hovered)) names.push(hovered);
   return (
     <group>
@@ -713,8 +775,11 @@ function CameraRig() {
               snapshot.select(snapshot.hovered, false);
             }
           } else {
-            const hit = snapshot.hovered;
+            const rect = element.getBoundingClientRect();
+            const ancient = ancientAt(event.clientX - rect.left, event.clientY - rect.top, rect.width, rect.height, perspective, snapshot.antiquityScale, snapshot.selected);
+            const hit = ancient ? null : snapshot.hovered;
             snapshot.select(hit, false);
+            if (ancient) snapshot.setAncient(ancient);
             if (hit != null) {
               const position = breedPosition(BREEDS[hit]!, snapshot.antiquityScale);
               scratch.current.desiredTarget.set(position[0], position[1], position[2]);
@@ -880,6 +945,8 @@ function CameraRig() {
       const points = indices.map((index) => new THREE.Vector3(...breedPosition(BREEDS[index]!, state.antiquityScale)));
       const ancestor = ancestorFramePoint(indices, state.antiquityScale);
       if (ancestor) points.push(new THREE.Vector3(...ancestor));
+      const open = state.ancient ? MARKS.get(state.ancient) : undefined;
+      if (open) points.push(markPoint(open, open.high, state.antiquityScale));
       const view = frameView(points, desiredPhi.current, desiredTheta.current, perspective, freeSpan(gl.domElement));
       bag.desiredTarget.copy(view.target);
       desiredRadius.current = clamp(view.radius, 12, MAX_RADIUS);
@@ -1081,7 +1148,9 @@ function Scene() {
       <Links />
       <Particles />
       <AntiquityAxis />
-      <Ancestor />
+      <Ancestors />
+      <AncientTypes />
+      <Descent />
       <CladeLabels />
       <NearbyNames />
       <Markers />

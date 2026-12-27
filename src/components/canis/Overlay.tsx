@@ -19,6 +19,7 @@ import { isHidden, isMatch } from "@/components/canis/filter";
 import { useGeneticDistance } from "@/components/canis/genetic";
 import { flightStick } from "@/components/canis/input";
 import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
+import { ANCIENT_TYPES, ancientTypeOf, descendants } from "@/data/ancient-types";
 import { APP_NAME, REPO_URL } from "@/lib/app-info";
 import { RELEASES, VERSION } from "@/lib/changelog";
 import {
@@ -436,8 +437,23 @@ function Atlas({ open }: { open: boolean }) {
             <li>
               <i className="line-key is-dashed" /> {t.legendUnconfirmed}
             </li>
+            <li>
+              <i className="line-key is-descent" /> {t.legendDescent}
+            </li>
           </ul>
           <p className="caption">{t.linksHint}</p>
+        </section>
+        <section className="control" aria-labelledby="ancient-title">
+          <h3 id="ancient-title">{t.ancientTypes}</h3>
+          <ul className="ancient-list">
+            {ANCIENT_TYPES.map(({ id, note }) => (
+              <li key={id}>
+                <button type="button" className="text-link" onClick={() => showAncient(id)}>
+                  {note[lang].name}
+                </button>
+              </li>
+            ))}
+          </ul>
         </section>
         <section className="control" aria-labelledby="groups-title">
           <h3 id="groups-title">{t.groupsTitle}</h3>
@@ -563,6 +579,14 @@ function Atlas({ open }: { open: boolean }) {
   );
 }
 
+/** Apre un tipo antico e lo inquadra con le razze che ne discendono. */
+function showAncient(id: string) {
+  const api = useCanis.getState();
+  api.setAncient(id);
+  api.frameBreeds(descendants(id));
+  api.setSheet("none");
+}
+
 function Dossier({ open }: { open: boolean }) {
   const t = useT();
   const lang = useLang();
@@ -576,6 +600,7 @@ function Dossier({ open }: { open: boolean }) {
   const geneticDistance = useGeneticDistance(breed?.id, other?.id);
   if (!breed || selected == null) return null;
   const linked = linkedBreeds(selected);
+  const parent = ancientTypeOf(selected);
   const text = breedText(breed, lang);
   const info = provenance(breed);
   // Un piano non può rispettare tutte le distanze: se ci sono, valgono quelle genetiche.
@@ -623,6 +648,15 @@ function Dossier({ open }: { open: boolean }) {
           {breed.ageSource ? (
             <p className="provenance">
               {t.ageSource}: <a href={breed.ageSource.url} target="_blank" rel="noreferrer">{breed.ageSource.label}</a>
+            </p>
+          ) : null}
+          {parent ? (
+            <p className="provenance">
+              {t.descendsFrom}:{" "}
+              <button type="button" className="text-link" onClick={() => showAncient(parent.id)}
+              >
+                {parent.note[lang].name}
+              </button>
             </p>
           ) : null}
           <Meter label={t.internalDiversity} value={breed.diversity} word={word(diversityWord(breed.diversity), lang)} status={info.diversityStatus} color={CLADES[breed.clade].color} />

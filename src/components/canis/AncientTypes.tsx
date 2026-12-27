@@ -1,0 +1,25 @@
+import { AncientShape } from "@/components/canis/AncientShape";
+import { isMatch } from "@/components/canis/filter";
+import { useCanis } from "@/components/canis/store";
+import { ANCIENT_TYPES, descendants, type AncientType, DESCENT_COLOR } from "@/data/ancient-types";
+import { ANTIQUITY_SPAN, BREEDS, ageHeight, breedPosition } from "@/data/breeds";
+
+/** Sopra le razze derivate: la base è la prima descrizione, la cima il limite più antico. */
+function shapeOf({ id, youngest, oldest }: AncientType) {
+  const points = descendants(id).map((index) => breedPosition(BREEDS[index]!, 1));
+  const mean = (axis: 0 | 2) => points.reduce((sum, point) => sum + point[axis], 0) / points.length;
+  const low = ageHeight(youngest) * ANTIQUITY_SPAN;
+  const high = ageHeight(oldest) * ANTIQUITY_SPAN;
+  return { x: mean(0), z: mean(2), low, widest: low + (high - low) * 0.45, high, radius: 1.3 };
+}
+
+const SHAPES = ANCIENT_TYPES.map((type) => ({ type, shape: shapeOf(type) }));
+
+/** I tipi antichi da cui discendono alcune razze. Se filtri o ricerca tolgono le razze, spariscono con loro. */
+export function AncientTypes() {
+  const groups = useCanis((state) => state.groups);
+  const query = useCanis((state) => state.query);
+  return SHAPES.filter(({ type }) => descendants(type.id).some((index) => isMatch(index, { groups, query }))).map(({ type, shape }) => (
+    <AncientShape key={type.id} id={type.id} color={DESCENT_COLOR} minor {...shape} note={type.note} />
+  ));
+}

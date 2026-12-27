@@ -1,4 +1,5 @@
 import { Component, useEffect, useState, type ComponentType, type ReactNode } from "react";
+import { AncientCard } from "@/components/canis/AncientCard";
 import { Overlay } from "@/components/canis/Overlay";
 
 
@@ -35,6 +36,7 @@ function CanisApp() {
         {failed ? <p className="boot-msg">{failed}</p> : View ? <View /> : <p className="boot-msg">Apro il campo…</p>}
       </div>
       <Overlay />
+      <AncientCard />
     </main>
   );
 }

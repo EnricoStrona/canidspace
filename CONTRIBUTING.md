@@ -21,6 +21,7 @@
 |---|---|
 | Origin or period of a breed | `analysis/origins_checked.tsv` or `analysis/first_version_checked.tsv` |
 | Age of a breed (height) | `analysis/types.tsv` (types of dog and their oldest source) and `analysis/breed_types.tsv` (which breed belongs to which type); `analysis/ages.tsv` holds DNA dates and kennel club dates |
+| Ancient types drawn as outlines, and their descendants | `src/data/ancient-types.ts` |
 | Links | `analysis/confirm_links.py` (the test) and `analysis/state.json` (hand-picked pairs); run the script, then `npm run catalogue` |
 | Name of a breed | `analysis/new_entries.txt`, or `old_it.json` and `old_en.json` |
 | Description | `analysis/edits.json` (Italian first, then English) |

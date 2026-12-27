@@ -18,7 +18,7 @@ Ages run from 37 years (Labradoodle) to about 25,000 (living wolves), so a plain
 
 The age is that of the **type of dog** a breed belongs to, not the date on which a kennel club recognised it. Until version 1.7.0 club dates decided the height of many breeds. That was wrong: it put the Maremmano at 102 years and the Greyhound at 150. Club dates are now shown in the profile only. The age is one of four kinds:
 
-- **Age of the type** (194): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself when that is all we found. The types are in `analysis/types.tsv`, the breeds assigned to them in `analysis/breed_types.tsv`. It is a **minimum**: a type is older than its first description.
+- **Age of the type** (194): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself when that is all we found. The types are in `analysis/types.tsv`, the breeds assigned to them in `analysis/breed_types.tsv`. It is a **minimum**: a type is older than its first description. "Oldest possible" in the table is our own estimate of an upper limit and does not affect the height.
 - **Estimate from DNA** (43): the split of that population or of its lineage in a published study. Living wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329)); dingo and New Guinea singing dog 8,300 ([Zhang et al. 2020](https://doi.org/10.1038/s41467-020-14515-6)); sled dogs 9,500 ([Sinding et al. 2020](https://doi.org/10.1126/science.aaz8599)); Chow Chow 8,300, used also for Shar-Pei and Akita, which that study groups with it ([Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9)); Tibetan Mastiff about 6,000 ([Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982)); other village dogs 11,000 (Bergström et al. 2020), European ones 10,000 ([Wang et al. 2016](https://doi.org/10.1038/cr.2015.147)); African dogs between 7,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)) and 14,000 ([Liu et al. 2018](https://www.documentation.ird.fr/hor/fdi:010072064)). Where only an interval exists we use its geometric middle: 2,000 to 11,000 for native East Asian dogs (Ahn et al. 2023), 500 to 11,000 for Canaan Dog and Samoyed ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) for the lower end, Bergström et al. 2020 for the upper).
 - **Year the breed was made** (63): breeds from known crosses or planned selection, such as the Labradoodle or the German Shepherd. For some of them the first standard or club of the time stands in for the year. Dates come mostly from English Wikipedia articles read on 27 December 2026.
 - **Assumed** (74): nothing found. Modern breeds are put at 150 years, because most were made in the Victorian era or later ([vonHoldt et al. 2010](https://doi.org/10.1038/nature08837); [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109)); breeds known to be recent at 60 or 20; undated populations of Asia, Africa and the Middle East at 2,300, the middle of 500 to 11,000.
@@ -55,6 +55,20 @@ The age is that of the **type of dog** a breed belongs to, not the date on which
 **What the type does not prove.** That white dogs guarded flocks in Roman Italy is documented. That the Maremmano descends from them without a break is plausible and widely accepted, but no DNA study we found dates it. Genetics gives partial support: [Coutinho-Lima et al. 2024](https://doi.org/10.1016/j.isci.2024.110396) find that European livestock guardians fit the ancestry of a 4,700-year-old dog from Germany, that guardian lineages evolved separately for millennia, and that there was no single ancestor. Sighthounds too arose more than once ([study of 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10401622)). In a few cases genetics points to recent remaking: the present Maltese and its relatives may go back to a bottleneck about two centuries ago, and the Irish Wolfhound was rebuilt in the 19th century largely from the Deerhound. The assignment of a breed to a type is our judgement.
 
 **Limits.** These dates do not measure the same event, and the DNA dates depend on the mutation rate and on the calibration: the Tibetan Mastiff figure becomes about 13,900 years if dogs and wolves are taken to have split 35,000 rather than 15,000 years ago. All wolves are drawn at the age of their common ancestor, although some populations split later (the Italian, Iberian and Balkan ones about 10,500 years ago, [Silva et al. 2020](https://doi.org/10.1098/rspb.2020.1206)). A breed far apart in a genetic tree is not necessarily old: isolation and few founders have the same effect (Larson et al. 2012).
+
+## Ancient types and descent
+
+Three dashed golden outlines among the breeds are types of dog known from historical sources. They are drawings, not entries: they have no DNA, no distances and are not counted.
+
+| Type | Breeds shown as its descendants | Source |
+|---|---|---|
+| White flock guardians | Maremma, Abruzzese, Sila, Mannara | [Varro, De re rustica II, 9](https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html); Columella, through [Encyclopaedia Romana](https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html) |
+| Eastern sighthounds | Saluki, Sloughi, Afghan Hound, Tazi | Clutton-Brock 1989 and Allsen 2006, through [Wikipedia](https://en.wikipedia.org/wiki/Saluki) |
+| Vertragus, the Celtic greyhound | Greyhound, Galgo, Deerhound, Irish Wolfhound | [Arrian, On Coursing](https://gutenberg.org/ebooks/78013) |
+
+The golden dotted lines mean descent according to these sources: same work and same region. **They are not a result of our DNA data**, which measure kinship and not who descends from whom, and we found no DNA study that dates an unbroken descent. The choice is ours and deliberately short: other breeds share the age of a type (see above) without a line, because the region differs or the source is weaker. The Irish Wolfhound was rebuilt in the 19th century, largely from the Deerhound.
+
+The base of an outline is the first description found; the top is the "oldest possible" age of the table above, our estimate and not a date from a source. Its place on the plane is the mean of its descendants.
 
 ## The hypothetical ancestor
 
@@ -159,7 +173,7 @@ Le età vanno dai 37 anni del Labradoodle ai circa 25.000 dei lupi di oggi. Su u
 
 L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in cui un registro come ENCI o FCI l'ha riconosciuta. Fino alla versione 1.7.0 quelle date decidevano l'altezza di molte razze. Era sbagliato: il Maremmano risultava di 102 anni e il Greyhound di 150. Ora le date dei registri si leggono solo nella scheda. L'età è di quattro tipi:
 
-- **Età del tipo** (194 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, quando non c'è altro. È un'età **minima**: un tipo è più antico della sua prima descrizione.
+- **Età del tipo** (194 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, quando non c'è altro. È un'età **minima**: un tipo è più antico della sua prima descrizione. "Al massimo", nella tabella, è una nostra stima del limite superiore e non cambia l'altezza.
 - **Stima dal DNA** (43 voci): la separazione di quella popolazione o della sua linea in uno studio pubblicato. Le fonti sono nella sezione inglese.
 - **Anno di creazione** (63 voci): razze nate da incroci noti o da una selezione programmata, come il Labradoodle o il Pastore tedesco. Per alcune vale il primo standard o club dell'epoca.
 - **Ipotesi** (74 voci): non abbiamo trovato nulla. Le razze moderne sono messe a 150 anni, quelle note come recenti a 60 o 20, le popolazioni non datate di Asia, Africa e Medio Oriente a 2.300.
@@ -196,6 +210,20 @@ L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in 
 **Che cosa il tipo non dimostra.** Che cani bianchi facessero la guardia alle greggi nell'Italia romana è documentato. Che il Maremmano discenda da loro senza interruzioni è plausibile e largamente accettato, ma non abbiamo trovato uno studio del DNA che lo dati. La genetica dà un sostegno parziale: secondo [Coutinho-Lima e colleghi, 2024](https://doi.org/10.1016/j.isci.2024.110396) i guardiani europei sono compatibili con l'ascendenza di un cane di 4.700 anni fa trovato in Germania, le linee di guardiani si sono evolute separate per millenni e non c'è un antenato unico. Anche i levrieri sono nati più di una volta. In pochi casi il DNA o la storia indicano una ricostruzione recente, come per il Maltese e per l'Irish Wolfhound. L'assegnazione di una razza a un tipo è un nostro giudizio.
 
 Queste date non misurano tutte lo stesso evento, e quelle dal DNA dipendono dalla taratura: i circa 6.000 anni del Mastino tibetano diventano circa 13.900 se la separazione tra cane e lupo si pone a 35.000 anni fa invece che a 15.000. I lupi stanno tutti all'età del loro antenato comune, anche se alcune popolazioni, come quella italiana, si sono separate dopo.
+
+## Tipi antichi e discendenza
+
+Le tre sagome dorate e tratteggiate fra le razze sono tipi di cane noti da fonti storiche. Sono disegni, non voci: non hanno DNA né distanze e non entrano nel conteggio.
+
+| Tipo | Razze indicate come discendenti |
+|---|---|
+| Cani bianchi da gregge | Maremmano, Abruzzese, Sila, Mannara |
+| Levrieri d'Oriente | Saluki, Sloughi, Levriero afgano, Tazi |
+| Vertragus, levriero dei Celti | Greyhound, Galgo, Deerhound, Irish Wolfhound |
+
+Le fonti sono nella sezione inglese. Le linee a puntini dorati indicano la discendenza secondo quelle fonti: stesso lavoro e stessa regione. **Non sono un risultato dei nostri dati genetici**, che misurano la parentela e non chi discende da chi, e non abbiamo trovato uno studio del DNA che dati una discendenza continua. La scelta è nostra ed è volutamente breve: altre razze hanno l'età di un tipo senza una linea, perché la regione è diversa o la fonte è più debole. L'Irish Wolfhound è stato ricostruito nell'Ottocento, in gran parte dal Deerhound.
+
+La base della sagoma è la prima descrizione trovata; la cima è l'età "al massimo" della tabella sopra, una nostra stima e non una data presa da una fonte. La posizione sul piano è la media delle razze discendenti.
 
 ## Il progenitore ipotetico
 

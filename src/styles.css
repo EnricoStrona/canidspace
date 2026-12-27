@@ -525,6 +525,31 @@ input[type="range"]::-moz-range-thumb {
   border-top: 1px dashed var(--color-muted);
 }
 
+.line-key.is-descent {
+  border-top: 3px dotted #e8b64c;
+}
+
+.ancient-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ancient-list .text-link {
+  min-height: 32px;
+}
+
+.text-link {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #e8b64c;
+  font: inherit;
+  text-align: left;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
 .lang-switch button {
   min-width: 40px;
   justify-content: center;
@@ -1126,5 +1151,57 @@ input[type="range"]::-moz-range-thumb {
   .intro-card,
   .hover-chip {
     transition: none;
+  }
+}
+
+.ancient-card {
+  position: fixed;
+  z-index: 6;
+  right: 12px;
+  top: 76px;
+  width: min(340px, calc(100vw - 24px));
+  max-height: calc(100dvh - 100px);
+  overflow: auto;
+  padding: 16px;
+  border: 1px solid #2c313d;
+  border-radius: 14px;
+  background: rgba(20, 22, 28, 0.96);
+  color: #f3f1ec;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.ancient-card header {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.ancient-card h2 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.ancient-card p {
+  margin: 10px 0 0;
+}
+
+.ancient-card .ancient-when {
+  color: #c8c2b6;
+}
+
+.ancient-card a {
+  display: inline-block;
+  margin-top: 12px;
+  color: #c8c2b6;
+  text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+  .ancient-card {
+    top: auto;
+    bottom: 12px;
+    max-height: 55dvh;
   }
 }

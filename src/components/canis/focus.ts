@@ -1,3 +1,4 @@
+import { descendants } from "@/data/ancient-types";
 import { BREEDS } from "@/data/breeds";
 import { isHidden, isMatch, type ViewFilter } from "@/components/canis/filter";
 import { isConfirmed, linkedBreeds } from "@/components/canis/links";
@@ -15,13 +16,16 @@ const FADED = 0.24;
 
 export type FocusState = ViewFilter & {
   selected: number | null;
+  /** Antenato o tipo antico aperto. */
+  ancient: string | null;
   hovered: number | null;
   linkMode: "nascosti" | "discreti" | "evidenti";
 };
 
-/** Razze collegate a quella selezionata e visibili con i filtri attuali. */
+/** Razze collegate a quella selezionata, o derivate dal tipo antico aperto, e visibili con i filtri attuali. */
 export function connected(state: Omit<FocusState, "hovered" | "query">): number[] {
-  if (state.selected == null || state.linkMode === "nascosti") return [];
+  if (state.selected == null) return descendants(state.ancient).filter((index) => !isHidden(index, state));
+  if (state.linkMode === "nascosti") return [];
   return linkedBreeds(state.selected)
     .map(({ index }) => index)
     .filter((index) => !isHidden(index, state));
@@ -40,6 +44,7 @@ export function visibility(state: FocusState): number[] {
   return BREEDS.map((_, index) => {
     if (isHidden(index, state)) return 0;
     if (index === state.selected) return FULL;
+    if (state.selected == null && near.size > 0) return near.has(index) ? FULL : index === state.hovered ? LINKED : FADED;
     if (state.selected == null) return index === state.hovered || isMatch(index, state) ? FULL : DIM;
     if (index === state.hovered) return LINKED;
     if (!near.has(index)) return FADED;

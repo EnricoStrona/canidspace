@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.9.0",
+    date: "2026-12-27",
+    it: ["Tre tipi antichi come sagome dorate: cani bianchi da gregge, levrieri d’Oriente e vertragus. Scegliendone uno si vedono le razze che ne discendono.", "Del progenitore di cane e lupo si vede solo il nome: le note si aprono con un clic."],
+    en: ["Three ancient types as golden outlines: white flock guardians, eastern sighthounds and the vertragus. Choosing one shows the breeds that descend from it.", "Only the name of the ancestor of dogs and wolves is shown: its notes open with a click."],
+  },
+  {
     version: "1.8.0",
     date: "2026-12-27",
     it: ["L’altezza è l’età del tipo di cane, da fonti storiche o dal DNA: guardiani, levrieri e altri tipi antichi salgono.", "Le date di ENCI, FCI e altri registri restano solo nella scheda."],
