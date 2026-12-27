@@ -76,7 +76,7 @@ Entries of the first version, origin and period / Voci della prima versione, ori
 - Canadian Kennel Club, Welsh Terrier page (1): [link](<https://www.ckc.ca/en/Choosing-a-Dog/Choosing-a-Breed/Terriers/Welsh-Terrier>)
 - Genetic Diversity and Signatures of Selection in 15 Chinese Indigenous Dog Breeds, 2019, Frontiers in Genetics (1): [link](<https://doi.org/10.3389/fgene.2019.01174>)
 
-Wolf notes / Note sui lupi: [Hennelly et al. 2021](https://doi.org/10.1111/mec.16127), [Wheeldon et al. 2010](https://doi.org/10.1111/j.1365-294X.2010.04818.x), [Loog et al. 2020](https://doi.org/10.1111/mec.15329) (abstracts read / letti i riassunti).
+Wolf notes / Note sui lupi: [Hennelly et al. 2021](https://doi.org/10.1111/mec.16127), [Wheeldon et al. 2010](https://doi.org/10.1111/j.1365-294X.2010.04818.x), [Loog et al. 2020](https://doi.org/10.1111/mec.15329) (Loog: full text / testo completo; the others: abstracts / gli altri: riassunti).
 
 ## Ages / Età
 

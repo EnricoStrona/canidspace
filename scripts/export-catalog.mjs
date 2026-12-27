@@ -30,6 +30,7 @@ const doc = {
     prima_testimonianza: b.ageRecord,
     certezza_fonte: b.ageCertainty,
     continuita: b.ageContinuity,
+    anni_dna_antico: b.ageDnaYears,
     fonte_eta: b.ageSource,
     diversita: b.diversity,
     origine: b.origin,

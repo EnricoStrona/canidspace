@@ -288,12 +288,12 @@
   "Ancient name, modern population. Haplotypes shared with the Cirneco dell'Etna date to about 1950. The FCI recognised the Cirneco in 1956 and the Pharaoh Hound in 1963 (Talenti 2018)."
  ],
  "lupo-indiano": [
-  "Lupo delle pianure indiane. Linea antica: gli studi sul genoma lo collocano alla base degli altri lupi grigi. Se sia più antico anche del lupo himalayano è discusso.",
-  "Wolf of the Indian plains. An ancient lineage: genome studies place it at the base of the other grey wolves. Whether it is also older than the Himalayan wolf is debated."
+  "Lupo delle pianure indiane. Linea antica: gli studi sul genoma lo collocano alla base degli altri lupi grigi. Se sia più antico anche del lupo himalayano è discusso. L’altezza è quella degli altri lupi solo per semplicità: questa linea è molto più antica (Hennelly et al., 2021).",
+  "Wolf of the Indian plains. An ancient lineage: genome studies place it at the base of the other grey wolves. Whether it is also older than the Himalayan wolf is debated. It is drawn at the height of the other wolves only for simplicity: this lineage is much older (Hennelly et al., 2021)."
  ],
  "lupo-orientale": [
-  "Lupo del Canada orientale. Si discute se sia una specie a sé, una sottospecie o il frutto di incroci col coyote. I lupi dei Grandi Laghi occidentali sono considerati incroci fra lupo grigio e lupo orientale.",
-  "Wolf of eastern Canada. Whether it is a separate species, a subspecies or the result of crossing with coyotes is debated. Western Great Lakes wolves are regarded as crosses between grey and eastern wolves."
+  "Lupo del Canada orientale. Si discute se sia una specie a sé, una sottospecie o il frutto di incroci col coyote. I lupi dei Grandi Laghi occidentali sono considerati incroci fra lupo grigio e lupo orientale. Per questo i 25.000 anni sono solo indicativi.",
+  "Wolf of eastern Canada. Whether it is a separate species, a subspecies or the result of crossing with coyotes is debated. Western Great Lakes wolves are regarded as crosses between grey and eastern wolves. For this reason the 25,000 years are only indicative."
  ],
  "gsd": [
   "Standard 1899, ma gli aplotipi che condivide con diverse razze europee e mediterranee risalgono al 1859–1867, prima della razza (Talenti 2018). Il Lupo Italiano gli sta addosso e non ha traccia di lupo appenninico.",
@@ -314,5 +314,9 @@
  "pastore-sila": [
   "Seme della transumanza a sud del Maremmano, sotto le soglie di razza o varietà. Nei dati è affine agli altri guardiani italiani ma anche al Pastore tedesco, più di quanto il piano mostri. Aplotipi anche col Rottweiler (Talenti 2018).",
   "Seed of transhumance south of the Maremma, below the thresholds for a breed or a variety. In the data it is related to the other Italian guardians but also to the German Shepherd, more than the plane shows. It also shares haplotypes with the Rottweiler (Talenti 2018)."
+ ],
+ "lupo-tibetano": [
+  "Il 'lupo dell'Himalaya', a volte trattato come specie distinta (C. himalayensis). Lignaggio tra i più profondi del complesso del lupo grigio. L’altezza è quella degli altri lupi solo per semplicità: questa linea è molto più antica (Hennelly et al., 2021).",
+  "Sometimes treated as a separate species (C. himalayensis). Among the deepest lineages of the grey wolf complex. It is drawn at the height of the other wolves only for simplicity: this lineage is much older (Hennelly et al., 2021)."
  ]
 }

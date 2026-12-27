@@ -344,22 +344,13 @@
       "clade_label": "Lupi",
       "antichita": 0.9404,
       "eta_anni": 25000,
-      "tipo_eta": "lineage",
-      "intervallo_eta": [
-        14000,
-        33000
-      ],
-      "certezza_fonte": "medium",
-      "fonte_eta": {
-        "label": "Loog et al. 2020, Molecular Ecology",
-        "url": "https://doi.org/10.1111/mec.15329"
-      },
+      "tipo_eta": "assumed",
       "diversita": 0.76,
       "origine": "Subcontinente indiano",
       "formazione": "C. l. pallipes, selvatico",
       "x": -22.909999999999997,
       "z": -39.86,
-      "nota": "Lupo delle pianure indiane. Linea antica: gli studi sul genoma lo collocano alla base degli altri lupi grigi. Se sia più antico anche del lupo himalayano è discusso.",
+      "nota": "Lupo delle pianure indiane. Linea antica: gli studi sul genoma lo collocano alla base degli altri lupi grigi. Se sia più antico anche del lupo himalayano è discusso. L’altezza è quella degli altri lupi solo per semplicità: questa linea è molto più antica (Hennelly et al., 2021).",
       "stato_posizione": "estimate",
       "stato_diversita": "estimate",
       "campioni": 0,
@@ -372,22 +363,13 @@
       "clade_label": "Lupi",
       "antichita": 0.9404,
       "eta_anni": 25000,
-      "tipo_eta": "lineage",
-      "intervallo_eta": [
-        14000,
-        33000
-      ],
-      "certezza_fonte": "medium",
-      "fonte_eta": {
-        "label": "Loog et al. 2020, Molecular Ecology",
-        "url": "https://doi.org/10.1111/mec.15329"
-      },
+      "tipo_eta": "assumed",
       "diversita": 0.74,
       "origine": "Tibet, Himalaya",
       "formazione": "C. l. chanco, selvatico",
       "x": -21.72,
       "z": -34.800000000000004,
-      "nota": "Il 'lupo dell'Himalaya', a volte trattato come specie distinta (C. himalayensis). Lignaggio tra i più profondi del complesso del lupo grigio.",
+      "nota": "Il 'lupo dell'Himalaya', a volte trattato come specie distinta (C. himalayensis). Lignaggio tra i più profondi del complesso del lupo grigio. L’altezza è quella degli altri lupi solo per semplicità: questa linea è molto più antica (Hennelly et al., 2021).",
       "stato_posizione": "estimate",
       "stato_diversita": "estimate",
       "campioni": 0,
@@ -499,7 +481,7 @@
       "formazione": "C. l. lycaon, selvatico",
       "x": -31.099999999999998,
       "z": -36.7,
-      "nota": "Lupo del Canada orientale. Si discute se sia una specie a sé, una sottospecie o il frutto di incroci col coyote. I lupi dei Grandi Laghi occidentali sono considerati incroci fra lupo grigio e lupo orientale.",
+      "nota": "Lupo del Canada orientale. Si discute se sia una specie a sé, una sottospecie o il frutto di incroci col coyote. I lupi dei Grandi Laghi occidentali sono considerati incroci fra lupo grigio e lupo orientale. Per questo i 25.000 anni sono solo indicativi.",
       "stato_posizione": "estimate",
       "stato_diversita": "estimate",
       "campioni": 0,
@@ -712,11 +694,11 @@
       "nome": "Cane di villaggio africano",
       "clade": "villaggio",
       "clade_label": "Cani di villaggio",
-      "antichita": 0.7579,
-      "eta_anni": 5925,
+      "antichita": 0.7621,
+      "eta_anni": 6125,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        6125,
         7000
       ],
       "tipo_antico": "village-africa",
@@ -883,12 +865,13 @@
       "eta_anni": 9525,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        9525,
         12000
       ],
       "tipo_antico": "sled-dog",
       "certezza_fonte": "medium",
       "continuita": "dna",
+      "anni_dna_antico": 9500,
       "fonte_eta": {
         "label": "Sinding et al. 2020, Science",
         "url": "https://doi.org/10.1126/science.aaz8599"
@@ -915,12 +898,13 @@
       "eta_anni": 3275,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        3275,
         8300
       ],
       "tipo_antico": "dingo",
       "certezza_fonte": "high",
       "continuita": "dna",
+      "anni_dna_antico": 2700,
       "fonte_eta": {
         "label": "Balme et al. 2018, Scientific Reports",
         "url": "https://doi.org/10.1038/s41598-018-28324-x"
@@ -947,7 +931,7 @@
       "eta_anni": 3275,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        3275,
         8300
       ],
       "tipo_antico": "dingo",
@@ -979,7 +963,7 @@
       "eta_anni": 1806,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1806,
         4700
       ],
       "tipo_antico": "dog-han-china",
@@ -1012,7 +996,7 @@
       "eta_anni": 1806,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1806,
         4700
       ],
       "tipo_antico": "dog-han-china",
@@ -1046,7 +1030,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1078,7 +1062,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1110,7 +1094,7 @@
       "eta_anni": 728,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        728,
         6000
       ],
       "tipo_antico": "mastiff-tibet",
@@ -1143,12 +1127,13 @@
       "eta_anni": 9525,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        9525,
         12000
       ],
       "tipo_antico": "sled-dog",
       "certezza_fonte": "high",
       "continuita": "dna",
+      "anni_dna_antico": 9500,
       "fonte_eta": {
         "label": "Sinding et al. 2020, Science",
         "url": "https://doi.org/10.1126/science.aaz8599"
@@ -1175,12 +1160,13 @@
       "eta_anni": 9525,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        9525,
         12000
       ],
       "tipo_antico": "sled-dog",
       "certezza_fonte": "medium",
       "continuita": "dna",
+      "anni_dna_antico": 9500,
       "fonte_eta": {
         "label": "Sinding et al. 2020, Science",
         "url": "https://doi.org/10.1126/science.aaz8599"
@@ -1208,12 +1194,13 @@
       "eta_anni": 9525,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        9525,
         12000
       ],
       "tipo_antico": "sled-dog",
       "certezza_fonte": "medium",
       "continuita": "dna",
+      "anni_dna_antico": 9500,
       "fonte_eta": {
         "label": "Sinding et al. 2020, Science",
         "url": "https://doi.org/10.1126/science.aaz8599"
@@ -1270,7 +1257,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        435,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -1303,7 +1290,7 @@
       "eta_anni": 1402,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1402,
         2200
       ],
       "tipo_antico": "lapdog-china",
@@ -1337,7 +1324,7 @@
       "eta_anni": 1402,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1402,
         2200
       ],
       "evento_eta": "reg",
@@ -1480,12 +1467,12 @@
       "eta_anni": 4875,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4875,
         7000
       ],
       "tipo_antico": "dog-southeast-asia",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "ANU Press, ch. 15 (archaeology of dogs in Southeast Asia and Oceania)",
         "url": "https://press-files.anu.edu.au/downloads/press/n2320/html/ch15.xhtml"
@@ -1512,7 +1499,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1572,7 +1559,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1632,7 +1619,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1664,7 +1651,7 @@
       "eta_anni": 304,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        304,
         1500
       ],
       "tipo_antico": "lapdog-tibet",
@@ -1724,7 +1711,7 @@
       "eta_anni": 1426,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1426,
         3000
       ],
       "tipo_antico": "dog-japan",
@@ -1784,7 +1771,7 @@
       "eta_anni": 304,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        304,
         1500
       ],
       "tipo_antico": "lapdog-tibet",
@@ -1817,7 +1804,7 @@
       "eta_anni": 304,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        304,
         1500
       ],
       "tipo_antico": "lapdog-tibet",
@@ -1850,7 +1837,7 @@
       "eta_anni": 1806,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1806,
         3000
       ],
       "tipo_antico": "sighthound-china",
@@ -1878,19 +1865,15 @@
       "nome": "Basenji",
       "clade": "oriente",
       "clade_label": "Africa e Medio Oriente",
-      "antichita": 0.7579,
-      "eta_anni": 5925,
+      "antichita": 0.3171,
+      "eta_anni": 183,
       "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        7000
-      ],
-      "tipo_antico": "village-africa",
-      "certezza_fonte": "low",
-      "continuita": "weak",
+      "prima_testimonianza": 1843,
+      "certezza_fonte": "medium",
+      "continuita": "plausible",
       "fonte_eta": {
-        "label": "Wikipedia, African village dog",
-        "url": "https://en.wikipedia.org/wiki/African_village_dog"
+        "label": "Wikipedia, Basenji",
+        "url": "https://en.wikipedia.org/wiki/Basenji"
       },
       "diversita": 0.33,
       "origine": "Congo",
@@ -1914,7 +1897,7 @@
       "eta_anni": 2475,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2475,
         7000
       ],
       "tipo_antico": "pariah-levant",
@@ -1946,7 +1929,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -1979,7 +1962,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -2012,7 +1995,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -2045,7 +2028,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -2078,7 +2061,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
@@ -2110,12 +2093,12 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Aristotele, Historia animalium IX, 1",
         "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html"
@@ -2142,12 +2125,12 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Aristotele, Historia animalium IX, 1",
         "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html"
@@ -2175,7 +2158,7 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
@@ -2208,7 +2191,7 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
@@ -2241,12 +2224,12 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Aristotele, Historia animalium IX, 1",
         "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html"
@@ -2273,12 +2256,12 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Aristotele, Historia animalium IX, 1",
         "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html"
@@ -2305,7 +2288,7 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
@@ -2337,7 +2320,7 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "evento_eta": "reg",
@@ -2399,7 +2382,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -2431,12 +2414,12 @@
       "eta_anni": 2375,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2375,
         6000
       ],
       "tipo_antico": "guardian-east",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Aristotele, Historia animalium IX, 1",
         "url": "https://classics.mit.edu/Aristotle/history_anim.9.ix.html"
@@ -2484,7 +2467,7 @@
       "eta_anni": 4025,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        4025,
         6000
       ],
       "tipo_antico": "sighthound-east",
@@ -2516,7 +2499,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "evento_eta": "reg",
@@ -2551,7 +2534,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2606,7 +2589,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        456,
+        471,
         3000
       ],
       "evento_eta": "reg",
@@ -2641,7 +2624,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2673,7 +2656,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2705,7 +2688,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2737,7 +2720,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        352,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2770,7 +2753,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "evento_eta": "reg",
@@ -2804,7 +2787,7 @@
       "eta_anni": 471,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        471,
         3000
       ],
       "tipo_antico": "spitz-nordic",
@@ -2836,7 +2819,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        576,
         2000
       ],
       "evento_eta": "std",
@@ -2871,7 +2854,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        262,
+        576,
         2000
       ],
       "tipo_antico": "spitz-german",
@@ -2934,23 +2917,19 @@
       "nome": "American Eskimo Dog",
       "clade": "spitz",
       "clade_label": "Spitz tedeschi e volpini",
-      "antichita": 0.4624,
-      "eta_anni": 576,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        2000
-      ],
-      "tipo_antico": "spitz-german",
+      "antichita": 0.2698,
+      "eta_anni": 126,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1900,
       "certezza_fonte": "low",
-      "continuita": "weak",
       "fonte_eta": {
-        "label": "Beckmann 1895, Geschichte und Beschreibung der Rassen des Hundes II",
-        "url": "https://archive.org/details/geschichteundbes2beck"
+        "label": "Wikipedia, American Eskimo Dog",
+        "url": "https://en.wikipedia.org/wiki/American_Eskimo_Dog"
       },
       "diversita": 0.5,
       "origine": "Stati Uniti (origine non verificata)",
-      "formazione": "Tipo tradizionale",
+      "formazione": "Nascita della razza, 1900",
       "x": -18.28,
       "z": -15.02,
       "nota": "6 cani analizzati. Nei dati le voci più affini sono Spitz giapponese, Samoiedo e Spitz tedesco grande.",
@@ -2970,7 +2949,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        576,
         2000
       ],
       "tipo_antico": "spitz-german",
@@ -3002,7 +2981,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        576,
         2000
       ],
       "evento_eta": "club",
@@ -3036,7 +3015,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        576,
         2000
       ],
       "tipo_antico": "spitz-german",
@@ -3127,7 +3106,7 @@
       "eta_anni": 827,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        827,
         2500
       ],
       "tipo_antico": "podengo",
@@ -3160,7 +3139,7 @@
       "eta_anni": 2475,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2475,
         4000
       ],
       "evento_eta": "std",
@@ -3196,7 +3175,7 @@
       "eta_anni": 827,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        827,
         2500
       ],
       "evento_eta": "std",
@@ -3230,7 +3209,7 @@
       "eta_anni": 827,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        827,
         2500
       ],
       "tipo_antico": "podengo",
@@ -3262,12 +3241,13 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
       "certezza_fonte": "high",
       "continuita": "dna",
+      "anni_dna_antico": 700,
       "fonte_eta": {
         "label": "Arriano, Cynegeticus",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -3353,7 +3333,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        499,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
@@ -3383,21 +3363,15 @@
       "nome": "Levriero irlandese",
       "clade": "levriero",
       "clade_label": "Levrieri europei",
-      "antichita": 0.6121,
-      "eta_anni": 1876,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        4000
-      ],
-      "evento_eta": "club",
-      "anno": 1885,
-      "tipo_antico": "sighthound-europe",
+      "antichita": 0.3032,
+      "eta_anni": 164,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1862,
       "certezza_fonte": "medium",
-      "continuita": "weak",
       "fonte_eta": {
-        "label": "Arriano, Cynegeticus",
-        "url": "https://gutenberg.org/ebooks/78013"
+        "label": "Wikipedia, Irish Wolfhound",
+        "url": "https://en.wikipedia.org/wiki/Irish_Wolfhound"
       },
       "diversita": 0.41,
       "origine": "Irlanda",
@@ -3422,14 +3396,14 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         4000
       ],
       "evento_eta": "reg",
       "anno": 1874,
       "tipo_antico": "sighthound-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Arriano, Cynegeticus",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -3457,12 +3431,13 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
       "certezza_fonte": "high",
       "continuita": "dna",
+      "anni_dna_antico": 700,
       "fonte_eta": {
         "label": "Arriano, Cynegeticus",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -3489,7 +3464,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        197,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
@@ -3522,12 +3497,12 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         4000
       ],
       "tipo_antico": "sighthound-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Arriano, Cynegeticus",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -3554,7 +3529,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        776,
+        1876,
         4000
       ],
       "evento_eta": "book",
@@ -3562,7 +3537,7 @@
       "tipo_antico": "sighthound-europe",
       "prima_testimonianza": 1250,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Arriano, Cynegeticus",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -3645,11 +3620,11 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
@@ -3677,11 +3652,11 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
@@ -3710,7 +3685,7 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        204,
+        741,
         1080
       ],
       "evento_eta": "reg",
@@ -3743,21 +3718,15 @@
       "nome": "Australian Shepherd",
       "clade": "pastore",
       "clade_label": "Pastori britannici",
-      "antichita": 0.4944,
-      "eta_anni": 741,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1080
-      ],
-      "evento_eta": "club",
-      "anno": 1957,
-      "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "antichita": 0.3122,
+      "eta_anni": 176,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1850,
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
-        "url": "https://archive.org/details/welshmedievallaw00howeuoft"
+        "label": "Wikipedia, Australian Shepherd",
+        "url": "https://en.wikipedia.org/wiki/Australian_Shepherd"
       },
       "diversita": 0.61,
       "origine": "Ovest americano",
@@ -3811,13 +3780,13 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "evento_eta": "club",
       "anno": 1925,
       "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
@@ -3846,7 +3815,7 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "evento_eta": "reg",
@@ -3880,11 +3849,11 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
@@ -3913,13 +3882,13 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "evento_eta": "club",
       "anno": 1925,
       "tipo_antico": "shepherd-britain",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Harleian MS 4353, in Wade-Evans, Welsh Medieval Law",
@@ -3948,14 +3917,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
       "anno": 1892,
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4012,7 +3981,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        245,
+        647,
         2400
       ],
       "evento_eta": "reg",
@@ -4020,7 +3989,7 @@
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1781,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4048,12 +4017,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4080,12 +4049,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4112,12 +4081,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4144,12 +4113,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4205,13 +4174,13 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        176,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1850,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4238,14 +4207,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
       "anno": 1892,
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4272,14 +4241,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
       "anno": 1892,
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4308,14 +4277,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
       "anno": 1892,
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4344,12 +4313,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4404,7 +4373,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         2000
       ],
       "evento_eta": "std",
@@ -4466,7 +4435,7 @@
       "eta_anni": 2415,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2415,
         4000
       ],
       "tipo_antico": "hound-greek",
@@ -4527,7 +4496,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
@@ -4617,12 +4586,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -4649,11 +4618,11 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
@@ -4793,14 +4762,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        439,
+        647,
         2400
       ],
       "evento_eta": "club",
       "anno": 1911,
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1587,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
@@ -4828,14 +4797,14 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        243,
+        647,
         2400
       ],
       "evento_eta": "reg",
       "anno": 1885,
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1783,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
@@ -4865,7 +4834,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "std",
@@ -4899,7 +4868,7 @@
       "eta_anni": 652,
       "tipo_eta": "type",
       "intervallo_eta": [
-        647,
+        652,
         2400
       ],
       "evento_eta": "std",
@@ -4934,7 +4903,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "reg",
@@ -4968,7 +4937,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
@@ -5000,12 +4969,12 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -5032,13 +5001,13 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        275,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1751,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -5066,13 +5035,13 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        225,
+        647,
         2400
       ],
       "tipo_antico": "shepherd-europe",
       "prima_testimonianza": 1801,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Jean de Brie, Le bon berger (ed. Liseux 1879), ch. XLVII",
         "url": "https://archive.org/details/lebonbergeroulev00brie"
@@ -5100,7 +5069,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "reg",
@@ -5134,7 +5103,7 @@
       "eta_anni": 647,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        647,
         2400
       ],
       "evento_eta": "reg",
@@ -5168,7 +5137,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "evento_eta": "std",
@@ -5203,7 +5172,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-italy",
@@ -5235,7 +5204,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-italy",
@@ -5267,7 +5236,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-italy",
@@ -5299,12 +5268,12 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-west",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5331,7 +5300,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        351,
+        2062,
         6000
       ],
       "evento_eta": "std",
@@ -5339,7 +5308,7 @@
       "tipo_antico": "guardian-west",
       "prima_testimonianza": 1675,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5367,13 +5336,13 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        556,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-west",
       "prima_testimonianza": 1470,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5401,14 +5370,14 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "evento_eta": "reg",
       "anno": 1963,
       "tipo_antico": "guardian-west",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5435,7 +5404,7 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        626,
+        2062,
         6000
       ],
       "evento_eta": "reg",
@@ -5443,7 +5412,7 @@
       "tipo_antico": "guardian-west",
       "prima_testimonianza": 1400,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5500,12 +5469,12 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "tipo_antico": "guardian-west",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5532,14 +5501,14 @@
       "eta_anni": 2062,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2062,
         6000
       ],
       "evento_eta": "std",
       "anno": 1946,
       "tipo_antico": "guardian-west",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Varrone e Columella, in Encyclopaedia Romana",
         "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/miscellanea/canes/canes.html"
@@ -5605,8 +5574,8 @@
       "certezza_fonte": "high",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853",
-        "url": "https://en.wikipedia.org/wiki/Appenzeller_Sennenhund"
+        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853, p. 553",
+        "url": "https://archive.org/details/10430809bsb"
       },
       "diversita": 0.43,
       "origine": "Svizzera",
@@ -5643,8 +5612,8 @@
       "certezza_fonte": "high",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853",
-        "url": "https://en.wikipedia.org/wiki/Appenzeller_Sennenhund"
+        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853, p. 553",
+        "url": "https://archive.org/details/10430809bsb"
       },
       "diversita": 0.35,
       "origine": "Svizzera",
@@ -5668,7 +5637,7 @@
       "eta_anni": 1296,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1296,
         2400
       ],
       "tipo_antico": "mastiff",
@@ -5710,8 +5679,8 @@
       "certezza_fonte": "high",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853",
-        "url": "https://en.wikipedia.org/wiki/Appenzeller_Sennenhund"
+        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853, p. 553",
+        "url": "https://archive.org/details/10430809bsb"
       },
       "diversita": 0.34,
       "origine": "Svizzera",
@@ -5745,8 +5714,8 @@
       "certezza_fonte": "high",
       "continuita": "plausible",
       "fonte_eta": {
-        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853",
-        "url": "https://en.wikipedia.org/wiki/Appenzeller_Sennenhund"
+        "label": "Tschudi, Das Thierleben der Alpenwelt, 1853, p. 553",
+        "url": "https://archive.org/details/10430809bsb"
       },
       "diversita": 0.42,
       "origine": "Svizzera",
@@ -5771,7 +5740,7 @@
       "eta_anni": 260,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        260,
         500
       ],
       "tipo_antico": "newfoundland",
@@ -5832,7 +5801,7 @@
       "eta_anni": 260,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        260,
         500
       ],
       "tipo_antico": "newfoundland",
@@ -5980,7 +5949,7 @@
       "eta_anni": 1626,
       "tipo_eta": "type",
       "intervallo_eta": [
-        456,
+        1626,
         2400
       ],
       "tipo_antico": "mastiff-britain",
@@ -6015,7 +5984,7 @@
       "eta_anni": 1966,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1966,
         2500
       ],
       "evento_eta": "reg",
@@ -6051,7 +6020,7 @@
       "eta_anni": 1966,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1966,
         2500
       ],
       "evento_eta": "reg",
@@ -6116,7 +6085,7 @@
       "eta_anni": 1296,
       "tipo_eta": "type",
       "intervallo_eta": [
-        426,
+        1296,
         2400
       ],
       "tipo_antico": "mastiff",
@@ -6216,7 +6185,7 @@
       "anno": 1874,
       "tipo_antico": "bulldog",
       "prima_testimonianza": 1631,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Wikipedia, Bulldog (letter also in Beckmann 1895)",
@@ -6270,25 +6239,19 @@
       "nome": "American Bulldog",
       "clade": "molosso",
       "clade_label": "Mastini e tipi bull",
-      "antichita": 0.4146,
-      "eta_anni": 395,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1000
-      ],
-      "evento_eta": "reg",
-      "anno": 1999,
-      "tipo_antico": "bulldog",
-      "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "antichita": 0.2138,
+      "eta_anni": 81,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1945,
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Wikipedia, Bulldog (letter also in Beckmann 1895)",
-        "url": "https://en.wikipedia.org/wiki/Bulldog"
+        "label": "Wikipedia, American Bulldog",
+        "url": "https://en.wikipedia.org/wiki/American_Bulldog"
       },
       "diversita": 0.51,
       "origine": "Stati Uniti",
-      "formazione": "Primo riconoscimento trovato, 1999",
+      "formazione": "Nascita della razza, 1945",
       "x": 3.33,
       "z": 28.45,
       "nota": "5 cani analizzati. Nei dati le voci più affini sono Boxer, Olde English Bulldogge e Bulldog inglese.",
@@ -6422,7 +6385,7 @@
       "eta_anni": 651,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        651,
         1000
       ],
       "tipo_antico": "dalmatian",
@@ -6513,14 +6476,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "reg",
       "anno": 1934,
       "tipo_antico": "terrier",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
         "url": "https://www.gutenberg.org/ebooks/43452"
@@ -6635,7 +6598,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
@@ -6697,14 +6660,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        236,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1876,
       "tipo_antico": "terrier",
       "prima_testimonianza": 1790,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -6758,13 +6721,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "reg",
       "anno": 1912,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -6793,13 +6756,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1881,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -6828,13 +6791,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1904,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -6949,14 +6912,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        244,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1875,
       "tipo_antico": "terrier",
       "prima_testimonianza": 1782,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7013,13 +6976,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "reg",
       "anno": 1920,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7043,23 +7006,19 @@
       "nome": "Terrier brasiliano",
       "clade": "terrier",
       "clade_label": "Terrier",
-      "antichita": 0.471,
-      "eta_anni": 616,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "tipo_antico": "terrier",
+      "antichita": 0.3122,
+      "eta_anni": 176,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1850,
       "certezza_fonte": "low",
-      "continuita": "weak",
       "fonte_eta": {
-        "label": "Edward of Norwich, The Master of Game",
-        "url": "https://www.gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, Brazilian Terrier",
+        "url": "https://en.wikipedia.org/wiki/Brazilian_Terrier"
       },
       "diversita": 0.54,
       "origine": "Brasile",
-      "formazione": "Tipo tradizionale",
+      "formazione": "Nascita della razza, 1850",
       "x": 1.3600000000000012,
       "z": 46.22,
       "nota": "6 cani analizzati. Nei dati le voci più affini sono Fox Terrier, Bulldog inglese e Fox Terrier a pelo ruvido.",
@@ -7107,14 +7066,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        306,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1875,
       "tipo_antico": "terrier",
       "prima_testimonianza": 1720,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7142,7 +7101,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        190,
         1000
       ],
       "evento_eta": "reg",
@@ -7204,14 +7163,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1879,
       "tipo_antico": "terrier",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
         "url": "https://www.gutenberg.org/ebooks/43452"
@@ -7239,13 +7198,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        179,
+        616,
         1300
       ],
       "tipo_antico": "terrier",
       "prima_testimonianza": 1847,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
         "url": "https://www.gutenberg.org/ebooks/43452"
@@ -7301,13 +7260,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1921,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7335,7 +7294,7 @@
       "eta_anni": 741,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        741,
         1080
       ],
       "evento_eta": "club",
@@ -7455,13 +7414,13 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "club",
       "anno": 1993,
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7485,25 +7444,19 @@
       "nome": "Rat Terrier",
       "clade": "terrier",
       "clade_label": "Terrier",
-      "antichita": 0.471,
-      "eta_anni": 616,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "evento_eta": "reg",
-      "anno": 1999,
-      "tipo_antico": "terrier",
-      "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "antichita": 0.2479,
+      "eta_anni": 106,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1920,
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Edward of Norwich, The Master of Game",
-        "url": "https://www.gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, Rat Terrier",
+        "url": "https://en.wikipedia.org/wiki/Rat_Terrier"
       },
       "diversita": 0.68,
       "origine": "Stati Uniti",
-      "formazione": "Primo riconoscimento trovato, 1999",
+      "formazione": "Nascita della razza, 1920",
       "x": -0.14999999999999858,
       "z": 50.28,
       "nota": "4 cani analizzati. Nei dati le voci più affini sono Fox Terrier, Toy Fox Terrier e Boston Terrier. Diversità interna tra le più alte fra le razze.",
@@ -7580,11 +7533,11 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7612,14 +7565,14 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "reg",
       "anno": 1937,
       "tipo_antico": "terrier",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
         "url": "https://www.gutenberg.org/ebooks/43452"
@@ -7642,25 +7595,19 @@
       "nome": "Teddy Roosevelt Terrier",
       "clade": "terrier",
       "clade_label": "Terrier",
-      "antichita": 0.471,
-      "eta_anni": 616,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "evento_eta": "std",
-      "anno": 1996,
-      "tipo_antico": "terrier",
+      "antichita": 0.2479,
+      "eta_anni": 106,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1920,
       "certezza_fonte": "low",
-      "continuita": "weak",
       "fonte_eta": {
-        "label": "Edward of Norwich, The Master of Game",
-        "url": "https://www.gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, Rat Terrier",
+        "url": "https://en.wikipedia.org/wiki/Rat_Terrier"
       },
       "diversita": 0.72,
       "origine": "Stati Uniti (origine non verificata)",
-      "formazione": "Primo standard, 1996",
+      "formazione": "Nascita della razza, 1920",
       "x": -2.4299999999999997,
       "z": 54.73,
       "nota": "2 cani analizzati: posizione incerta. Nei dati le voci più affini sono American Hairless Terrier, Toy Fox Terrier e Rat Terrier.",
@@ -7708,11 +7655,11 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "tipo_antico": "terrier",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7740,12 +7687,12 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        236,
+        616,
         1300
       ],
       "tipo_antico": "terrier",
       "prima_testimonianza": 1790,
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Edward of Norwich, The Master of Game",
@@ -7773,7 +7720,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         2000
       ],
       "evento_eta": "club",
@@ -7867,7 +7814,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "evento_eta": "reg",
@@ -7901,7 +7848,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        190,
         1000
       ],
       "evento_eta": "club",
@@ -7935,7 +7882,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        190,
         1000
       ],
       "evento_eta": "std",
@@ -7970,7 +7917,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         1300
       ],
       "tipo_antico": "terrier",
@@ -8002,7 +7949,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        190,
         1000
       ],
       "tipo_antico": "pinscher",
@@ -8035,7 +7982,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        190,
         1000
       ],
       "evento_eta": "std",
@@ -8128,7 +8075,7 @@
       "eta_anni": 190,
       "tipo_eta": "type",
       "intervallo_eta": [
-        184,
+        190,
         1000
       ],
       "evento_eta": "std",
@@ -8164,11 +8111,11 @@
       "eta_anni": 651,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        651,
         1300
       ],
       "tipo_antico": "bloodhound",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "John Barbour, The Bruce, book VI",
@@ -8198,7 +8145,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        226,
+        616,
         1000
       ],
       "tipo_antico": "otterhound",
@@ -8227,19 +8174,15 @@
       "nome": "Basset Hound",
       "clade": "segugio",
       "clade_label": "Segugi",
-      "antichita": 0.4353,
-      "eta_anni": 465,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1000
-      ],
-      "tipo_antico": "basset",
-      "certezza_fonte": "high",
-      "continuita": "plausible",
+      "antichita": 0.2936,
+      "eta_anni": 152,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1874,
+      "certezza_fonte": "medium",
       "fonte_eta": {
-        "label": "Jacques du Fouilloux, La Vénerie (text of the 1844 reprint)",
-        "url": "https://archive.org/details/lavnerie00fouigoog"
+        "label": "Wikipedia, Basset Hound",
+        "url": "https://en.wikipedia.org/wiki/Basset_Hound"
       },
       "diversita": 0.51,
       "origine": "Francia / Gran Bretagna",
@@ -8264,7 +8207,7 @@
       "eta_anni": 1811,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1811,
         2500
       ],
       "evento_eta": "club",
@@ -8294,22 +8237,18 @@
       "nome": "Bassotto",
       "clade": "segugio",
       "clade_label": "Segugi",
-      "antichita": 0.5635,
-      "eta_anni": 1278,
+      "antichita": 0.3903,
+      "eta_anni": 326,
       "tipo_eta": "type",
-      "intervallo_eta": [
-        307,
-        2000
-      ],
       "evento_eta": "reg",
       "anno": 1885,
-      "tipo_antico": "earthdog-german",
-      "prima_testimonianza": 1719,
+      "prima_testimonianza": 1700,
       "certezza_fonte": "medium",
       "continuita": "dna",
+      "anni_dna_antico": 300,
       "fonte_eta": {
-        "label": "Lex Baiuvariorum XX, 4 (MGH LL nat. germ. I,5,2), LegIT database, University of Bamberg",
-        "url": "https://legit.germ-ling.uni-bamberg.de/passages/171"
+        "label": "Botigué et al. 2026, Nature",
+        "url": "https://doi.org/10.1038/s41586-026-11383-w"
       },
       "diversita": 0.52,
       "origine": "Germania",
@@ -8334,7 +8273,7 @@
       "eta_anni": 317,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        317,
         1000
       ],
       "evento_eta": "reg",
@@ -8368,7 +8307,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -8400,7 +8339,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -8489,7 +8428,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "reg",
@@ -8523,7 +8462,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        417,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -8556,7 +8495,7 @@
       "eta_anni": 465,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        465,
         1000
       ],
       "evento_eta": "club",
@@ -8590,7 +8529,7 @@
       "eta_anni": 465,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        465,
         1000
       ],
       "tipo_antico": "basset",
@@ -8678,7 +8617,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -8710,7 +8649,7 @@
       "eta_anni": 317,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        317,
         1000
       ],
       "evento_eta": "reg",
@@ -8744,7 +8683,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "reg",
@@ -8778,7 +8717,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "std",
@@ -8868,7 +8807,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         2000
       ],
       "evento_eta": "book",
@@ -8958,7 +8897,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "club",
@@ -8992,7 +8931,7 @@
       "eta_anni": 415,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        415,
         1000
       ],
       "tipo_antico": "hound-nordic",
@@ -9024,7 +8963,7 @@
       "eta_anni": 465,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        465,
         1000
       ],
       "tipo_antico": "basset",
@@ -9056,7 +8995,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -9088,7 +9027,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -9176,7 +9115,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "club",
@@ -9210,7 +9149,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -9270,13 +9209,13 @@
       "eta_anni": 1278,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1278,
         2000
       ],
       "evento_eta": "reg",
       "anno": 1964,
       "tipo_antico": "limehound",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Lex Baiuvariorum XX, 3 (MGH LL nat. germ. I,5,2), LegIT database, University of Bamberg",
@@ -9304,7 +9243,7 @@
       "eta_anni": 616,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        616,
         2000
       ],
       "tipo_antico": "harrier",
@@ -9336,7 +9275,7 @@
       "eta_anni": 2415,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2415,
         4000
       ],
       "evento_eta": "reg",
@@ -9370,7 +9309,7 @@
       "eta_anni": 317,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        317,
         1000
       ],
       "evento_eta": "club",
@@ -9404,7 +9343,7 @@
       "eta_anni": 465,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        465,
         1000
       ],
       "tipo_antico": "basset",
@@ -9437,7 +9376,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -9465,25 +9404,19 @@
       "nome": "Plott Hound",
       "clade": "segugio",
       "clade_label": "Segugi",
-      "antichita": 0.3867,
-      "eta_anni": 317,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1000
-      ],
-      "evento_eta": "reg",
-      "anno": 1946,
-      "tipo_antico": "tree-dog",
+      "antichita": 0.3692,
+      "eta_anni": 276,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1750,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
       "fonte_eta": {
-        "label": "John Lawson, A New Voyage to Carolina (1709)",
-        "url": "https://www.gutenberg.org/ebooks/1838"
+        "label": "Wikipedia, Plott Hound",
+        "url": "https://en.wikipedia.org/wiki/Plott_Hound"
       },
       "diversita": 0.66,
       "origine": "Stati Uniti",
-      "formazione": "Primo riconoscimento trovato, 1946",
+      "formazione": "Nascita della razza, 1750",
       "x": 64.05,
       "z": 22.27,
       "nota": "Un solo cane analizzato: posizione incerta. Nei dati le voci più affini sono Treeing Walker Coonhound, Foxhound americano e Redbone Coonhound.",
@@ -9503,7 +9436,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        181,
+        1876,
         2400
       ],
       "tipo_antico": "hound-celtic",
@@ -9536,7 +9469,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        307,
+        1876,
         2400
       ],
       "evento_eta": "book",
@@ -9544,7 +9477,7 @@
       "tipo_antico": "hound-celtic",
       "prima_testimonianza": 1719,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Arrian, Cynegeticus, ch. III",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -9599,7 +9532,7 @@
       "eta_anni": 468,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        468,
         1000
       ],
       "tipo_antico": "hound-russia",
@@ -9631,14 +9564,14 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1876,
         2400
       ],
       "evento_eta": "club",
       "anno": 1988,
       "tipo_antico": "hound-celtic",
       "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "continuita": "weak",
       "fonte_eta": {
         "label": "Arrian, Cynegeticus, ch. III",
         "url": "https://gutenberg.org/ebooks/78013"
@@ -9693,7 +9626,7 @@
       "eta_anni": 1876,
       "tipo_eta": "type",
       "intervallo_eta": [
-        241,
+        1876,
         2400
       ],
       "evento_eta": "std",
@@ -9756,7 +9689,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "reg",
@@ -9791,7 +9724,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        556,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -9856,7 +9789,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -9888,7 +9821,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "std",
@@ -9950,7 +9883,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -9982,7 +9915,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -10014,7 +9947,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "tipo_antico": "spaniel",
@@ -10064,23 +9997,19 @@
       "nome": "Cesky Fousek",
       "clade": "ferma",
       "clade_label": "Cani da ferma",
-      "antichita": 0.4986,
-      "eta_anni": 766,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "tipo_antico": "bird-dog",
-      "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "antichita": 0.2418,
+      "eta_anni": 101,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1925,
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Albertus Magnus, De animalibus XXII, translated in Arkwright, The Pointer and his Predecessors (1902), p. 6",
-        "url": "https://archive.org/details/pointerhispredec00arkw"
+        "label": "Wikipedia, Bohemian Wirehaired Pointing Griffon",
+        "url": "https://en.wikipedia.org/wiki/Bohemian_Wirehaired_Pointing_Griffon"
       },
       "diversita": 0.62,
       "origine": "Repubblica Ceca",
-      "formazione": "Tipo tradizionale",
+      "formazione": "Nascita della razza, 1925",
       "x": 36.949999999999996,
       "z": -26.560000000000002,
       "nota": "4 cani analizzati. Nei dati le voci più affini sono Bracco tedesco a pelo duro (Drahthaar), Bracco slovacco a pelo ruvido e Pudelpointer.",
@@ -10100,7 +10029,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "tipo_antico": "spaniel",
@@ -10132,7 +10061,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        313,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -10165,7 +10094,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1000
       ],
       "evento_eta": "reg",
@@ -10199,7 +10128,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "std",
@@ -10233,7 +10162,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "book",
@@ -10296,7 +10225,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1000
       ],
       "evento_eta": "reg",
@@ -10331,7 +10260,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1000
       ],
       "tipo_antico": "setter",
@@ -10363,7 +10292,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1000
       ],
       "evento_eta": "std",
@@ -10398,7 +10327,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "reg",
@@ -10433,7 +10362,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "club",
@@ -10463,23 +10392,19 @@
       "nome": "Épagneul de Pont-Audemer",
       "clade": "ferma",
       "clade_label": "Cani da ferma",
-      "antichita": 0.4756,
-      "eta_anni": 639,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "tipo_antico": "spaniel",
+      "antichita": 0.3122,
+      "eta_anni": 176,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1850,
       "certezza_fonte": "low",
-      "continuita": "weak",
       "fonte_eta": {
-        "label": "Gaston Phébus, Livre de chasse, in The Master of Game ch. XVII",
-        "url": "https://gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, Pont-Audemer Spaniel",
+        "url": "https://en.wikipedia.org/wiki/Pont-Audemer_Spaniel"
       },
       "diversita": 0.62,
       "origine": "Francia",
-      "formazione": "Tipo tradizionale",
+      "formazione": "Nascita della razza, 1850",
       "x": 36.83,
       "z": -9.99,
       "nota": "6 cani analizzati. Nei dati le voci più affini sono Épagneul de Saint-Usuge, Épagneul picard e Épagneul bleu de Picardie.",
@@ -10499,7 +10424,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "std",
@@ -10561,7 +10486,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "club",
@@ -10619,23 +10544,19 @@
       "nome": "Piccolo Münsterländer",
       "clade": "ferma",
       "clade_label": "Cani da ferma",
-      "antichita": 0.4756,
-      "eta_anni": 639,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "tipo_antico": "spaniel",
-      "certezza_fonte": "medium",
-      "continuita": "plausible",
+      "antichita": 0.2698,
+      "eta_anni": 126,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1900,
+      "certezza_fonte": "low",
       "fonte_eta": {
-        "label": "Gaston Phébus, Livre de chasse, in The Master of Game ch. XVII",
-        "url": "https://gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, Small Münsterländer",
+        "url": "https://en.wikipedia.org/wiki/Small_Münsterländer"
       },
       "diversita": 0.58,
       "origine": "Germania",
-      "formazione": "Tipo tradizionale",
+      "formazione": "Nascita della razza, 1900",
       "x": 42.61,
       "z": -16.63,
       "nota": "11 cani analizzati. Nei dati le voci più affini sono Grande Münsterländer, Bracco tedesco a pelo corto (Kurzhaar) e Épagneul de Saint-Usuge.",
@@ -10655,7 +10576,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "reg",
@@ -10689,7 +10610,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "tipo_antico": "bird-dog",
@@ -10722,7 +10643,7 @@
       "eta_anni": 766,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        766,
         1300
       ],
       "evento_eta": "reg",
@@ -10781,19 +10702,15 @@
       "nome": "Irish Water Spaniel",
       "clade": "spaniel",
       "clade_label": "Spaniel",
-      "antichita": 0.4328,
-      "eta_anni": 456,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        2000
-      ],
-      "tipo_antico": "water-dog",
+      "antichita": 0.3258,
+      "eta_anni": 196,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1830,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
       "fonte_eta": {
-        "label": "Caius, De canibus Britannicis (Fleming's translation 1576)",
-        "url": "https://gutenberg.org/ebooks/27050"
+        "label": "Wikipedia, Irish Water Spaniel",
+        "url": "https://en.wikipedia.org/wiki/Irish_Water_Spaniel"
       },
       "diversita": 0.46,
       "origine": "Irlanda",
@@ -10818,7 +10735,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "reg",
@@ -10853,7 +10770,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "club",
@@ -10973,7 +10890,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "reg",
@@ -11003,25 +10920,19 @@
       "nome": "Cocker Spaniel americano",
       "clade": "spaniel",
       "clade_label": "Spaniel",
-      "antichita": 0.4756,
-      "eta_anni": 639,
-      "tipo_eta": "type",
-      "intervallo_eta": [
-        150,
-        1300
-      ],
-      "evento_eta": "club",
-      "anno": 1881,
-      "tipo_antico": "spaniel",
+      "antichita": 0.2479,
+      "eta_anni": 106,
+      "tipo_eta": "founding",
+      "evento_eta": "born",
+      "anno": 1920,
       "certezza_fonte": "medium",
-      "continuita": "plausible",
       "fonte_eta": {
-        "label": "Gaston Phébus, Livre de chasse, in The Master of Game ch. XVII",
-        "url": "https://gutenberg.org/ebooks/43452"
+        "label": "Wikipedia, American Cocker Spaniel",
+        "url": "https://en.wikipedia.org/wiki/American_Cocker_Spaniel"
       },
       "diversita": 0.46,
       "origine": "Stati Uniti",
-      "formazione": "Primo club, 1881",
+      "formazione": "Nascita della razza, 1920",
       "x": 26.77,
       "z": -0.6300000000000003,
       "nota": "10 cani analizzati. Nei dati le voci più affini sono Cocker Spaniel inglese, Field Spaniel e Sussex Spaniel. Diversità interna tra le più basse fra le razze.",
@@ -11043,7 +10954,7 @@
       "eta_anni": 488,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        488,
         1000
       ],
       "tipo_antico": "toy-spaniel",
@@ -11132,7 +11043,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        231,
+        639,
         1300
       ],
       "evento_eta": "reg",
@@ -11167,7 +11078,7 @@
       "eta_anni": 639,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        639,
         1300
       ],
       "evento_eta": "reg",
@@ -11317,13 +11228,13 @@
       "eta_anni": 354,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        354,
         1000
       ],
       "evento_eta": "reg",
       "anno": 1945,
       "tipo_antico": "tolling-dog",
-      "certezza_fonte": "high",
+      "certezza_fonte": "medium",
       "continuita": "plausible",
       "fonte_eta": {
         "label": "Nicolas Denys, Description and Natural History of the Coasts of North America, ch. XXI",
@@ -11352,7 +11263,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -11385,7 +11296,7 @@
       "eta_anni": 1826,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1826,
         3500
       ],
       "tipo_antico": "hairless-mexico",
@@ -11418,7 +11329,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -11451,7 +11362,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -11510,7 +11421,7 @@
       "eta_anni": 506,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        506,
         1520
       ],
       "tipo_antico": "lapdog-mexico",
@@ -11573,7 +11484,7 @@
       "eta_anni": 2525,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        2525,
         4000
       ],
       "tipo_antico": "lapdog-melita",
@@ -11635,7 +11546,7 @@
       "eta_anni": 1942,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1942,
         4000
       ],
       "tipo_antico": "lapdog",
@@ -11668,7 +11579,7 @@
       "eta_anni": 592,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        592,
         1000
       ],
       "tipo_antico": "small-griffon",
@@ -11700,7 +11611,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -11732,7 +11643,7 @@
       "eta_anni": 1942,
       "tipo_eta": "type",
       "intervallo_eta": [
-        271,
+        1942,
         4000
       ],
       "tipo_antico": "lapdog",
@@ -11765,7 +11676,7 @@
       "eta_anni": 592,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        592,
         1000
       ],
       "tipo_antico": "small-griffon",
@@ -11797,7 +11708,7 @@
       "eta_anni": 1826,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1826,
         3500
       ],
       "tipo_antico": "hairless-mexico",
@@ -11857,7 +11768,7 @@
       "eta_anni": 1942,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1942,
         4000
       ],
       "tipo_antico": "lapdog",
@@ -11889,7 +11800,7 @@
       "eta_anni": 1942,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1942,
         4000
       ],
       "tipo_antico": "lapdog",
@@ -11922,7 +11833,7 @@
       "eta_anni": 1942,
       "tipo_eta": "type",
       "intervallo_eta": [
-        271,
+        1942,
         4000
       ],
       "tipo_antico": "lapdog",
@@ -11955,7 +11866,7 @@
       "eta_anni": 1200,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        1200,
         3500
       ],
       "tipo_antico": "hairless-peru",
@@ -11987,7 +11898,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -12021,7 +11932,7 @@
       "eta_anni": 576,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        576,
         2000
       ],
       "tipo_antico": "spitz-german",
@@ -12053,7 +11964,7 @@
       "eta_anni": 456,
       "tipo_eta": "type",
       "intervallo_eta": [
-        150,
+        456,
         2000
       ],
       "tipo_antico": "water-dog",
@@ -14434,12 +14345,12 @@
     },
     {
       "id": "basenji",
-      "label": "Antico, ma poco vario",
+      "label": "Linea molto distinta",
       "detail": "Basenji"
     },
     {
       "id": "lundehund",
-      "label": "Antico e stretto",
+      "label": "Quasi senza diversità",
       "detail": "Lundehund"
     },
     {

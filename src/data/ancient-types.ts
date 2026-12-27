@@ -71,13 +71,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Levrieri d’Oriente",
         when: "Siria ed Egitto. Da circa il 2000 a.C.",
-        notes: ["Cani snelli da corsa compaiono in uno scheletro di Tell Brak, in Siria, e nelle tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali.", BASIS_EAST.it, SPAN.it],
+        notes: ["Cani snelli da corsa compaiono in uno scheletro di Tell Brak, in Siria, e nelle tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali. In Egitto cani da caccia snelli, i «tesem», ci sono già verso il 3000 a.C., ma con orecchie dritte e coda arricciata: un tipo diverso.", BASIS_EAST.it, SPAN.it],
         source: { label: "Clutton-Brock 1989 e Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
       en: {
         name: "Eastern sighthounds",
         when: "Syria and Egypt. From about 2000 BC.",
-        notes: ["Slender running dogs appear in a skeleton from Tell Brak, Syria, and in Egyptian tombs. Both are cited by Wikipedia: we have not read the originals.", BASIS_EAST.en, SPAN.en],
+        notes: ["Slender running dogs appear in a skeleton from Tell Brak, Syria, and in Egyptian tombs. Both are cited by Wikipedia: we have not read the originals. In Egypt slender hunting dogs, the “tesem”, appear already about 3000 BC, but with upright ears and a curled tail: a different type.", BASIS_EAST.en, SPAN.en],
         source: { label: "Clutton-Brock 1989 and Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
     },
@@ -280,13 +280,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Cani da tana tedeschi",
         when: "Baviera. In una legge del 748 circa.",
-        notes: ["La legge dei Bavari punisce chi ruba il «bibarhunt», il cane «che caccia sotto terra». Non dice se avesse le zampe corte.", "Un cane tedesco del XVI o XVII secolo è geneticamente vicino al Bassotto e porta già una variante delle zampe corte (Botigué et al., 2026).", SPAN.it],
+        notes: ["La legge dei Bavari protegge il «bibarhunt», il cane «che caccia sotto terra». Il nome vuol dire «cane da castori», quindi la preda non era solo il tasso, e la legge non dice se avesse le zampe corte.", "È quindi un antenato solo possibile. Il primo cane vicino al Bassotto per il DNA, con una variante delle zampe corte, è tedesco e del XVI o XVII secolo (Botigué et al., 2026): da lì parte l’età della razza.", SPAN.it],
         source: { label: "Lex Baiuvariorum XX, 4, Università di Bamberga", url: "https://legit.germ-ling.uni-bamberg.de/passages/171" },
       },
       en: {
         name: "German earth dogs",
         when: "Bavaria. In a law of about 748.",
-        notes: ["The law of the Bavarians fines whoever steals the “bibarhunt”, the dog “that hunts underground”. It does not say whether its legs were short.", "A German dog of the 16th or 17th century is genetically close to the Dachshund and already carries a short-leg variant (Botigué et al., 2026).", SPAN.en],
+        notes: ["The law of the Bavarians protects the “bibarhunt”, the dog “that hunts underground”. The name means “beaver dog”, so the badger was not its only quarry, and the law does not say whether its legs were short.", "It is therefore only a possible ancestor. The first dog close to the Dachshund by DNA, with a short-leg variant, is German and from the 16th or 17th century (Botigué et al., 2026): the age of the breed starts there.", SPAN.en],
         source: { label: "Lex Baiuvariorum XX, 4, University of Bamberg", url: "https://legit.germ-ling.uni-bamberg.de/passages/171" },
       },
     },

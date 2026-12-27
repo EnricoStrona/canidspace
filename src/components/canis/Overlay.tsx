@@ -25,6 +25,7 @@ import { RELEASES, VERSION } from "@/lib/changelog";
 import {
   LANGS,
   ageDetail,
+  ageShort,
   ageText,
   breedText,
   cladeHint,
@@ -563,7 +564,7 @@ function Atlas({ open }: { open: boolean }) {
                     </small>
                   </span>
                   <span className="breed-nums">
-                    <b title={t.ageKind[breed.ageKind]}>{breed.ageKind === "founding" ? "" : "~"}{breed.age.toLocaleString(t.locale)}</b>
+                    <b title={t.ageKind[breed.ageKind]}>{ageShort(breed, t)}</b>
                     <small>{breed.diversity.toFixed(2)}</small>
                   </span>
                 </button>
@@ -571,9 +572,11 @@ function Atlas({ open }: { open: boolean }) {
             );
           })}
         </ul>
-        <p className="fine-print">
-          {t.atlasNote}
-        </p>
+        {t.atlasNote.map(([title, text]) => (
+          <p key={title} className="fine-print">
+            <b>{title}.</b> {text}
+          </p>
+        ))}
       </div>
     </aside>
   );
@@ -654,7 +657,12 @@ function Dossier({ open }: { open: boolean }) {
             <p className="provenance">
               {t.ageCertaintyLabel}: {t.ageCertainty[breed.ageCertainty]}
               <br />
-              {t.ageContinuityLabel}: {t.ageContinuity[breed.ageContinuity]}
+              {t.ageContinuityLabel}: {breed.ageContinuity === "dna" ? t.ageDna(t.years(breed.ageDnaYears ?? 0)) : t.ageContinuity[breed.ageContinuity]}
+            </p>
+          ) : null}
+          {breed.ageKind === "founding" && breed.ageCertainty ? (
+            <p className="provenance">
+              {t.yearCertaintyLabel}: {t.yearCertainty[breed.ageCertainty]}
             </p>
           ) : null}
           {parent ? (

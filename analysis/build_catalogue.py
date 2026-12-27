@@ -61,13 +61,15 @@ TYPES = {r["type"]: r for r in csv.DictReader(open(f"{src}/types.tsv"), delimite
 breed_types = {r["id"]: r for r in csv.DictReader(open(f"{src}/breed_types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
 # Nothing found: a plausible order of magnitude, declared as an assumption.
-ASSUMED = {"carolina-dog": 500, "zerdava": 150, "catalburun": 150, "hallefors": 60}
+ASSUMED = {"carolina-dog": 500, "zerdava": 150, "catalburun": 150, "hallefors": 60,
+           # far older than the other wolves (Hennelly et al. 2021, 10.1111/mec.16127): drawn beside them, the notes say so
+           "lupo-indiano": 25000, "lupo-tibetano": 25000}
 def age_of(i):
     r, k = ages.get(i), breed_types.get(i)
     club = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}
     link = lambda q: dict(ageSource=dict(label=q["source_name"], url=q["source_url"]))
     if k:
-        sure = dict(ageCertainty=k["certainty"], **(dict(ageContinuity=k["continuity"]) if k["continuity"] else {}))
+        sure = dict(ageCertainty=k["certainty"], **(dict(ageContinuity=k["continuity"]) if k["continuity"] else {}), **(dict(ageDnaYears=int(k["dna_years"])) if k["dna_years"] else {}))
         if k["created_year"]:
             y = int(k["created_year"])
             return dict(age=YEAR - y, ageKind="founding", ageEvent="born", ageYear=y, **sure, **link(k))
@@ -75,7 +77,7 @@ def age_of(i):
         record = dict(ageRecord=int(k["record_year"])) if own else {}
         if not k["type"]: return dict(age=own, ageKind="type", **record, **sure, **club, **link(k))
         q = TYPES[k["type"]]; age = since(int(q["year"]))
-        return dict(age=max(age, own), ageKind="type", ageType=k["type"], ageRange=[min(age, own or 150), max(int(q["oldest"]), own)], **record, **sure, **club, **link(k if own > age else q))
+        return dict(age=max(age, own), ageKind="type", ageType=k["type"], ageRange=[max(age, own), max(int(q["oldest"]), own)], **record, **sure, **club, **link(k if own > age else q))
     if r and r["kind"] == "lineage":
         span = dict(ageRange=[int(r["low"]), int(r["high"])]) if r["low"] else {}
         return dict(age=int(r["value"]), ageKind="lineage", **span, ageCertainty="medium", **link(r))
@@ -172,7 +174,8 @@ export function ageHeight(years: number): number {{
 tail = re.sub(r"export function antiquityWord.*?\n}\n\n", "", tail, flags=re.S)
 tail, k = re.subn(r"phi: 1\.02", "phi: 1.27", tail); assert k == 1  # lower eye: the heights are what the first view should show
 INS = {i["id"]: [i["label"], i["detail"], EN["INSIGHTS_EN"][i["id"]]["label"], EN["INSIGHTS_EN"][i["id"]]["detail"]] for i in IT["INSIGHTS"]}
-INS["basenji"] = ["Antico, ma poco vario", "Basenji", "Ancient, but not diverse", "Basenji"]
+INS["basenji"] = ["Linea molto distinta", "Basenji", "A very distinct lineage", "Basenji"]
+INS["lundehund"] = ["Quasi senza diversità", "Lundehund", "Almost no diversity", "Lundehund"]
 INS["ngsd"][0], INS["ngsd"][2] = "Il ramo australasiatico", "The Australasian branch"
 INS = {**INS, "clc": ["Fra cane e lupo", "Cane lupo cecoslovacco", "Between dog and wolf", "Czechoslovakian Wolfdog"]}
 ids = " | ".join(q(g) for g in order)
@@ -216,6 +219,8 @@ export type Breed = {{
   ageRecord?: number;
   ageCertainty?: Certainty;
   ageContinuity?: Continuity;
+  /** Con "dna": gli anni coperti dal DNA antico, dal cane antico più vecchio. */
+  ageDnaYears?: number;
   ageSource?: {{ label: string; url: string }};
   /** Eterozigosi relativa: 1 = 0,105 dei siti variabili eterozigoti. */
   diversity: number;
