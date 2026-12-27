@@ -650,6 +650,13 @@ function Dossier({ open }: { open: boolean }) {
               {t.ageSource}: <a href={breed.ageSource.url} target="_blank" rel="noreferrer">{breed.ageSource.label}</a>
             </p>
           ) : null}
+          {breed.ageKind === "type" && breed.ageCertainty && breed.ageContinuity ? (
+            <p className="provenance">
+              {t.ageCertaintyLabel}: {t.ageCertainty[breed.ageCertainty]}
+              <br />
+              {t.ageContinuityLabel}: {t.ageContinuity[breed.ageContinuity]}
+            </p>
+          ) : null}
           {parent ? (
             <p className="provenance">
               {t.descendsFrom}:{" "}

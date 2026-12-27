@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.12.0",
+    date: "2026-12-27",
+    it: ["Le età vengono da fonti storiche per tutti i gruppi: cani da ferma, segugi, terrier, molossi, cani da slitta, cani da compagnia e razze asiatiche. Restano 4 ipotesi.", "La scheda separa due certezze: quanto la fonte descrive quel tipo di cane e quanto è sicura la continuità con la razza di oggi.", "Otto nuovi tipi antichi. Le sagome sono larghe come i cani di villaggio di oggi, perché non avevano registri chiusi: è una stima.", "Corretto: la separazione di una linea nel DNA non è più usata come età di una razza. Mastino tibetano, Chow Chow, Akita e altri scendono."],
+    en: ["Ages come from historical sources for every group: pointing dogs, scent hounds, terriers, mastiffs, sled dogs, companions and Asian breeds. 4 assumptions remain.", "The profile separates two certainties: how well the source describes that type of dog, and how sure the continuity with today’s breed is.", "Eight new ancient types. The outlines are as wide as today’s village dogs, because they had no closed registries: this is an estimate.", "Corrected: the split of a lineage in DNA is no longer used as the age of a breed. Tibetan Mastiff, Chow Chow, Akita and others move down."],
+  },
+  {
     version: "1.11.0",
     date: "2026-12-27",
     it: ["Quattro nuovi tipi antichi: i cani dei pastori mesopotamici, i cani da conduzione britannici ed europei e i cani dei nativi americani.", "Le età dei cani da conduzione vengono da fonti della loro regione.", "Il lupo di Mosbach esce: tornerà se si aggiungeranno gli altri canidi."],

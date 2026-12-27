@@ -12,7 +12,7 @@ mkdirSync("export", { recursive: true });
 const doc = {
   titolo: "CanidSpace — Campo genetico delle razze canine",
   descrizione: "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves.",
-  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = quota da 0 a 1, logaritmo dell'età in anni; tipo_eta: founding = anno documentato, lineage = stima dal DNA, assumed = ipotesi. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
+  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = quota da 0 a 1, logaritmo dell'età in anni; tipo_eta: founding = anno di creazione, type = prima fonte che descrive quel tipo di cane (età minima), lineage = stima dal DNA, assumed = ipotesi. certezza_fonte (high, medium, low): quanto la fonte descrive quel tipo di cane; continuita con la razza di oggi: dna = sostenuta da DNA antico almeno in parte, plausible = non dimostrata, weak = incerta. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
   fonti: SOURCES,
   cladi: CLADE_ORDER.map((id) => ({ id, ...CLADES[id] })),
   razze: BREEDS.map((b) => ({
@@ -26,6 +26,10 @@ const doc = {
     intervallo_eta: b.ageRange,
     evento_eta: b.ageEvent,
     anno: b.ageYear,
+    tipo_antico: b.ageType,
+    prima_testimonianza: b.ageRecord,
+    certezza_fonte: b.ageCertainty,
+    continuita: b.ageContinuity,
     fonte_eta: b.ageSource,
     diversita: b.diversity,
     origine: b.origin,
@@ -45,10 +49,10 @@ writeFileSync("export/canis-dataset.json", JSON.stringify(doc, null, 2));
 
 // ── 2. CSV ────────────────────────────────────────────────────────────────
 const esc = (s) => `"${String(s).replace(/"/g, '""')}"`;
-const header = "id;nome;clade;eta_anni;tipo_eta;fonte_eta;antichita;diversita;origine;formazione;x;z;nota;stato_posizione;campioni";
+const header = "id;nome;clade;eta_anni;tipo_eta;certezza_fonte;continuita;fonte_eta;antichita;diversita;origine;formazione;x;z;nota;stato_posizione;campioni";
 const lines = [header];
 for (const b of BREEDS) {
-  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.note, b.positionStatus, b.samples].map(esc).join(";"));
+  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageCertainty ?? "", b.ageContinuity ?? "", b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.note, b.positionStatus, b.samples].map(esc).join(";"));
 }
 writeFileSync("export/canis-dataset.csv", "\ufeff" + lines.join("\n"));
 

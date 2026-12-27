@@ -60,33 +60,27 @@ EVENT = {"std": ("Primo standard", "First standard"), "club": ("Primo club", "Fi
 TYPES = {r["type"]: r for r in csv.DictReader(open(f"{src}/types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 breed_types = {r["id"]: r for r in csv.DictReader(open(f"{src}/breed_types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
-# Breeds made in the kennel club era: for these the first standard, club or register is close to the making of the breed.
-MADE = set("""amstaff black-russian boston-terrier bullmastiff cavalier cesky-terrier continental-bulldog dogo-argentino dutch-shepherd
-malinois laekenois groenendael tervuren jagdterrier kromfohrlander norfolk norwich olde-bulldogge russian-toy silky tamaskan
-teddy-roosevelt toy-fox white-swiss american-hairless large-munsterlander weimaraner kurzhaar small-swiss-hound epagneul-bleu
-mini-schnauzer giant-schnauzer english-foxhound american-akita""".split())
-def age_of(i, g, rec):
+# Nothing found: a plausible order of magnitude, declared as an assumption.
+ASSUMED = {"carolina-dog": 500, "zerdava": 150, "catalburun": 150, "hallefors": 60}
+def age_of(i):
     r, k = ages.get(i), breed_types.get(i)
-    paper = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}
-    if k and k["created_year"]:
-        y = int(k["created_year"])
-        return dict(age=YEAR - y, ageKind="founding", ageEvent="born", ageYear=y, ageSource=dict(label=k["source_name"], url=k["source_url"]))
-    if r and r["kind"] == "lineage" and not (k and k["type"]):
-        span = dict(ageRange=[int(r["low"]), int(r["high"])]) if r["low"] else {}
-        return dict(age=int(r["value"]), ageKind="lineage", **span, ageSource=dict(label=r["source_name"], url=r["source_url"]))
-    if k and k["type"]:
-        q = TYPES[k["type"]]; age = since(int(q["year"])); own = since(int(k["record_year"])) if k["record_year"] else 0
-        extra = dict(ageRecord=int(k["record_year"])) if k["record_year"] else {}
-        return dict(age=max(age, own), ageKind="type", ageType=k["type"], ageRange=[min(age, own or 150), max(int(q["oldest"]), own)], **extra, **paper, ageSource=dict(label=q["source_name"], url=q["source_url"]))
+    club = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}
+    link = lambda q: dict(ageSource=dict(label=q["source_name"], url=q["source_url"]))
     if k:
-        y = int(k["record_year"])
-        return dict(age=since(y), ageKind="type", ageRecord=y, **paper, ageSource=dict(label=k["source_name"], url=k["source_url"]))
-    if r and (r["event"] == "born" or i in MADE):
-        return dict(age=YEAR - int(r["value"]), ageKind="founding", **paper, ageSource=dict(label=r["source_name"], url=r["source_url"]))
-    if rec: return dict(age=20 if rec == "21" else 60, ageKind="assumed", ageRange=[15, 26] if rec == "21" else [26, 126])
-    if i in ("cane-villaggio-americano", "carolina-dog"): return dict(age=500, ageKind="assumed", **paper)   # mostly dogs brought after 1492
-    if g in ("basale", "oriente", "villaggio"): return dict(age=2300, ageKind="assumed", ageRange=[500, 11000], **paper)
-    return dict(age=150, ageKind="assumed", ageRange=[60, 500], **paper)
+        sure = dict(ageCertainty=k["certainty"], **(dict(ageContinuity=k["continuity"]) if k["continuity"] else {}))
+        if k["created_year"]:
+            y = int(k["created_year"])
+            return dict(age=YEAR - y, ageKind="founding", ageEvent="born", ageYear=y, **sure, **link(k))
+        own = since(int(k["record_year"])) if k["record_year"] else 0
+        record = dict(ageRecord=int(k["record_year"])) if own else {}
+        if not k["type"]: return dict(age=own, ageKind="type", **record, **sure, **club, **link(k))
+        q = TYPES[k["type"]]; age = since(int(q["year"]))
+        return dict(age=max(age, own), ageKind="type", ageType=k["type"], ageRange=[min(age, own or 150), max(int(q["oldest"]), own)], **record, **sure, **club, **link(k if own > age else q))
+    if r and r["kind"] == "lineage":
+        span = dict(ageRange=[int(r["low"]), int(r["high"])]) if r["low"] else {}
+        return dict(age=int(r["value"]), ageKind="lineage", **span, ageCertainty="medium", **link(r))
+    if r and r["event"] == "born": return dict(age=YEAR - int(r["value"]), ageKind="founding", ageCertainty="high", **club, **link(r))
+    return dict(age=ASSUMED[i], ageKind="assumed", **club)
 join = lambda a, w: a[0] if len(a) == 1 else ", ".join(a[:-1]) + f" {w} " + a[-1]
 def auto(i, d):
     e = d["near"][:3]; k = d["n"]
@@ -131,7 +125,7 @@ for i in allid:
         rec = r[6]
         fi, fe = ("C. lupus, selvatico", "C. lupus, wild") if g == "selvatico" else ("Popolazione libera", "Free-ranging population") if g == "villaggio" else ("Razza recente, XXI secolo", "Recent breed, 21st century") if rec == "21" else ("Razza recente, XX secolo", "Recent breed, 20th century") if rec == "r" else ("Epoca non verificata", "Period not verified")
         no, nn = CLC if i == "clc" else auto(i, d)
-    age = age_of(i, g, rec)
+    age = age_of(i)
     if fi.startswith("Epoca non verificata") and "ageYear" in age:
         fi, fe = (f"{e}, {age['ageYear']}" for e in EVENT[age["ageEvent"]])
     elif fi.startswith("Epoca non verificata") and age["ageKind"] == "type":
@@ -191,6 +185,12 @@ export type CladeId = {ids};
 /** measured = calcolato su almeno 3 animali; uncertain = su 1 o 2; estimate = nessun dato, valore stimato. */
 export type Status = "measured" | "uncertain" | "estimate";
 
+/** Quanto la fonte descrive davvero il lavoro, la forma e la regione della razza. */
+export type Certainty = "high" | "medium" | "low";
+
+/** Dal tipo antico alla razza di oggi: dna = sostenuta da DNA antico; plausible = stesso lavoro e regione, non dimostrata; weak = prove scarse, o linea interrotta o ricostruita. */
+export type Continuity = "dna" | "plausible" | "weak";
+
 export type AgeKind = "founding" | "type" | "lineage" | "assumed";
 
 /** std = standard; club = club di razza; book = libro genealogico; reg = riconoscimento; born = nascita. */
@@ -214,6 +214,8 @@ export type Breed = {{
   ageType?: string;
   /** Anno della prima testimonianza trovata di questa razza. */
   ageRecord?: number;
+  ageCertainty?: Certainty;
+  ageContinuity?: Continuity;
   ageSource?: {{ label: string; url: string }};
   /** Eterozigosi relativa: 1 = 0,105 dei siti variabili eterozigoti. */
   diversity: number;

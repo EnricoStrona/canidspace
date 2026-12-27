@@ -16,38 +16,13 @@ lupo-pamir	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	htt
 lupo-cinese	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
 cane-villaggio-centroasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
 cane-villaggio-estasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
-cane-villaggio-africano	lineage	dna	10000	7000	14000	Bergström et al. 2020, Science; Liu et al. 2018, Cell Research	https://doi.org/10.1126/science.aba9572
-cane-villaggio-europeo	lineage	dna	10000			Wang et al. 2016, Cell Research	https://doi.org/10.1038/cr.2015.147
+cane-villaggio-europeo	lineage	dna	4000			Botigué et al. 2026, Nature	https://doi.org/10.1038/s41586-026-11383-w
 cane-villaggio-mediorientale	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
 cane-villaggio-sudasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
-cane-villaggio-artico	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
-dingo	lineage	dna	8300	4000	11000	Zhang et al. 2020, Nature Communications	https://doi.org/10.1038/s41467-020-14515-6
-ngsd	lineage	dna	8300	4000	11000	Zhang et al. 2020, Nature Communications	https://doi.org/10.1038/s41467-020-14515-6
-sharpei	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
-chow	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
-akita	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
-shiba	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-tibetan-mastiff	lineage	dna	6000	5900	13900	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-greenland	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
-husky	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
-malamute	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
-samoyed	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
 shih-tzu	founding	reg	1940			Wikipedia (en), "Shih Tzu"	https://en.wikipedia.org/wiki/Shih_Tzu
 american-akita	founding	reg	1955			Wikipedia (en), "Akita (dog breed)"	https://en.wikipedia.org/wiki/Akita_(dog_breed)
 carolina-dog	recognised	reg	1996			Wikipedia (en), "Carolina Dog"	https://en.wikipedia.org/wiki/Carolina_Dog
 eurasier	founding	born	1960			Larson et al. 2012, PNAS	https://doi.org/10.1073/pnas.1203005109
-formosan	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-hokkaido	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-kai-ken	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-kintamani	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-kishu	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-shikoku	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-thai-ridgeback	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-xigou	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
-basenji	lineage	dna	10000	7000	14000	Bergström et al. 2020, Science; Liu et al. 2018, Cell Research	https://doi.org/10.1126/science.aba9572
-canaan	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
-saluki	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
-afghan	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
 sarplaninac	founding	reg	1939			Wikipedia (en), "Šarplaninac"	https://en.wikipedia.org/wiki/Šarplaninac
 elkhound	founding	reg	1901			Wikipedia (en), "Norwegian Elkhound"	https://en.wikipedia.org/wiki/Norwegian_Elkhound
 hallefors	recognised	reg	2000			Wikipedia (en), "Hällefors Elkhound"	https://en.wikipedia.org/wiki/Hällefors_Elkhound

@@ -29,13 +29,18 @@ const span = (type: string) => {
   return { youngest: NOW - year - (year < 0 ? 1 : 0), oldest };
 };
 
+/** In Europa la linea genetica delle razze si riconosce solo dal Medioevo: prima parlano le fonti storiche. */
 const BASIS = {
-  it: "Le linee verso le razze di oggi si basano sulle fonti storiche: stesso lavoro e stessa regione. Che la discendenza sia continua è plausibile, ma non abbiamo trovato uno studio del DNA che la dati.",
-  en: "The lines to living breeds rest on historical sources: same work and same region. Unbroken descent is plausible, but we found no DNA study that dates it.",
+  it: "Le linee indicano stesso lavoro e stessa regione, non una parentela dimostrata. Nei 51 genomi antichi europei di Botigué et al. (2026) i precursori di alcune razze si distinguono solo da circa 1.000 anni.",
+  en: "The lines mean same work and same region, not proven kinship. In the 51 ancient European genomes of Botigué et al. (2026) the precursors of some breeds stand apart only from about 1,000 years ago.",
+};
+const BASIS_EAST = {
+  it: "Le linee indicano stesso lavoro e stessa regione. Non abbiamo trovato uno studio del DNA che dimostri una discendenza continua.",
+  en: "The lines mean same work and same region. We found no DNA study that proves unbroken descent.",
 };
 const SPAN = {
-  it: "La base della sagoma è la prima descrizione trovata, la cima un limite stimato da noi. La posizione sul piano è quella delle razze derivate.",
-  en: "The base of the outline is the first description found, the top a limit we estimated. Its place on the plane is that of the derived breeds.",
+  it: "La base della sagoma è la prima testimonianza trovata. La cima e la larghezza sono stime nostre.",
+  en: "The base of the outline is the first evidence found. Its top and its width are our estimates.",
 };
 
 export const ANCIENT_TYPES: readonly AncientType[] = [
@@ -66,13 +71,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Levrieri d’Oriente",
         when: "Siria ed Egitto. Da circa il 2000 a.C.",
-        notes: ["Cani snelli da corsa compaiono in uno scheletro di Tell Brak, in Siria, e nelle tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali.", BASIS.it, SPAN.it],
+        notes: ["Cani snelli da corsa compaiono in uno scheletro di Tell Brak, in Siria, e nelle tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali.", BASIS_EAST.it, SPAN.it],
         source: { label: "Clutton-Brock 1989 e Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
       en: {
         name: "Eastern sighthounds",
         when: "Syria and Egypt. From about 2000 BC.",
-        notes: ["Slender running dogs appear in a skeleton from Tell Brak, Syria, and in Egyptian tombs. Both are cited by Wikipedia: we have not read the originals.", BASIS.en, SPAN.en],
+        notes: ["Slender running dogs appear in a skeleton from Tell Brak, Syria, and in Egyptian tombs. Both are cited by Wikipedia: we have not read the originals.", BASIS_EAST.en, SPAN.en],
         source: { label: "Clutton-Brock 1989 and Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
     },
@@ -85,13 +90,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Vertragus, levriero dei Celti",
         when: "Europa celtica. Descritto da Arriano verso il 150 d.C.",
-        notes: ["Arriano lo descrive come un cane velocissimo che insegue la lepre a vista. L’Irish Wolfhound di oggi è stato ricostruito nell’Ottocento, in gran parte dal Deerhound.", BASIS.it, SPAN.it],
+        notes: ["Arriano lo descrive come un cane velocissimo che insegue la lepre a vista. L’Irish Wolfhound di oggi è stato ricostruito nell’Ottocento, in gran parte dal Deerhound.", "Un cane di Barcellona del XII o XIII secolo è geneticamente vicino al Galgo e agli altri levrieri di questo tipo (Botigué et al., 2026).", BASIS.it, SPAN.it],
         source: { label: "Arriano, Cinegetico", url: "https://gutenberg.org/ebooks/78013" },
       },
       en: {
         name: "Vertragus, the Celtic greyhound",
         when: "Celtic Europe. Described by Arrian about AD 150.",
-        notes: ["Arrian describes a very fast dog that courses hares by sight. Today’s Irish Wolfhound was rebuilt in the 19th century, largely from the Deerhound.", BASIS.en, SPAN.en],
+        notes: ["Arrian describes a very fast dog that courses hares by sight. Today’s Irish Wolfhound was rebuilt in the 19th century, largely from the Deerhound.", "A 12th or 13th century dog from Barcelona is genetically close to the Galgo and to other sighthounds of this kind (Botigué et al., 2026).", BASIS.en, SPAN.en],
         source: { label: "Arrian, On Coursing", url: "https://gutenberg.org/ebooks/78013" },
       },
     },
@@ -156,27 +161,29 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
   {
     id: "european-herders",
     ...span("shepherd-europe"),
-    breeds: ["bergamasco", "briard", "beauceron", "berger-picard"],
+    breeds: ["briard", "beauceron", "berger-picard", "bergamasco"],
     note: {
       it: {
-        name: "Cani da conduzione europei",
-        when: "Alpi e Francia. Descritti nel 1781 e nel 1782.",
+        name: "Cani da pastore europei",
+        when: "Francia. Descritti da Jean de Brie nel 1379.",
         notes: [
-          "Albertini descrive sullo Spluga grandi cani a pelo lungo che difendono e guidano le greggi. L’anno dopo Daubenton spiega ai pastori francesi come addestrare i cani a condurre le pecore. Li conosciamo attraverso Wikipedia e una traduzione inglese.",
-          "Cani da pastore sul continente ci sono da molto prima, ma le fonti più antiche che abbiamo letto parlano di difesa dai lupi. Le linee si basano su lavoro e regione, non su una prova del DNA.",
-          "La base della sagoma è il 1781; la cima è il 1305 circa, quando il bolognese Pietro de’ Crescenzi descrive il cane da pastore (Krause et al., 2023).",
+          "Il pastore Jean de Brie spiega come addestrare il cane ad «andare a fermare le pecore». È un grosso mastino con il collare a punte: guida il gregge e lo difende.",
+          "Condurre le pecore con il cane era forse raro sul continente: nel 1570 John Caius scrive che in Francia e nelle Fiandre le pecore seguivano il pastore. Sulle Alpi cani che guidano le greggi sono descritti nel 1781 (Albertini, in Wikipedia).",
+          BASIS.it,
+          SPAN.it,
         ],
-        source: { label: "Albertini 1781, in Wikipedia", url: "https://en.wikipedia.org/wiki/Bergamasco_Shepherd" },
+        source: { label: "Jean de Brie, Le bon berger, cap. XLVII", url: "https://archive.org/details/lebonbergeroulev00brie" },
       },
       en: {
-        name: "Continental herding dogs",
-        when: "Alps and France. Described in 1781 and 1782.",
+        name: "Continental shepherds’ dogs",
+        when: "France. Described by Jean de Brie in 1379.",
         notes: [
-          "Albertini describes large long-haired dogs guarding and driving flocks on the Splügen. A year later Daubenton explains to French shepherds how to train dogs to drive sheep. We know them through Wikipedia and an English translation.",
-          "Shepherds’ dogs on the continent are much older, but the earlier sources we read speak of defence against wolves. The lines rest on work and region, not on DNA evidence.",
-          "The base of the outline is 1781; the top is about 1305, when Petrus de Crescentiis of Bologna describes the shepherd’s dog (Krause et al., 2023).",
+          "The shepherd Jean de Brie explains how to train the dog to “go and stop the sheep”. It is a big mastiff with a spiked collar: it works the flock and defends it.",
+          "Driving sheep with a dog was perhaps rare on the continent: in 1570 John Caius wrote that in France and Flanders the sheep followed the shepherd. In the Alps, flock-driving dogs are described in 1781 (Albertini, in Wikipedia).",
+          BASIS.en,
+          SPAN.en,
         ],
-        source: { label: "Albertini 1781, in Wikipedia", url: "https://en.wikipedia.org/wiki/Bergamasco_Shepherd" },
+        source: { label: "Jean de Brie, Le bon berger, ch. XLVII", url: "https://archive.org/details/lebonbergeroulev00brie" },
       },
     },
   },
@@ -205,6 +212,158 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
           "The base of the outline is the remains from Koster, Illinois; the top is the common ancestor estimated from DNA, about 14,600 years ago.",
         ],
         source: { label: "Ní Leathlobhair et al., Science, 2018", url: "https://doi.org/10.1126/science.aao4776" },
+      },
+    },
+  },
+  {
+    id: "sled-dogs",
+    ...span("sled-dog"),
+    breeds: ["greenland", "husky", "malamute"],
+    note: {
+      it: {
+        name: "Cani da slitta artici",
+        when: "Siberia artica. Resti di Zhokhov, circa 9.500 anni fa.",
+        notes: ["Sull’isola di Zhokhov, con i cani, sono state trovate parti di slitte.", "Qui la parentela è sostenuta dal DNA antico: un cane di Zhokhov è geneticamente simile ai cani da slitta di oggi, la cui ascendenza principale risale alla Siberia (Sinding et al., 2020). Il cane della Groenlandia lavora con gli Inuit da più di 800 anni (Feuerborn et al., 2025). È l’età della linea, non delle razze: Husky e Malamute sono nati nel Novecento da cani già in parte mescolati.", SPAN.it],
+        source: { label: "Sinding et al., Science, 2020", url: "https://doi.org/10.1126/science.aaz8599" },
+      },
+      en: {
+        name: "Arctic sled dogs",
+        when: "Arctic Siberia. Remains from Zhokhov, about 9,500 years ago.",
+        notes: ["On Zhokhov Island parts of sleds were found together with dogs.", "Here ancient DNA supports the kinship: a Zhokhov dog is genetically similar to today’s sled dogs, whose major ancestry traces back to Siberia (Sinding et al., 2020). The Greenland dog has worked with the Inuit for more than 800 years (Feuerborn et al., 2025). This is the age of the lineage, not of the breeds: Husky and Malamute were made in the 20th century from dogs already partly mixed.", SPAN.en],
+        source: { label: "Sinding et al., Science, 2020", url: "https://doi.org/10.1126/science.aaz8599" },
+      },
+    },
+  },
+  {
+    id: "celtic-hounds",
+    ...span("hound-celtic"),
+    breeds: ["segugio-raso", "segugio-forte", "swiss-hound", "bruno-jura", "grand-bleu"],
+    note: {
+      it: {
+        name: "Segugi celtici",
+        when: "Europa celtica. Descritti da Arriano verso il 150 d.C.",
+        notes: ["Arriano li chiama «segusi», dal nome di un popolo celtico: cani che seguono la traccia con il naso, bravi ma lenti. La parola è rimasta nell’italiano «segugio».", BASIS.it, SPAN.it],
+        source: { label: "Arriano, Cinegetico, cap. III", url: "https://gutenberg.org/ebooks/78013" },
+      },
+      en: {
+        name: "Celtic scent hounds",
+        when: "Celtic Europe. Described by Arrian about AD 150.",
+        notes: ["Arrian calls them “Segusians”, after a Celtic people: dogs that follow a trail by scent, good but slow. The word survives in the Italian “segugio”.", BASIS.en, SPAN.en],
+        source: { label: "Arrian, On Coursing, ch. III", url: "https://gutenberg.org/ebooks/78013" },
+      },
+    },
+  },
+  {
+    id: "roman-molosser",
+    ...span("molosser-italy"),
+    breeds: ["neapolitan", "cane-corso"],
+    note: {
+      it: {
+        name: "Cane da guardia romano",
+        when: "Italia romana. Descritto da Columella nel I secolo.",
+        notes: ["Per la fattoria Columella vuole un cane di grande mole, dal latrato forte e profondo, che spaventi il ladro prima con la voce e poi con l’aspetto.", BASIS.it, SPAN.it],
+        source: { label: "Columella, De re rustica VII, 12", url: "https://archive.org/details/onagriculturewit02coluuoft" },
+      },
+      en: {
+        name: "Roman farm guard dog",
+        when: "Roman Italy. Described by Columella in the 1st century.",
+        notes: ["For the farm Columella wants a dog of ample bulk with a loud, deep bark, which frightens the thief first by its voice and then by its looks.", BASIS.en, SPAN.en],
+        source: { label: "Columella, De re rustica VII, 12", url: "https://archive.org/details/onagriculturewit02coluuoft" },
+      },
+    },
+  },
+  {
+    id: "earth-dogs",
+    ...span("earthdog-german"),
+    breeds: ["dachshund"],
+    note: {
+      it: {
+        name: "Cani da tana tedeschi",
+        when: "Baviera. In una legge del 748 circa.",
+        notes: ["La legge dei Bavari punisce chi ruba il «bibarhunt», il cane «che caccia sotto terra». Non dice se avesse le zampe corte.", "Un cane tedesco del XVI o XVII secolo è geneticamente vicino al Bassotto e porta già una variante delle zampe corte (Botigué et al., 2026).", SPAN.it],
+        source: { label: "Lex Baiuvariorum XX, 4, Università di Bamberga", url: "https://legit.germ-ling.uni-bamberg.de/passages/171" },
+      },
+      en: {
+        name: "German earth dogs",
+        when: "Bavaria. In a law of about 748.",
+        notes: ["The law of the Bavarians fines whoever steals the “bibarhunt”, the dog “that hunts underground”. It does not say whether its legs were short.", "A German dog of the 16th or 17th century is genetically close to the Dachshund and already carries a short-leg variant (Botigué et al., 2026).", SPAN.en],
+        source: { label: "Lex Baiuvariorum XX, 4, University of Bamberg", url: "https://legit.germ-ling.uni-bamberg.de/passages/171" },
+      },
+    },
+  },
+  {
+    id: "bird-dogs",
+    ...span("bird-dog"),
+    breeds: ["bracco", "spinone", "braque-francais", "perdigueiro", "pointer"],
+    note: {
+      it: {
+        name: "Cani da ferma medievali",
+        when: "Europa medievale. Descritti da Alberto Magno verso il 1260.",
+        notes: ["Alberto Magno racconta come si addestrano i cani a trovare le pernici con il fiuto e a fermarsi davanti a loro. Forse li conosceva dall’Italia.", "Le linee indicano stesso lavoro. Un cane medievale di Barcellona è geneticamente vicino a cani da ferma e spaniel (Botigué et al., 2026).", SPAN.it],
+        source: { label: "Alberto Magno, in Arkwright, The Pointer and his Predecessors, 1902", url: "https://archive.org/details/pointerhispredec00arkw" },
+      },
+      en: {
+        name: "Medieval pointing dogs",
+        when: "Medieval Europe. Described by Albertus Magnus about 1260.",
+        notes: ["Albertus Magnus tells how dogs are trained to find partridges by scent and to stop before them. He may have known them from Italy.", "The lines mean same work. A medieval dog from Barcelona is genetically close to pointing dogs and spaniels (Botigué et al., 2026).", SPAN.en],
+        source: { label: "Albertus Magnus, in Arkwright, The Pointer and his Predecessors, 1902", url: "https://archive.org/details/pointerhispredec00arkw" },
+      },
+    },
+  },
+  {
+    id: "terriers",
+    ...span("terrier"),
+    breeds: ["border-terrier", "cairn", "scottish", "lakeland", "welsh-terrier"],
+    note: {
+      it: {
+        name: "Terrier britannici",
+        when: "Inghilterra. Nominati in un trattato di caccia del 1410 circa.",
+        notes: ["The Master of Game nomina i «terrier» fra i cani piccoli. Nel 1570 John Caius descrive come entrano nelle tane di volpi e tassi.", BASIS.it, SPAN.it],
+        source: { label: "The Master of Game, 1406–1413", url: "https://gutenberg.org/ebooks/43452" },
+      },
+      en: {
+        name: "British terriers",
+        when: "England. Named in a hunting treatise of about 1410.",
+        notes: ["The Master of Game names “terriers” among the small dogs. In 1570 John Caius describes how they enter the dens of foxes and badgers.", BASIS.en, SPAN.en],
+        source: { label: "The Master of Game, 1406–1413", url: "https://gutenberg.org/ebooks/43452" },
+      },
+    },
+  },
+  {
+    id: "melitaean-lapdogs",
+    ...span("lapdog-melita"),
+    breeds: ["maltese", "bolognese", "bichon-frise"],
+    note: {
+      it: {
+        name: "Cagnolini di Melita",
+        when: "Grecia e Roma. Da circa il 500 a.C.",
+        notes: ["Un piccolo cane «di Melita» era dipinto su un’anfora greca, oggi perduta. Verso l’84 d.C. Marziale dedica un epigramma a una cagnolina della Gallia.", "È un tipo antico, non una linea dimostrata: il Maltese di oggi non ha un legame documentato con quei cani e forse viene da pochi antenati di circa due secoli fa.", SPAN.it],
+        source: { label: "Wikipedia, Maltese dog", url: "https://en.wikipedia.org/wiki/Maltese_dog" },
+      },
+      en: {
+        name: "Melitaean lapdogs",
+        when: "Greece and Rome. From about 500 BC.",
+        notes: ["A small “Melitaean” dog was painted on a Greek amphora, now lost. About AD 84 Martial wrote an epigram on a little bitch from Gaul.", "This is an ancient type, not a proven line: today’s Maltese has no documented link to those dogs and may come from a few ancestors of about two centuries ago.", SPAN.en],
+        source: { label: "Wikipedia, Maltese dog", url: "https://en.wikipedia.org/wiki/Maltese_dog" },
+      },
+    },
+  },
+  {
+    id: "chinese-lapdogs",
+    ...span("lapdog-china"),
+    breeds: ["pekingese", "shih-tzu", "pug", "japanese-chin"],
+    note: {
+      it: {
+        name: "Cagnolini della corte cinese",
+        when: "Cina dei Tang. Nelle cronache del 624.",
+        notes: ["Due cani alti circa sei pollici furono donati all’imperatore. Venivano da Fu-lin, cioè da occidente. La cronaca descrive la taglia, non il muso corto.", BASIS_EAST.it, SPAN.it],
+        source: { label: "Collier, Dogs of China and Japan, 1921", url: "https://archive.org/details/dogsofchinajapan00coll" },
+      },
+      en: {
+        name: "Chinese court lapdogs",
+        when: "Tang China. In the chronicles of 624.",
+        notes: ["Two dogs about six inches high were given to the emperor. They came from Fu-lin, that is from the west. The chronicle describes their size, not a short face.", BASIS_EAST.en, SPAN.en],
+        source: { label: "Collier, Dogs of China and Japan, 1921", url: "https://archive.org/details/dogsofchinajapan00coll" },
       },
     },
   },
