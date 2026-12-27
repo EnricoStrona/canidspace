@@ -1,5 +1,5 @@
 """Build src/data/breeds.ts and breeds.en.ts from the computed results and the written texts.
-Input folder (argument 1): state.json, old_it.json, old_en.json, edits.json, new_entries.txt, origins_checked.tsv, first_version_checked.tsv
+Input folder (argument 1): state.json, ages.tsv, links.json (from confirm_links.py), old_it.json, old_en.json, edits.json, new_entries.txt, origins_checked.tsv, first_version_checked.tsv
 Output folder (argument 2)."""
 import csv, json, sys, statistics as st, re, math
 src, out = sys.argv[1], sys.argv[2]
@@ -15,6 +15,7 @@ for e in NEW:
     if e[6] == "r": e[6] = {"supported": "r", "contradicted": "21"}.get(c["recent_check"], "?")  # "?": still placed low as an estimate, but no date is stated
 # Same check for the entries of the first version: origin and period.
 CHECKED_OLD = {r["id"]: r for r in csv.DictReader(open(f"{src}/first_version_checked.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
+LINKS = J("links.json")                # from confirm_links.py: the test each link passed or failed
 D = S["entries"]                       # id -> measured values
 G = {  # id: (label it, label en, hint it, hint en, colour)
 "selvatico": ("Lupi", "Wolves", "Lupi grigi. Non sono una razza: sono la radice selvatica del cane", "Grey wolves. Not a breed: the wild root of the dog", "#8a94a6"),
@@ -45,11 +46,28 @@ ov = {b["id"]: b for b in IT["BREEDS"]}; en_old = EN["BREEDS_EN"]
 newid = {r[1]: r for r in NEW}; en_name = lambda r: r[5] or r[0]
 name_it = lambda i: ov[i]["name"] if i in ov else newid[i][2]
 name_en = lambda i: en_old[i]["name"] if i in ov else en_name(newid[i])
-ANT = {}
-for g in order: ANT[g] = [ov[i]["antiquity"] for i in ov if i in D and D[i]["group"].removesuffix("IT") == g.removesuffix("IT")]  # the two guardian groups share one default
-med = {g: round(st.median(v), 2) if v else .5 for g, v in ANT.items()}
-med["villaggio"] = .92; med["selvatico"] = .98
-TOY = {"lhasa", "tibetan-spaniel", "tibetan-terrier", "japanese-chin"}
+# Height = age on a logarithmic scale in years: each step of the same height multiplies the age by the same factor.
+# "founding": first standard, club, studbook or cross with a documented year. "lineage": split of the population dated from
+# DNA by a published study. "recognised": a traditional breed that got its papers after 1950; the year is shown but says
+# nothing about its age, so the age is assumed. "assumed": nothing found, so the typical age of the kind of population is used and said so.
+YEAR, AGE_MIN, AGE_MAX = 2026, 15, 40000
+ages = {r["id"]: r for r in csv.DictReader(open(f"{src}/ages.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
+height = lambda years: round(math.log(years / AGE_MIN) / math.log(AGE_MAX / AGE_MIN), 4)
+EVENT = {"std": ("Primo standard", "First standard"), "club": ("Primo club", "First club"), "book": ("Libro genealogico", "Studbook"),
+         "reg": ("Primo riconoscimento trovato", "Earliest recognition found"), "born": ("Nascita della razza", "Breed created")}
+def age_of(i, g, rec):
+    if (r := ages.get(i)) and r["kind"] == "recognised":
+        return dict(age=150, ageKind="assumed", ageRange=[YEAR - int(r["value"]), 500], ageEvent=r["event"], ageYear=int(r["value"]), ageSource=dict(label=r["source_name"], url=r["source_url"]))
+    if r:
+        src_ = dict(label=r["source_name"], url=r["source_url"])
+        if r["kind"] == "founding":
+            return dict(age=YEAR - int(r["value"]), ageKind="founding", ageEvent=r["event"], ageYear=int(r["value"]), ageSource=src_)
+        span = dict(ageRange=[int(r["low"]), int(r["high"])]) if r["low"] else {}
+        return dict(age=int(r["value"]), ageKind="lineage", **span, ageSource=src_)
+    if rec: return dict(age=20 if rec == "21" else 60, ageKind="assumed", ageRange=[15, 26] if rec == "21" else [26, 126])
+    if i == "cane-villaggio-americano": return dict(age=500, ageKind="assumed")   # mostly dogs brought after 1492
+    if g in ("basale", "oriente", "villaggio") and i != "lundehund": return dict(age=2300, ageKind="assumed", ageRange=[500, 11000])
+    return dict(age=150, ageKind="assumed", ageRange=[100, 500])
 join = lambda a, w: a[0] if len(a) == 1 else ", ".join(a[:-1]) + f" {w} " + a[-1]
 def auto(i, d):
     e = d["near"][:3]; k = d["n"]
@@ -88,24 +106,29 @@ for i in allid:
             oi, oe, fi, fe = c["origin_it"], c["origin_en"], c["formed_it"], c["formed_en"]
             if c["origin_status"] == "unverified": oi += " (origine non verificata)"; oe += " (origin not verified)"
             if c["formed_status"] == "unverified": fi += " (non verificato)"; fe += " (not verified)"
-        a = b["antiquity"]
+        rec = {"XXI": "21", "XX ": "r"}.get(next((k for k in ("XXI", "XX ") if fi == f"Razza recente, {k.strip()} secolo"), ""), "")
     else:
         r = newid[i]; ni, oi, ne, oe = r[2], r[3], en_name(r), r[4]
         rec = r[6]
         fi, fe = ("C. lupus, selvatico", "C. lupus, wild") if g == "selvatico" else ("Popolazione libera", "Free-ranging population") if g == "villaggio" else ("Razza recente, XXI secolo", "Recent breed, 21st century") if rec == "21" else ("Razza recente, XX secolo", "Recent breed, 20th century") if rec == "r" else ("Epoca non verificata", "Period not verified")
-        a = .15 if rec else .62 if i in TOY else med[g]
         no, nn = CLC if i == "clc" else auto(i, d)
-    if i == "gsd": a = .46
+    age = age_of(i, g, rec)
+    if fi.startswith("Epoca non verificata") and "ageYear" in age:
+        fi, fe = (f"{e}, {age['ageYear']}" for e in EVENT[age["ageEvent"]])
+    elif fi.startswith("Epoca non verificata") and age["ageKind"] == "lineage":
+        fi, fe = "Linea antica, datata dal DNA", "Old lineage, dated from DNA"
     div = d["div"] if d else ov[i]["diversity"]
     st_ = "estimate" if not d else "uncertain" if d["n"] < 3 else "measured"
     so = list(d["src"]) if d else []
     if i in ov and "Talenti" in no and "talenti2018" not in so: so.append("talenti2018")
     if i == "clc": so.append("caniglia2018")
-    rows.append(dict(id=i, name=ni, clade=g, antiquity=a, diversity=div, origin=oi, formed=fi, ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2), note=no,
-        positionStatus=st_, diversityStatus="uncertain" if d and d.get("divU") else st_, antiquityStatus="estimate", samples=d["n"] if d else 0, sources=so))
+    rows.append(dict(id=i, name=ni, clade=g, antiquity=height(age["age"]), **age, diversity=div, origin=oi, formed=fi, ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2), note=no,
+        positionStatus=st_, diversityStatus="uncertain" if d and d.get("divU") else st_, samples=d["n"] if d else 0, sources=so))
     ens[i] = dict(name=ne, origin=oe, formed=fe, note=nn)
 rows.sort(key=lambda r: order.index(r["clade"]))
 SRC = {
+"ali2020": ("Ali et al. 2020, PLOS Genetics", "https://doi.org/10.1371/journal.pgen.1008956"),
+"zhang2020": ("Zhang et al. 2020, Nature Communications", "https://doi.org/10.1038/s41467-020-14515-6"),
 "dog10k": ("Dog10K: Meadows et al. 2023, Genome Biology; Zenodo 8084059 (CC BY 4.0)", "https://doi.org/10.5281/zenodo.8084059"),
 "talenti2018": ("Talenti et al. 2018, Ecology and Evolution; GEO GSE121027", "https://doi.org/10.1002/ece3.3842"),
 "parker2017": ("Parker et al. 2017, Cell Reports; GEO GSE96736", "https://doi.org/10.1016/j.celrep.2017.03.079"),
@@ -117,10 +140,22 @@ SRC = {
 q = lambda o: json.dumps(o, ensure_ascii=False)
 def ts(o, ind="  "): return "{ " + ", ".join(f"{k if re.fullmatch(r'[A-Za-z_]\w*', k) else q(k)}: {q(v)}" for k, v in o.items()) + " }"
 old_ts = open(f"{src}/old_breeds.ts").read(); tail = old_ts[old_ts.index("export const ANTIQUITY_BASE"):old_ts.index("export const INSIGHTS")]
-tail = re.sub(r"(INITIAL_VIEW = \{\s+tx: )[-\d.]+(,\s+ty: )[\d.]+(,\s+tz: )[-\d.]+(,\s+radius: )[\d.]+", r"\g<1>0\g<2>12\g<3>0\g<4>124", tail)
+tail = re.sub(r"(INITIAL_VIEW = \{\s+tx: )[-\d.]+(,\s+ty: )[\d.]+(,\s+tz: )[-\d.]+(,\s+radius: )[\d.]+", r"\g<1>0\g<2>20\g<3>0\g<4>124", tail)
 for a, b in (("* 3.55", "* 2.3"), ("distance < 9)", "distance < 8)"), ("distance < 18)", "distance < 16)"), ("distance < 32)", "distance < 40)")):
     assert a in tail, a
     tail = tail.replace(a, b)
+tail = tail.replace("export const ANTIQUITY_SPAN = 26;", f"""export const ANTIQUITY_SPAN = 52;
+
+/** Estremi della scala delle età, in anni. */
+export const AGE_MIN = {AGE_MIN};
+export const AGE_MAX = {AGE_MAX};
+
+/** Quota da 0 a 1 di un'età in anni, su scala logaritmica: ogni gradino uguale moltiplica l'età per lo stesso fattore. */
+export function ageHeight(years: number): number {{
+  return Math.log(years / AGE_MIN) / Math.log(AGE_MAX / AGE_MIN);
+}}""")
+tail = re.sub(r"export function antiquityWord.*?\n}\n\n", "", tail, flags=re.S)
+tail, k = re.subn(r"phi: 1\.02", "phi: 1.27", tail); assert k == 1  # lower eye: the heights are what the first view should show
 INS = {i["id"]: [i["label"], i["detail"], EN["INSIGHTS_EN"][i["id"]]["label"], EN["INSIGHTS_EN"][i["id"]]["detail"]] for i in IT["INSIGHTS"]}
 INS["basenji"] = ["Antico, ma poco vario", "Basenji", "Ancient, but not diverse", "Basenji"]
 INS["ngsd"][0], INS["ngsd"][2] = "Il ramo australasiatico", "The Australasian branch"
@@ -135,12 +170,26 @@ export type CladeId = {ids};
 /** measured = calcolato su almeno 3 animali; uncertain = su 1 o 2; estimate = nessun dato, valore stimato. */
 export type Status = "measured" | "uncertain" | "estimate";
 
+export type AgeKind = "founding" | "lineage" | "assumed";
+
+/** std = standard; club = club di razza; book = libro genealogico; reg = riconoscimento; born = nascita. */
+export type AgeEvent = "std" | "club" | "book" | "reg" | "born";
+
 export type Breed = {{
   id: string;
   name: string;
   clade: CladeId;
-  /** Stima: 0 = standard recentissimo, 1 = lignaggio tra i più profondi. */
+  /** Quota da 0 a 1: ageHeight(age), logaritmo dell'età in anni. */
   antiquity: number;
+  /** Anni da quando la popolazione è distinta dalle altre, per la via più solida disponibile. */
+  age: number;
+  /** founding = anno documentato; lineage = separazione stimata dal DNA in uno studio; assumed = nessun dato, età tipica. */
+  ageKind: AgeKind;
+  /** Intervallo pubblicato, o plausibile se l'età è assunta. */
+  ageRange?: readonly [number, number];
+  ageEvent?: AgeEvent;
+  ageYear?: number;
+  ageSource?: {{ label: string; url: string }};
   /** Eterozigosi relativa: 1 = 0,105 dei siti variabili eterozigoti. */
   diversity: number;
   origin: string;
@@ -151,7 +200,6 @@ export type Breed = {{
   note: string;
   positionStatus: Status;
   diversityStatus: Status;
-  antiquityStatus: Status;
   /** Animali analizzati. */
   samples: number;
   /** Chiavi di SOURCES. */
@@ -174,8 +222,8 @@ o += "};\n\nexport const CLADE_ORDER: CladeId[] = [" + ", ".join(q(g) for g in o
 o += "export const SOURCES: Readonly<Record<string, { label: string; url: string }>> = {\n" + "".join(f"  {k}: {ts(dict(label=v[0], url=v[1]))},\n" for k, v in SRC.items()) + "};\n\n"
 o += "export const BREEDS: Breed[] = [\n" + "".join("  " + ts(r) + ",\n" for r in rows) + "];\n\n"
 o += old_ts[old_ts.index("const idSet"):old_ts.index("export const BRIDGES")]
-o += "/** Legami scelti da mostrare; la prova di ciascuno è in BRIDGE_INFO. */\nexport const BRIDGES: readonly (readonly [string, string])[] = [\n" + "".join(f"  [{q(a)}, {q(b)}],\n" for a, b, *_ in S["bridges"]) + "];\n\n"
-o += '/** measured = misurato nei nostri dati; published = trovato da uno studio con un altro metodo; estimate = nessun dato. */\nexport const BRIDGE_INFO: Readonly<Record<string, { status: "measured" | "published" | "estimate"; source?: string }>> = {\n' + "".join(f"  {q(a + '|' + b)}: {ts(dict(status=s, **({'source': r} if r else {})))},\n" for a, b, s, r in S["bridges"]) + "};\n\n"
+o += "/** Legami scelti da mostrare; la prova di ciascuno è in BRIDGE_INFO. */\nexport const BRIDGES: readonly (readonly [string, string])[] = [\n" + "".join(f"  [{q(a)}, {q(b)}],\n" for a, b, *_ in LINKS) + "];\n\n"
+o += '/** measured = confermato dai nostri dati (criterio in analysis/confirm_links.py); published = trovato da uno studio con un altro metodo, non confermato qui; estimate = segnale debole, meno di 3 cani o nessun dato. */\nexport const BRIDGE_INFO: Readonly<Record<string, { status: "measured" | "published" | "estimate"; source?: string }>> = {\n' + "".join(f"  {q(a + '|' + b)}: {ts(dict(status=s, **({'source': r} if r else {})))},\n" for a, b, s, r in LINKS) + "};\n\n"
 o += "/** Le cinque voci più affini secondo le distanze genetiche corrette, non secondo il piano. */\nexport const GENETIC_NEIGHBOURS: Readonly<Record<string, readonly { id: string; distance: number }[]>> = {\n" + "".join(f"  {q(i)}: [" + ", ".join(ts(dict(id=a, distance=v)) for a, v in zip(D[i]["near"], D[i]["nearD"])) + "],\n" for i in [r["id"] for r in rows] if i in D) + "};\n\n"
 o += old_ts[old_ts.index("/** Niente arco"):old_ts.index("export const ANTIQUITY_BASE")] + tail
 o += "export const INSIGHTS: readonly { id: string; label: string; detail: string }[] = [\n" + "".join("  " + ts(dict(id=k, label=v[0], detail=v[1])) + ",\n" for k, v in INS.items()) + "];\n"

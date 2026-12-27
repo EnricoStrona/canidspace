@@ -10,7 +10,7 @@
 // Esce con codice 0 se TUTTO ok, 1 se c'è anche un solo errore.
 
 import { BREEDS, CLADES, CLADE_ORDER, BRIDGES, INSIGHTS, BREED_INDEX } from "../src/data/breeds.ts";
-import { GENETIC_NEIGHBOURS, SOURCES, BRIDGE_INFO, planeDistance } from "../src/data/breeds.ts";
+import { GENETIC_NEIGHBOURS, SOURCES, BRIDGE_INFO, ageHeight, planeDistance } from "../src/data/breeds.ts";
 import { readFileSync } from "node:fs";
 import { BREEDS_EN, CLADES_EN, INSIGHTS_EN } from "../src/data/breeds.en.ts";
 
@@ -147,7 +147,10 @@ const measured = new Set(gen.ids);
 for (const b of BREEDS) {
   const want = !measured.has(b.id) ? "estimate" : b.samples < 3 ? "uncertain" : "measured";
   if (b.positionStatus !== want) err(`${b.id}: posizione "${b.positionStatus}", attesa "${want}"`);
-  if (b.antiquityStatus !== "estimate") err(`${b.id}: l'antichità è sempre una stima`);
+  if (Math.abs(b.antiquity - ageHeight(b.age)) > 0.001) err(`${b.id}: la quota non corrisponde all'età di ${b.age} anni`);
+  if (b.ageKind !== "assumed" && !b.ageSource) err(`${b.id}: età "${b.ageKind}" senza fonte`);
+  if (b.ageKind === "founding" && !(b.ageYear && b.ageEvent)) err(`${b.id}: età documentata senza anno o evento`);
+  if (b.ageRange && b.ageKind !== "founding" && (b.age < b.ageRange[0] || b.age > b.ageRange[1])) err(`${b.id}: età fuori dal suo intervallo`);
   for (const key of b.sources) if (!SOURCES[key]) err(`${b.id}: fonte sconosciuta "${key}"`);
   if (want !== "estimate" && b.sources.length === 0) err(`${b.id}: misurata ma senza fonte`);
 }
@@ -180,7 +183,7 @@ if (!spot.includes(undefined)) {
 for (const [a, b] of BRIDGES) {
   const info = BRIDGE_INFO[`${a}|${b}`];
   if (!info) err(`ponte ${a}–${b} senza prova dichiarata`);
-  else if (info.status === "measured" && !(measured.has(a) && measured.has(b))) err(`ponte ${a}–${b} dichiarato misurato senza dati`);
+  else if (info.status === "measured" && ![a, b].every((id) => measured.has(id) && BREEDS[BREED_INDEX[id]].samples >= 3)) err(`ponte ${a}–${b} dichiarato confermato con meno di 3 animali`);
   else if (info.status === "published" && !SOURCES[info.source]) err(`ponte ${a}–${b} pubblicato ma senza fonte`);
 }
 ok("stati, fonti, vicine genetiche e prove dei ponti controllati");

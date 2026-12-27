@@ -1,0 +1,219 @@
+id	kind	event	value	low	high	source_name	source_url
+lupo-euroasiatico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-appenninico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-iberico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-arabo	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-indiano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-tibetano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-artico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-nordoccidentale	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-messicano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-orientale	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-balcanico	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-scandinavo	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-iraniano	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-pamir	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+lupo-cinese	lineage	dna	25000	14000	33000	Loog et al. 2020, Molecular Ecology	https://doi.org/10.1111/mec.15329
+cane-villaggio-centroasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
+cane-villaggio-estasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
+cane-villaggio-africano	lineage	dna	10000	7000	14000	Bergström et al. 2020, Science; Liu et al. 2018, Cell Research	https://doi.org/10.1126/science.aba9572
+cane-villaggio-europeo	lineage	dna	10000			Wang et al. 2016, Cell Research	https://doi.org/10.1038/cr.2015.147
+cane-villaggio-mediorientale	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
+cane-villaggio-sudasiatico	lineage	dna	11000			Bergström et al. 2020, Science	https://doi.org/10.1126/science.aba9572
+cane-villaggio-artico	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
+dingo	lineage	dna	8300	4000	11000	Zhang et al. 2020, Nature Communications	https://doi.org/10.1038/s41467-020-14515-6
+ngsd	lineage	dna	8300	4000	11000	Zhang et al. 2020, Nature Communications	https://doi.org/10.1038/s41467-020-14515-6
+sharpei	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
+chow	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
+akita	lineage	dna	8300	2000	11000	Yang et al. 2017, BMC Genomics	https://doi.org/10.1186/s12864-017-3525-9
+shiba	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+tibetan-mastiff	lineage	dna	6000	5900	13900	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+greenland	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
+husky	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
+malamute	lineage	dna	9500			Sinding et al. 2020, Science	https://doi.org/10.1126/science.aaz8599
+samoyed	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
+shih-tzu	founding	reg	1940			Wikipedia (en), "Shih Tzu"	https://en.wikipedia.org/wiki/Shih_Tzu
+american-akita	founding	reg	1955			Wikipedia (en), "Akita (dog breed)"	https://en.wikipedia.org/wiki/Akita_(dog_breed)
+carolina-dog	recognised	reg	1996			Wikipedia (en), "Carolina Dog"	https://en.wikipedia.org/wiki/Carolina_Dog
+eurasier	founding	born	1960			Larson et al. 2012, PNAS	https://doi.org/10.1073/pnas.1203005109
+formosan	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+hokkaido	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+kai-ken	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+kintamani	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+kishu	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+shikoku	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+thai-ridgeback	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+xigou	lineage	dna	4700	2000	11000	Ahn et al. 2023, iScience	https://doi.org/10.1016/j.isci.2023.106982
+basenji	lineage	dna	10000	7000	14000	Bergström et al. 2020, Science; Liu et al. 2018, Cell Research	https://doi.org/10.1126/science.aba9572
+canaan	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
+saluki	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
+afghan	lineage	dna	2300	500	11000	vonHoldt et al. 2010, Nature; Bergström et al. 2020, Science	https://doi.org/10.1038/nature08837
+sarplaninac	founding	reg	1939			Wikipedia (en), "Šarplaninac"	https://en.wikipedia.org/wiki/Šarplaninac
+elkhound	founding	reg	1901			Wikipedia (en), "Norwegian Elkhound"	https://en.wikipedia.org/wiki/Norwegian_Elkhound
+hallefors	recognised	reg	2000			Wikipedia (en), "Hällefors Elkhound"	https://en.wikipedia.org/wiki/Hällefors_Elkhound
+icelandic	recognised	reg	1972			Wikipedia (en), "Icelandic Sheepdog"	https://en.wikipedia.org/wiki/Icelandic_Sheepdog
+vallhund	founding	reg	1943			Wikipedia (en), "Swedish Vallhund"	https://en.wikipedia.org/wiki/Swedish_Vallhund
+keeshond	founding	std	1880			Wikipedia (en), "Keeshond"	https://en.wikipedia.org/wiki/Keeshond
+volpino	founding	std	1913			Wikipedia (en), "Volpino Italiano"	https://en.wikipedia.org/wiki/Volpino_Italiano
+spitz-klein	founding	club	1899			Wikipedia (en), "German Spitz"	https://en.wikipedia.org/wiki/German_Spitz
+japanese-spitz	founding	born	1925			Wikipedia (en), "Japanese Spitz"	https://en.wikipedia.org/wiki/Japanese_Spitz
+pharaoh	recognised	std	1974			Wikipedia (en), "Pharaoh Hound"	https://en.wikipedia.org/wiki/Pharaoh_Hound
+cirneco	founding	std	1939			Wikipedia (en), "Cirneco dell'Etna"	https://en.wikipedia.org/wiki/Cirneco_dell'Etna
+podengo	recognised	std	1953			Wikipedia (en), "Portuguese Podengo"	https://en.wikipedia.org/wiki/Portuguese_Podengo
+whippet	founding	reg	1888			Wikipedia (en), "Whippet"	https://en.wikipedia.org/wiki/Whippet
+wolfhound	founding	club	1885			Wikipedia (en), "Irish Wolfhound"	https://en.wikipedia.org/wiki/Irish_Wolfhound
+italian-greyhound	founding	reg	1874			Wikipedia (en), "Italian Greyhound"	https://en.wikipedia.org/wiki/Italian_Greyhound
+chart-polski	recognised	book	1981			Wikipedia (en), "Polish Greyhound"	https://en.wikipedia.org/wiki/Polish_Greyhound
+silken	founding	born	1985			Wikipedia (en), "Silken Windhound"	https://en.wikipedia.org/wiki/Silken_Windhound
+cattle-dog	founding	std	1903			Wikipedia (en), "Australian Cattle Dog"	https://en.wikipedia.org/wiki/Australian_Cattle_Dog
+sheltie	founding	reg	1909			Wikipedia (en), "Shetland Sheepdog"	https://en.wikipedia.org/wiki/Shetland_Sheepdog
+aussie	founding	club	1957			Wikipedia (en), "Australian Shepherd"	https://en.wikipedia.org/wiki/Australian_Shepherd
+kelpie	founding	std	1904			Wikipedia (en), "Australian Kelpie"	https://en.wikipedia.org/wiki/Australian_Kelpie
+cardigan	founding	club	1925			Wikipedia (en), "Cardigan Welsh Corgi"	https://en.wikipedia.org/wiki/Cardigan_Welsh_Corgi
+english-shepherd	founding	reg	1927			Wikipedia (en), "English Shepherd"	https://en.wikipedia.org/wiki/English_Shepherd
+pembroke	founding	club	1925			Wikipedia (en), "Pembroke Welsh Corgi"	https://en.wikipedia.org/wiki/Pembroke_Welsh_Corgi
+malinois	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wikipedia.org/wiki/Belgian_Shepherd
+gsd	founding	born	1899			FCI standard no. 166 (Société Centrale Canine)	https://www.centrale-canine.fr/sites/default/files/fci_race/166.pdf
+bergamasco	founding	reg	1898			Wikipedia (en), "Bergamasco Shepherd Dog"	https://en.wikipedia.org/wiki/Bergamasco_Shepherd_Dog
+lupo-italiano	founding	born	1965			Talenti et al. 2018, Ecology and Evolution	https://doi.org/10.1002/ece3.3842
+laekenois	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wikipedia.org/wiki/Belgian_Shepherd
+groenendael	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wikipedia.org/wiki/Belgian_Shepherd
+tervuren	founding	std	1892			Wikipedia (en), "Belgian Shepherd"	https://en.wikipedia.org/wiki/Belgian_Shepherd
+bouvier-ardennes	founding	std	1923			Wikipedia (en), "Bouvier des Ardennes"	https://en.wikipedia.org/wiki/Bouvier_des_Ardennes
+bouvier-flandres	founding	std	1912			Wikipedia (en), "Bouvier des Flandres"	https://en.wikipedia.org/wiki/Bouvier_des_Flandres
+clc	founding	born	1955			Wikipedia (en), "Czechoslovakian Wolfdog"	https://en.wikipedia.org/wiki/Czechoslovakian_Wolfdog
+dutch-shepherd	founding	std	1898			Wikipedia (en), "Dutch Shepherd"	https://en.wikipedia.org/wiki/Dutch_Shepherd
+hovawart	founding	reg	1937			Wikipedia (en), "Hovawart"	https://en.wikipedia.org/wiki/Hovawart
+saarloos	founding	born	1935			Wikipedia (en), "Saarloos wolfdog"	https://en.wikipedia.org/wiki/Saarloos_wolfdog
+tamaskan	founding	club	2006			Wikipedia (en), "Tamaskan Dog"	https://en.wikipedia.org/wiki/Tamaskan_Dog
+white-swiss	founding	reg	1991			Wikipedia (en), "White Swiss Shepherd Dog"	https://en.wikipedia.org/wiki/White_Swiss_Shepherd_Dog
+beauceron	founding	club	1911			Wikipedia (en), "Beauceron"	https://en.wikipedia.org/wiki/Beauceron
+briard	founding	reg	1885			Wikipedia (en), "Briard"	https://en.wikipedia.org/wiki/Briard
+catalan-sheepdog	founding	std	1929			Wikipedia (en), "Catalan Sheepdog"	https://en.wikipedia.org/wiki/Catalan_Sheepdog
+croatian-sheepdog	recognised	std	1951			Wikipedia (en), "Croatian Shepherd Dog"	https://en.wikipedia.org/wiki/Croatian_Shepherd_Dog
+mudi	recognised	reg	1966			Wikipedia (en), "Mudi"	https://en.wikipedia.org/wiki/Mudi
+pyrenean-shepherd	founding	reg	1926			Wikipedia (en), "Pyrenean Sheepdog"	https://en.wikipedia.org/wiki/Pyrenean_Sheepdog
+schapendoes	recognised	reg	1952			Wikipedia (en), "Schapendoes"	https://en.wikipedia.org/wiki/Schapendoes
+maremma	founding	std	1924			Wikipedia (en), "Maremmano-Abruzzese Sheepdog"	https://en.wikipedia.org/wiki/Maremmano-Abruzzese_Sheepdog
+great-pyrenees	founding	std	1923			Wikipedia (en), "Pyrenean Mountain Dog"	https://en.wikipedia.org/wiki/Pyrenean_Mountain_Dog
+tatra	recognised	reg	1963			Wikipedia (en), "Tatra Shepherd Dog"	https://en.wikipedia.org/wiki/Tatra_Shepherd_Dog
+pyrenean-mastiff	founding	reg	1912			Wikipedia (en), "Pyrenean Mastiff"	https://en.wikipedia.org/wiki/Pyrenean_Mastiff
+fila-sao-miguel	recognised	std	1984			Wikipedia (en), "Saint Miguel Cattle Dog"	https://en.wikipedia.org/wiki/Saint_Miguel_Cattle_Dog
+spanish-mastiff	founding	std	1946			Wikipedia (en), "Spanish Mastiff"	https://en.wikipedia.org/wiki/Spanish_Mastiff
+bernese	founding	reg	1912			Wikipedia (en), "Bernese Mountain Dog"	https://en.wikipedia.org/wiki/Bernese_Mountain_Dog
+appenzeller	founding	club	1906			Wikipedia (en), "Appenzeller Sennenhund"	https://en.wikipedia.org/wiki/Appenzeller_Sennenhund
+entlebucher	founding	club	1926			Wikipedia (en), "Entlebucher Mountain Dog"	https://en.wikipedia.org/wiki/Entlebucher_Mountain_Dog
+greater-swiss	founding	club	1912			Wikipedia (en), "Greater Swiss Mountain Dog"	https://en.wikipedia.org/wiki/Greater_Swiss_Mountain_Dog
+leonberger	founding	born	1846			Wikipedia (en), "Leonberger"	https://en.wikipedia.org/wiki/Leonberger
+rhodesian	founding	std	1922			Wikipedia (en), "Rhodesian Ridgeback"	https://en.wikipedia.org/wiki/Rhodesian_Ridgeback
+airedale	founding	reg	1886			Wikipedia (en), "Airedale Terrier"	https://en.wikipedia.org/wiki/Airedale_Terrier
+staffordshire	founding	reg	1935			Wikipedia (en), "Staffordshire Bull Terrier"	https://en.wikipedia.org/wiki/Staffordshire_Bull_Terrier
+neapolitan	founding	reg	1949			Wikipedia (en), "Neapolitan Mastiff"	https://en.wikipedia.org/wiki/Neapolitan_Mastiff
+cane-corso	recognised	reg	1994			Wikipedia (en), "Cane Corso"	https://en.wikipedia.org/wiki/Cane_Corso
+bullmastiff	founding	reg	1924			Wikipedia (en), "Bullmastiff"	https://en.wikipedia.org/wiki/Bullmastiff
+bulldog	founding	reg	1874			Wikipedia (en), "Bulldog"	https://en.wikipedia.org/wiki/Bulldog
+french-bulldog	founding	reg	1905			Wikipedia (en), "French Bulldog"	https://en.wikipedia.org/wiki/French_Bulldog
+american-bulldog	recognised	reg	1999			Wikipedia (en), "American Bulldog"	https://en.wikipedia.org/wiki/American_Bulldog
+amstaff	founding	reg	1936			Wikipedia (en), "American Staffordshire Terrier"	https://en.wikipedia.org/wiki/American_Staffordshire_Terrier
+boerboel	recognised	club	1983			Wikipedia (en), "Boerboel"	https://en.wikipedia.org/wiki/Boerboel
+boston-terrier	founding	club	1891			Wikipedia (en), "Boston Terrier"	https://en.wikipedia.org/wiki/Boston_Terrier
+continental-bulldog	founding	club	2004			Wikipedia (en), "Continental Bulldog"	https://en.wikipedia.org/wiki/Continental_Bulldog
+dogo-argentino	founding	std	1948			Wikipedia (en), "Dogo Argentino"	https://en.wikipedia.org/wiki/Dogo_Argentino
+dogo-canario	recognised	club	1982			Wikipedia (en), "Presa Canario"	https://en.wikipedia.org/wiki/Presa_Canario
+glen-imaal	founding	reg	1934			Wikipedia (en), "Glen of Imaal Terrier"	https://en.wikipedia.org/wiki/Glen_of_Imaal_Terrier
+ca-de-bou	founding	std	1932			Wikipedia (en), "Ca de Bou"	https://en.wikipedia.org/wiki/Ca_de_Bou
+olde-bulldogge	founding	born	1971			Wikipedia (en), "Olde English Bulldogge"	https://en.wikipedia.org/wiki/Olde_English_Bulldogge
+bodeguero	recognised	club	1993			Wikipedia (en), "Andalusian Terrier"	https://en.wikipedia.org/wiki/Andalusian_Terrier
+tosa	founding	born	1872			Wikipedia (en), "Tosa (dog breed)"	https://en.wikipedia.org/wiki/Tosa_(dog_breed)
+fox-terrier	founding	club	1876			Wikipedia (en), "Fox Terrier"	https://en.wikipedia.org/wiki/Fox_Terrier
+jrt	founding	std	1894			Wikipedia (en), "Jack Russell Terrier"	https://en.wikipedia.org/wiki/Jack_Russell_Terrier
+cairn	founding	reg	1912			Wikipedia (en), "Cairn Terrier"	https://en.wikipedia.org/wiki/Cairn_Terrier
+scottish	founding	club	1881			Wikipedia (en), "Scottish Terrier"	https://en.wikipedia.org/wiki/Scottish_Terrier
+westie	founding	club	1904			Wikipedia (en), "West Highland White Terrier"	https://en.wikipedia.org/wiki/West_Highland_White_Terrier
+yorkshire	founding	reg	1885			Wikipedia (en), "Yorkshire Terrier"	https://en.wikipedia.org/wiki/Yorkshire_Terrier
+american-hairless	founding	reg	2004			Wikipedia (en), "American Hairless Terrier"	https://en.wikipedia.org/wiki/American_Hairless_Terrier
+bedlington	founding	club	1875			Wikipedia (en), "Bedlington Terrier"	https://en.wikipedia.org/wiki/Bedlington_Terrier
+border-terrier	founding	reg	1920			Wikipedia (en), "Border Terrier"	https://en.wikipedia.org/wiki/Border_Terrier
+cesky-terrier	founding	born	1948			Wikipedia (en), "Cesky Terrier"	https://en.wikipedia.org/wiki/Cesky_Terrier
+dandie-dinmont	founding	club	1875			Wikipedia (en), "Dandie Dinmont Terrier"	https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier
+farmdog	recognised	reg	1987			Wikipedia (en), "Danish–Swedish Farmdog"	https://en.wikipedia.org/wiki/Danish–Swedish_Farmdog
+jagdterrier	founding	club	1926			Wikipedia (en), "Jagdterrier"	https://en.wikipedia.org/wiki/Jagdterrier
+irish-terrier	founding	club	1879			Wikipedia (en), "Irish Terrier"	https://en.wikipedia.org/wiki/Irish_Terrier
+kromfohrlander	founding	reg	1955			Wikipedia (en), "Kromfohrländer"	https://en.wikipedia.org/wiki/Kromfohrländer
+lakeland	founding	club	1921			Wikipedia (en), "Lakeland Terrier"	https://en.wikipedia.org/wiki/Lakeland_Terrier
+lancashire-heeler	recognised	club	1978			Wikipedia (en), "Lancashire Heeler"	https://en.wikipedia.org/wiki/Lancashire_Heeler
+norfolk	founding	reg	1964			Wikipedia (en), "Norfolk Terrier"	https://en.wikipedia.org/wiki/Norfolk_Terrier
+norwich	founding	std	1932			Wikipedia (en), "Norfolk Terrier"	https://en.wikipedia.org/wiki/Norfolk_Terrier
+parson-russell	founding	std	1894			Wikipedia (en), "Parson Russell Terrier"	https://en.wikipedia.org/wiki/Parson_Russell_Terrier
+patterdale	recognised	club	1993			Wikipedia (en), "Patterdale Terrier"	https://en.wikipedia.org/wiki/Patterdale_Terrier
+rat-terrier	recognised	reg	1999			Wikipedia (en), "Rat Terrier"	https://en.wikipedia.org/wiki/Rat_Terrier
+sealyham	founding	club	1908			Wikipedia (en), "Sealyham Terrier"	https://en.wikipedia.org/wiki/Sealyham_Terrier
+silky	founding	reg	1959			Wikipedia (en), "Australian Silky Terrier"	https://en.wikipedia.org/wiki/Australian_Silky_Terrier
+wheaten	founding	reg	1937			Wikipedia (en), "Soft-coated Wheaten Terrier"	https://en.wikipedia.org/wiki/Soft-coated_Wheaten_Terrier
+teddy-roosevelt	founding	std	1996			Wikipedia (en), "Teddy Roosevelt Terrier"	https://en.wikipedia.org/wiki/Teddy_Roosevelt_Terrier
+toy-fox	founding	reg	1936			Wikipedia (en), "Toy Fox Terrier"	https://en.wikipedia.org/wiki/Toy_Fox_Terrier
+rottweiler	founding	club	1914			Wikipedia (en), "Rottweiler"	https://en.wikipedia.org/wiki/Rottweiler
+black-russian	founding	std	1958			Wikipedia (en), "Black Russian Terrier"	https://en.wikipedia.org/wiki/Black_Russian_Terrier
+english-toy	founding	reg	1903			Wikipedia (en), "English Toy Terrier (Black & Tan)"	https://en.wikipedia.org/wiki/English_Toy_Terrier_(Black_&_Tan)
+german-pinscher	founding	club	1895			Wikipedia (en), "German Pinscher"	https://en.wikipedia.org/wiki/German_Pinscher
+giant-schnauzer	founding	std	1880			Wikipedia (en), "Giant Schnauzer"	https://en.wikipedia.org/wiki/Giant_Schnauzer
+mini-schnauzer	founding	std	1880			Wikipedia (en), "Miniature Schnauzer"	https://en.wikipedia.org/wiki/Miniature_Schnauzer
+prague-ratter	recognised	book	1980			Wikipedia (en), "Prague Ratter"	https://en.wikipedia.org/wiki/Prague_Ratter
+russian-toy	founding	std	1966			Wikipedia (en), "Russian Toy"	https://en.wikipedia.org/wiki/Russian_Toy
+standard-schnauzer	founding	std	1880			Wikipedia (en), "Standard Schnauzer"	https://en.wikipedia.org/wiki/Standard_Schnauzer
+beagle	founding	club	1890			Wikipedia (en), "Beagle"	https://en.wikipedia.org/wiki/Beagle
+dachshund	founding	reg	1885			Wikipedia (en), "Dachshund"	https://en.wikipedia.org/wiki/Dachshund
+coonhound	founding	reg	1945			Wikipedia (en), "Black and Tan Coonhound"	https://en.wikipedia.org/wiki/Black_and_Tan_Coonhound
+american-foxhound	founding	reg	1886			Wikipedia (en), "American Foxhound"	https://en.wikipedia.org/wiki/American_Foxhound
+ariegeois	founding	reg	1912			Wikipedia (en), "Ariégeois"	https://en.wikipedia.org/wiki/Ariégeois
+basset-artesien	founding	club	1910			Wikipedia (en), "Basset Artésien Normand"	https://en.wikipedia.org/wiki/Basset_Artésien_Normand
+bluetick	founding	reg	1946			Wikipedia (en), "Bluetick Coonhound"	https://en.wikipedia.org/wiki/Bluetick_Coonhound
+briquet-griffon	recognised	reg	1954			Wikipedia (en), "Briquet Griffon Vendéen"	https://en.wikipedia.org/wiki/Briquet_Griffon_Vendéen
+bruno-jura	founding	std	1889			Wikipedia (en), "Schweizer Laufhund"	https://en.wikipedia.org/wiki/Schweizer_Laufhund
+catahoula	recognised	reg	1995			Wikipedia (en), "Catahoula Leopard Dog"	https://en.wikipedia.org/wiki/Catahoula_Leopard_Dog
+drever	founding	reg	1947			Wikipedia (en), "Drever"	https://en.wikipedia.org/wiki/Drever
+english-foxhound	founding	book	1800			Wikipedia (en), "English Foxhound"	https://en.wikipedia.org/wiki/English_Foxhound
+german-hound	founding	club	1896			Wikipedia (en), "German Hound"	https://en.wikipedia.org/wiki/German_Hound
+griffon-fauve	founding	club	1949			Wikipedia (en), "Griffon Fauve de Bretagne"	https://en.wikipedia.org/wiki/Griffon_Fauve_de_Bretagne
+hamilton	founding	reg	1921			Wikipedia (en), "Hamiltonstövare"	https://en.wikipedia.org/wiki/Hamiltonstövare
+hanoverian	recognised	reg	1964			Wikipedia (en), "Hanover Hound"	https://en.wikipedia.org/wiki/Hanover_Hound
+hellenic-hound	recognised	reg	1996			Wikipedia (en), "Greek Harehound"	https://en.wikipedia.org/wiki/Greek_Harehound
+mountain-cur	recognised	club	1956			Wikipedia (en), "Mountain Cur"	https://en.wikipedia.org/wiki/Mountain_Cur
+plott	founding	reg	1946			Wikipedia (en), "Plott Hound"	https://en.wikipedia.org/wiki/Plott_Hound
+posavac	founding	book	1929			Wikipedia (en), "Posavac Hound"	https://en.wikipedia.org/wiki/Posavac_Hound
+redbone	founding	reg	1902			Wikipedia (en), "Redbone Coonhound"	https://en.wikipedia.org/wiki/Redbone_Coonhound
+slovensky-kopov	recognised	club	1988			Wikipedia (en), "Slovenský kopov"	https://en.wikipedia.org/wiki/Slovenský_kopov
+small-swiss-hound	founding	club	1905			Wikipedia (en), "Schweizerischer Niederlaufhund"	https://en.wikipedia.org/wiki/Schweizerischer_Niederlaufhund
+swiss-hound	founding	std	1889			Wikipedia (en), "Schweizer Laufhund"	https://en.wikipedia.org/wiki/Schweizer_Laufhund
+treeing-walker	founding	reg	1945			Wikipedia (en), "Treeing Walker Coonhound"	https://en.wikipedia.org/wiki/Treeing_Walker_Coonhound
+bracco	founding	reg	1882			Wikipedia (en), "Bracco Italiano"	https://en.wikipedia.org/wiki/Bracco_Italiano
+lagotto	recognised	club	1988			Wikipedia (en), "Lagotto Romagnolo"	https://en.wikipedia.org/wiki/Lagotto_Romagnolo
+braque-auvergne	recognised	std	1955			Wikipedia (en), "Braque d'Auvergne"	https://en.wikipedia.org/wiki/Braque_d'Auvergne
+epagneul-bleu	founding	reg	1938			Wikipedia (en), "Blue Picardy Spaniel"	https://en.wikipedia.org/wiki/Blue_Picardy_Spaniel
+english-setter	founding	reg	1878			Wikipedia (en), "English Setter"	https://en.wikipedia.org/wiki/English_Setter
+epagneul-francais	founding	std	1891			Wikipedia (en), "French Spaniel"	https://en.wikipedia.org/wiki/French_Spaniel
+kurzhaar	founding	book	1897			Wikipedia (en), "German Shorthaired Pointer"	https://en.wikipedia.org/wiki/German_Shorthaired_Pointer
+gordon-setter	founding	reg	1892			Wikipedia (en), "Gordon Setter"	https://en.wikipedia.org/wiki/Gordon_Setter
+irish-setter	founding	std	1886			Wikipedia (en), "Irish Setter"	https://en.wikipedia.org/wiki/Irish_Setter
+large-munsterlander	founding	reg	1922			Wikipedia (en), "Large Münsterländer"	https://en.wikipedia.org/wiki/Large_Münsterländer
+epagneul-picard	founding	club	1921			Wikipedia (en), "Picardy Spaniel"	https://en.wikipedia.org/wiki/Picardy_Spaniel
+perdigueiro	founding	std	1939			Wikipedia (en), "Portuguese Pointer"	https://en.wikipedia.org/wiki/Portuguese_Pointer
+saint-usuge	recognised	club	1990			Wikipedia (en), "Saint-Usuge Spaniel"	https://en.wikipedia.org/wiki/Saint-Usuge_Spaniel
+stabyhoun	founding	reg	1942			Wikipedia (en), "Stabyhoun"	https://en.wikipedia.org/wiki/Stabyhoun
+weimaraner	founding	reg	1891			Wikipedia (en), "Weimaraner"	https://en.wikipedia.org/wiki/Weimaraner
+springer	founding	reg	1902			Wikipedia (en), "English Springer Spaniel"	https://en.wikipedia.org/wiki/English_Springer_Spaniel
+cocker	founding	club	1885			Wikipedia (en), "English Cocker Spaniel"	https://en.wikipedia.org/wiki/English_Cocker_Spaniel
+cavalier	founding	club	1928			Wikipedia (en), "Cavalier King Charles Spaniel"	https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel
+american-water	founding	reg	1920			Wikipedia (en), "American Water Spaniel"	https://en.wikipedia.org/wiki/American_Water_Spaniel
+boykin	recognised	club	1977			Wikipedia (en), "Boykin Spaniel"	https://en.wikipedia.org/wiki/Boykin_Spaniel
+clumber	founding	reg	1884			Wikipedia (en), "Clumber Spaniel"	https://en.wikipedia.org/wiki/Clumber_Spaniel
+american-cocker	founding	club	1881			Wikipedia (en), "American Cocker Spaniel"	https://en.wikipedia.org/wiki/American_Cocker_Spaniel
+field-spaniel	founding	reg	1892			Wikipedia (en), "English Cocker Spaniel"	https://en.wikipedia.org/wiki/English_Cocker_Spaniel
+sussex	founding	reg	1872			Wikipedia (en), "Sussex Spaniel"	https://en.wikipedia.org/wiki/Sussex_Spaniel
+welsh-springer	founding	reg	1902			Wikipedia (en), "Welsh Springer Spaniel"	https://en.wikipedia.org/wiki/Welsh_Springer_Spaniel
+labrador	founding	reg	1903			Wikipedia (en), "Labrador Retriever"	https://en.wikipedia.org/wiki/Labrador_Retriever
+flatcoat	founding	born	1860			Wikipedia (en), "Flat-coated Retriever"	https://en.wikipedia.org/wiki/Flat-coated_Retriever
+golden	founding	reg	1913			Wikipedia (en), "Golden Retriever"	https://en.wikipedia.org/wiki/Golden_Retriever
+chesapeake	founding	reg	1918			Wikipedia (en), "Chesapeake Bay Retriever"	https://en.wikipedia.org/wiki/Chesapeake_Bay_Retriever
+toller	founding	reg	1945			Canadian Kennel Club	https://www.ckc.ca/en/Choosing-a-Dog/Choosing-a-Breed/Sporting-Dogs/Retriever-Nova-Scotia-Duck-Tolling
+labradoodle	founding	born	1989			Ali et al. 2020, PLOS Genetics	https://doi.org/10.1371/journal.pgen.1008956

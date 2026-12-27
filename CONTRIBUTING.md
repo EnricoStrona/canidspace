@@ -20,6 +20,8 @@
 | To change | Edit |
 |---|---|
 | Origin or period of a breed | `analysis/origins_checked.tsv` or `analysis/first_version_checked.tsv` |
+| Age of a breed (height) | `analysis/ages.tsv` |
+| Links | `analysis/confirm_links.py` (the test) and `analysis/state.json` (hand-picked pairs); run the script, then `npm run catalogue` |
 | Name of a breed | `analysis/new_entries.txt`, or `old_it.json` and `old_en.json` |
 | Description | `analysis/edits.json` (Italian first, then English) |
 | Positions, distances, diversity | `analysis/state.json`, produced by the genetic calculation |

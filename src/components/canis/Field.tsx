@@ -7,6 +7,7 @@ import { LineSegmentsGeometry } from "three/examples/jsm/lines/LineSegmentsGeome
 import {
   ANTIQUITY_BASE,
   ANTIQUITY_SPAN,
+  ageHeight,
   BREEDS,
   CLADES,
   CLADE_ORDER,
@@ -33,13 +34,8 @@ import type { ControlsProbe } from "@/components/canis/probe";
 import { useCanis } from "@/components/canis/store";
 import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
 
-/** Le etichette, nello stesso ordine, sono in `axis` nei dizionari. */
-const AXIS_TICKS = [
-  { antiquity: 0.18 },
-  { antiquity: 0.42 },
-  { antiquity: 0.68 },
-  { antiquity: 0.9 },
-] as const;
+/** Tacche dell'altezza, in anni: ogni due tacche l'età si moltiplica per dieci. */
+const AXIS_TICKS = [30, 100, 300, 1000, 3000, 10000, 30000].map((years) => ({ years, antiquity: ageHeight(years) }));
 
 /** Abbastanza lontano da inquadrare due gruppi opposti anche su un telefono in verticale. */
 const MAX_RADIUS = 520;
@@ -354,12 +350,12 @@ function AntiquityAxis() {
         <lineBasicMaterial color="#8d887e" transparent opacity={faded ? 0.3 : 0.85} />
       </lineSegments>
       {scale > 0.22
-        ? AXIS_TICKS.map((tick, order) => {
+        ? AXIS_TICKS.map((tick) => {
             const y = ANTIQUITY_BASE + tick.antiquity * ANTIQUITY_SPAN * scale;
             return (
               <ScreenLabel
                 key={tick.antiquity}
-                text={t.axis[order]!}
+                text={t.years(tick.years)}
                 color="#c8c2b6"
                 position={[2.4, y, 0]}
                 anchor="right"
@@ -954,7 +950,7 @@ function CameraRig() {
       bag.velocity.lerp(bag.desired, blend);
       bag.flyPos.addScaledVector(bag.velocity, dt);
       bag.flyPos.x = clamp(bag.flyPos.x, -170, 170);
-      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, 72);
+      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 46);
       bag.flyPos.z = clamp(bag.flyPos.z, -170, 170);
       perspective.position.copy(bag.flyPos);
       bag.target.copy(bag.flyPos).add(bag.forward);
@@ -988,7 +984,7 @@ function CameraRig() {
         desiredTheta.current += dt * 0.045;
       }
       bag.desiredTarget.x = clamp(bag.desiredTarget.x, -140, 140);
-      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, 52);
+      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
       bag.desiredTarget.z = clamp(bag.desiredTarget.z, -140, 140);
       const damp = 1 - Math.exp(-dt * (reduced.current ? 14 : 5.5));
       theta.current += angleDelta(desiredTheta.current, theta.current) * damp;

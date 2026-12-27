@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Compass, Navigation, RotateCcw, Search, X } from "lucide-react";
 import {
   BREEDS,
@@ -8,7 +8,6 @@ import {
   INSIGHTS,
   MAX_PLANE_DISTANCE,
   PARTICLE_TOTAL,
-  antiquityWord,
   breedPosition,
   distanceWord,
   diversityWord,
@@ -23,6 +22,8 @@ import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
 import { APP_NAME, REPO_URL } from "@/lib/app-info";
 import {
   LANGS,
+  ageDetail,
+  ageText,
   breedText,
   cladeHint,
   cladeLabel,
@@ -121,7 +122,7 @@ export function Overlay() {
   const selectedBreed = selected != null ? BREEDS[selected] : undefined;
   const hoveredBreed = hovered != null ? BREEDS[hovered] : undefined;
   const hoverDistance = useGeneticDistance(selectedBreed?.id, hoveredBreed?.id);
-  const live = selectedBreed ? `${breedText(selectedBreed, lang).name}. ${word(antiquityWord(selectedBreed.antiquity), lang)}.` : "";
+  const live = selectedBreed ? `${breedText(selectedBreed, lang).name}. ${ageText(selectedBreed, t)}.` : "";
 
   return (
     <div className="hud">
@@ -511,7 +512,7 @@ function Atlas({ open }: { open: boolean }) {
                     </small>
                   </span>
                   <span className="breed-nums">
-                    <b>{breed.antiquity.toFixed(2)}</b>
+                    <b title={t.ageKind[breed.ageKind]}>{breed.ageKind === "founding" ? "" : "~"}{breed.age.toLocaleString(t.locale)}</b>
                     <small>{breed.diversity.toFixed(2)}</small>
                   </span>
                 </button>
@@ -571,7 +572,19 @@ function Dossier({ open }: { open: boolean }) {
               {info.samples != null ? ` · ${t.samples(info.samples)}` : null}
             </p>
           ) : null}
-          <Meter label={t.lineageAntiquity} value={breed.antiquity} word={word(antiquityWord(breed.antiquity), lang)} status={info.antiquityStatus} color={CLADES[breed.clade].color} />
+          <Meter
+            label={t.lineageAntiquity}
+            value={breed.antiquity}
+            shown={ageText(breed, t)}
+            word={ageDetail(breed, t)}
+            tag={<b className={`status is-${AGE_TAG[breed.ageKind]}`}>{t.ageKind[breed.ageKind]}</b>}
+            color={CLADES[breed.clade].color}
+          />
+          {breed.ageSource ? (
+            <p className="provenance">
+              {t.ageSource}: <a href={breed.ageSource.url} target="_blank" rel="noreferrer">{breed.ageSource.label}</a>
+            </p>
+          ) : null}
           <Meter label={t.internalDiversity} value={breed.diversity} word={word(diversityWord(breed.diversity), lang)} status={info.diversityStatus} color={CLADES[breed.clade].color} />
           <p className="note">{text.note}</p>
           <SourceList keys={info.sources ?? []} />
@@ -645,7 +658,7 @@ function Dossier({ open }: { open: boolean }) {
               />
               <CompareRow
                 label={t.antiquityGap}
-                value={Math.abs(breed.antiquity - other.antiquity).toFixed(2)}
+                value={ageRatio(breed.age, other.age, t)}
               />
               <CompareRow
                 label={t.diversityGap}
@@ -697,6 +710,15 @@ function linkNote(item: LinkedBreed, t: Dictionary): string {
   return t.linkStatus[item.status ?? "estimate"];
 }
 
+/** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
+const AGE_TAG = { founding: "measured", lineage: "uncertain", assumed: "estimate" } as const;
+
+function ageRatio(a: number, b: number, t: Dictionary): string {
+  const ratio = Math.max(a, b) / Math.min(a, b);
+  if (ratio < 1.1) return t.ageSame;
+  return t.ageTimes(ratio.toLocaleString(t.locale, { maximumFractionDigits: ratio < 10 ? 1 : 0 }));
+}
+
 function StatusTag({ status }: { status: Status }) {
   const t = useT();
   return <b className={`status is-${status}`}>{t.status[status]}</b>;
@@ -708,9 +730,14 @@ function Meter({
   word: reading,
   color,
   status,
+  shown,
+  tag,
 }: {
   label: string;
   value: number;
+  /** Testo al posto del numero da 0 a 1. */
+  shown?: string;
+  tag?: ReactNode;
   word: string;
   color: string;
   status?: Status;
@@ -719,7 +746,7 @@ function Meter({
     <div className="meter-block">
       <div className="meter-label">
         <span>{label}</span>
-        <strong>{value.toFixed(2)}</strong>
+        <strong>{shown ?? value.toFixed(2)}</strong>
       </div>
       <div
         className="meter"
@@ -733,10 +760,10 @@ function Meter({
       </div>
       <small>
         {reading}
-        {status ? (
+        {tag || status ? (
           <>
-            {" · "}
-            <StatusTag status={status} />
+            {reading ? " · " : null}
+            {tag ?? <StatusTag status={status!} />}
           </>
         ) : null}
       </small>

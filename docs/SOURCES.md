@@ -78,6 +78,10 @@ Entries of the first version, origin and period / Voci della prima versione, ori
 
 Wolf notes / Note sui lupi: [Hennelly et al. 2021](https://doi.org/10.1111/mec.16127), [Wheeldon et al. 2010](https://doi.org/10.1111/j.1365-294X.2010.04818.x), [Loog et al. 2020](https://doi.org/10.1111/mec.15329) (abstracts read / letti i riassunti).
 
+## Ages / Età
+
+One source per row is in `analysis/ages.tsv`; the genetic studies are discussed in [METHOD.md](METHOD.md). Dates of modern breeds come mostly from English Wikipedia articles (facts only, no text copied), read on 27 December 2026. / Una fonte per riga è in `analysis/ages.tsv`; gli studi genetici sono discussi in [METHOD.md](METHOD.md). Le date delle razze moderne vengono in gran parte dalle voci inglesi di Wikipedia (solo i fatti, nessun testo copiato), lette il 27 dicembre 2026.
+
 ## Background reading / Letture di contesto
 
 - Bergström A., Stanton D.W.G., Taron U.H., et al., Skoglund P. (2022). *Grey wolf genomic history reveals a dual ancestry of dogs.* Nature 607:313–320. [doi:10.1038/s41586-022-04824-9](https://doi.org/10.1038/s41586-022-04824-9)

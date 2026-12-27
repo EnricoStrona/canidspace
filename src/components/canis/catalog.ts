@@ -12,7 +12,6 @@ export type Source = { label: string; url: string };
 type BreedExtras = {
   positionStatus?: Status;
   diversityStatus?: Status;
-  antiquityStatus?: Status;
   /** Numero di cani analizzati. */
   samples?: number;
   /** Chiavi di SOURCES. */

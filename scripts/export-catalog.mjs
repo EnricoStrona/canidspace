@@ -12,7 +12,7 @@ mkdirSync("export", { recursive: true });
 const doc = {
   titolo: "CanidSpace — Campo genetico delle razze canine",
   descrizione: "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves.",
-  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = stima. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
+  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = quota da 0 a 1, logaritmo dell'età in anni; tipo_eta: founding = anno documentato, lineage = stima dal DNA, assumed = ipotesi. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
   fonti: SOURCES,
   cladi: CLADE_ORDER.map((id) => ({ id, ...CLADES[id] })),
   razze: BREEDS.map((b) => ({
@@ -21,6 +21,12 @@ const doc = {
     clade: b.clade,
     clade_label: CLADES[b.clade].label,
     antichita: b.antiquity,
+    eta_anni: b.age,
+    tipo_eta: b.ageKind,
+    intervallo_eta: b.ageRange,
+    evento_eta: b.ageEvent,
+    anno: b.ageYear,
+    fonte_eta: b.ageSource,
     diversita: b.diversity,
     origine: b.origin,
     formazione: b.formed,
@@ -29,7 +35,6 @@ const doc = {
     nota: b.note,
     stato_posizione: b.positionStatus,
     stato_diversita: b.diversityStatus,
-    stato_antichita: b.antiquityStatus,
     campioni: b.samples,
     fonti: b.sources,
   })),
@@ -40,10 +45,10 @@ writeFileSync("export/canis-dataset.json", JSON.stringify(doc, null, 2));
 
 // ── 2. CSV ────────────────────────────────────────────────────────────────
 const esc = (s) => `"${String(s).replace(/"/g, '""')}"`;
-const header = "id;nome;clade;antichita;diversita;origine;formazione;x;z;nota;stato_posizione;campioni";
+const header = "id;nome;clade;eta_anni;tipo_eta;fonte_eta;antichita;diversita;origine;formazione;x;z;nota;stato_posizione;campioni";
 const lines = [header];
 for (const b of BREEDS) {
-  lines.push([b.id, b.name, b.clade, b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.note, b.positionStatus, b.samples].map(esc).join(";"));
+  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.note, b.positionStatus, b.samples].map(esc).join(";"));
 }
 writeFileSync("export/canis-dataset.csv", "\ufeff" + lines.join("\n"));
 
@@ -54,7 +59,7 @@ const rows = BREEDS.map((b, i) => {
   return `<tr data-q="${esc(b.name + " " + b.origin + " " + CLADES[b.clade].label).replace(/"/g, "").toLowerCase()}">
     <td><span class="dot" style="background:${sw(b.clade)}"></span>${b.name}</td>
     <td>${CLADES[b.clade].label}</td>
-    <td class="num">${b.antiquity.toFixed(2)}</td>
+    <td class="num">${b.ageKind === "founding" ? "" : "~"}${b.age}</td>
     <td class="num">${b.diversity.toFixed(2)}</td>
     <td>${b.origin}</td>
     <td class="dim">${b.note}</td>
@@ -66,7 +71,7 @@ const scatter = BREEDS.map((b) => {
   const x = 60 + b.diversity * 820;
   const y = 420 - b.antiquity * 360;
   return `<circle cx="${x}" cy="${y}" r="${3 + b.diversity * 7}" fill="${sw(b.clade)}" opacity="0.75">
-    <title>${b.name} — antichità ${b.antiquity.toFixed(2)}, diversità ${b.diversity.toFixed(2)}</title></circle>`;
+    <title>${b.name} — ${b.age} anni, diversità ${b.diversity.toFixed(2)}</title></circle>`;
 }).join("");
 
 const legend = CLADE_ORDER.map((id) => `<span class="lg"><i class="dot" style="background:${sw(id)}"></i>${CLADES[id].label}</span>`).join(" ");
@@ -105,28 +110,28 @@ const html = `<!doctype html>
 <body>
 <header>
   <h1>CanidSpace</h1>
-  <p class="sub">Atlante della distanza genetica, della diversità interna e dell’antichità del lignaggio di ${BREEDS.length} razze e popolazioni canine. In alto il lupo e le sue sottospecie (la radice selvatica); i cani di villaggio sono la diversità pre-razza. Esportazione statica del campo interattivo.</p>
+  <p class="sub">Atlante della distanza genetica, della diversità interna e dell’età di ${BREEDS.length} razze e popolazioni canine. In alto il lupo e le sue sottospecie (la radice selvatica); i cani di villaggio sono la diversità pre-razza. Esportazione statica del campo interattivo.</p>
 </header>
 <div class="wrap">
   <div class="scatter">
-    <svg viewBox="0 0 960 460" width="100%" role="img" aria-label="Scatter: diversità (orizzontale) per antichità (verticale)">
+    <svg viewBox="0 0 960 460" width="100%" role="img" aria-label="Scatter: diversità (orizzontale) per età in anni, scala logaritmica (verticale)">
       <rect width="960" height="460" fill="#0e1014"/>
       <line x1="60" y1="40" x2="60" y2="420" stroke="#2a313c"/>
       <line x1="60" y1="420" x2="920" y2="420" stroke="#2a313c"/>
       <text class="axis" x="880" y="440">diversità →</text>
-      <text class="axis" x="10" y="30" transform="rotate(-90 10 30)" >antichità →</text>
+      <text class="axis" x="10" y="30" transform="rotate(-90 10 30)" >età →</text>
       ${scatter}
     </svg>
     <div class="legend">${legend}</div>
   </div>
   <input type="search" id="q" placeholder="Cerca una razza, origine o gruppo…" oninput="filtra()">
   <table id="tbl">
-    <thead><tr><th>Razza</th><th>Gruppo</th><th>Antichità</th><th>Diversità</th><th>Origine</th><th>Nota</th></tr></thead>
+    <thead><tr><th>Razza</th><th>Gruppo</th><th>Età (anni; ~ stima)</th><th>Diversità</th><th>Origine</th><th>Nota</th></tr></thead>
     <tbody>${rows}</tbody>
   </table>
 </div>
 <footer>
-  Posizioni calcolate da distanze genetiche; antichità stimata. Fonti: ${Object.values(SOURCES).map((f) => f.label).join(" · ")}. Gli indici sono relativi (0–1).
+  Posizioni calcolate da distanze genetiche; età documentate, stimate dal DNA o ipotetiche, come indicato nei dati. Fonti: ${Object.values(SOURCES).map((f) => f.label).join(" · ")}. Gli indici sono relativi (0–1).
 </footer>
 <script>
   function filtra(){

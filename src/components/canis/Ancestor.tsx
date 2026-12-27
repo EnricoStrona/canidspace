@@ -1,7 +1,7 @@
 import { useFrame } from "@react-three/fiber";
 import { useEffect, useMemo } from "react";
 import * as THREE from "three";
-import { ANTIQUITY_BASE, ANTIQUITY_SPAN, BREEDS, breedPosition } from "@/data/breeds";
+import { ANTIQUITY_BASE, ANTIQUITY_SPAN, BREEDS, ageHeight, breedPosition } from "@/data/breeds";
 import { isMatch } from "@/components/canis/filter";
 import { ScreenLabel } from "@/components/canis/labels";
 import { useCanis } from "@/components/canis/store";
@@ -10,9 +10,11 @@ import { useT } from "@/lib/i18n";
 /**
  * Progenitore ipotetico di cane e lupo. È un disegno, non una voce del catalogo:
  * il suo DNA non è mai stato sequenziato, quindi non ha distanze, vicini né
- * legami. Sta sopra i lupi; la quota è simbolica, perché l'asse non è in anni.
+ * legami. Sta accanto ai lupi, sulla scala delle età: la sagoma a 30 mila anni (Koch et
+ * al. 2019: fra 25 e 33 mila), la riga verticale su tutto l'intervallo delle stime.
  */
-const HEIGHT = 1.35;
+const HEIGHT = ageHeight(30_000);
+const RANGE = [ageHeight(15_000), ageHeight(40_000)] as const;
 const RADIUS = 2.4;
 
 const WOLVES = BREEDS.map((breed, index) => ({ breed, index })).filter(({ breed }) => breed.clade === "selvatico");
@@ -22,7 +24,9 @@ function median(values: number[]): number {
   return sorted[Math.floor(sorted.length / 2)] ?? 0;
 }
 
-const X = median(WOLVES.map(({ breed }) => breedPosition(breed, 1)[0]));
+/** Di lato: le due età sono vicine e, in verticale, i lupi coprirebbero la sagoma. */
+const ASIDE = 9;
+const X = ASIDE + median(WOLVES.map(({ breed }) => breedPosition(breed, 1)[0]));
 const Z = median(WOLVES.map(({ breed }) => breedPosition(breed, 1)[2]));
 
 /** Punto in più per inquadrare la sagoma e la sua etichetta quando si inquadrano i lupi. */
@@ -50,18 +54,31 @@ function outline(): THREE.LineSegments {
   return new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ color: "#d9d3c6", transparent: true, opacity: 0.8 }));
 }
 
+/** Intervallo delle stime dell'età, con un trattino a ogni estremo. */
+function rangeLine(material: THREE.Material): THREE.LineSegments {
+  const top = (RANGE[1] - RANGE[0]) * ANTIQUITY_SPAN;
+  const geometry = new THREE.BufferGeometry();
+  geometry.setAttribute(
+    "position",
+    new THREE.Float32BufferAttribute([0, 0, 0, 0, top, 0, -0.7, 0, 0, 0.7, 0, 0, -0.7, top, 0, 0.7, top, 0], 3),
+  );
+  return new THREE.LineSegments(geometry, material);
+}
+
 export function Ancestor() {
   const t = useT();
   const scale = useCanis((state) => state.antiquityScale);
   const groups = useCanis((state) => state.groups);
   const query = useCanis((state) => state.query);
   const shape = useMemo(outline, []);
+  const range = useMemo(() => rangeLine(shape.material as THREE.Material), [shape]);
   useEffect(
     () => () => {
       shape.geometry.dispose();
+      range.geometry.dispose();
       (shape.material as THREE.Material).dispose();
     },
-    [shape],
+    [shape, range],
   );
 
   // Con una voce selezionata svanisce come tutto ciò che non le è collegato.
@@ -77,6 +94,7 @@ export function Ancestor() {
   return (
     <group position={[X, y, Z]}>
       <primitive object={shape} />
+      <primitive object={range} position={[0, (RANGE[0] - HEIGHT) * ANTIQUITY_SPAN * scale, 0]} scale={[1, Math.max(scale, 0.001), 1]} />
       <ScreenLabel
         text={t.ancestorLabel}
         color="#f3f1ec"

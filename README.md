@@ -14,7 +14,7 @@ An interactive 3D atlas exploring genetic relationships and diversity among dome
 |---|---|---|
 | Position on the plane | Genetic relatedness | Computed for 364 entries (49 of them from only 1 or 2 animals, "uncertain"); 10 are placed by hand, "estimate" |
 | Cloud radius | Genetic diversity (heterozygosity) | Computed, or predicted from chip data |
-| Height | Age of the lineage | Always an estimate |
+| Height | Age in years, logarithmic scale | A documented date, an estimate from DNA or an assumption: each profile says which |
 
 Neighbouring clouds are meaningful. The distance between two far groups is not: no flat map can hold all the genetic relations. For a precise question use the closest entries listed for each breed.
 
