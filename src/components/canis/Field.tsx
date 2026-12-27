@@ -17,6 +17,7 @@ import {
   type Breed,
 } from "@/data/breeds";
 import { isHidden, isMatch, keepLevel, normalizeQuery } from "@/components/canis/filter";
+import { Ancestor, ancestorFramePoint } from "@/components/canis/Ancestor";
 import {
   CATALOG_LINK_COLOR,
   FRAGMENT_SHADER,
@@ -865,6 +866,8 @@ function CameraRig() {
     const frameBreeds = (indices: readonly number[]) => {
       if (indices.length === 0) return;
       const points = indices.map((index) => new THREE.Vector3(...breedPosition(BREEDS[index]!, state.antiquityScale)));
+      const ancestor = ancestorFramePoint(indices, state.antiquityScale);
+      if (ancestor) points.push(new THREE.Vector3(...ancestor));
       const view = frameView(points, desiredPhi.current, desiredTheta.current, perspective, freeSpan(gl.domElement));
       bag.desiredTarget.copy(view.target);
       desiredRadius.current = clamp(view.radius, 12, MAX_RADIUS);
@@ -1065,6 +1068,7 @@ function Scene() {
       <Links />
       <Particles />
       <AntiquityAxis />
+      <Ancestor />
       <CladeLabels />
       <Markers />
     </>

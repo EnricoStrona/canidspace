@@ -74,8 +74,9 @@ const it = {
   sort: "Ordina",
   sortName: "Nome",
   noResults: "Nessuna razza con questo filtro.",
+  ancestorLabel: ["Progenitore ipotetico di cane e lupo", "DNA mai sequenziato, circa 15–40 mila anni fa", "posizione simbolica, non calcolata"],
   atlasNote:
-    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. Antichità e diversità sono indici da 0 a 1.",
+    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. Antichità e diversità sono indici da 0 a 1. Sopra i lupi, la sagoma tratteggiata è il progenitore ipotetico di cane e lupo: nessuno ha mai sequenziato il suo DNA, i lupi antichi analizzati finora non sono suoi antenati diretti (Bergström et al., Nature, 2022) e le stime sulla sua età vanno all’incirca da 15 a 40 mila anni fa. Posizione e quota sono simboliche, non in scala.",
   dossier: "Scheda",
   position: "Posizione nel piano",
   lineageAntiquity: "Antichità del lignaggio",
@@ -175,8 +176,9 @@ const en: Dictionary = {
   sort: "Sort",
   sortName: "Name",
   noResults: "No breed matches this filter.",
+  ancestorLabel: ["Hypothetical ancestor of dogs and wolves", "DNA never sequenced, about 15–40 thousand years ago", "symbolic position, not computed"],
   atlasNote:
-    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Antiquity and diversity are indices from 0 to 1.",
+    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Antiquity and diversity are indices from 0 to 1. Above the wolves, the dashed outline is the hypothetical ancestor of dogs and wolves: its DNA has never been sequenced, the ancient wolves analysed so far are not its direct ancestors (Bergström et al., Nature, 2022) and estimates of its age run from roughly 15 to 40 thousand years ago. Its position and height are symbolic, not to scale.",
   dossier: "Profile",
   position: "Position on the plane",
   lineageAntiquity: "Antiquity of the lineage",
