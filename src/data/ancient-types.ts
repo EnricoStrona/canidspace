@@ -31,16 +31,16 @@ const span = (type: string) => {
 
 /** In Europa la linea genetica delle razze si riconosce solo dal Medioevo: prima parlano le fonti storiche. */
 const BASIS = {
-  it: "Le linee indicano stesso lavoro e stessa regione, non una parentela dimostrata. Nei 51 genomi antichi europei di Botigué et al. (2026) i precursori di alcune razze si distinguono solo da circa 1.000 anni.",
-  en: "The lines mean same work and same region, not proven kinship. In the 51 ancient European genomes of Botigué et al. (2026) the precursors of some breeds stand apart only from about 1,000 years ago.",
+  it: "Le linee dorate uniscono cani con lo stesso lavoro e la stessa regione: la discendenza è possibile, non dimostrata. Il DNA antico finora non basta a deciderlo: in Europa si riconoscono i precursori di alcune razze solo da circa 1.000 anni (Botigué et al., 2026).",
+  en: "The golden lines join dogs with the same work and the same region: descent is possible, not proven. Ancient DNA cannot settle it so far: in Europe the precursors of some breeds can be recognised only from about 1,000 years ago (Botigué et al., 2026).",
 };
 const BASIS_EAST = {
-  it: "Le linee indicano stesso lavoro e stessa regione. Non abbiamo trovato uno studio del DNA che dimostri una discendenza continua.",
-  en: "The lines mean same work and same region. We found no DNA study that proves unbroken descent.",
+  it: "Le linee dorate uniscono cani con lo stesso lavoro e la stessa regione. La discendenza è possibile, ma non abbiamo trovato uno studio del DNA che la dimostri.",
+  en: "The golden lines join dogs with the same work and the same region. Descent is possible, but we found no DNA study that proves it.",
 };
 const SPAN = {
-  it: "La base della sagoma è la prima testimonianza trovata. La cima e la larghezza sono stime nostre.",
-  en: "The base of the outline is the first evidence found. Its top and its width are our estimates.",
+  it: "Come leggere la sagoma: la base è la prima testimonianza che abbiamo trovato; la cima e la larghezza sono stime nostre.",
+  en: "How to read the outline: its base is the first evidence we found; its top and width are our estimates.",
 };
 
 export const ANCIENT_TYPES: readonly AncientType[] = [
@@ -52,13 +52,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Cani bianchi da gregge",
         when: "Italia romana. Descritti da Varrone nel 37 a.C.",
-        notes: ["Per il gregge Varrone consiglia cani di buona taglia e di preferenza bianchi, così al buio si riconoscono meglio. Un secolo dopo Columella ripete il consiglio: così non si confondono con i lupi.", BASIS.it, SPAN.it],
+        notes: ["Sono i cani che vivono con le pecore e le difendono, senza guidarle. Varrone li consiglia di buona taglia e di preferenza bianchi, così al buio si riconoscono meglio. Un secolo dopo Columella ripete il consiglio: così non si confondono con i lupi.", BASIS.it, SPAN.it],
         source: { label: "Varrone, De re rustica II, 9", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html" },
       },
       en: {
         name: "White flock guardians",
         when: "Roman Italy. Described by Varro in 37 BC.",
-        notes: ["For the flock Varro recommends dogs of good size, preferably white, so that they are easier to recognise in the dark. A century later Columella repeats the advice: so that they are not mistaken for wolves.", BASIS.en, SPAN.en],
+        notes: ["These are the dogs that live with the sheep and defend them, without driving them. Varro recommends dogs of good size, preferably white, so that they are easier to recognise in the dark. A century later Columella repeats the advice: so that they are not mistaken for wolves.", BASIS.en, SPAN.en],
         source: { label: "Varro, De re rustica II, 9", url: "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html" },
       },
     },
@@ -71,13 +71,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Levrieri d’Oriente",
         when: "Siria ed Egitto. Da circa il 2000 a.C.",
-        notes: ["Cani snelli da corsa compaiono in uno scheletro di Tell Brak, in Siria, e nelle tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali. In Egitto cani da caccia snelli, i «tesem», ci sono già verso il 3000 a.C., ma con orecchie dritte e coda arricciata: un tipo diverso.", BASIS_EAST.it, SPAN.it],
+        notes: ["Cani dal corpo snello, fatti per inseguire la preda correndo e guardandola. Li mostrano uno scheletro di Tell Brak, in Siria, e le tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali. In Egitto cani da caccia snelli, i «tesem», ci sono già verso il 3000 a.C., ma con orecchie dritte e coda arricciata: un tipo diverso.", BASIS_EAST.it, SPAN.it],
         source: { label: "Clutton-Brock 1989 e Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
       en: {
         name: "Eastern sighthounds",
         when: "Syria and Egypt. From about 2000 BC.",
-        notes: ["Slender running dogs appear in a skeleton from Tell Brak, Syria, and in Egyptian tombs. Both are cited by Wikipedia: we have not read the originals. In Egypt slender hunting dogs, the “tesem”, appear already about 3000 BC, but with upright ears and a curled tail: a different type.", BASIS_EAST.en, SPAN.en],
+        notes: ["Slender dogs, built to chase prey by running and watching it. A skeleton from Tell Brak, Syria, and Egyptian tombs show them. Both are cited by Wikipedia: we have not read the originals. In Egypt slender hunting dogs, the “tesem”, appear already about 3000 BC, but with upright ears and a curled tail: a different type.", BASIS_EAST.en, SPAN.en],
         source: { label: "Clutton-Brock 1989 and Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
     },
@@ -140,7 +140,7 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
         name: "Cani da conduzione britannici",
         when: "Galles e Inghilterra. In un manoscritto del 1285 circa.",
         notes: [
-          "Le leggi medievali gallesi danno al cane da pastore il valore di un bue, se «precede il bestiame al mattino e ne custodisce la coda la sera». Nel 1570 John Caius descrive il cane inglese che muove le pecore al fischio del pastore.",
+          "Sono i cani che muovono e radunano il bestiame. Le leggi medievali gallesi danno al cane da pastore il valore di un bue, se «precede il bestiame al mattino e ne custodisce la coda la sera». Nel 1570 John Caius descrive il cane inglese che muove le pecore al fischio del pastore.",
           "Le linee si basano su queste fonti. Anche uno studio del DNA indica che le razze da conduzione britanniche vengono da una stessa popolazione di cani da lavoro, prima dell’epoca vittoriana (Barrios et al., 2022).",
           "La base della sagoma è il manoscritto; la cima è la metà del X secolo, quando secondo la tradizione le leggi furono raccolte.",
         ],
@@ -150,7 +150,7 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
         name: "British herding dogs",
         when: "Wales and England. In a manuscript of about 1285.",
         notes: [
-          "Medieval Welsh law gives the shepherd dog the value of a steer, if it “goes before the cattle in the morning and guards the hindmost at the close of day”. In 1570 John Caius describes the English dog that moves the sheep at the shepherd’s whistle.",
+          "These are the dogs that move and gather livestock. Medieval Welsh law gives the shepherd dog the value of a steer, if it “goes before the cattle in the morning and guards the hindmost at the close of day”. In 1570 John Caius describes the English dog that moves the sheep at the shepherd’s whistle.",
           "The lines rest on these sources. A DNA study also indicates that British herding breeds come from one population of working dogs, before the Victorian age (Barrios et al., 2022).",
           "The base of the outline is the manuscript; the top is the mid-10th century, when by tradition the laws were collected.",
         ],
@@ -198,7 +198,7 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
         when: "Americhe. I resti più antichi confermati hanno circa 9.900 anni.",
         notes: [
           "Arrivarono dalla Siberia insieme alle persone. Dopo l’arrivo degli europei scomparvero quasi del tutto (Ní Leathlobhair et al., 2018).",
-          "Le linee si basano sul DNA materno pubblicato: in Chihuahua, Xoloitzcuintle e Cane nudo peruviano restano linee precedenti a Colombo (van Asch et al., 2013). È una traccia piccola: nel Chihuahua e nello Xoloitzcuintle vale al massimo il 3–4% circa del genoma, il resto è soprattutto europeo.",
+          "Le linee dorate si basano sul DNA materno: in Chihuahua, Xoloitzcuintle e Cane nudo peruviano restano linee precedenti a Colombo (van Asch et al., 2013). Il DNA materno passa solo dalla madre ai cuccioli e segue una sola linea di antenate. Nell’intero DNA la traccia è piccola: al massimo il 3–4% circa in Chihuahua e Xoloitzcuintle, il resto è soprattutto europeo.",
           "La base della sagoma sono i resti di Koster, in Illinois; la cima è l’antenato comune stimato dal DNA, circa 14.600 anni fa.",
         ],
         source: { label: "Ní Leathlobhair et al., Science, 2018", url: "https://doi.org/10.1126/science.aao4776" },
@@ -208,7 +208,7 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
         when: "Americas. The oldest confirmed remains are about 9,900 years old.",
         notes: [
           "They came from Siberia together with people. After Europeans arrived they almost completely disappeared (Ní Leathlobhair et al., 2018).",
-          "The lines rest on published maternal DNA: Chihuahua, Xoloitzcuintle and Peruvian hairless dog keep pre-Columbian lineages (van Asch et al., 2013). It is a small trace: at most about 3–4% of the genome in the Chihuahua and the Xoloitzcuintle, the rest being mostly European.",
+          "The golden lines rest on maternal DNA: Chihuahua, Xoloitzcuintle and Peruvian hairless dog keep pre-Columbian lineages (van Asch et al., 2013). Maternal DNA passes only from mother to puppies and follows a single line of ancestors. In the whole DNA the trace is small: at most about 3–4% in the Chihuahua and the Xoloitzcuintle, the rest being mostly European.",
           "The base of the outline is the remains from Koster, Illinois; the top is the common ancestor estimated from DNA, about 14,600 years ago.",
         ],
         source: { label: "Ní Leathlobhair et al., Science, 2018", url: "https://doi.org/10.1126/science.aao4776" },
@@ -223,13 +223,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
       it: {
         name: "Cani da slitta artici",
         when: "Siberia artica. Resti di Zhokhov, circa 9.500 anni fa.",
-        notes: ["Sull’isola di Zhokhov, con i cani, sono state trovate parti di slitte.", "Qui la parentela è sostenuta dal DNA antico: un cane di Zhokhov è geneticamente simile ai cani da slitta di oggi, la cui ascendenza principale risale alla Siberia (Sinding et al., 2020). Il cane della Groenlandia lavora con gli Inuit da più di 800 anni (Feuerborn et al., 2025). È l’età della linea, non delle razze: Husky e Malamute sono nati nel Novecento da cani già in parte mescolati.", SPAN.it],
+        notes: ["Sono i cani che tiravano le slitte dei popoli dell’Artico. Sull’isola di Zhokhov i loro resti sono stati trovati insieme a parti di slitte.", "Qui la parentela è sostenuta dal DNA antico, ed è il caso più solido: un cane di Zhokhov è geneticamente simile ai cani da slitta di oggi, la cui ascendenza principale risale alla Siberia (Sinding et al., 2020). Il cane della Groenlandia lavora con gli Inuit da più di 800 anni (Feuerborn et al., 2025). È l’età della linea, non delle razze: Husky e Malamute sono nati nel Novecento da cani già in parte mescolati.", SPAN.it],
         source: { label: "Sinding et al., Science, 2020", url: "https://doi.org/10.1126/science.aaz8599" },
       },
       en: {
         name: "Arctic sled dogs",
         when: "Arctic Siberia. Remains from Zhokhov, about 9,500 years ago.",
-        notes: ["On Zhokhov Island parts of sleds were found together with dogs.", "Here ancient DNA supports the kinship: a Zhokhov dog is genetically similar to today’s sled dogs, whose major ancestry traces back to Siberia (Sinding et al., 2020). The Greenland dog has worked with the Inuit for more than 800 years (Feuerborn et al., 2025). This is the age of the lineage, not of the breeds: Husky and Malamute were made in the 20th century from dogs already partly mixed.", SPAN.en],
+        notes: ["These are the dogs that pulled the sleds of Arctic peoples. On Zhokhov Island their remains were found together with parts of sleds.", "Here ancient DNA supports the kinship, and this is the most solid case: a Zhokhov dog is genetically similar to today’s sled dogs, whose major ancestry traces back to Siberia (Sinding et al., 2020). The Greenland dog has worked with the Inuit for more than 800 years (Feuerborn et al., 2025). This is the age of the lineage, not of the breeds: Husky and Malamute were made in the 20th century from dogs already partly mixed.", SPAN.en],
         source: { label: "Sinding et al., Science, 2020", url: "https://doi.org/10.1126/science.aaz8599" },
       },
     },

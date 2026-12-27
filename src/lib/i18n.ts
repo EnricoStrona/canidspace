@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { AGE_TYPES, CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
+import { CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
 import { BREEDS_EN, CLADES_EN, INSIGHTS_EN, type BreedText } from "@/data/breeds.en";
 import { APP_DESCRIPTION, APP_NAME } from "@/lib/app-info";
 
@@ -22,17 +22,17 @@ const it = {
   distance: "Distanza",
   diversity: "Diversità",
   antiquity: "Età",
-  distanceIntro: "Nel piano, le nubi vicine sono in genere razze geneticamente affini.",
+  distanceIntro: "Ogni nube è una razza. Se due nubi sono vicine, di solito quei cani hanno un DNA simile, cioè antenati in comune.",
   diversityIntro:
-    "Il raggio è l’eterozigosi: una nube larga è una popolazione varia, un punto è un collo di bottiglia.",
+    "Una nube larga è una razza varia, con cani molto diversi tra loro nel DNA. Una nube piccola è una razza in cui i cani si somigliano molto, spesso perché gli antenati sono stati pochi.",
   antiquityIntro:
-    "La quota è l’età in anni, su scala compressa: ogni tacca vale circa tre volte quella sotto. In basso le razze create da poco, più in alto i tipi antichi come guardiani e levrieri, poi i lupi e il loro progenitore comune.",
+    "Più una nube è in alto, più quel tipo di cane è antico. In basso ci sono le razze create da poco, più su i guardiani del gregge e i levrieri, in cima i lupi e l’antenato che hanno in comune con il cane. Ogni tacca vale circa tre volte quella sotto.",
   introDraft:
     "Versione provvisoria. Le posizioni nel piano e l’antichità sono stime inserite a mano, non calcolate da dati genetici. La diversità deriva da un valore misurato, la consanguineità F di Talenti et al. (Ecology and Evolution, 2018), solo per 22 razze italiane; per le altre è una stima. Studi di riferimento: Parker et al. (Cell Reports, 2017), Talenti et al. (2018), Bergström et al. (Nature, 2022; Science, 2020), Wang et al. (2016) e Shannon et al. (PNAS, 2015).",
   introCounts: (measured: number, uncertain: number, estimate: number) =>
-    `Posizioni nel piano: ${measured} calcolate da dati genetici, ${uncertain} incerte (meno di 3 cani analizzati), ${estimate} stimate. L’età è quella del tipo di cane, da fonti storiche o dal DNA, o l’anno di creazione; se manca tutto è un’ipotesi. La scheda dice quale.`,
+    `Non tutto è misurato allo stesso modo. La posizione viene dal DNA per ${measured} voci, è incerta per ${uncertain} (meno di 3 animali analizzati) ed è una stima per ${estimate}. L’età viene da documenti storici, dal DNA o dall’anno di creazione. Ogni scheda dice che cosa è documentato e che cosa è un’ipotesi.`,
   planeLimits:
-    "Il piano è affidabile soprattutto da vicino: conserva circa metà delle 10 voci più affini a ciascuna. Due nubi lontane non sono sempre le più distanti: per confrontarle usa la distanza genetica nella scheda.",
+    "La mappa è affidabile soprattutto da vicino, ma non è perfetta: mostra vicine circa metà delle 10 voci più simili a ciascuna. La distanza tra due nubi lontane dice poco. Per confrontare due razze guarda la distanza genetica nella scheda.",
   introTotal: (breeds: number, particles: string) => `${breeds} voci, ${particles} particelle.`,
   sources: "Fonti",
   repoLink: "Codice, dati e segnalazione errori su GitHub",
@@ -52,19 +52,19 @@ const it = {
   height: "Quota",
   planeLegend: "distanza genetica, per ora stimata",
   radiusLegend: "diversità interna, misurata solo per 22 razze italiane",
-  planeLegendData: "distanza genetica; la scheda dice se è misurata o stimata",
-  radiusLegendData: "diversità interna; la scheda dice se è misurata o stimata",
-  heightLegend: "età in anni, su scala logaritmica",
+  planeLegendData: "vicine = DNA simile",
+  radiusLegendData: "largo = razza varia, stretto = cani molto simili tra loro",
+  heightLegend: "in alto = tipo di cane più antico",
   antiquityScale: "Scala delle età (altezza)",
   diversityScale: "Scala della diversità",
-  captionFlat: "Quota azzerata: resta solo la distanza nel piano.",
-  captionPoint: "Le nubi collassano sul centroide di razza.",
-  captionDefault: "Altezza e raggio non coincidono: una popolazione antica può essere geneticamente povera.",
+  captionFlat: "Altezza azzerata: resta solo la vicinanza sulla mappa.",
+  captionPoint: "Ogni nube si riduce a un punto, il centro della razza.",
+  captionDefault: "Antico non vuol dire vario: un tipo di cane può essere molto vecchio e avere oggi poca diversità.",
   linksTitle: "Legami tra razze",
   linkModes: { nascosti: "Nascosti", discreti: "Discreti", evidenti: "Evidenti" },
-  legendConfirmed: "confermato dai nostri dati genetici",
+  legendConfirmed: "parentela confermata dal nostro DNA",
   legendUnconfirmed:
-    "non confermato: da altri studi, da pochi campioni, dalla storia o solo perché è la più affine del suo gruppo",
+    "non confermata: viene da altri studi, da pochi campioni o dalla storia, oppure è solo la più simile del gruppo",
   legendDescent: "possibile discendenza da un tipo antico, da fonti storiche o studi pubblicati",
   descendsFrom: "Tipo antico da cui può discendere",
   ancientTypes: "Tipi antichi",
@@ -83,28 +83,28 @@ const it = {
       name: "Progenitore di cane e lupo",
       when: "Ipotetico. Circa 15–40 mila anni fa.",
       notes: [
-        "Il suo DNA non è mai stato sequenziato e i lupi antichi analizzati finora non sono suoi antenati diretti. Per questo non ha razze affini né distanze.",
-        "L’ovoide copre l’incertezza delle stime, non quanto è vissuta quella popolazione. La posizione sul piano è simbolica.",
+        "Cane e lupo di oggi discendono da un lupo antico che non esiste più. Il cane quindi non viene dal lupo attuale: i due sono parenti, con questo antenato in comune.",
+        "Nessuno ha mai letto il suo DNA, e i lupi antichi studiati finora non sono suoi antenati diretti. Per questo non mostriamo razze vicine né distanze.",
+        "L’ovale non dice quanto è vissuto, ma quanto siamo incerti: le stime vanno da 15 a 40 mila anni fa. La posizione sulla mappa è simbolica.",
       ],
       source: { label: "Bergström et al., Nature, 2022", url: "https://doi.org/10.1038/s41586-022-04824-9" },
     },
   },
   atlasNote: [
-    ["Età", "È l’età del tipo di cane, e quasi sempre un minimo: gli anni passati dalla prima fonte trovata che lo descrive. Il tipo può essere più antico. Le date dei registri come ENCI e FCI non contano. Le razze create, ricostruite o portate in un altro continente contano dall’anno di creazione, quando l’abbiamo trovato."],
-    ["Altezza", "È l’età su scala logaritmica: salire della stessa distanza vuol dire moltiplicare gli anni per lo stesso numero. Così stanno insieme i 37 anni del Labradoodle, i 127 del Pastore tedesco, i 2.060 dei guardiani italiani, i 9.500 dei cani da slitta e i circa 25.000 dei lupi."],
-    ["Discendenza", "Che le razze di oggi discendano senza interruzioni dai tipi antichi non è quasi mai dimostrato. La scheda lo dice razza per razza."],
-    ["Tipi antichi", "Sono le sagome dorate. Scegliendone una compaiono, a puntini, le linee verso le razze che possono discenderne. La larghezza è una stima: quella dei cani di villaggio di oggi, che non hanno registri chiusi."],
-    ["Lupi", "Stanno quasi tutti a circa 25.000 anni, quando le popolazioni di oggi hanno cominciato a separarsi: non è l’età della specie, molto più antica. I lupi indiano e himalayano sono linee molto più vecchie, disegnate alla stessa altezza per semplicità."],
-    ["Progenitore", "L’ovoide accanto ai lupi è l’antenato ipotetico di cane e lupo. Il suo DNA non è mai stato sequenziato. Copre da 15 a 40 mila anni, dove cade la maggior parte delle stime. La posizione sul piano è simbolica."],
-    ["Posizioni", "I cani di villaggio sono raggruppati per regione, non per affinità genetica. I guardiani italiani hanno due parentele, con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco: il piano mostra la prima."],
-    ["Legami", "Un legame indica DNA in comune, non chi discende da chi. Sono linee piene quelli confermati dai nostri dati: almeno 3 cani analizzati per parte e una parentela molto sopra il livello abituale. Gli altri sono tratteggiati."],
+    ["Che cosa vuol dire età", "Contiamo da quando esiste quel tipo di cane, non da quando esiste la razza sui registri. Un tipo è un insieme di cani con lo stesso lavoro e una forma simile, come i guardiani del gregge. L’età parte dal documento più vecchio che abbiamo trovato, quindi è quasi sempre un minimo: il tipo può essere più antico."],
+    ["E le razze recenti", "Le razze create con incroci voluti, ricostruite o nate in un altro continente contano dall’anno di creazione. Le date dei registri, come ENCI e FCI, compaiono nella scheda ma non decidono l’altezza."],
+    ["Perché la scala è compressa", "Se ogni anno avesse lo stesso spazio, il Pastore tedesco (127 anni) e i guardiani italiani (almeno 2.060) sarebbero schiacciati in basso, sotto i lupi. Per questo ogni salto uguale in altezza moltiplica gli anni per lo stesso numero."],
+    ["Antico non vuol dire puro", "Che le razze di oggi discendano senza interruzioni dai cani antichi non è quasi mai dimostrato. Quando c’è una prova, o quando manca, la scheda lo dice."],
+    ["Le sagome dorate", "Sono i tipi antichi. Scegliendone uno compaiono linee a puntini verso le razze che possono discenderne. La larghezza è una stima: quella dei cani di villaggio di oggi, che si accoppiano liberamente."],
+    ["I lupi", "Stanno quasi tutti a circa 25.000 anni, quando i lupi di oggi hanno cominciato a separarsi tra loro. La specie è molto più antica. I lupi indiano e himalayano sono rami ancora più vecchi, disegnati alla stessa altezza per semplicità."],
+    ["Come nasce la mappa", "Abbiamo confrontato il DNA di ogni razza con quello di tutte le altre e messo vicine quelle più simili. Una mappa piatta però non può rispettare tutte le parentele insieme. I guardiani italiani, per esempio, somigliano sia ai cani del Medio Oriente sia al Pastore tedesco, e la mappa mostra bene solo il primo legame. I cani di villaggio sono raggruppati per regione."],
+    ["I legami", "Una linea dice che due razze hanno DNA in comune, non che una discende dall’altra. È piena se i nostri dati la confermano: almeno 3 cani per razza e una somiglianza molto sopra il normale. È tratteggiata negli altri casi."],
   ] as readonly (readonly [string, string])[],
   dossier: "Scheda",
-  position: "Posizione nel piano",
   lineageAntiquity: "Età",
   internalDiversity: "Diversità interna",
-  status: { measured: "misurata", uncertain: "incerta, meno di 3 cani", estimate: "stima" },
-  samples: (n: number) => `${n} ${n === 1 ? "cane analizzato" : "cani analizzati"}`,
+  status: { measured: "misurato dal DNA", uncertain: "incerto: pochi campioni", estimate: "stima, non misurato" },
+  samples: (n: number) => `${n} ${n === 1 ? "animale analizzato" : "animali analizzati"}`,
   links: "Legami",
   noLinks: "Nessun legame in catalogo.",
   hiddenGroup: "gruppo nascosto",
@@ -113,12 +113,12 @@ const it = {
   comparedWith: (name: string) => `Rispetto a ${name}`,
   planeDistance: "Distanza nel piano",
   geneticDistance: "Distanza genetica",
-  geneticNote: "Distanza genetica corretta: circa 0,31 per una coppia non imparentata, meno se le razze sono più affini.",
+  geneticNote: "Più il numero è basso, più il DNA è simile. Circa 0,31 vuol dire nessuna parentela particolare.",
   fieldIndex: "Indice sul campo",
   antiquityGap: "Rapporto fra le età",
   diversityGap: "Divario di diversità",
   nearestPlane: "Più vicine nel piano",
-  nearestGenetic: "Più vicine secondo i dati genetici",
+  nearestGenetic: "Le cinque più simili nel DNA",
   deselect: "Deseleziona",
   heightNote: (height: string) =>
     `Quota attuale ${height}. Passa su un’altra razza per misurare la distanza.`,
@@ -132,18 +132,23 @@ const it = {
   between: (low: string, high: string) => `tra ${low} e ${high}`,
   ageTimes: (n: string) => `${n} volte`,
   ageSame: "circa uguali",
-  ageEvent: { std: "primo standard", club: "primo club", book: "libro genealogico", reg: "primo riconoscimento trovato", born: "nascita della razza" },
   ageKind: { founding: "anno di creazione", type: "età del tipo di cane", lineage: "stima dal DNA", assumed: "ipotesi, età non documentata" },
-  ageSource: "Fonte dell’età",
-  ageCertaintyLabel: "Quanto la fonte descrive questo tipo di cane",
-  ageCertainty: { high: "bene", medium: "in parte", low: "poco" },
-  ageContinuityLabel: "Continuità fino alla razza di oggi",
-  ageContinuity: { plausible: "plausibile, non dimostrata", weak: "incerta: prove scarse, fonte di un’altra regione, o linea interrotta" },
-  ageDna: (years: string) => `sostenuta dal DNA antico per circa gli ultimi ${years}`,
-  yearCertaintyLabel: "Certezza dell’anno",
-  yearCertainty: { high: "alta", medium: "media, può essere arrotondato", low: "bassa, solo indicativo" },
-  papers: "Riconoscimento ufficiale (non conta per l’altezza)",
-  firstRecord: (year: number) => `prima testimonianza trovata di questa razza: ${year}`,
+  relatives: "Parenti nel DNA",
+  documented: "Documentato",
+  fromDna: "Dal DNA",
+  hypothesis: "Ipotesi",
+  sourceAbout: "Che cane è",
+  sourceAge: "Età",
+  sourceDna: "DNA",
+  glossaryTitle: "Parole tecniche in breve",
+  glossary: [
+    ["Tipo di cane e razza", "Il tipo sono cani con lo stesso lavoro e una forma simile, anche senza pedigree. La razza ha uno standard e un registro, e quasi sempre è più giovane del tipo."],
+    ["Parenti nel DNA", "Due razze sono parenti se nel DNA si somigliano più di due razze qualsiasi. Vuol dire antenati in comune, non che una discende dall’altra."],
+    ["Diversità interna", "Quanto variano i geni tra i cani della stessa razza. Il numero è l’eterozigosi: quante volte le due copie di un tratto di DNA, una dal padre e una dalla madre, sono diverse. Più è alto, più la razza è varia."],
+    ["Consanguineità (F)", "Quanto sono imparentati i genitori di un cane. Zero vuol dire per niente, 0,25 è il valore atteso per i cuccioli di due fratelli."],
+    ["Collo di bottiglia", "Un momento in cui sono rimasti pochissimi cani. Tutti i successivi discendono da loro, e la diversità persa non torna da sola."],
+    ["Documentato e ipotesi", "Documentato: lo dice un testo, un reperto o uno studio. Ipotesi: è plausibile, ma nessuno l’ha dimostrato."],
+  ] as readonly (readonly [string, string])[],
 };
 
 export type Dictionary = typeof it;
@@ -161,16 +166,16 @@ const en: Dictionary = {
   distance: "Distance",
   diversity: "Diversity",
   antiquity: "Age",
-  distanceIntro: "On the plane, nearby clouds are usually genetically close breeds.",
-  diversityIntro: "The radius is heterozygosity: a wide cloud is a diverse population, a point is a bottleneck.",
+  distanceIntro: "Each cloud is a breed. If two clouds are close, those dogs usually have similar DNA, that is, ancestors in common.",
+  diversityIntro: "A wide cloud is a diverse breed, with dogs that differ a lot in their DNA. A small cloud is a breed whose dogs are much alike, often because they had few ancestors.",
   antiquityIntro:
-    "Height is age in years on a compressed scale: each tick is about three times the one below. Newly made breeds are at the bottom, old types such as livestock guardians and sighthounds higher, then the wolves and the ancestor they share with dogs.",
+    "The higher a cloud, the older that type of dog. Newly made breeds are at the bottom, flock guardians and sighthounds higher up, and at the top the wolves and the ancestor they share with dogs. Each tick is about three times the one below.",
   introDraft:
     "Provisional version. Positions on the plane and antiquity are estimates entered by hand, not computed from genetic data. Diversity derives from a measured value, the inbreeding coefficient F of Talenti et al. (Ecology and Evolution, 2018), for only 22 Italian breeds; for the others it is an estimate. Reference studies: Parker et al. (Cell Reports, 2017), Talenti et al. (2018), Bergström et al. (Nature, 2022; Science, 2020), Wang et al. (2016) and Shannon et al. (PNAS, 2015).",
   introCounts: (measured, uncertain, estimate) =>
-    `Positions on the plane: ${measured} computed from genetic data, ${uncertain} uncertain (fewer than 3 dogs analysed), ${estimate} estimated. The age is that of the type of dog, from historical sources or DNA, or the year the breed was made; where nothing was found it is an assumption. The profile says which.`,
+    `Not everything is measured in the same way. The position comes from DNA for ${measured} entries, is uncertain for ${uncertain} (fewer than 3 animals analysed) and is an estimate for ${estimate}. The age comes from historical documents, from DNA or from the year a breed was made. Each profile says what is documented and what is a hypothesis.`,
   planeLimits:
-    "The plane is reliable mainly at close range: it keeps about half of each entry's 10 closest relatives. Two distant clouds are not always the most different: to compare them, use the genetic distance in the profile.",
+    "The map is reliable mainly at close range, but it is not perfect: it keeps close about half of the 10 entries most similar to each one. The distance between two far clouds says little. To compare two breeds, look at the genetic distance in the profile.",
   introTotal: (breeds, particles) => `${breeds} entries, ${particles} particles.`,
   sources: "Sources",
   repoLink: "Code, data and error reports on GitHub",
@@ -190,19 +195,19 @@ const en: Dictionary = {
   height: "Height",
   planeLegend: "genetic distance, estimated for now",
   radiusLegend: "internal diversity, measured for only 22 Italian breeds",
-  planeLegendData: "genetic distance; each profile says if it is measured or estimated",
-  radiusLegendData: "internal diversity; each profile says if it is measured or estimated",
-  heightLegend: "age in years, on a logarithmic scale",
+  planeLegendData: "close = similar DNA",
+  radiusLegendData: "wide = diverse breed, narrow = dogs much alike",
+  heightLegend: "higher = older type of dog",
   antiquityScale: "Age scale (height)",
   diversityScale: "Diversity scale",
-  captionFlat: "Height set to zero: only distance on the plane remains.",
-  captionPoint: "The clouds collapse onto the breed centroid.",
-  captionDefault: "Height and radius are independent: an ancient lineage can be genetically poor.",
+  captionFlat: "Height set to zero: only closeness on the map remains.",
+  captionPoint: "Each cloud shrinks to a point, the centre of the breed.",
+  captionDefault: "Ancient does not mean diverse: a type of dog can be very old and have little diversity today.",
   linksTitle: "Links between breeds",
   linkModes: { nascosti: "Hidden", discreti: "Subtle", evidenti: "Strong" },
-  legendConfirmed: "confirmed by our genetic data",
+  legendConfirmed: "kinship confirmed by our DNA data",
   legendUnconfirmed:
-    "not confirmed: from other studies, few samples, history, or only the closest breed in its group",
+    "not confirmed: from other studies, few samples or history, or only the most similar in the group",
   legendDescent: "possible descent from an ancient type, from historical sources or published studies",
   descendsFrom: "Ancient type it may descend from",
   ancientTypes: "Ancient types",
@@ -221,28 +226,28 @@ const en: Dictionary = {
       name: "Ancestor of dogs and wolves",
       when: "Hypothetical. About 15–40 thousand years ago.",
       notes: [
-        "Its DNA has never been sequenced and the ancient wolves analysed so far are not its direct ancestors. It therefore has no closest breeds and no distances.",
-        "The ovoid spans the uncertainty of the estimates, not how long that population lived. Its position on the plane is symbolic.",
+        "Today’s dogs and wolves descend from an ancient wolf that no longer exists. So the dog does not come from the living wolf: the two are relatives that share this ancestor.",
+        "Nobody has ever read its DNA, and the ancient wolves studied so far are not its direct ancestors. That is why we show no close breeds and no distances.",
+        "The oval does not show how long it lived but how uncertain we are: estimates range from 15 to 40 thousand years ago. Its position on the map is symbolic.",
       ],
       source: { label: "Bergström et al., Nature, 2022", url: "https://doi.org/10.1038/s41586-022-04824-9" },
     },
   },
   atlasNote: [
-    ["Age", "It is the age of the type of dog, and nearly always a minimum: the years since the first source found that describes it. The type may be older. The dates of registries such as ENCI and FCI do not count. Breeds that were made, rebuilt or formed on another continent count from the year they were made, where we found it."],
-    ["Height", "It is the age on a logarithmic scale: rising by the same distance multiplies the years by the same number. This fits together the 37 years of the Labradoodle, the 127 of the German Shepherd, the 2,060 of the Italian guardians, the 9,500 of sled dogs and the roughly 25,000 of wolves."],
-    ["Descent", "That today’s breeds descend from the ancient types without a break is hardly ever proven. The profile says so breed by breed."],
-    ["Ancient types", "They are the golden outlines. Choosing one shows, as dots, the lines to the breeds that may descend from it. The width is an estimate: that of today’s village dogs, which have no closed registries."],
-    ["Wolves", "Nearly all stand at about 25,000 years, when today’s populations began to separate: this is not the age of the species, which is far older. The Indian and Himalayan wolves are much older lineages, drawn at the same height for simplicity."],
-    ["Ancestor", "The ovoid beside the wolves is the hypothetical ancestor of dogs and wolves. Its DNA has never been sequenced. It covers 15 to 40 thousand years, where most estimates fall. Its position on the plane is symbolic."],
-    ["Positions", "Village dogs are grouped by region, not by genetic affinity. The Italian guardians have two sets of relatives, the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd: the plane shows the first."],
-    ["Links", "A link means shared DNA, not who descends from whom. Solid lines are links confirmed by our data: at least 3 dogs analysed on each side and kinship far above the usual level. The others are dashed."],
+    ["What age means", "We count from when that type of dog existed, not from when the breed entered the registers. A type is a set of dogs with the same work and a similar shape, such as flock guardians. The age starts from the oldest document we found, so it is nearly always a minimum: the type may be older."],
+    ["And recent breeds", "Breeds made by planned crosses, rebuilt, or born on another continent count from the year they were made. The dates of registers such as ENCI and FCI appear in the profile but do not decide the height."],
+    ["Why the scale is compressed", "If every year took the same space, the German Shepherd (127 years) and the Italian guardians (at least 2,060) would be squashed at the bottom, far below the wolves. So each equal step in height multiplies the years by the same number."],
+    ["Ancient does not mean pure", "That today’s breeds descend from ancient dogs without a break is hardly ever proven. The profile says when there is evidence and when there is none."],
+    ["The golden outlines", "They are the ancient types. Choosing one shows dotted lines to the breeds that may descend from it. The width is an estimate: that of today’s village dogs, which mate freely."],
+    ["Wolves", "Nearly all stand at about 25,000 years, when today’s wolves began to separate from each other. The species is far older. The Indian and Himalayan wolves are even older branches, drawn at the same height for simplicity."],
+    ["How the map is made", "We compared the DNA of each breed with that of all the others and placed the most similar ones close together. A flat map, however, cannot respect every kinship at once. The Italian guardians, for example, resemble both the dogs of the Middle East and the German Shepherd, and the map shows only the first tie well. Village dogs are grouped by region."],
+    ["Links", "A line says that two breeds share DNA, not that one descends from the other. It is solid if our data confirm it: at least 3 dogs per breed and a likeness far above normal. It is dashed in all other cases."],
   ],
   dossier: "Profile",
-  position: "Position on the plane",
   lineageAntiquity: "Age",
   internalDiversity: "Internal diversity",
-  status: { measured: "measured", uncertain: "uncertain, fewer than 3 dogs", estimate: "estimate" },
-  samples: (n) => `${n} ${n === 1 ? "dog" : "dogs"} analysed`,
+  status: { measured: "measured from DNA", uncertain: "uncertain: few samples", estimate: "estimate, not measured" },
+  samples: (n) => `${n} ${n === 1 ? "animal" : "animals"} analysed`,
   links: "Links",
   noLinks: "No links in the catalogue.",
   hiddenGroup: "hidden group",
@@ -251,12 +256,12 @@ const en: Dictionary = {
   comparedWith: (name) => `Compared with ${name}`,
   planeDistance: "Distance on the plane",
   geneticDistance: "Genetic distance",
-  geneticNote: "Corrected genetic distance: about 0.31 for an unrelated pair, lower for closer breeds.",
+  geneticNote: "The lower the number, the more similar the DNA. About 0.31 means no particular kinship.",
   fieldIndex: "Field index",
   antiquityGap: "Ratio of the ages",
   diversityGap: "Diversity gap",
   nearestPlane: "Nearest on the plane",
-  nearestGenetic: "Nearest in the genetic data",
+  nearestGenetic: "The five most similar in DNA",
   deselect: "Deselect",
   heightNote: (height) => `Current height ${height}. Hover over another breed to measure the distance.`,
   up: "Up",
@@ -269,33 +274,33 @@ const en: Dictionary = {
   between: (low, high) => `between ${low} and ${high}`,
   ageTimes: (n) => `${n} times`,
   ageSame: "about the same",
-  ageEvent: { std: "first standard", club: "first club", book: "studbook", reg: "earliest recognition found", born: "breed created" },
   ageKind: { founding: "year it was created", type: "age of the dog type", lineage: "estimate from DNA", assumed: "assumption, age not documented" },
-  ageSource: "Source of the age",
-  ageCertaintyLabel: "How well the source describes this type of dog",
-  ageCertainty: { high: "well", medium: "in part", low: "poorly" },
-  ageContinuityLabel: "Continuity up to today’s breed",
-  ageContinuity: { plausible: "plausible, not proven", weak: "uncertain: little evidence, a source from another region, or a broken line" },
-  ageDna: (years) => `supported by ancient DNA for about the last ${years}`,
-  yearCertaintyLabel: "Certainty of the year",
-  yearCertainty: { high: "high", medium: "medium, may be rounded", low: "low, only indicative" },
-  papers: "Official recognition (does not count for the height)",
-  firstRecord: (year: number) => `earliest record found of this breed: ${year}`,
+  relatives: "Relatives in the DNA",
+  documented: "Documented",
+  fromDna: "From DNA",
+  hypothesis: "Hypothesis",
+  sourceAbout: "What dog it is",
+  sourceAge: "Age",
+  sourceDna: "DNA",
+  glossaryTitle: "Technical words in brief",
+  glossary: [
+    ["Type of dog and breed", "A type is a set of dogs with the same work and a similar shape, even without a pedigree. A breed has a standard and a register, and is almost always younger than the type."],
+    ["Relatives in the DNA", "Two breeds are relatives if their DNA is more alike than that of any two breeds. It means shared ancestors, not that one descends from the other."],
+    ["Internal diversity", "How much genes vary among dogs of the same breed. The number is heterozygosity: how often the two copies of a stretch of DNA, one from the father and one from the mother, differ. The higher it is, the more diverse the breed."],
+    ["Inbreeding (F)", "How related a dog’s parents are. Zero means not at all, 0.25 is the value expected for puppies of two siblings."],
+    ["Bottleneck", "A time when very few dogs were left. All later ones descend from them, and the lost diversity does not come back by itself."],
+    ["Documented and hypothesis", "Documented: a text, a find or a study says so. Hypothesis: it is plausible, but nobody has proven it."],
+  ],
 };
 
 export const DICTIONARIES: Record<Lang, Dictionary> = { it, en };
 
-/** Le parole calcolate in breeds.ts (diversityWord, distanceWord). */
+/** Le parole calcolate in breeds.ts (distanceWord). */
 const WORDS_EN: Record<string, string> = {
   affine: "very close",
   vicina: "close",
   media: "medium",
   lontana: "distant",
-  "Eterozigosi alta": "High heterozygosity",
-  "Varianza buona": "Good variance",
-  "Varianza ridotta": "Reduced variance",
-  Scarsa: "Low",
-  "Collo di bottiglia": "Bottleneck",
 };
 
 /** L’età di un tipo è un minimo, arrotondata per difetto alla decina. */
@@ -312,17 +317,6 @@ export function ageText(breed: Breed, t: Dictionary): string {
 /** La stessa età in breve, per gli elenchi. */
 export function ageShort(breed: Breed, t: Dictionary): string {
   return `${isExact(breed) ? "" : isMinimum(breed) ? "≥" : "~"}${shownAge(breed).toLocaleString(t.locale)}`;
-}
-
-/** Come sappiamo l'età: l'evento con l'anno, l'intervallo delle stime, o che è un'ipotesi. */
-export function ageDetail(breed: Breed, t: Dictionary, lang: Lang): string {
-  const event = breed.ageEvent && breed.ageYear ? `${t.ageEvent[breed.ageEvent]} ${breed.ageYear}` : "";
-  const [low, high] = breed.ageRange ?? [];
-  const range = low && high ? t.between(low.toLocaleString(t.locale), t.years(high)) : "";
-  if (breed.ageKind === "founding") return event;
-  const type = breed.ageType ? AGE_TYPES[breed.ageType]?.[lang] : "";
-  const record = breed.ageRecord ? t.firstRecord(breed.ageRecord) : "";
-  return [type, record, type ? "" : range].filter(Boolean).join(" · ");
 }
 
 export function word(value: string, lang: Lang): string {

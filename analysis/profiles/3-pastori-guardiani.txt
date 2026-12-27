@@ -1,0 +1,216 @@
+@cattle-dog|Australian Cattle Dog
+Cane da bestiame australiano, fatto per spostare le mandrie su grandi distanze. Muove le mucche mordendo i garretti, e la storia della razza gli attribuisce anche antenati dingo.
+An Australian cattle dog, made to move herds over long distances. It drives cows by nipping their heels, and the breed's history also gives it dingo ancestors.
+@border-collie|Border Collie
+Cane da pastore della zona di confine tra Inghilterra e Scozia. È stato scelto soprattutto per come lavora con le pecore, molto meno per l'aspetto.
+A sheepdog from the border between England and Scotland. It has been chosen mainly for how it works with sheep, much less for its looks.
+@rough-collie|Collie
+È il collie a pelo lungo delle esposizioni. Viene dai cani da pastore della Scozia e del nord dell'Inghilterra, come il Border Collie, ma dall’Ottocento è stato scelto soprattutto per la bellezza.
+The long-haired collie of the show ring. It comes from the sheepdogs of Scotland and northern England, like the Border Collie, but since the 19th century it has been chosen mostly for its looks.
+!La storia da esposizione si vede nel DNA: è molto meno vario del Border Collie.
+!The show history can be seen in the DNA: it is much less diverse than the Border Collie.
+@sheltie|Shetland Sheepdog
+Piccolo cane da pastore delle isole Shetland. All'inizio del Novecento è stato incrociato con il Collie, che infatti è il suo parente più vicino.
+A small sheepdog of the Shetland Islands. In the early 20th century it was crossed with the Rough Collie, which is indeed its closest relative.
+@aussie|Australian Shepherd
+Nonostante il nome è una razza americana, sviluppata nell'Ottocento in California per il lavoro con le greggi.
+Despite its name this is an American breed, developed in 19th-century California for work with sheep.
+@kelpie|Australian Kelpie
+Cane da pastore australiano capace di radunare il bestiame quasi da solo. Discende da cani da pastore scozzesi; il nome viene da una femmina, Kelpie, del 1872 circa.
+An Australian sheepdog able to gather stock almost on its own. It descends from Scottish sheepdogs; the name comes from a bitch called Kelpie, about 1872.
+@cardigan|Cardigan Welsh Corgi
+Cane gallese da bestiame a zampe corte: muoveva le mucche mordicchiando i talloni. È il corgi con la coda lunga.
+A short-legged Welsh cattle dog: it moved cows by nipping their heels. It is the corgi with the long tail.
+@pembroke|Pembroke Welsh Corgi
+Cane da bestiame del Pembrokeshire, in Galles. «Corgi» in gallese vuol dire «cane nano».
+A cattle dog from Pembrokeshire, in Wales. "Corgi" means "dwarf dog" in Welsh.
+@english-shepherd|English Shepherd
+Cane tuttofare delle fattorie americane. Discende dai cani da pastore portati dagli emigrati britannici.
+An all-round dog of American farms. It descends from the sheepdogs brought by British settlers.
+@bobtail|Old English Sheepdog
+Grande cane da pastore inglese dal pelo folto. Il nome Bobtail ricorda l'antica abitudine di tagliargli la coda.
+A large, heavily coated English sheepdog. The name Bobtail recalls the old habit of docking its tail.
+@malinois|Belgian Shepherd
+È il pastore belga a pelo corto fulvo. Nato per il gregge, oggi è molto usato dalla polizia e negli sport cinofili.
+The Belgian shepherd with a short fawn coat. Born for the flock, today it is widely used by the police and in dog sports.
+@gsd|German Shepherd
+Creato nel 1899 da Max von Stephanitz partendo da cani da pastore tedeschi, è diventato il cane da lavoro più noto al mondo.
+Created in 1899 by Max von Stephanitz from German herding dogs, it became the best-known working dog in the world.
+!Condivide tratti di DNA con molte razze europee, e quel legame risale a poco prima della nascita della razza, verso il 1859–1867 (Talenti e colleghi, 2018).
+!It shares stretches of DNA with many European breeds, and that tie dates to shortly before the breed was made, about 1859–1867 (Talenti and colleagues, 2018).
+@bergamasco|Bergamasco Shepherd Dog
+Cane da pastore delle Alpi bergamasche, usato per spostare pecore e mucche. Il pelo si lega in lunghe falde.
+A herding dog of the Bergamo Alps, used to move sheep and cattle. Its coat mats into long flocks.
+~Una descrizione dei cani che guidano le greggi su queste montagne è del 1781.
+~A description of the dogs that drive the flocks on these mountains dates to 1781.
+!Talenti e colleghi (2018) trovano anche piccoli tratti in comune con Briard e Bovaro del Bernese.
+!Talenti and colleagues (2018) also find small shared stretches with the Briard and the Bernese Mountain Dog.
+@pastore-oropa|Talenti et al. 2018, Ecology and Evolution|https://doi.org/10.1002/ece3.3842
+Cane da pastore del Biellese, ancora allevato soprattutto per il lavoro con il bestiame.
+A herding dog of the Biella area, still bred mainly for work with livestock.
+!Ha una delle consanguineità più basse tra le razze italiane, ma i suoi cani formano comunque un gruppo riconoscibile: per Talenti e colleghi (2018) è una razza a tutti gli effetti.
+!It has one of the lowest inbreeding levels among Italian breeds, yet its dogs still form a recognisable group: for Talenti and colleagues (2018) it is a breed in every respect.
+@lupino-gigante|Talenti et al. 2018, Ecology and Evolution|https://doi.org/10.1002/ece3.3842
+Cane da pastore dell'Appennino tosco-emiliano, legato al monte Gigante da cui prende il nome.
+A herding dog of the Tuscan-Emilian Apennines.
+!Tra questo cane e il Pastore della Lessinia ci sono animali intermedi: la separazione tra i due non è conclusa (Talenti e colleghi, 2018).
+!There are intermediate animals between this dog and the Pastore della Lessinia: the split between the two is not complete (Talenti and colleagues, 2018).
+@pastore-lessinia|Pastore della Lessinia e del Lagorai
+Cane da pastore del Nord-est italiano, usato sui pascoli tra Veneto e Trentino. Non ha ancora un riconoscimento internazionale.
+A herding dog of north-eastern Italy, used on the pastures between Veneto and Trentino. It has no international recognition yet.
+!Quattro dei cani studiati stanno a metà strada con il Lupino del Gigante. Per questo gli studiosi parlano di varietà più che di razza separata.
+!Four of the dogs studied sit halfway to the Lupino del Gigante. For this reason the researchers speak of a variety rather than a separate breed.
+@cane-paratore|Cane Paratore
+Cane da conduzione abruzzese: raduna e guida le pecore, mentre il Mastino le difende. È raro fuori dalla sua zona e non tutti lo considerano una razza.
+A herding dog of the Abruzzo: it gathers and drives the sheep, while the Mastino defends them. It is rare outside its area, and not everyone considers it a breed.
+@lupo-italiano|Lupo Italiano
+Razza italiana da lavoro nata negli anni Sessanta. Secondo il suo creatore viene dall'incrocio tra un Pastore tedesco e una lupa italiana.
+An Italian working breed made in the 1960s. According to its creator it comes from a cross between a German Shepherd and an Italian wolf.
+?Il racconto della lupa non trova conferma nel DNA: Talenti e colleghi (2018) non trovano parentela significativa con il lupo appenninico.
+?The story of the wolf is not confirmed by DNA: Talenti and colleagues (2018) find no significant kinship with the Apennine wolf.
+@fonnese|Cane Fonnese
+Cane sardo da guardia, del gregge e della casa. Fa lo stesso lavoro dei guardiani della penisola ma ha un'altra origine.
+A Sardinian guard dog, for the flock and the home. It does the same work as the guardians of the mainland but has a different origin.
+!Non condivide tratti di DNA importanti con i guardiani della penisola; il legame più chiaro è con il Pastore tedesco (Talenti e colleghi, 2018).
+!It shares no important stretches of DNA with the mainland guardians; the clearest tie is with the German Shepherd (Talenti and colleagues, 2018).
+@laekenois|Belgian Shepherd
+È il pastore belga a pelo ruvido, il più raro dei quattro. Le quattro varietà si distinguono per il mantello.
+The rough-haired Belgian shepherd, the rarest of the four. The four varieties are told apart by their coats.
+@groenendael|Belgian Shepherd
+È il pastore belga nero a pelo lungo. Le quattro varietà furono distinte nel 1891, dividendo i cani da pastore locali per tipo di mantello.
+The long-haired black Belgian shepherd. The four varieties were set apart in 1891, dividing local sheepdogs by coat.
+@tervuren|Belgian Shepherd
+È il pastore belga fulvo a pelo lungo. In molti paesi è una varietà, negli Stati Uniti una razza a sé.
+The long-haired fawn Belgian shepherd. In many countries it is a variety, in the United States a breed of its own.
+@bohemian-shepherd|Bohemian Shepherd
+Cane da pastore e da guardia della regione boema dei Chod, ai confini con la Baviera. È stato recuperato dal 1985.
+A herding and guard dog of the Chod region of Bohemia, on the border with Bavaria. It has been recovered since 1985.
+@bouvier-ardennes|Bouvier des Ardennes
+Cane da mucche delle Ardenne belghe, rustico e molto raro. Fu ritrovato in pochi esemplari nel 1985.
+A cattle dog of the Belgian Ardennes, rugged and very rare. A few survivors were found in 1985.
+@bouvier-flandres|Bouvier des Flandres
+Cane da fattoria fiammingo: guidava le mucche, tirava carretti e faceva la guardia.
+A Flemish farm dog: it drove cattle, pulled carts and stood guard.
+@chinook|Chinook (dog breed)
+Cane da slitta americano del New Hampshire. Tutta la razza parte da un maschio, Chinook, nato nel 1917; nel 1981 restavano solo undici cani adatti alla riproduzione.
+An American sled dog from New Hampshire. The whole breed starts from one male, Chinook, born in 1917; by 1981 only eleven dogs fit for breeding were left.
+@cretan|Cretan Hound
+Segugio dell'isola di Creta, usato per cacciare la lepre su terreni sassosi.
+A hound of the island of Crete, used to hunt hare on stony ground.
+@clc|Czechoslovakian Wolfdog
+Nasce nel 1955 da un esperimento in Cecoslovacchia, che incrociò Pastori tedeschi e lupi dei Carpazi.
+It began in 1955 as an experiment in Czechoslovakia that crossed German Shepherds with Carpathian wolves.
+!Circa il 30% del suo DNA viene dal lupo, secondo la stima di Caniglia e colleghi (2018). È molto più vicino ai lupi delle altre razze del suo gruppo, Saarloos a parte.
+!About 30% of its DNA comes from the wolf, according to the estimate of Caniglia and colleagues (2018). It is much closer to wolves than the other breeds of its group, apart from the Saarloos.
+@dutch-shepherd|Dutch Shepherd
+Cane da pastore e da fattoria olandese, adattabile e poco esigente. È molto vicino ai pastori belgi.
+A Dutch shepherd and farm dog, adaptable and undemanding. It is very close to the Belgian shepherds.
+@east-european|East European Shepherd
+Versione sovietica del Pastore tedesco, più grande, selezionata dagli anni Venti per il lavoro militare e per i climi freddi.
+The Soviet version of the German Shepherd, larger, bred from the 1920s for military work and cold climates.
+@hovawart|Hovawart
+Il nome medievale vuol dire «guardiano della corte». Il cane di oggi però è stato ricreato in Germania nel Novecento, da cani di fattoria e altre razze.
+The medieval name means "guardian of the yard". The dog of today, however, was recreated in Germany in the 20th century from farm dogs and other breeds.
+@old-german|Old German herding dogs
+Cani da pastore tedeschi tradizionali, scelti per come lavorano e non per l'aspetto. Da alcuni di loro è nato il Pastore tedesco.
+Traditional German herding dogs, chosen for how they work and not for their looks. The German Shepherd came from some of them.
+@berger-picard|Berger Picard
+Cane da pastore della Piccardia, dal pelo arruffato. Le due guerre mondiali lo hanno quasi cancellato, e la diversità molto bassa ne porta il segno.
+A shaggy sheepdog from Picardy. The two world wars almost wiped it out, and its very low diversity is a likely trace of that.
+@saarloos|Saarloos wolfdog
+Razza olandese nata dall'incrocio tra un Pastore tedesco e una lupa, negli anni Trenta. I discendenti furono poi incrociati di nuovo con Pastori tedeschi.
+A Dutch breed that began in the 1930s with a cross between a German Shepherd and a wolf. The offspring were then crossed again with German Shepherds.
+@shiloh|Dog10K|https://doi.org/10.5281/zenodo.8084059
+Razza americana recente, creata da Tina Barber negli anni Settanta per avere un Pastore tedesco più grande.
+A recent American breed, made by Tina Barber in the 1970s to obtain a larger German Shepherd.
+@tamaskan|Tamaskan Dog
+Cane selezionato in Finlandia per somigliare al lupo. La somiglianza è voluta: gli antenati dichiarati sono Husky, Malamute e Pastori tedeschi.
+A dog bred in Finland to look like a wolf. The resemblance is intended: the stated ancestors are Huskies, Malamutes and German Shepherds.
+@white-swiss|White Swiss Shepherd Dog
+È un Pastore tedesco bianco diventato razza a sé. Il colore era escluso in Germania ma apprezzato in Nord America, da dove arrivò in Svizzera.
+A white German Shepherd that became a breed of its own. The colour was barred in Germany but liked in North America, from where it reached Switzerland.
+@beauceron|Beauceron
+Cane da pastore francese a pelo corto, delle pianure della Beauce. Conduceva e proteggeva greggi numerose.
+A short-haired French sheepdog from the plains of the Beauce. It drove and protected large flocks.
+@briard|Briard
+Cane da pastore francese a pelo lungo, usato sia per guidare le pecore sia per difenderle.
+A long-haired French sheepdog, used both to drive sheep and to defend them.
+!Talenti e colleghi (2018) trovano tratti in comune anche con il Pastore bergamasco.
+!Talenti and colleagues (2018) also find shared stretches with the Bergamasco.
+@catalan-sheepdog|Catalan Sheepdog
+Cane da pastore dei Pirenei catalani, dal pelo lungo. Guidava greggi e cavalli.
+A long-haired sheepdog of the Catalan Pyrenees. It herded sheep and horses.
+@croatian-sheepdog|Croatian Sheepdog
+Cane da pastore nero della pianura croata, dal pelo ondulato e dal muso corto di pelo.
+A black sheepdog of the Croatian plain, with a wavy coat and short hair on the face.
+@mudi|Mudi
+Cane da pastore ungherese agile e riccioluto. Fu distinto da Puli e Pumi solo negli anni Trenta.
+An agile, curly-coated Hungarian herding dog. It was told apart from the Puli and the Pumi only in the 1930s.
+@pon|Polish Lowland Sheepdog
+Cane da pastore polacco di pianura, a pelo lungo e arruffato.
+A shaggy, long-haired sheepdog of the Polish lowlands.
+@serra-aires|Portuguese Sheepdog
+Cane da pastore dell'Alentejo, in Portogallo. Per il muso peloso e l'aria vivace lo chiamano «cane scimmia».
+A sheepdog of the Alentejo, in Portugal. Its furry face and lively air earned it the nickname "monkey dog".
+@puli|Puli dog
+Cane da pastore ungherese famoso per il pelo a corde. Radunava le pecore, mentre i grandi guardiani bianchi le difendevano.
+A Hungarian herding dog famous for its corded coat. It gathered the sheep while the large white guardians defended them.
+@pumi|Pumi dog
+Cane da pastore ungherese a pelo riccio, con le orecchie semierette. Nasce dal Puli incrociato con altri cani, senza un piano preciso.
+A curly-coated Hungarian herding dog with half-raised ears. It arose from the Puli crossed with other dogs, without a set plan.
+@pyrenean-shepherd|Pyrenean Sheepdog
+Piccolo cane da conduzione dei Pirenei. Lavora in coppia con il grande cane bianco da montagna: uno guida le pecore, l'altro le difende.
+A small herding dog of the Pyrenees. It works together with the large white mountain dog: one drives the sheep, the other defends them.
+!I due colleghi di lavoro non sono parenti stretti: nel DNA stanno in gruppi diversi.
+!The two workmates are not close relatives: in their DNA they belong to different groups.
+@schapendoes|Schapendoes
+Cane da pastore e da fattoria olandese, della Drenthe e della Veluwe, dal pelo lungo e leggero.
+A Dutch shepherd and farm dog from Drenthe and the Veluwe, with a long, light coat.
+@maremma|Maremmano-Abruzzese Sheepdog
+Grande cane bianco da guardiania dell'Italia centrale. Non guida il gregge: vive in mezzo alle pecore e le difende dai lupi.
+A large white livestock guardian of central Italy. It does not drive the flock: it lives among the sheep and defends them from wolves.
+!Talenti e colleghi (2018) trovano tratti in comune con Mannara e Pastore della Sila, forse lasciati dalla transumanza, e in parte con il Cane da montagna dei Pirenei.
+!Talenti and colleagues (2018) find shared stretches with Mannara's Dog and the Pastore della Sila, perhaps left by the seasonal movement of flocks, and in part with the Great Pyrenees.
+@mastino-abruzzese|Talenti et al. 2018, Ecology and Evolution|https://doi.org/10.1002/ece3.3842
+Cane bianco da guardiania dell'Abruzzo. Nel 1958 fu unito al Maremmano in un'unica razza ufficiale, il Pastore maremmano-abruzzese.
+A white livestock guardian of the Abruzzo. In 1958 it was joined with the Maremmano into one official breed, the Maremmano-Abruzzese Sheepdog.
+!Con due soli cani non si può dire se sia davvero distinto dal Maremmano: gli autori dello studio sospettano che siano Maremmani moderni.
+!With only two dogs one cannot say whether it is truly distinct from the Maremmano: the authors of the study suspect that they are modern Maremmani.
+@pastore-sila|Talenti et al. 2018, Ecology and Evolution|https://doi.org/10.1002/ece3.3842
+Cane da guardiania della Calabria, sui pascoli della Sila. Non è una razza ufficiale e forma una popolazione ancora varia.
+A livestock guardian of Calabria, on the pastures of the Sila. It is not an official breed and is still a diverse population.
+!È affine agli altri guardiani italiani, ma anche al Pastore tedesco. La mappa mostra bene solo il primo legame, perché un cane non può stare in due posti.
+!It is related to the other Italian guardians, but also to the German Shepherd. The map shows only the first tie well, because a dog cannot be in two places.
+@mannara|Talenti et al. 2018, Ecology and Evolution|https://doi.org/10.1002/ece3.3842
+Cane da guardiania siciliano. La «mannara» è il recinto dove si chiudono le pecore, e il cane lo sorveglia.
+A Sicilian livestock guardian. The "mannara" is the pen where the sheep are kept, and the dog watches over it.
+!Condivide tratti di DNA con il Maremmano e anche con il Pastore tedesco (Talenti e colleghi, 2018); questo secondo legame sulla mappa non si vede.
+!It shares stretches of DNA with the Maremmano and also with the German Shepherd (Talenti and colleagues, 2018); this second tie does not show on the map.
+@estrela|Estrela Mountain Dog
+Cane da guardiania della Serra da Estrela, la catena più alta del Portogallo continentale. Protegge greggi e ovili.
+A livestock guardian of the Serra da Estrela, the highest range of mainland Portugal. It protects flocks and folds.
+@great-pyrenees|Pyrenean Mountain Dog
+Grande cane bianco da guardiania del versante francese dei Pirenei, dove lo chiamano Patou. Difende le greggi da lupi e orsi.
+A large white livestock guardian of the French side of the Pyrenees, where it is called Patou. It defends flocks from wolves and bears.
+@kuvasz|Kuvasz
+Cane bianco da guardiania ungherese. Nel Quattrocento il re Mattia Corvino ne avrebbe tenuti molti a corte. Dopo la seconda guerra mondiale ne restavano pochissimi.
+A white Hungarian livestock guardian. In the 15th century King Matthias Corvinus is said to have kept many at court. After the Second World War very few were left.
+@tatra|Tatra Shepherd Dog
+Cane bianco da guardiania dei monti Tatra, in Polonia. Sorveglia le pecore ai pascoli alti.
+A white livestock guardian of the Tatra mountains, in Poland. It watches over sheep on the high pastures.
+@pyrenean-mastiff|Pyrenean Mastiff
+Grande guardiano dell'Aragona, in Spagna. Accompagnava le greggi nella transumanza verso i pascoli estivi dei Pirenei.
+A large guardian from Aragon, in Spain. It went with the flocks on their seasonal move to the summer pastures of the Pyrenees.
+@fila-sao-miguel|Saint Miguel Cattle Dog
+Cane da mucche dell'isola di São Miguel, nelle Azzorre. Conduce le vacche e sorveglia la fattoria.
+A cattle dog of the island of São Miguel, in the Azores. It drives cows and watches the farm.
+~Sull'isola è segnalato dall'inizio dell'Ottocento.
+~It is reported on the island from the early 19th century.
+?La data è approssimativa e la fonte è debole. Da quali cani discenda non è documentato.
+?The date is approximate and the source is weak. Which dogs it descends from is not documented.
+@slovak-cuvac|Slovak Cuvac
+Cane bianco da guardiania dei monti slovacchi, molto vicino al Kuvasz ungherese per aspetto e per lavoro.
+A white livestock guardian of the Slovak mountains, very close to the Hungarian Kuvasz in look and work.
+@spanish-mastiff|Spanish Mastiff
+Il grande guardiano delle greggi spagnole, allevato per difenderle dai lupi lungo le vie della transumanza.
+The great guardian of the Spanish flocks, bred to defend them from wolves along the droving roads.

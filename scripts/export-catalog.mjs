@@ -37,7 +37,12 @@ const doc = {
     formazione: b.formed,
     x: CLADES[b.clade].x + b.ox,
     z: CLADES[b.clade].z + b.oz,
+    descrizione: b.about,
+    fonte_descrizione: b.aboutSource,
     nota: b.note,
+    eta_documentata: b.ageKnown,
+    eta_ipotesi: b.ageGuess,
+    nota_diversita: b.divNote,
     stato_posizione: b.positionStatus,
     stato_diversita: b.diversityStatus,
     campioni: b.samples,
@@ -50,10 +55,10 @@ writeFileSync("export/canis-dataset.json", JSON.stringify(doc, null, 2));
 
 // ── 2. CSV ────────────────────────────────────────────────────────────────
 const esc = (s) => `"${String(s).replace(/"/g, '""')}"`;
-const header = "id;nome;clade;eta_anni;tipo_eta;certezza_fonte;continuita;fonte_eta;antichita;diversita;origine;formazione;x;z;nota;stato_posizione;campioni";
+const header = "id;nome;clade;eta_anni;tipo_eta;certezza_fonte;continuita;fonte_eta;antichita;diversita;origine;formazione;x;z;descrizione;nota;eta_documentata;eta_ipotesi;nota_diversita;stato_posizione;campioni";
 const lines = [header];
 for (const b of BREEDS) {
-  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageCertainty ?? "", b.ageContinuity ?? "", b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.note, b.positionStatus, b.samples].map(esc).join(";"));
+  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageCertainty ?? "", b.ageContinuity ?? "", b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.about, b.note, b.ageKnown, b.ageGuess, b.divNote, b.positionStatus, b.samples].map(esc).join(";"));
 }
 writeFileSync("export/canis-dataset.csv", "\ufeff" + lines.join("\n"));
 
@@ -67,7 +72,7 @@ const rows = BREEDS.map((b, i) => {
     <td class="num">${b.ageKind === "founding" ? "" : "~"}${b.age}</td>
     <td class="num">${b.diversity.toFixed(2)}</td>
     <td>${b.origin}</td>
-    <td class="dim">${b.note}</td>
+    <td class="dim">${b.about} ${b.note}</td>
   </tr>`;
 }).join("");
 

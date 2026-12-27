@@ -1,10 +1,12 @@
 """Build src/data/breeds.ts and breeds.en.ts from the computed results and the written texts.
-Input folder (argument 1): state.json, ages.tsv, links.json (from confirm_links.py), old_it.json, old_en.json, edits.json, new_entries.txt, origins_checked.tsv, first_version_checked.tsv
+Input folder (argument 1): state.json, ages.tsv, links.json (from confirm_links.py), old_it.json, old_en.json, new_entries.txt, origins_checked.tsv, first_version_checked.tsv,
+profiles/*.txt and type_texts.txt (texts of the profiles, see profile_texts.py)
 Output folder (argument 2)."""
 import csv, json, sys, statistics as st, re, math
+import profile_texts as pt
 src, out = sys.argv[1], sys.argv[2]
 J = lambda f: json.load(open(f"{src}/{f}"))
-S, IT, EN, ED = J("state.json"), J("old_it.json"), J("old_en.json"), J("edits.json")
+S, IT, EN = J("state.json"), J("old_it.json"), J("old_en.json")
 NEW = [(l.rstrip("\n").split("|") + [""] * 4)[:7] for l in open(f"{src}/new_entries.txt")]
 # Origins checked against kennel-club documents and papers (source_url in the file). This file wins over new_entries.txt.
 CHECKED = {r["id"]: r for r in csv.DictReader(open(f"{src}/origins_checked.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
@@ -18,28 +20,28 @@ CHECKED_OLD = {r["id"]: r for r in csv.DictReader(open(f"{src}/first_version_che
 LINKS = J("links.json")                # from confirm_links.py: the test each link passed or failed
 D = S["entries"]                       # id -> measured values
 G = {  # id: (label it, label en, hint it, hint en, colour)
-"selvatico": ("Lupi", "Wolves", "Lupi grigi. Non sono una razza: sono la radice selvatica del cane", "Grey wolves. Not a breed: the wild root of the dog", "#8a94a6"),
-"villaggio": ("Cani di villaggio", "Village dogs", "Cani liberi, raggruppati per regione. Non sono razze: qui il gruppo è geografico, non genetico", "Free-ranging dogs, grouped by region. Not breeds: this group is geographic, not genetic", "#bfa96e"),
-"basale": ("Asia e Artico", "Asia and the Arctic", "Il ramo più separato dalle razze europee: cani asiatici, toy cinesi e tibetani, cani da slitta, dingo", "The branch most distinct from European breeds: Asian dogs, Chinese and Tibetan toys, sled dogs, the dingo", "#d2b07a"),
-"oriente": ("Africa e Medio Oriente", "Africa and the Middle East", "Basenji, levrieri orientali e cani da guardiania turchi, iraniani e caucasici", "Basenji, eastern sighthounds and Turkish, Iranian and Caucasian guardian dogs", "#d98f4e"),
-"nordico": ("Spitz scandinavi", "Scandinavian spitz", "Spitz nordici da caccia e da pastore. Husky e Malamute stanno con l'Asia e l'Artico", "Nordic hunting and herding spitz. Husky and Malamute sit with Asia and the Arctic", "#8fb8c9"),
-"spitz": ("Spitz tedeschi e volpini", "German spitz and allies", "Spitz tedeschi, Pomerania, Volpino italiano, Spitz giapponese", "German spitz, Pomeranian, Volpino Italiano, Japanese Spitz", "#9fc7b0"),
-"mediterraneo": ("Levrieri e podenchi mediterranei", "Mediterranean hounds", "Cirneco, Cane dei faraoni, Podenco ibicenco e podenghi portoghesi", "Cirneco, Pharaoh Hound, Ibizan Hound and Portuguese podengos", "#e3c25f"),
-"levriero": ("Levrieri europei", "European sighthounds", "Da Greyhound e Whippet a Borzoi e levrieri irlandesi e scozzesi", "From Greyhound and Whippet to Borzoi and the Irish and Scottish hounds", "#e09a86"),
-"pastore": ("Pastori britannici", "British herders", "Collie, Border Collie, corgi e le razze australiane e americane derivate", "Collies, corgis and the Australian and American breeds derived from them", "#7fa7d6"),
-"lupino": ("Pastore tedesco e affini", "German Shepherd and allies", "Pastore tedesco, belgi, pastori italiani del Nord e cani lupo, compreso il cecoslovacco", "German and Belgian shepherds, northern Italian herders and wolfdogs, including the Czechoslovakian", "#6f8fc4"),
-"pastoreEU": ("Pastori continentali", "Continental herders", "Pastori francesi, ungheresi, iberici, polacchi e olandesi. Gruppo poco compatto", "French, Hungarian, Iberian, Polish and Dutch herders. A loose group", "#a7b6e0"),
-"guardianoIT": ("Guardiani italiani", "Italian livestock guardians", "Maremmano, Mastino abruzzese, Pastore della Sila e Cane di Mannara. Affini sia ai guardiani e ai cani del Medio Oriente sia al Pastore tedesco: il piano può mostrare bene un solo legame", "Maremma, Mastino Abruzzese, Pastore della Sila and Mannara's Dog. Related both to the guardians and dogs of the Middle East and to the German Shepherd: the plane can show only one of the two ties well", "#f0e6b8"),
-"guardiano": ("Altri guardiani d'Europa", "Other European livestock guardians", "Cani da guardiania di Pirenei, Iberia e Carpazi. Gruppo poco compatto. I guardiani turchi e caucasici stanno con Africa e Medio Oriente", "Livestock guardians of the Pyrenees, Iberia and the Carpathians. A loose group. Turkish and Caucasian guardians sit with Africa and the Middle East", "#d8d0bd"),
-"alpino": ("Cani alpini e da montagna", "Alpine and mountain dogs", "Bovari svizzeri, San Bernardo, Leonberger, Terranova", "Swiss mountain dogs, Saint Bernard, Leonberger, Newfoundland", "#b89a86"),
-"molosso": ("Mastini e tipi bull", "Mastiffs and bull types", "Mastini, bulldog e bull terrier. Alcuni terrier sono qui perché lo indicano i dati", "Mastiffs, bulldogs and bull terriers. A few terriers are here because the data say so", "#c97b6b"),
-"terrier": ("Terrier", "Terriers", "Terrier britannici, terrier toy e terrier americani da fattoria", "British terriers, toy terriers and American farm terriers", "#c9a0c4"),
-"pinscher": ("Pinscher e schnauzer", "Pinschers and schnauzers", "Con Rottweiler e Terrier nero russo", "With the Rottweiler and the Black Russian Terrier", "#a98bd0"),
-"segugio": ("Segugi", "Scent hounds", "Segugi da seguita e da traccia, compresi i due segugi italiani", "Pack and trailing hounds, including the two Italian segugi", "#94b37a"),
-"ferma": ("Cani da ferma", "Pointing dogs", "Bracchi, setter, épagneul e griffoni da ferma", "Pointers, setters, French spaniels and pointing griffons", "#6fae92"),
-"spaniel": ("Spaniel", "Spaniels", "Spaniel da caccia, d'acqua e toy inglesi", "Hunting, water and English toy spaniels", "#57b0a8"),
-"riporto": ("Retriever", "Retrievers", "Labrador, Golden, Flat Coated e affini", "Labrador, Golden, Flat-Coated and allies", "#4f9fb5"),
-"compagnia": ("Compagnia e barboni", "Companions and poodles", "Bichon, barboni, toy europei e cani nudi. Gruppo poco compatto", "Bichons, poodles, European toys and hairless dogs. A loose group", "#d79bb0"),
+"selvatico": ("Lupi", "Wolves", "Lupi grigi di varie parti del mondo. Non sono razze: sono i parenti selvatici del cane e servono da confronto", "Grey wolves from various parts of the world. They are not breeds: they are the dog's wild relatives and serve as a comparison", "#8a94a6"),
+"villaggio": ("Cani di villaggio", "Village dogs", "Cani che vivono liberi accanto alle persone, senza un allevatore che scelga le coppie. Qui il gruppo segue la regione, non la parentela", "Dogs that live free beside people, with no breeder choosing the pairs. Here the group follows the region, not kinship", "#bfa96e"),
+"basale": ("Asia e Artico", "Asia and the Arctic", "Il ramo che si è separato più nettamente dalle razze europee: cani giapponesi e cinesi, piccoli cani tibetani, cani da slitta, dingo", "The branch most clearly separate from European breeds: Japanese and Chinese dogs, small Tibetan dogs, sled dogs, the dingo", "#d2b07a"),
+"oriente": ("Africa e Medio Oriente", "Africa and the Middle East", "Il Basenji, i levrieri orientali e i grandi guardiani del gregge di Turchia, Iran e Caucaso. Mestieri diversi, ma DNA vicino", "The Basenji, the eastern sighthounds and the large flock guardians of Turkey, Iran and the Caucasus. Different jobs, but similar DNA", "#d98f4e"),
+"nordico": ("Spitz scandinavi", "Scandinavian spitz", "Cani del nord con orecchie dritte e coda arrotolata, usati per la caccia e con il bestiame. Husky e Malamute stanno invece con Asia e Artico", "Northern dogs with upright ears and curled tail, used for hunting and with livestock. Husky and Malamute sit instead with Asia and the Arctic", "#8fb8c9"),
+"spitz": ("Spitz tedeschi e volpini", "German spitz and allies", "Gli spitz da casa e da compagnia dell'Europa centrale, dal Keeshond al Pomerania, con il Volpino italiano e lo Spitz giapponese", "The house and companion spitz of central Europe, from Keeshond to Pomeranian, with the Volpino Italiano and the Japanese Spitz", "#9fc7b0"),
+"mediterraneo": ("Levrieri e podenchi mediterranei", "Mediterranean hounds", "Cani da coniglio snelli e con le orecchie dritte, delle isole e delle coste del Mediterraneo e del Portogallo", "Slender rabbit dogs with upright ears, from the islands and coasts of the Mediterranean and from Portugal", "#e3c25f"),
+"levriero": ("Levrieri europei", "European sighthounds", "I cani fatti per la corsa, che cacciano a vista: dal Greyhound al Borzoi, fino ai grandi levrieri irlandesi e scozzesi", "The dogs built for running, which hunt by sight: from the Greyhound to the Borzoi and the large Irish and Scottish hounds", "#e09a86"),
+"pastore": ("Pastori britannici", "British herders", "I cani da conduzione britannici, che muovono e radunano il bestiame, e le razze australiane e americane nate da loro", "British herding dogs, which move and gather livestock, and the Australian and American breeds that came from them", "#7fa7d6"),
+"lupino": ("Pastore tedesco e affini", "German Shepherd and allies", "Il Pastore tedesco, i pastori belgi, i pastori del Nord Italia e le razze nate da incroci con il lupo", "The German Shepherd, the Belgian shepherds, the herders of northern Italy and the breeds born from crosses with wolves", "#6f8fc4"),
+"pastoreEU": ("Pastori continentali", "Continental herders", "Cani da conduzione francesi, ungheresi, iberici, polacchi e olandesi. Hanno lo stesso mestiere, ma sono parenti solo alla lontana", "French, Hungarian, Iberian, Polish and Dutch herding dogs. They share a job but are only distant relatives", "#a7b6e0"),
+"guardianoIT": ("Guardiani italiani", "Italian livestock guardians", "I cani che difendono il gregge, senza guidarlo, dall'Abruzzo alla Sicilia. Hanno due parentele: una con i cani del Medio Oriente e una con il Pastore tedesco. La mappa ne mostra bene una sola", "The dogs that defend the flock, without driving it, from the Abruzzo to Sicily. They have two sets of relatives: the dogs of the Middle East and the German Shepherd. The map can show only one of them well", "#f0e6b8"),
+"guardiano": ("Altri guardiani d'Europa", "Other European livestock guardians", "I cani che difendono il gregge su Pirenei, Carpazi e montagne iberiche. Stesso lavoro, parentela debole. I guardiani turchi e caucasici stanno con Africa e Medio Oriente", "The dogs that defend the flock on the Pyrenees, the Carpathians and the Iberian mountains. Same work, weak kinship. Turkish and Caucasian guardians sit with Africa and the Middle East", "#d8d0bd"),
+"alpino": ("Cani alpini e da montagna", "Alpine and mountain dogs", "Bovari svizzeri, San Bernardo, Leonberger e Terranova: grandi cani da cascina, da tiro e da soccorso", "Swiss mountain dogs, Saint Bernard, Leonberger and Newfoundland: large farm, draught and rescue dogs", "#b89a86"),
+"molosso": ("Mastini e tipi bull", "Mastiffs and bull types", "Mastini, bulldog e bull terrier: cani robusti da guardia e da presa. Qualche terrier è qui perché lo dice il DNA, non il nome", "Mastiffs, bulldogs and bull terriers: sturdy guard and catch dogs. A few terriers are here because their DNA says so, not their name", "#c97b6b"),
+"terrier": ("Terrier", "Terriers", "Piccoli cacciatori di topi, volpi e tassi, quasi tutti di origine britannica, con i terrier americani da fattoria", "Small hunters of rats, foxes and badgers, almost all of British origin, with the American farm terriers", "#c9a0c4"),
+"pinscher": ("Pinscher e schnauzer", "Pinschers and schnauzers", "Cani tedeschi da fattoria e da guardia, dal Pinscher nano al Rottweiler, con il Terrier nero russo", "German farm and guard dogs, from the Miniature Pinscher to the Rottweiler, with the Black Russian Terrier", "#a98bd0"),
+"segugio": ("Segugi", "Scent hounds", "Cani che inseguono la selvaggina seguendone l'odore, spesso in gruppo e abbaiando. Qui ci sono anche i due segugi italiani", "Dogs that chase game by following its scent, often in a pack and giving voice. The two Italian segugi are here too", "#94b37a"),
+"ferma": ("Cani da ferma", "Pointing dogs", "Cani che trovano gli uccelli e si bloccano per indicarli al cacciatore: bracchi, setter e griffoni", "Dogs that find birds and freeze to show them to the hunter: pointers, setters and griffons", "#6fae92"),
+"spaniel": ("Spaniel", "Spaniels", "Cani che fanno alzare in volo gli uccelli e li riportano, con i piccoli spaniel inglesi da compagnia", "Dogs that flush birds into the air and bring them back, with the small English companion spaniels", "#57b0a8"),
+"riporto": ("Retriever", "Retrievers", "Cani che recuperano la selvaggina abbattuta e la consegnano, spesso dall'acqua: Labrador, Golden e affini", "Dogs that find shot game and bring it back, often from water: Labrador, Golden and allies", "#4f9fb5"),
+"compagnia": ("Compagnia e barboni", "Companions and poodles", "Bichon, barboni, piccoli cani da compagnia europei e cani senza pelo. È il gruppo meno compatto: alcuni sono qui perché non somigliano a nessun altro", "Bichons, poodles, small European companion dogs and hairless dogs. A loose group: some are here because they are not close to any other", "#d79bb0"),
 }
 order = list(G)
 ov = {b["id"]: b for b in IT["BREEDS"]}; en_old = EN["BREEDS_EN"]
@@ -55,8 +57,6 @@ name_en = lambda i: en_old[i]["name"] if i in ov else en_name(newid[i])
 YEAR, AGE_MIN, AGE_MAX = 2026, 15, 40000
 ages = {r["id"]: r for r in csv.DictReader(open(f"{src}/ages.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 height = lambda years: round(math.log(years / AGE_MIN) / math.log(AGE_MAX / AGE_MIN), 4)
-EVENT = {"std": ("Primo standard", "First standard"), "club": ("Primo club", "First club"), "book": ("Libro genealogico", "Studbook"),
-         "reg": ("Primo riconoscimento trovato", "Earliest recognition found"), "born": ("Nascita della razza", "Breed created")}
 TYPES = {r["type"]: r for r in csv.DictReader(open(f"{src}/types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 breed_types = {r["id"]: r for r in csv.DictReader(open(f"{src}/breed_types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
@@ -83,28 +83,9 @@ def age_of(i):
         return dict(age=int(r["value"]), ageKind="lineage", **span, ageCertainty="medium", **link(r))
     if r and r["event"] == "born": return dict(age=YEAR - int(r["value"]), ageKind="founding", ageCertainty="high", **club, **link(r))
     return dict(age=ASSUMED[i], ageKind="assumed", **club)
-join = lambda a, w: a[0] if len(a) == 1 else ", ".join(a[:-1]) + f" {w} " + a[-1]
-def auto(i, d):
-    e = d["near"][:3]; k = d["n"]
-    one = k == 1
-    wolf, vd = d["group"] == "selvatico", d["group"] == "villaggio"
-    kind = ("lupo", "lupi", "wolf", "wolves") if wolf else ("cane", "cani", "dog", "dogs")
-    it = f"{'Un solo ' + kind[0] + ' analizzato' if one else f'{k} {kind[1]} analizzati'}{': posizione incerta' if k < 3 else ''}. "
-    en = f"{'A single ' + kind[2] + ' analysed' if one else f'{k} {kind[3]} analysed'}{': the position is uncertain' if k < 3 else ''}. "
-    if d["weak"]:
-        it += f"I legami sono deboli con tutti i gruppi; le voci meno lontane sono {join([name_it(x) for x in e], 'e')}."
-        en += f"Its ties to every group are weak; the least distant entries are {join([name_en(x) for x in e], 'and')}."
-    else:
-        it += f"Nei dati le voci più affini sono {join([name_it(x) for x in e], 'e')}."
-        en += f"In the data the closest entries are {join([name_en(x) for x in e], 'and')}."
-    if not wolf and not vd and k >= 3:
-        q = d["divPct"]
-        if q <= .2: it += " Diversità interna tra le più basse fra le razze."; en += " Internal diversity among the lowest of all breeds."
-        elif q >= .8: it += " Diversità interna tra le più alte fra le razze."; en += " Internal diversity among the highest of all breeds."
-    return it, en
-CLC = ("Nasce in Cecoslovacchia dall'incrocio fra pastore tedesco e lupo dei Carpazi. Caniglia 2018 stima circa il 30% di ascendenza lupina. Quattro cani analizzati: accanto al pastore tedesco e al Saarloos, e molto più vicino ai lupi delle altre razze di questo gruppo.",
-       "Born in Czechoslovakia from crosses between German Shepherds and Carpathian wolves. Caniglia 2018 estimates about 30% wolf ancestry. Four dogs analysed: beside the German Shepherd and the Saarloos, and much closer to the wolves than the other breeds of this group.")
 rows, ens = [], {}
+PROFILES, TYPE_TEXTS = pt.load_profiles(src), pt.load_types(src)
+MEDIAN = st.median(d["div"] for d in D.values() if d["n"] >= 3 and d["group"] not in ("selvatico", "villaggio"))
 cen = {}
 for g in order:
     v = [d for d in D.values() if d["group"] == g]
@@ -115,33 +96,27 @@ EST = S["estimates"]                   # id -> {group,x,z}
 for i in allid:
     d = D.get(i); e = EST.get(i); g = (d or e)["group"]; x, z = (d["x"], d["z"]) if d else (e["x"], e["z"])
     if i in ov:
-        b = ov[i]; ni, oi, fi, no = b["name"], b["origin"], b["formed"], b["note"]; q = en_old[i]; ne, oe, fe, nn = q["name"], q["origin"], q["formed"], q["note"]
-        if i in ED: no, nn = ED[i]
+        b, q = ov[i], en_old[i]; ni, oi, ne, oe = b["name"], b["origin"], q["name"], q["origin"]
         if c := CHECKED_OLD.get(i):
-            oi, oe, fi, fe = c["origin_it"], c["origin_en"], c["formed_it"], c["formed_en"]
+            oi, oe = c["origin_it"], c["origin_en"]
             if c["origin_status"] == "unverified": oi += " (origine non verificata)"; oe += " (origin not verified)"
-            if c["formed_status"] == "unverified": fi += " (non verificato)"; fe += " (not verified)"
-        rec = {"XXI": "21", "XX ": "r"}.get(next((k for k in ("XXI", "XX ") if fi == f"Razza recente, {k.strip()} secolo"), ""), "")
     else:
         r = newid[i]; ni, oi, ne, oe = r[2], r[3], en_name(r), r[4]
-        rec = r[6]
-        fi, fe = ("C. lupus, selvatico", "C. lupus, wild") if g == "selvatico" else ("Popolazione libera", "Free-ranging population") if g == "villaggio" else ("Razza recente, XXI secolo", "Recent breed, 21st century") if rec == "21" else ("Razza recente, XX secolo", "Recent breed, 20th century") if rec == "r" else ("Epoca non verificata", "Period not verified")
-        no, nn = CLC if i == "clc" else auto(i, d)
-    age = age_of(i)
-    if fi.startswith("Epoca non verificata") and "ageYear" in age:
-        fi, fe = (f"{e}, {age['ageYear']}" for e in EVENT[age["ageEvent"]])
-    elif fi.startswith("Epoca non verificata") and age["ageKind"] == "type":
-        fi, fe = "Tipo tradizionale", "Traditional type"
-    elif fi.startswith("Epoca non verificata") and age["ageKind"] == "lineage":
-        fi, fe = "Linea antica, datata dal DNA", "Old lineage, dated from DNA"
+    age = age_of(i); text = PROFILES[i]
     div = d["div"] if d else ov[i]["diversity"]
     st_ = "estimate" if not d else "uncertain" if d["n"] < 3 else "measured"
     so = list(d["src"]) if d else []
-    if i in ov and "Talenti" in no and "talenti2018" not in so: so.append("talenti2018")
-    if i == "clc": so.append("caniglia2018")
-    rows.append(dict(id=i, name=ni, clade=g, antiquity=height(age["age"]), **age, diversity=div, origin=oi, formed=fi, ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2), note=no,
+    near = [(name_it(x), name_en(x)) for x in d["near"][:3]] if d else []
+    kin = pt.kin(i, d, near, [D[x]["group"] == g for x in d["near"][:3]] if d else [], text["dna"])
+    known, guess = pt.age(i, dict(age, clade=g), text, TYPE_TEXTS); varied = pt.diversity(i, d, div, MEDIAN)
+    form = pt.formed(dict(age, clade=g))
+    said = " ".join((*kin, *guess, *varied, *text["about"]))
+    if "Talenti" in said and "talenti2018" not in so: so.append("talenti2018")
+    if "Caniglia" in said: so.append("caniglia2018")
+    rows.append(dict(id=i, name=ni, clade=g, antiquity=height(age["age"]), **age, diversity=div, origin=oi, formed=form[0], ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2),
+        about=text["about"][0], aboutSource=text["source"], note=kin[0], ageKnown=known[0], ageGuess=guess[0], divNote=varied[0],
         positionStatus=st_, diversityStatus="uncertain" if d and d.get("divU") else st_, samples=d["n"] if d else 0, sources=so))
-    ens[i] = dict(name=ne, origin=oe, formed=fe, note=nn)
+    ens[i] = dict(name=ne, origin=oe, formed=form[1], about=text["about"][1], note=kin[1], ageKnown=known[1], ageGuess=guess[1], divNote=varied[1])
 rows.sort(key=lambda r: order.index(r["clade"]))
 SRC = {
 "ali2020": ("Ali et al. 2020, PLOS Genetics", "https://doi.org/10.1371/journal.pgen.1008956"),
@@ -171,13 +146,23 @@ export const AGE_MAX = {AGE_MAX};
 export function ageHeight(years: number): number {{
   return Math.log(years / AGE_MIN) / Math.log(AGE_MAX / AGE_MIN);
 }}""")
-tail = re.sub(r"export function antiquityWord.*?\n}\n\n", "", tail, flags=re.S)
+tail = re.sub(r"export function (antiquityWord|diversityWord).*?\n}\n\n", "", tail, flags=re.S)
 tail, k = re.subn(r"phi: 1\.02", "phi: 1.27", tail); assert k == 1  # lower eye: the heights are what the first view should show
 INS = {i["id"]: [i["label"], i["detail"], EN["INSIGHTS_EN"][i["id"]]["label"], EN["INSIGHTS_EN"][i["id"]]["detail"]] for i in IT["INSIGHTS"]}
-INS["basenji"] = ["Linea molto distinta", "Basenji", "A very distinct lineage", "Basenji"]
-INS["lundehund"] = ["Quasi senza diversità", "Lundehund", "Almost no diversity", "Lundehund"]
-INS["ngsd"][0], INS["ngsd"][2] = "Il ramo australasiatico", "The Australasian branch"
-INS = {**INS, "clc": ["Fra cane e lupo", "Cane lupo cecoslovacco", "Between dog and wolf", "Czechoslovakian Wolfdog"]}
+INS_TEXT = {  # id: (label it, detail it, label en, detail en)
+"lupo-euroasiatico": ("La radice selvatica", "Lupo grigio", "The wild root", "Grey wolf"),
+"ngsd": ("Il ramo più lontano, in Oceania", "Cane canoro della Nuova Guinea", "The farthest branch, in Oceania", "New Guinea singing dog"),
+"basenji": ("Molto diverso dalle razze europee", "Basenji", "Very different from European breeds", "Basenji"),
+"lundehund": ("Quasi senza diversità", "Lundehund", "Almost no diversity", "Lundehund"),
+"lupo-italiano": ("Pochi antenati, molto imparentati", "Lupo Italiano", "Few ancestors, closely related", "Lupo Italiano"),
+"pastore-oropa": ("Un pastore ancora molto vario", "Pastore d'Oropa", "A herder that is still diverse", "Pastore d'Oropa"),
+"maremma": ("I cani della transumanza", "Maremmano", "The dogs of the droving roads", "Maremma Sheepdog"),
+"cirneco": ("Non è il Levriero meridionale", "Cirneco dell'Etna", "Not the Levriero Meridionale", "Cirneco dell'Etna"),
+"fonnese": ("Stesso mestiere, altra origine", "Cane Fonnese", "Same job, other origin", "Cane Fonnese"),
+"clc": ("Tra cane e lupo", "Cane lupo cecoslovacco", "Between dog and wolf", "Czechoslovakian Wolfdog"),
+}
+assert set(INS) <= set(INS_TEXT)
+INS = {k: list(v) for k, v in INS_TEXT.items()}
 ids = " | ".join(q(g) for g in order)
 o = f'''// File generato da analysis/build_catalogue.py: modificare i testi e i dati lì, non qui.
 // Generated by analysis/build_catalogue.py: edit texts and data there, not here.
@@ -229,7 +214,17 @@ export type Breed = {{
   /** Scarto dal centro del gruppo; centro + scarto = posizione calcolata. */
   ox: number;
   oz: number;
+  /** Che cane è, in poche parole, e da dove viene l'informazione. */
+  about: string;
+  aboutSource: {{ label: string; url: string }};
+  /** Cosa dice il DNA sulle parentele. */
   note: string;
+  /** Età: cosa dicono i documenti o il DNA. Vuoto se non dicono nulla. */
+  ageKnown: string;
+  /** Età: cosa resta un'ipotesi. */
+  ageGuess: string;
+  /** Quanto la razza è varia rispetto alle altre. */
+  divNote: string;
   positionStatus: Status;
   diversityStatus: Status;
   /** Animali analizzati. */
@@ -264,7 +259,7 @@ open(f"{out}/breeds.ts", "w").write(o)
 e = '''// File generato da analysis/build_catalogue.py. Generated: do not edit by hand.
 import type { CladeId } from "./breeds";
 
-export type BreedText = { name: string; origin: string; formed: string; note: string };
+export type BreedText = { name: string; origin: string; formed: string; about: string; note: string; ageKnown: string; ageGuess: string; divNote: string };
 
 export const BREEDS_EN: Readonly<Record<string, BreedText>> = {
 ''' + "".join(f"  {q(r['id'])}: {ts(ens[r['id']])},\n" for r in rows) + "};\n\nexport const CLADES_EN: Readonly<Partial<Record<CladeId, { label: string; hint: string }>>> = {\n" + "".join(f"  {g}: {ts(dict(label=G[g][1], hint=G[g][3]))},\n" for g in order) + "};\n\nexport const INSIGHTS_EN: Readonly<Record<string, { label: string; detail: string }>> = {\n" + "".join(f"  {q(k)}: {ts(dict(label=v[2], detail=v[3]))},\n" for k, v in INS.items()) + "};\n"

@@ -102,16 +102,16 @@ const TALENTI_F = {
   "segugio-raso": 0.117, "spinone": 0.136, "volpino": 0.213,
 };
 // I valori F NON sono memorizzati come campo numerico nel modello: erano riportati
-// nei campi "formed"/"note". Questo controllo verifica solo che la razza ESISTA e che
+// nel testo sulla diversità ("divNote"). Questo controllo verifica solo che la razza ESISTA e che
 // la nota CITI il valore F corretto (entro 0.005). Serve memoria al revisore, non è un test rigido.
 let fChecked = 0;
 for (const [id, expected] of Object.entries(TALENTI_F)) {
   const i = BREED_INDEX[id];
   if (i === undefined) { warn(`razza italiana "${id}" non presente nel dataset`); continue; }
   const b = BREEDS[i];
-  const blob = `${b.formed} ${b.note}`.replace(",", ".");
+  const blob = b.divNote;
   const found = [...blob.matchAll(/F\s?\w*\s?0[.,]\s?(\d{2,3})/gi)].map((m) => parseFloat(m[1]) / (m[1].length === 3 ? 1000 : 100));
-  if (found.length === 0) { warn(`${id}: nessun valore F esplicito nella nota/formed`); continue; }
+  if (found.length === 0) { warn(`${id}: nessun valore F esplicito in divNote`); continue; }
   // prendi il valore F più vicino a expected
   const closest = found.reduce((a, v) => (Math.abs(v - expected) < Math.abs(a - expected) ? v : a), found[0]);
   if (Math.abs(closest - expected) > 0.006) err(`${id}: F nella nota ${closest} ≠ atteso ${expected} (Tabella 2)`);
@@ -124,7 +124,7 @@ console.log("9. Testi inglesi (breeds.en.ts)");
 for (const b of BREEDS) {
   const en = BREEDS_EN[b.id];
   if (!en) warn(`${b.id}: manca il testo inglese, l'app mostra l'italiano`);
-  else for (const k of ["name", "origin", "formed", "note"]) if (!en[k]) err(`${b.id}: campo inglese "${k}" vuoto`);
+  else for (const k of ["name", "origin", "formed", "about", "note", "ageKnown", "ageGuess", "divNote"]) if (!en[k] && b[k]) err(`${b.id}: campo inglese "${k}" vuoto`);
 }
 for (const id of Object.keys(BREEDS_EN)) if (!ids.has(id)) warn(`testo inglese per una voce inesistente: "${id}"`);
 for (const id of CLADE_ORDER) if (!CLADES_EN[id]) warn(`gruppo "${id}" senza testo inglese`);

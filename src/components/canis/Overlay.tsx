@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { Compass, Navigation, RotateCcw, Search, X } from "lucide-react";
 import {
   BREEDS,
@@ -10,21 +10,20 @@ import {
   PARTICLE_TOTAL,
   breedPosition,
   distanceWord,
-  diversityWord,
   nearestBreeds,
   planeDistance,
 } from "@/data/breeds";
-import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES, provenance, type Status } from "@/components/canis/catalog";
+import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES } from "@/components/canis/catalog";
 import { isHidden, isMatch } from "@/components/canis/filter";
 import { useGeneticDistance } from "@/components/canis/genetic";
+import { ProfileText } from "@/components/canis/ProfileText";
 import { flightStick } from "@/components/canis/input";
 import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
-import { ANCIENT_TYPES, ancientTypeOf, descendants } from "@/data/ancient-types";
+import { ANCIENT_TYPES, descendants } from "@/data/ancient-types";
 import { APP_NAME, REPO_URL } from "@/lib/app-info";
 import { RELEASES, VERSION } from "@/lib/changelog";
 import {
   LANGS,
-  ageDetail,
   ageShort,
   ageText,
   breedText,
@@ -603,9 +602,7 @@ function Dossier({ open }: { open: boolean }) {
   const geneticDistance = useGeneticDistance(breed?.id, other?.id);
   if (!breed || selected == null) return null;
   const linked = linkedBreeds(selected);
-  const parent = ancientTypeOf(selected);
   const text = breedText(breed, lang);
-  const info = provenance(breed);
   // Un piano non può rispettare tutte le distanze: se ci sono, valgono quelle genetiche.
   const genetic = GENETIC_NEIGHBOURS?.[breed.id];
   const near = genetic
@@ -629,54 +626,7 @@ function Dossier({ open }: { open: boolean }) {
           <p className="meta">
             {text.origin} · {text.formed}
           </p>
-          {info.positionStatus ? (
-            <p className="provenance">
-              {t.position}: <StatusTag status={info.positionStatus} />
-              {info.samples != null ? ` · ${t.samples(info.samples)}` : null}
-            </p>
-          ) : null}
-          <Meter
-            label={t.lineageAntiquity}
-            value={breed.antiquity}
-            shown={ageText(breed, t)}
-            word={ageDetail(breed, t, lang)}
-            tag={<b className={`status is-${AGE_TAG[breed.ageKind]}`}>{t.ageKind[breed.ageKind]}</b>}
-            color={CLADES[breed.clade].color}
-          />
-          {breed.ageKind !== "founding" && breed.ageEvent && breed.ageYear ? (
-            <p className="provenance">
-              {t.papers}: {t.ageEvent[breed.ageEvent]} {breed.ageYear}
-            </p>
-          ) : null}
-          {breed.ageSource ? (
-            <p className="provenance">
-              {t.ageSource}: <a href={breed.ageSource.url} target="_blank" rel="noreferrer">{breed.ageSource.label}</a>
-            </p>
-          ) : null}
-          {breed.ageKind === "type" && breed.ageCertainty && breed.ageContinuity ? (
-            <p className="provenance">
-              {t.ageCertaintyLabel}: {t.ageCertainty[breed.ageCertainty]}
-              <br />
-              {t.ageContinuityLabel}: {breed.ageContinuity === "dna" ? t.ageDna(t.years(breed.ageDnaYears ?? 0)) : t.ageContinuity[breed.ageContinuity]}
-            </p>
-          ) : null}
-          {breed.ageKind === "founding" && breed.ageCertainty ? (
-            <p className="provenance">
-              {t.yearCertaintyLabel}: {t.yearCertainty[breed.ageCertainty]}
-            </p>
-          ) : null}
-          {parent ? (
-            <p className="provenance">
-              {t.descendsFrom}:{" "}
-              <button type="button" className="text-link" onClick={() => showAncient(parent.id)}
-              >
-                {parent.note[lang].name}
-              </button>
-            </p>
-          ) : null}
-          <Meter label={t.internalDiversity} value={breed.diversity} word={word(diversityWord(breed.diversity), lang)} status={info.diversityStatus} color={CLADES[breed.clade].color} />
-          <p className="note">{text.note}</p>
-          <SourceList keys={info.sources ?? []} />
+          <ProfileText breed={breed} index={selected} onAncient={showAncient} />
           <div className="compare">
             <h4>
               {t.links} ({linked.length})
@@ -800,64 +750,10 @@ function linkNote(item: LinkedBreed, t: Dictionary): string {
 }
 
 /** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
-const AGE_TAG = { founding: "measured", type: "uncertain", lineage: "uncertain", assumed: "estimate" } as const;
-
 function ageRatio(a: number, b: number, t: Dictionary): string {
   const ratio = Math.max(a, b) / Math.min(a, b);
   if (ratio < 1.1) return t.ageSame;
   return t.ageTimes(ratio.toLocaleString(t.locale, { maximumFractionDigits: ratio < 10 ? 1 : 0 }));
-}
-
-function StatusTag({ status }: { status: Status }) {
-  const t = useT();
-  return <b className={`status is-${status}`}>{t.status[status]}</b>;
-}
-
-function Meter({
-  label,
-  value,
-  word: reading,
-  color,
-  status,
-  shown,
-  tag,
-}: {
-  label: string;
-  value: number;
-  /** Testo al posto del numero da 0 a 1. */
-  shown?: string;
-  tag?: ReactNode;
-  word: string;
-  color: string;
-  status?: Status;
-}) {
-  return (
-    <div className="meter-block">
-      <div className="meter-label">
-        <span>{label}</span>
-        <strong>{shown ?? value.toFixed(2)}</strong>
-      </div>
-      <div
-        className="meter"
-        role="meter"
-        aria-label={label}
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={Math.round(value * 100)}
-      >
-        <span style={{ width: `${Math.round(value * 100)}%`, background: color }} />
-      </div>
-      <small>
-        {reading}
-        {tag || status ? (
-          <>
-            {reading ? " · " : null}
-            {tag ?? <StatusTag status={status!} />}
-          </>
-        ) : null}
-      </small>
-    </div>
-  );
 }
 
 function CompareRow({ label, value }: { label: string; value: string }) {
