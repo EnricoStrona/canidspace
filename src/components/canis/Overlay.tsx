@@ -20,6 +20,7 @@ import { useGeneticDistance } from "@/components/canis/genetic";
 import { flightStick } from "@/components/canis/input";
 import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
 import { APP_NAME, REPO_URL } from "@/lib/app-info";
+import { RELEASES, VERSION } from "@/lib/changelog";
 import {
   LANGS,
   ageDetail,
@@ -87,6 +88,28 @@ function SourceList({ keys }: { keys: readonly string[] }) {
             <a href={url} target="_blank" rel="noreferrer">
               {label}
             </a>
+          </li>
+        ))}
+      </ul>
+    </details>
+  );
+}
+
+/** Versione attuale; aprendola, l'elenco delle modifiche. */
+function VersionNotes() {
+  const t = useT();
+  const lang = useLang();
+  const day = (date: string) =>
+    new Date(`${date}T12:00:00`).toLocaleDateString(lang, { day: "numeric", month: "long", year: "numeric" });
+  return (
+    <details className="sources">
+      <summary>
+        {t.version} {VERSION} · {day(RELEASES[0]!.date)}
+      </summary>
+      <ul>
+        {RELEASES.map((release) => (
+          <li key={release.version}>
+            <b>{release.version}</b> · {day(release.date)}. {release[lang].join(" ")}
           </li>
         ))}
       </ul>
@@ -200,6 +223,7 @@ function Intro() {
           {t.introTotal(BREEDS.length, PARTICLE_TOTAL.toLocaleString(lang))}
         </p>
         <SourceList keys={Object.keys(SOURCES)} />
+        <VersionNotes />
         <p className="sources">
           <a href={REPO_URL} target="_blank" rel="noreferrer">
             {t.repoLink}
@@ -224,7 +248,18 @@ function TopBar({ locked }: { locked: boolean }) {
     <header className="topbar">
       <div className="brand">
         <p className="kicker">{t.fieldKicker}</p>
-        <h1>{APP_NAME}</h1>
+        <div className="brand-row">
+          <h1>{APP_NAME}</h1>
+          <button
+            className="version"
+            type="button"
+            title={t.versionHint}
+            aria-label={`${t.versionHint}: ${VERSION}`}
+            onClick={() => useCanis.getState().openIntro()}
+          >
+            v{VERSION}
+          </button>
+        </div>
       </div>
       <p className="hint">
         {mode === "orbit"

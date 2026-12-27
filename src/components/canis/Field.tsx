@@ -199,9 +199,9 @@ type Tier = "discreto" | "evidente" | "attivo" | "puntato";
 type Stroke = "continuo" | "tratti";
 
 const TIER_STYLE: Record<Tier, Record<Stroke, { width: number; opacity: number }>> = {
-  discreto: { continuo: { width: 1.6, opacity: 0.45 }, tratti: { width: 1, opacity: 0.22 } },
-  evidente: { continuo: { width: 3, opacity: 0.95 }, tratti: { width: 1.3, opacity: 0.5 } },
-  attivo: { continuo: { width: 5, opacity: 1 }, tratti: { width: 2, opacity: 0.6 } },
+  discreto: { continuo: { width: 1.2, opacity: 0.35 }, tratti: { width: 1, opacity: 0.22 } },
+  evidente: { continuo: { width: 1.9, opacity: 0.7 }, tratti: { width: 1.3, opacity: 0.5 } },
+  attivo: { continuo: { width: 4, opacity: 1 }, tratti: { width: 2, opacity: 0.6 } },
   puntato: { continuo: { width: 7, opacity: 1 }, tratti: { width: 3, opacity: 0.9 } },
 };
 const TIERS = Object.keys(TIER_STYLE) as Tier[];

@@ -1,6 +1,6 @@
 {
   "name": "canidspace",
-  "version": "1.0.0",
+  "version": "1.6.0",
   "private": true,
   "type": "module",
   "description": "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves.",
@@ -14,7 +14,7 @@
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
-    "verify": "node --experimental-strip-types scripts/verifica-catalogo.mjs",
+    "verify": "node --experimental-strip-types scripts/verifica-catalogo.mjs && node --experimental-strip-types scripts/check-version.mjs",
     "export": "node --experimental-strip-types scripts/export-catalog.mjs",
     "catalogue": "python3 analysis/build_catalogue.py analysis src/data"
   },

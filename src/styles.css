@@ -133,6 +133,27 @@ h3,
   line-height: 1;
 }
 
+.brand-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.version {
+  min-height: 32px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  color: var(--color-subtle);
+  font: inherit;
+  font-size: 0.78rem;
+  cursor: pointer;
+}
+
+.version:hover {
+  color: var(--color-fg);
+}
+
 .hint {
   margin: 0;
   flex: 1;
@@ -1045,6 +1066,18 @@ input[type="range"]::-moz-range-thumb {
 
   .brand h1 {
     font-size: 1rem;
+  }
+
+  .brand-row {
+    display: grid;
+    gap: 0;
+  }
+
+  .version {
+    min-height: 24px;
+    padding: 0;
+    font-size: 0.72rem;
+    text-align: left;
   }
 
   .brand .kicker,

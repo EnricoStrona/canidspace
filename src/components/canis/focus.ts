@@ -5,13 +5,13 @@ import { isConfirmed, linkedBreeds } from "@/components/canis/links";
 /** Quanto si vede una razza, da 0 (non disegnata) a 1. */
 const FULL = 1;
 /** Collegata a quella selezionata: evidente, ma meno. */
-const LINKED = 0.5;
+const LINKED = 0.75;
 /** Collegata, ma con un legame non confermato. */
-const LINKED_WEAK = 0.3;
+const LINKED_WEAK = 0.55;
 /** Fuori dai gruppi o dalla ricerca, con gli altri attenuati. */
 const DIM = 0.26;
-/** Né selezionata né collegata: appena un'ombra. */
-const FADED = 0.045;
+/** Né selezionata né collegata: resta sullo sfondo, per non perdere l'insieme. */
+const FADED = 0.24;
 
 export type FocusState = ViewFilter & {
   selected: number | null;

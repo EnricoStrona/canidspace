@@ -48,6 +48,8 @@ npm run build
 
 The interface is in `src/components/canis/`, its texts in `src/lib/i18n.ts`.
 
+Every change that reaches the public page gets a version number. Add an entry on top of `src/lib/changelog.ts`, in Italian and English, and put the same number in `package.json`, `package-lock.json` and `CITATION.cff`. `npm run verify` checks that they match.
+
 ## Send the change
 
 Fork the repository, work on a branch and open a pull request. The checks run by themselves. Once a change is merged into `main`, the public page updates in a few minutes.
