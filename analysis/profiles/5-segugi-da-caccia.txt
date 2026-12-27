@@ -20,14 +20,14 @@ A long, low German dog made to go down burrows. The name means "badger dog".
 @coonhound|Black and Tan Coonhound
 Segugio americano nero e focato per la caccia al procione. Nasce da Bloodhound e foxhound della Virginia.
 An American black-and-tan hound for hunting raccoons. It comes from Bloodhounds and Virginia foxhounds.
-@segugio-forte|Segugio Italiano
-Il segugio italiano a pelo ruvido. Dal 1989 ha un registro separato dal pelo raso.
-The rough-haired Italian hound. Since 1989 it has had a register separate from the short-haired one.
+@segugio-forte|Segugio Italiano a Pelo Forte
+Il segugio italiano a pelo ruvido. A parte il mantello somiglia molto a quello a pelo raso, ed è appena più grande.
+The rough-haired Italian hound. Apart from the coat it is very similar to the short-haired one, and slightly larger.
 !Nel DNA i due segugi italiani non si distinguono: sono una razza sola con due mantelli.
 !In their DNA the two Italian hounds cannot be told apart: they are one breed with two coats.
-@segugio-raso|Segugio Italiano
-Il segugio italiano a pelo corto. È quasi identico al pelo forte, ma la FCI e l'ENCI li trattano come due razze.
-The short-haired Italian hound. It is almost identical to the rough-haired one, but the FCI and the Italian kennel club treat them as two breeds.
+@segugio-raso|Segugio Italiano a Pelo Raso
+Il segugio italiano a pelo corto. Nel DNA è quasi indistinguibile dal pelo forte, ma ha uno standard ufficiale tutto suo.
+The short-haired Italian hound. In its DNA it is almost indistinguishable from the rough-haired one, but it has an official standard of its own.
 !Nel DNA i due segugi italiani non si distinguono: sono una razza sola con due mantelli.
 !In their DNA the two Italian hounds cannot be told apart: they are one breed with two coats.
 @alpine-dachsbracke|Alpine Dachsbracke
