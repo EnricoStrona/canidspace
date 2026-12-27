@@ -1,8 +1,9 @@
-import { useThree } from "@react-three/fiber";
+import { useFrame } from "@react-three/fiber";
 import { useEffect, useMemo } from "react";
 import * as THREE from "three";
 import { ANTIQUITY_BASE, ANTIQUITY_SPAN, BREEDS, breedPosition } from "@/data/breeds";
 import { isMatch } from "@/components/canis/filter";
+import { ScreenLabel } from "@/components/canis/labels";
 import { useCanis } from "@/components/canis/store";
 import { useT } from "@/lib/i18n";
 
@@ -49,39 +50,12 @@ function outline(): THREE.LineSegments {
   return new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ color: "#d9d3c6", transparent: true, opacity: 0.8 }));
 }
 
-function labelTexture(lines: readonly string[]): THREE.CanvasTexture {
-  const canvas = document.createElement("canvas");
-  canvas.width = 1024;
-  canvas.height = 240;
-  const ctx = canvas.getContext("2d");
-  if (!ctx) throw new Error("Canvas 2D non disponibile");
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  ctx.lineJoin = "round";
-  ctx.lineWidth = 16;
-  ctx.strokeStyle = "rgba(9, 10, 12, 0.85)";
-  lines.forEach((line, row) => {
-    ctx.font = `${row === 0 ? 600 : 400} ${row === 0 ? 68 : 56}px system-ui, "Segoe UI", sans-serif`;
-    ctx.fillStyle = row === 0 ? "#f3f1ec" : "#c8c2b6";
-    const y = 40 + row * 78;
-    ctx.strokeText(line, 512, y, 990);
-    ctx.fillText(line, 512, y, 990);
-  });
-  const map = new THREE.CanvasTexture(canvas);
-  map.colorSpace = THREE.SRGBColorSpace;
-  return map;
-}
-
 export function Ancestor() {
   const t = useT();
   const scale = useCanis((state) => state.antiquityScale);
   const groups = useCanis((state) => state.groups);
   const query = useCanis((state) => state.query);
   const shape = useMemo(outline, []);
-  // Sugli schermi stretti l’etichetta si riduce per non coprire il campo.
-  const size = useThree((state) => state.size);
-  const width = Math.min(0.3, (0.5 * size.width) / size.height);
-  const map = useMemo(() => labelTexture(t.ancestorLabel), [t]);
   useEffect(
     () => () => {
       shape.geometry.dispose();
@@ -89,7 +63,13 @@ export function Ancestor() {
     },
     [shape],
   );
-  useEffect(() => () => map.dispose(), [map]);
+
+  // Con una voce selezionata svanisce come tutto ciò che non le è collegato.
+  const idle = useCanis((state) => state.selected == null);
+  useFrame((_, delta) => {
+    const material = shape.material as THREE.LineBasicMaterial;
+    material.opacity += ((idle ? 0.8 : 0.03) - material.opacity) * (1 - Math.exp(-Math.min(delta, 0.05) * 8));
+  });
 
   // Segue i lupi: se filtri o ricerca li tolgono, sparisce con loro.
   if (!WOLVES.some(({ index }) => isMatch(index, { groups, query }))) return null;
@@ -97,10 +77,16 @@ export function Ancestor() {
   return (
     <group position={[X, y, Z]}>
       <primitive object={shape} />
-      {/* Grandezza fissa sullo schermo, ancorata sopra la sagoma. */}
-      <sprite position={[0, RADIUS, 0]} center={[0.5, 0]} scale={[width, width * (240 / 1024), 1]} renderOrder={4}>
-        <spriteMaterial map={map} transparent depthWrite={false} depthTest={false} sizeAttenuation={false} />
-      </sprite>
+      <ScreenLabel
+        text={t.ancestorLabel}
+        color="#f3f1ec"
+        position={[0, 0, 0]}
+        anchor="above"
+        clearance={RADIUS}
+        size={14}
+        priority={3}
+        opacity={idle ? 1 : 0}
+      />
     </group>
   );
 }

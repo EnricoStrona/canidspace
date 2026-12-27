@@ -1,11 +1,6 @@
 import { BREEDS, breedMatches, type Breed, type CladeId } from "@/data/breeds";
 import { breedText, cladeLabel } from "@/lib/i18n";
 
-/** Livelli della texture `uKeep`: lo shader non disegna affatto le razze a 0. */
-export const KEEP_FULL = 255;
-export const KEEP_DIM = 36;
-export const KEEP_HIDDEN = 0;
-
 export type ViewFilter = {
   /** Gruppi isolati; vuoto = tutti. */
   groups: readonly CladeId[];
@@ -37,9 +32,4 @@ export function isHidden(index: number, filter: Pick<ViewFilter, "groups" | "hid
 export function isMatch(index: number, filter: Pick<ViewFilter, "groups" | "query">): boolean {
   const breed = BREEDS[index]!;
   return inGroups(breed.clade, filter.groups) && matchesText(breed, normalizeQuery(filter.query));
-}
-
-export function keepLevel(index: number, filter: ViewFilter): number {
-  if (isHidden(index, filter)) return KEEP_HIDDEN;
-  return isMatch(index, filter) ? KEEP_FULL : KEEP_DIM;
 }

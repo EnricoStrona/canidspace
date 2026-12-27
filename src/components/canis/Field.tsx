@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
 import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
@@ -16,7 +16,8 @@ import {
   orbitPosition,
   type Breed,
 } from "@/data/breeds";
-import { isHidden, isMatch, keepLevel, normalizeQuery } from "@/components/canis/filter";
+import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
+import { connected, reachable, visibility } from "@/components/canis/focus";
 import { Ancestor, ancestorFramePoint } from "@/components/canis/Ancestor";
 import {
   CATALOG_LINK_COLOR,
@@ -27,7 +28,8 @@ import {
   type LinkBuffers,
 } from "@/components/canis/geometry";
 import { flightStick, hasKey, injectionActive, physicalKeys, setInjectedKeys } from "@/components/canis/input";
-import { LINKS, linkedBreeds, type Link } from "@/components/canis/links";
+import { LabelLayout, ScreenLabel } from "@/components/canis/labels";
+import { LINKS, type Link } from "@/components/canis/links";
 import type { ControlsProbe } from "@/components/canis/probe";
 import { useCanis } from "@/components/canis/store";
 import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
@@ -117,57 +119,6 @@ function hitBreed(
   return best >= 0 ? best : null;
 }
 
-function useLabelTexture(text: string, color: string, halo: boolean): THREE.CanvasTexture {
-  const texture = useMemo(() => {
-    const canvas = document.createElement("canvas");
-    canvas.width = 1024;
-    canvas.height = 160;
-    const ctx = canvas.getContext("2d");
-    if (!ctx) throw new Error("Canvas 2D non disponibile");
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    ctx.font = halo ? '600 68px system-ui, "Segoe UI", sans-serif' : '500 68px Georgia, "Times New Roman", serif';
-    ctx.fillStyle = color;
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-    if (halo) {
-      // Contorno scuro: il nome resta leggibile sopra le particelle.
-      ctx.strokeStyle = "rgba(9, 10, 12, 0.85)";
-      ctx.lineWidth = 24;
-      ctx.lineJoin = "round";
-      ctx.strokeText(text, 512, 82, 980);
-    }
-    ctx.fillText(text, 512, 82, 980);
-    const map = new THREE.CanvasTexture(canvas);
-    map.colorSpace = THREE.SRGBColorSpace;
-    map.needsUpdate = true;
-    return map;
-  }, [text, color, halo]);
-  useEffect(() => () => texture.dispose(), [texture]);
-  return texture;
-}
-
-function WorldLabel({
-  text,
-  color,
-  position,
-  width,
-  fixedSize = false,
-}: {
-  text: string;
-  color: string;
-  position: [number, number, number];
-  width: number;
-  /** Stessa grandezza sullo schermo a ogni distanza. */
-  fixedSize?: boolean;
-}) {
-  const map = useLabelTexture(text, color, fixedSize);
-  return (
-    <sprite position={position} scale={[width, width * 0.16, 1]} renderOrder={3} userData={{ letters: text.length }}>
-      <spriteMaterial map={map} transparent depthWrite={false} depthTest={false} opacity={0.92} sizeAttenuation={!fixedSize} />
-    </sprite>
-  );
-}
-
 function Particles() {
   const field = useMemo(() => createParticleField(), []);
   const material = useMemo(
@@ -177,8 +128,6 @@ function Particles() {
           uTime: { value: 0 },
           uDiversity: { value: 1 },
           uAntiquity: { value: 1 },
-          uHover: { value: -1 },
-          uSelected: { value: -1 },
           uPixel: { value: 1 },
           uMotion: { value: 1 },
           uKeep: { value: field.keepTexture },
@@ -192,6 +141,8 @@ function Particles() {
     [field],
   );
   const reduced = useRef(false);
+  // Valori correnti e finali di ogni razza (visibilità, risalto): si passa dagli uni agli altri con gradualità.
+  const levels = useRef({ now: new Float32Array(BREEDS.length * 2), goal: new Float32Array(BREEDS.length * 2), key: "" });
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -212,19 +163,30 @@ function Particles() {
     [field, material],
   );
 
-  useFrame((state) => {
+  useFrame((state, delta) => {
     const snapshot = useCanis.getState();
     const uniforms = material.uniforms;
     uniforms.uTime!.value = state.clock.elapsedTime;
     uniforms.uDiversity!.value = snapshot.diversityScale;
     uniforms.uAntiquity!.value = snapshot.antiquityScale;
-    uniforms.uHover!.value = snapshot.hovered ?? -1;
-    uniforms.uSelected!.value = snapshot.selected ?? -1;
     uniforms.uPixel!.value = state.gl.getPixelRatio();
     uniforms.uMotion!.value = reduced.current ? 0 : 1;
+    const { now, goal } = levels.current;
+    const { selected, hovered } = snapshot;
+    const key = [selected, hovered, snapshot.linkMode, snapshot.groups, snapshot.hideOthers, snapshot.query].join("|");
+    if (key !== levels.current.key) {
+      levels.current.key = key;
+      visibility(snapshot).forEach((level, index) => {
+        goal[index * 2] = level;
+        goal[index * 2 + 1] = index === selected ? 1 : index === hovered ? 0.4 : 0;
+      });
+    }
+    const ease = reduced.current ? 1 : 1 - Math.exp(-Math.min(delta, 0.05) * 8);
     let changed = false;
-    for (let i = 0; i < BREEDS.length; i++) {
-      const next = keepLevel(i, snapshot);
+    for (let i = 0; i < now.length; i++) {
+      now[i]! += (goal[i]! - now[i]!) * ease;
+      if (Math.abs(goal[i]! - now[i]!) < 0.003) now[i] = goal[i]!;
+      const next = Math.round(now[i]! * 255);
       if (field.keepData[i] !== next) {
         field.keepData[i] = next;
         changed = true;
@@ -240,8 +202,8 @@ type Tier = "puntato" | "attivo" | "evidente";
 
 const TIER_STYLE: Record<Tier, { width: number; opacity: number }> = {
   evidente: { width: 2.2, opacity: 0.75 },
-  attivo: { width: 3.6, opacity: 0.95 },
-  puntato: { width: 5, opacity: 1 },
+  attivo: { width: 5, opacity: 1 },
+  puntato: { width: 7, opacity: 1 },
 };
 
 type FatLines = LineSegments2 & { material: LineMaterial };
@@ -269,6 +231,8 @@ function fatLines(stroke: Stroke): FatLines {
   });
   const line = new LineSegments2(new LineSegmentsGeometry(), material);
   line.frustumCulled = false;
+  // Sopra le nubi: i legami in evidenza non devono perdersi fra le particelle.
+  line.renderOrder = 1;
   line.visible = false;
   return line as FatLines;
 }
@@ -305,6 +269,7 @@ function Links() {
   );
   const ref = useRef<THREE.LineSegments>(null);
   const signature = useRef("");
+  const spot = useRef(new THREE.Vector3());
 
   useEffect(
     () => () => {
@@ -318,10 +283,17 @@ function Links() {
     [geometry, material, fat],
   );
 
-  useFrame(() => {
+  useFrame(({ camera }) => {
     const line = ref.current;
     if (!line) return;
     const snapshot = useCanis.getState();
+    // Da lontano i legami si assottigliano, altrimenti coprirebbero le razze che uniscono.
+    const pivot = BREEDS[snapshot.selected ?? snapshot.hovered ?? -1];
+    if (pivot) {
+      const distance = spot.current.set(...breedPosition(pivot, snapshot.antiquityScale)).distanceTo(camera.position);
+      const slim = clamp(80 / distance, 0.5, 1);
+      for (const { line: target, tier } of fat) target.material.linewidth = TIER_STYLE[tier].width * slim;
+    }
     const { selected, hovered, antiquityScale, linkMode } = snapshot;
     const next = [
       linkMode,
@@ -345,8 +317,8 @@ function Links() {
         if (active != null && (link.a === active || link.b === active)) {
           if (isHidden(link.a, snapshot) || isHidden(link.b, snapshot)) continue;
           tiers[pointed != null && (link.a === pointed || link.b === pointed) ? "puntato" : "attivo"].push(link);
-        } else if (isMatch(link.a, snapshot) && isMatch(link.b, snapshot)) {
-          (linkMode === "evidenti" && selected == null ? tiers.evidente : thin).push(link);
+        } else if (selected == null && isMatch(link.a, snapshot) && isMatch(link.b, snapshot)) {
+          (linkMode === "evidenti" ? tiers.evidente : thin).push(link);
         }
       }
     }
@@ -359,14 +331,13 @@ function Links() {
       geometry.setAttribute("position", new THREE.BufferAttribute(buffers.positions, 3));
       geometry.setAttribute("color", new THREE.BufferAttribute(buffers.colors, 3));
       geometry.setDrawRange(0, thin.length * 2);
-      material.opacity = selected != null ? 0.16 : 0.4;
     }
 
     for (const { line: target, tier, stroke } of fat) {
       const chosen = tiers[tier].filter((link) => strokeOf(link) === stroke);
       const buffers = createLinkBuffers(chosen, antiquityScale, (link, index) => {
         if (tier === "puntato") return "#ffffff";
-        return link.kind === "catalogo" ? "#d9d3c6" : CLADES[BREEDS[index]!.clade].color;
+        return link.kind === "catalogo" ? "#f3ead6" : CLADES[BREEDS[index]!.clade].color;
       });
       fillFatLines(target, buffers, TIER_STYLE[tier].width, TIER_STYLE[tier].opacity);
     }
@@ -385,6 +356,7 @@ function Links() {
 function AntiquityAxis() {
   const t = useT();
   const scale = useCanis((state) => state.antiquityScale);
+  const faded = useCanis((state) => state.selected != null);
   const geometry = useMemo(() => {
     const y0 = ANTIQUITY_BASE;
     const y1 = ANTIQUITY_BASE + ANTIQUITY_SPAN * Math.max(scale, 0.001);
@@ -405,18 +377,21 @@ function AntiquityAxis() {
   return (
     <group>
       <lineSegments geometry={geometry}>
-        <lineBasicMaterial color="#8d887e" transparent opacity={0.85} />
+        <lineBasicMaterial color="#8d887e" transparent opacity={faded ? 0.3 : 0.85} />
       </lineSegments>
       {scale > 0.22
         ? AXIS_TICKS.map((tick, order) => {
             const y = ANTIQUITY_BASE + tick.antiquity * ANTIQUITY_SPAN * scale;
             return (
-              <WorldLabel
+              <ScreenLabel
                 key={tick.antiquity}
                 text={t.axis[order]!}
                 color="#c8c2b6"
-                position={[7.2, y, 0]}
-                width={8.4}
+                position={[2.4, y, 0]}
+                anchor="right"
+                size={12}
+                priority={3}
+                opacity={faded ? 0.45 : 0.95}
               />
             );
           })
@@ -449,69 +424,130 @@ function CladeLabels() {
   const query = useCanis((state) => state.query);
   // Con una razza selezionata contano i nomi delle razze collegate.
   const idle = useCanis((state) => state.selected == null);
-  const root = useRef<THREE.Group>(null);
-  const spot = useRef(new THREE.Vector3());
   const visible = new Set(
     BREEDS.filter((_, index) => isMatch(index, { groups, query })).map((breed) => breed.clade),
   );
-
-  useFrame(({ camera, size }) => {
-    const taken: { x: number; y: number; half: number }[] = [];
-    for (const label of root.current?.children ?? []) {
-      const { x, y, z } = spot.current.copy(label.position).project(camera);
-      const px = (x * size.width) / 2;
-      const py = (y * size.height) / 2;
-      const half = (label.userData.letters as number) * 3.6 + 6;
-      label.visible = z < 1 && !taken.some((other) => Math.abs(other.y - py) < 18 && Math.abs(other.x - px) < other.half + half);
-      if (label.visible) taken.push({ x: px, y: py, half });
-    }
-  });
-
-  if (!idle) return null;
   return (
-    <group ref={root}>
-      {CLADE_MEMBERS.filter(({ id }) => visible.has(id)).map(({ id, members }) => (
-        <WorldLabel
+    <group>
+      {CLADE_MEMBERS.map(({ id, members }) => (
+        <ScreenLabel
           key={id}
           text={cladeLabel(id, lang)}
           color={CLADES[id].color}
           position={cladeAnchor(members, scale)}
-          width={0.2}
-          fixedSize
+          priority={2 + members.length / 1000}
+          opacity={idle && visible.has(id) ? 0.95 : 0}
         />
       ))}
     </group>
   );
 }
 
-function Marker({ index, strong }: { index: number; strong: boolean }) {
-  const antiquityScale = useCanis((state) => state.antiquityScale);
-  const diversityScale = useCanis((state) => state.diversityScale);
-  const breed = BREEDS[index];
-  if (!breed) return null;
-  const [x, y, z] = breedPosition(breed, antiquityScale);
-  const radius = Math.max(0.75, cloudRadius(breed.diversity) * diversityScale * 0.95);
+/** Distanza dalla camera entro cui compaiono i nomi delle singole razze. */
+const NAME_REACH = 70;
+const NAME_LIMIT = 28;
+
+/** Senza una selezione, avvicinandosi compaiono i nomi delle razze che si stanno guardando. */
+function NearbyNames() {
+  const [shown, setShown] = useState<readonly number[]>([]);
+  const wait = useRef(0);
+  const spot = useRef(new THREE.Vector3());
+  const hovered = useCanis((state) => state.hovered);
+
+  useFrame(({ camera }, delta) => {
+    wait.current -= delta;
+    if (wait.current > 0) return;
+    wait.current = 0.2;
+    const state = useCanis.getState();
+    const near: { index: number; score: number }[] = [];
+    if (state.selected == null && !state.intro) {
+      BREEDS.forEach((breed, index) => {
+        const point = spot.current.set(...breedPosition(breed, state.antiquityScale));
+        const distance = point.distanceTo(camera.position);
+        if (distance > NAME_REACH) return;
+        const { x, y, z } = point.project(camera);
+        if (z > 1 || Math.abs(x) > 1.05 || Math.abs(y) > 1.05 || !isMatch(index, state)) return;
+        near.push({ index, score: distance * (1 + Math.hypot(x, y)) });
+      });
+    }
+    const next = near
+      .sort((a, b) => a.score - b.score)
+      .slice(0, NAME_LIMIT)
+      .map(({ index }) => index)
+      .sort((a, b) => a - b);
+    setShown((current) => (current.join() === next.join() ? current : next));
+  });
+
   return (
-    <mesh position={[x, y, z]} rotation={[Math.PI / 2, 0, 0]}>
-      <torusGeometry args={[radius, strong ? 0.045 : 0.02, 8, 64]} />
-      <meshBasicMaterial color={CLADES[breed.clade].color} transparent opacity={strong ? 0.95 : 0.45} />
-    </mesh>
+    <group>
+      {shown
+        .filter((index) => index !== hovered)
+        .map((index) => (
+          <BreedLabel key={index} index={index} level="vicina" />
+        ))}
+    </group>
   );
 }
 
-function BreedLabel({ index }: { index: number }) {
+/** Raggio minimo sullo schermo, in pixel: l'anello si trova anche da lontano. */
+const RING_MIN = 13;
+
+/** Anello intorno a una razza, con lo stesso spessore sullo schermo a ogni distanza. */
+function Marker({ index, strong }: { index: number; strong: boolean }) {
+  const antiquityScale = useCanis((state) => state.antiquityScale);
+  const diversityScale = useCanis((state) => state.diversityScale);
+  const breed = BREEDS[index]!;
+  const ring = useMemo(() => {
+    const line = fatLines("continuo");
+    const points: number[] = [];
+    for (let i = 0; i < 64; i++) {
+      for (const step of [i, i + 1]) {
+        const angle = (step / 64) * Math.PI * 2;
+        points.push(Math.cos(angle), 0, Math.sin(angle));
+      }
+    }
+    line.geometry.setPositions(points);
+    line.material.vertexColors = false;
+    line.material.color.set(CLADES[breed.clade].color).lerp(new THREE.Color("#ffffff"), strong ? 0.45 : 0);
+    line.material.linewidth = strong ? 3.5 : 1.3;
+    line.material.opacity = strong ? 1 : 0.5;
+    line.visible = true;
+    return line;
+  }, [breed, strong]);
+  useEffect(
+    () => () => {
+      ring.geometry.dispose();
+      ring.material.dispose();
+    },
+    [ring],
+  );
+  const radius = Math.max(0.75, cloudRadius(breed.diversity) * diversityScale * 0.95);
+  useFrame(({ camera, size }) => {
+    const pixel = (2 * Math.tan(THREE.MathUtils.degToRad((camera as THREE.PerspectiveCamera).fov / 2))) / size.height;
+    ring.scale.setScalar(Math.max(radius, RING_MIN * pixel * camera.position.distanceTo(ring.position)));
+  });
+  return <primitive object={ring} position={breedPosition(breed, antiquityScale)} />;
+}
+
+const NAME_STYLE = {
+  selezionata: { size: 20, priority: 10, pinned: true, opacity: 1, reach: null },
+  puntata: { size: 17, priority: 9, pinned: true, opacity: 1, reach: null },
+  collegata: { size: 14.5, priority: 8, pinned: true, opacity: 0.9, reach: null },
+  vicina: { size: 13, priority: 1, pinned: false, opacity: 0.85, reach: NAME_REACH },
+} as const;
+
+function BreedLabel({ index, level }: { index: number; level: keyof typeof NAME_STYLE }) {
   const lang = useLang();
   const antiquityScale = useCanis((state) => state.antiquityScale);
   const diversityScale = useCanis((state) => state.diversityScale);
   const breed = BREEDS[index]!;
-  const [x, y, z] = breedPosition(breed, antiquityScale);
   return (
-    <WorldLabel
+    <ScreenLabel
       text={breedText(breed, lang).name}
-      color="#f3f1ec"
-      position={[x, y - cloudRadius(breed.diversity) * diversityScale - 0.4, z]}
-      width={0.22}
-      fixedSize
+      color={level === "selezionata" || level === "puntata" ? "#ffffff" : "#e2ded5"}
+      position={breedPosition(breed, antiquityScale)}
+      clearance={cloudRadius(breed.diversity) * diversityScale * 0.95}
+      {...NAME_STYLE[level]}
     />
   );
 }
@@ -521,22 +557,23 @@ function Markers() {
   const hovered = useCanis((state) => state.hovered);
   const groups = useCanis((state) => state.groups);
   const hideOthers = useCanis((state) => state.hideOthers);
-  const linksShown = useCanis((state) => state.linkMode !== "nascosti");
-  const linked =
-    selected != null && linksShown
-      ? linkedBreeds(selected).filter((item) => !isHidden(item.index, { groups, hideOthers }))
-      : [];
+  const linkMode = useCanis((state) => state.linkMode);
+  const names = connected({ selected, groups, hideOthers, linkMode });
+  if (hovered != null && hovered !== selected && !names.includes(hovered)) names.push(hovered);
   return (
     <group>
-      {linked.map(({ index }) => (
+      {names.map((index) => (
         <group key={index}>
-          {index !== hovered ? <Marker index={index} strong={false} /> : null}
-          <BreedLabel index={index} />
+          <Marker index={index} strong={false} />
+          <BreedLabel index={index} level={index === hovered ? "puntata" : "collegata"} />
         </group>
       ))}
-      {selected != null && linked.length > 0 ? <BreedLabel index={selected} /> : null}
-      {selected != null ? <Marker index={selected} strong /> : null}
-      {hovered != null && hovered !== selected ? <Marker index={hovered} strong={false} /> : null}
+      {selected != null ? (
+        <group key={`selected-${selected}`}>
+          <Marker index={selected} strong />
+          <BreedLabel index={selected} level="selezionata" />
+        </group>
+      ) : null}
     </group>
   );
 }
@@ -552,6 +589,11 @@ function Grid() {
       entry.depthWrite = false;
     }
   }, []);
+  useFrame((_, delta) => {
+    const goal = useCanis.getState().selected == null ? 0.28 : 0.1;
+    const material = ref.current?.material as THREE.Material | undefined;
+    if (material) material.opacity += (goal - material.opacity) * (1 - Math.exp(-Math.min(delta, 0.05) * 8));
+  });
   return <gridHelper ref={ref} args={[FIELD_HALF * 2, (FIELD_HALF * 2) / 5, "#3c4352", "#242833"]} position={[0, 1.35, 0]} />;
 }
 
@@ -987,8 +1029,9 @@ function CameraRig() {
     if (locked) bag.ndc.set(0, 0);
     if (locked || pointerInside.current) {
       bag.raycaster.setFromCamera(bag.ndc, perspective);
+      const targets = reachable(state);
       const hit = hitBreed(bag.raycaster.ray, state.antiquityScale, state.diversityScale, (index) =>
-        isHidden(index, state),
+        !targets.has(index),
       );
       if (hit !== state.hovered) state.setHovered(hit);
     }
@@ -1070,7 +1113,9 @@ function Scene() {
       <AntiquityAxis />
       <Ancestor />
       <CladeLabels />
+      <NearbyNames />
       <Markers />
+      <LabelLayout />
     </>
   );
 }

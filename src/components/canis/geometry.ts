@@ -11,6 +11,7 @@ import type { Link } from "@/components/canis/links";
 
 export type ParticleField = {
   geometry: THREE.BufferGeometry;
+  /** Due valori per razza: quanto si vede e quanto risalta, da 0 a 255. */
   keepData: Uint8Array;
   keepTexture: THREE.DataTexture;
   count: number;
@@ -109,9 +110,8 @@ export function createParticleField(): ParticleField {
   geometry.computeBoundingSphere();
 
   // Un texel per razza: la larghezza segue il catalogo, senza un tetto fisso.
-  const keepData = new Uint8Array(BREEDS.length);
-  keepData.fill(255);
-  const keepTexture = new THREE.DataTexture(keepData, BREEDS.length, 1, THREE.RedFormat, THREE.UnsignedByteType);
+  const keepData = new Uint8Array(BREEDS.length * 2);
+  const keepTexture = new THREE.DataTexture(keepData, BREEDS.length, 1, THREE.RGFormat, THREE.UnsignedByteType);
   keepTexture.magFilter = THREE.NearestFilter;
   keepTexture.minFilter = THREE.NearestFilter;
   keepTexture.wrapS = THREE.ClampToEdgeWrapping;
@@ -158,8 +158,6 @@ attribute float aGlow;
 uniform float uTime;
 uniform float uDiversity;
 uniform float uAntiquity;
-uniform float uHover;
-uniform float uSelected;
 uniform float uPixel;
 uniform float uMotion;
 uniform sampler2D uKeep;
@@ -169,15 +167,14 @@ varying float vAlpha;
 void main() {
   vec3 center = position;
   center.y = ${ANTIQUITY_BASE.toFixed(1)} + (position.y - ${ANTIQUITY_BASE.toFixed(1)}) * uAntiquity;
-  float keep = texture2D(uKeep, vec2((aBreed + 0.5) / ${BREEDS.length.toFixed(1)}, 0.5)).r;
+  vec2 focus = texture2D(uKeep, vec2((aBreed + 0.5) / ${BREEDS.length.toFixed(1)}, 0.5)).rg;
+  float keep = focus.r;
+  float boost = focus.g;
   if (keep < 0.01) {
     gl_PointSize = 0.0;
     gl_Position = vec4(2.0, 2.0, 2.0, 1.0);
     return;
   }
-  float sel = uSelected >= 0.0 && abs(aBreed - uSelected) < 0.5 ? 1.0 : 0.0;
-  float hov = uHover >= 0.0 && abs(aBreed - uHover) < 0.5 ? 1.0 : 0.0;
-  keep = max(keep, max(sel, hov));
   vec3 wobble = vec3(
     sin(uTime * 0.23 + aSeed),
     cos(uTime * 0.19 + aSeed * 1.37),
@@ -185,13 +182,13 @@ void main() {
   ) * length(aOffset) * 0.16 * uMotion;
   vec3 displaced = center + (aOffset + wobble) * uDiversity;
   vec4 mv = modelViewMatrix * vec4(displaced, 1.0);
-  float emphasis = 1.0 + sel * 0.7 + hov * 0.28;
+  float emphasis = 1.0 + boost * 0.7;
   float sized = aSize * emphasis * mix(0.72, 1.0, keep);
   gl_PointSize = clamp(sized * uPixel * (150.0 / max(1.0, -mv.z)), 1.15, 52.0);
   gl_Position = projectionMatrix * mv;
-  vColor = aColor * (0.72 + sel * 0.55 + hov * 0.22);
+  vColor = aColor * (0.72 + boost * 0.55);
   float baseAlpha = aGlow > 0.5 ? 0.28 : 0.82;
-  vAlpha = baseAlpha * mix(0.14, 1.0, keep);
+  vAlpha = baseAlpha * keep;
 }
 `;
 
