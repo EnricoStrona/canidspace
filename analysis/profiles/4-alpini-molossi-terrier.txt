@@ -240,8 +240,8 @@ A Soviet guard dog, made after the war for the army. Despite its name it is not 
 Creato alla fine dell'Ottocento da Louis Dobermann, un esattore tedesco che voleva un cane capace di proteggerlo.
 Created in the late 19th century by Louis Dobermann, a German tax collector who wanted a dog able to protect him.
 @english-toy|English Toy Terrier (Black & Tan)
-Versione piccola del Manchester Terrier, nero e focato.
-A small version of the Manchester Terrier, black and tan.
+Piccolo terrier inglese nero e focato, parente stretto del Manchester Terrier. Nell'Ottocento era usato nelle gare di caccia ai ratti.
+A small black and tan English terrier, closely related to the Manchester Terrier. In the 19th century it was used in rat-killing contests.
 @german-pinscher|German Pinscher
 Cane da fattoria tedesco a pelo corto, usato contro i topi e per la guardia. Fino all'Ottocento era una sola razza con lo Schnauzer.
 A short-haired German farm dog, used against rats and as a guard. Until the 19th century it was one breed with the Schnauzer.
@@ -252,8 +252,8 @@ The largest of the three schnauzers, developed in Bavaria for cattle and guardin
 Terrier inglese nero e focato a pelo liscio, famoso nell'Ottocento come cacciatore di topi.
 A smooth black-and-tan English terrier, famous in the 19th century as a rat killer.
 @mini-pinscher|Miniature Pinscher
-Piccolo cane tedesco da topi. Non è un Dobermann in miniatura: è più vecchio del Dobermann.
-A small German ratter. It is not a miniature Dobermann: it is older than the Dobermann.
+Piccolo cane tedesco usato contro topi e altri animali infestanti. È un pinscher: non va confuso con un Dobermann in miniatura.
+A small German dog used against mice and other vermin. It is a pinscher, not to be mistaken for a miniature Dobermann.
 @mini-schnauzer|Miniature Schnauzer
 Il più piccolo dei tre schnauzer, creato nell'Ottocento a partire dallo Schnauzer medio.
 The smallest of the three schnauzers, made in the 19th century from the Standard Schnauzer.

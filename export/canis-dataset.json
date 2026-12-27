@@ -5867,7 +5867,7 @@
       "formazione": "Razza creata intorno al 1980",
       "x": -45.919999999999995,
       "z": 2.3600000000000003,
-      "descrizione": "Cane selezionato in Finlandia per somigliare al lupo. La somiglianza è voluta: gli antenati dichiarati sono Husky, Malamute e Pastori tedeschi.",
+      "descrizione": "Cane selezionato in Finlandia per somigliare al lupo. La somiglianza è voluta. Le origini esatte sono incerte: tra gli antenati indicati ci sono Husky, Malamute e Pastori tedeschi.",
       "fonte_descrizione": {
         "label": "Wikipedia (en), \"Tamaskan Dog\"",
         "url": "https://en.wikipedia.org/wiki/Tamaskan_Dog"
@@ -9764,7 +9764,7 @@
       "formazione": "Tipo tradizionale",
       "x": -4.52,
       "z": 42.41,
-      "descrizione": "Versione piccola del Manchester Terrier, nero e focato.",
+      "descrizione": "Piccolo terrier inglese nero e focato, parente stretto del Manchester Terrier. Nell'Ottocento era usato nelle gare di caccia ai ratti.",
       "fonte_descrizione": {
         "label": "Wikipedia (en), \"English Toy Terrier (Black & Tan)\"",
         "url": "https://en.wikipedia.org/wiki/English_Toy_Terrier_(Black_%26_Tan)"
@@ -9929,7 +9929,7 @@
       "formazione": "Tipo tradizionale",
       "x": -1.4000000000000004,
       "z": 0.3200000000000003,
-      "descrizione": "Piccolo cane tedesco da topi. Non è un Dobermann in miniatura: è più vecchio del Dobermann.",
+      "descrizione": "Piccolo cane tedesco usato contro topi e altri animali infestanti. È un pinscher: non va confuso con un Dobermann in miniatura.",
       "fonte_descrizione": {
         "label": "Wikipedia (en), \"Miniature Pinscher\"",
         "url": "https://en.wikipedia.org/wiki/Miniature_Pinscher"
