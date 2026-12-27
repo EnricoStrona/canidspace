@@ -28,19 +28,29 @@ Splitting the animals of the 225 populations with at least 6 animals into two ha
 
 ## Plane
 
-t-SNE (perplexity 15) started from multidimensional scaling; the best of 20 runs by the measures below. Entries closer than 2.3 units were then pushed apart.
+t-SNE (perplexity 15) started from multidimensional scaling; the best of 20 runs by the measures below. Entries closer than 2.3 units were then pushed apart. This start was then corrected as described under "Misplaced breeds" (`analysis/refine_layout.py`).
 
 | Measure | Hand-placed plane (110 shared entries) | Computed plane (same 110) | Computed plane (all 364) | Chance (364) |
 |---|---|---|---|---|
-| 5 closest entries that stay among the 5 nearest on the plane | 37% | 57% | 52% | 1% |
-| 10 closest entries that stay among the 10 nearest | 44% | 63% | 53% | 3% |
+| 5 closest entries that stay among the 5 nearest on the plane | 37% | 57% | 54% | 1% |
+| 10 closest entries that stay among the 10 nearest | 44% | 62% | 55% | 3% |
 | Rank correlation, plane distance vs genetic distance | 0.20 | 0.56 | 0.53 | 0 |
 
 **No flat map can hold all these relations.** Neighbouring clouds are meaningful; the distance between two far groups, and the direction, are not. For a precise question use the listed closest entries.
 
+## Misplaced breeds
+
+t-SNE keeps close relatives together, but can put a small family beside the wrong neighbours. An entry counts as *misplaced* when its 10 neighbours on the plane hold less than half of the genetic sharing of its 10 closest relatives, or when more than 35% of its genetic order of the groups is reversed on the plane. Both thresholds are our choice. The first computed plane had 21 misplaced entries out of 364.
+
+Each of them, alone and with its family, was tried at other places. A move was kept only when the fit of the whole plane to the genetic data improved. Now 10 are misplaced: Galgo Español, Hortaya Borzaya, Lundehund, Nova Scotia Duck Tolling Retriever, Peruvian Hairless Dog, Polish Greyhound, Portuguese Sheepdog, Russian Hound, Sealyham Terrier, Tosa Inu. No tested place solves all of them. Many are weakly related to every group, or have strong ties in two directions.
+
+**Does a phylogeny help?** We built a neighbour-joining tree from the uncorrected distances. The tree comes from the same genotypes, so it is not independent evidence. Used as the only source of the plane it is worse: 5 closest entries kept 44%, against 50% for the direct distances with the same settings. A tree gives each breed a single ancestry, while many breeds are crosses. Mixed with the direct distances it did not improve the plane overall. It was useful in two ways: to define the families moved as one block, and to choose between places of almost equal fit.
+
+**Italian livestock guardians.** The Maremma, the Mastino Abruzzese, the Pastore della Sila and Mannara's Dog have two almost equally good places: beside the German Shepherd family, where the first plane had them, or towards the Middle Eastern and eastern guardians. The tree and Talenti et al. 2018, who place them in a branch with Middle Eastern guardians and sighthounds, support the second, which is now used. The cost is that the real ties of Sila and Mannara with the German Shepherd are not visible on the plane. Mean excess sharing (x 10,000) with the German Shepherd and its derivatives / with the eastern guardians: Maremma 18 / 38; Mastino Abruzzese 55 / 55; Pastore della Sila 88 / 42; Mannara's Dog 54 / 40.
+
 ## Groups
 
-Groups start from known breed families. A breed changes group when its average excess sharing with the four closest members of another group is higher by more than 0.0065. "Village dogs" is a geographic group, "Wolves" a taxonomic one. Continental herders, European livestock guardians and companions are loose groups. The threshold is our choice; borderline breeds could sit elsewhere.
+Groups start from known breed families. A breed changes group when its average excess sharing with the four closest members of another group is higher by more than 0.0065. "Village dogs" is a geographic group, "Wolves" a taxonomic one. Continental herders, other European livestock guardians and companions are loose groups. The four Italian guardians are a group of their own: they share 65 with each other and 20 with the other European guardians (excess sharing x 10,000). The threshold is our choice; borderline breeds could sit elsewhere.
 
 ## Diversity
 
@@ -48,7 +58,7 @@ Share of heterozygous sites on three chromosomes (1, 12, 25) of the Dog10K genom
 
 ## Links
 
-*Measured*: within the top 5% of all pairs by excess sharing. *Published*: shared haplotypes reported by Talenti et al. 2018; our average distance does not see such recent, small contributions. *Estimate*: no data. One link of the first version (Apennine wolf with European village dogs) was removed because the data do not support it.
+*Measured*: within the top 10% of all pairs by excess sharing (nearly all are in the top 5%). *Published*: shared haplotypes reported by Talenti et al. 2018; our average distance does not see such recent, small contributions. *Estimate*: no data. One link of the first version (Apennine wolf with European village dogs) was removed because the data do not support it.
 
 ## Limits
 
@@ -78,6 +88,13 @@ La distanza è la differenza media fra i genotipi di due popolazioni, corretta p
 ## Quanto è fedele il piano
 
 Sulle stesse 110 voci, le 5 razze più affini che restano fra le 5 più vicine sono passate dal 37% al 57%. **Nessuna mappa piatta può contenere tutte queste relazioni:** le nubi vicine hanno significato, la distanza fra due gruppi lontani e la direzione no.
+
+## Razze mal collocate e filogenesi
+
+- Una voce è *mal collocata* se le sue 10 vicine sul piano hanno meno di metà dell'affinità genetica delle 10 più affini, o se più del 35% dell'ordine genetico dei gruppi è rovesciato. Nel primo piano calcolato erano 21 su 364, ora sono 10: Galgo español, Chortaja, Lundehund, Nova Scotia Duck Tolling Retriever, Cane nudo peruviano, Levriero polacco, Pastore della Serra de Aires, Segugio russo, Sealyham Terrier, Tosa. Nessuna posizione provata le risolve tutte.
+- Ogni voce mal collocata è stata provata altrove, da sola e con la sua famiglia. Uno spostamento resta solo se migliora l'accordo dell'intero piano con i dati genetici (`analysis/refine_layout.py`).
+- **La filogenesi** (albero neighbour-joining dagli stessi genotipi) da sola dà un piano peggiore, perché assegna a ogni razza una sola origine mentre molte sono incroci. È servita a riconoscere le famiglie da spostare insieme e a scegliere fra posizioni quasi equivalenti.
+- **Guardiani italiani:** due posizioni erano quasi equivalenti, accanto al Pastore tedesco o verso i cani del Medio Oriente. L'albero e Talenti et al. 2018 indicano la seconda. Il legame reale di Sila e Mannara col Pastore tedesco non si vede quindi sul piano.
 
 ## Gruppi, legami, limiti
 

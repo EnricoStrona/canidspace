@@ -28,7 +28,8 @@ G = {  # id: (label it, label en, hint it, hint en, colour)
 "pastore": ("Pastori britannici", "British herders", "Collie, Border Collie, corgi e le razze australiane e americane derivate", "Collies, corgis and the Australian and American breeds derived from them", "#7fa7d6"),
 "lupino": ("Pastore tedesco e affini", "German Shepherd and allies", "Pastore tedesco, belgi, pastori italiani del Nord e cani lupo, compreso il cecoslovacco", "German and Belgian shepherds, northern Italian herders and wolfdogs, including the Czechoslovakian", "#6f8fc4"),
 "pastoreEU": ("Pastori continentali", "Continental herders", "Pastori francesi, ungheresi, iberici, polacchi e olandesi. Gruppo poco compatto", "French, Hungarian, Iberian, Polish and Dutch herders. A loose group", "#a7b6e0"),
-"guardiano": ("Guardiani d'Europa", "European livestock guardians", "Cani da guardiania di Italia, Pirenei, Iberia e Carpazi. Gruppo poco compatto", "Livestock guardians of Italy, the Pyrenees, Iberia and the Carpathians. A loose group", "#d8d0bd"),
+"guardianoIT": ("Guardiani italiani", "Italian livestock guardians", "Maremmano, Mastino abruzzese, Pastore della Sila e Cane di Mannara. Affini sia ai guardiani e ai cani del Medio Oriente sia al Pastore tedesco: il piano può mostrare bene un solo legame", "Maremma, Mastino Abruzzese, Pastore della Sila and Mannara's Dog. Related both to the guardians and dogs of the Middle East and to the German Shepherd: the plane can show only one of the two ties well", "#f0e6b8"),
+"guardiano": ("Altri guardiani d'Europa", "Other European livestock guardians", "Cani da guardiania di Pirenei, Iberia e Carpazi. Gruppo poco compatto. I guardiani turchi e caucasici stanno con Africa e Medio Oriente", "Livestock guardians of the Pyrenees, Iberia and the Carpathians. A loose group. Turkish and Caucasian guardians sit with Africa and the Middle East", "#d8d0bd"),
 "alpino": ("Cani alpini e da montagna", "Alpine and mountain dogs", "Bovari svizzeri, San Bernardo, Leonberger, Terranova", "Swiss mountain dogs, Saint Bernard, Leonberger, Newfoundland", "#b89a86"),
 "molosso": ("Mastini e tipi bull", "Mastiffs and bull types", "Mastini, bulldog e bull terrier. Alcuni terrier sono qui perché lo indicano i dati", "Mastiffs, bulldogs and bull terriers. A few terriers are here because the data say so", "#c97b6b"),
 "terrier": ("Terrier", "Terriers", "Terrier britannici, terrier toy e terrier americani da fattoria", "British terriers, toy terriers and American farm terriers", "#c9a0c4"),
@@ -45,7 +46,7 @@ newid = {r[1]: r for r in NEW}; en_name = lambda r: r[5] or r[0]
 name_it = lambda i: ov[i]["name"] if i in ov else newid[i][2]
 name_en = lambda i: en_old[i]["name"] if i in ov else en_name(newid[i])
 ANT = {}
-for g in order: ANT[g] = [ov[i]["antiquity"] for i in ov if i in D and D[i]["group"] == g]
+for g in order: ANT[g] = [ov[i]["antiquity"] for i in ov if i in D and D[i]["group"].removesuffix("IT") == g.removesuffix("IT")]  # the two guardian groups share one default
 med = {g: round(st.median(v), 2) if v else .5 for g, v in ANT.items()}
 med["villaggio"] = .92; med["selvatico"] = .98
 TOY = {"lhasa", "tibetan-spaniel", "tibetan-terrier", "japanese-chin"}

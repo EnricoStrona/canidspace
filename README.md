@@ -6,7 +6,7 @@ An interactive 3D atlas exploring genetic relationships and diversity among dome
 
 ![CanidSpace: coloured clouds of dog breeds and wolves in 3D space](docs/screenshot.jpg)
 
-374 entries in 21 groups, in English and Italian. Positions are computed from the public genotypes of 3,145 dogs and wolves.
+374 entries in 22 groups, in English and Italian. Positions are computed from the public genotypes of 3,145 dogs and wolves.
 
 ## How to read it
 
@@ -53,7 +53,7 @@ Code: [MIT](LICENSE). Texts and derived values in `src/data/`, `analysis/`, `exp
 
 **[Apri l'atlante](https://enricostrona.github.io/canidspace/?lang=it)** · [Segnala un errore o proponi una razza](https://github.com/EnricoStrona/canidspace/issues/new/choose)
 
-Un atlante 3D interattivo delle relazioni genetiche e della diversità fra cani di razza, cani di villaggio e lupi. Contiene 374 voci in 21 gruppi, in italiano e in inglese, con posizioni calcolate dai genotipi pubblici di 3.145 cani e lupi.
+Un atlante 3D interattivo delle relazioni genetiche e della diversità fra cani di razza, cani di villaggio e lupi. Contiene 374 voci in 22 gruppi, in italiano e in inglese, con posizioni calcolate dai genotipi pubblici di 3.145 cani e lupi.
 
 ## Come si legge
 

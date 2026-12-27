@@ -75,7 +75,7 @@ const it = {
   sortName: "Nome",
   noResults: "Nessuna razza con questo filtro.",
   atlasNote:
-    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. Antichità e diversità sono indici da 0 a 1.",
+    "In alto i lupi: la radice selvatica, non una razza. I cani di villaggio vivono liberi e sono raggruppati per regione, non per affinità genetica. Il mastino tibetano sta con i cani asiatici, non con i mastini europei. Il Cane Corso sta accanto al Mastino napoletano, non con i guardiani da gregge italiani. I guardiani italiani hanno due parentele: con i cani del Medio Oriente e, soprattutto Sila e Mannara, col Pastore tedesco. Il piano mostra la prima. Antichità e diversità sono indici da 0 a 1.",
   dossier: "Scheda",
   position: "Posizione nel piano",
   lineageAntiquity: "Antichità del lignaggio",
@@ -176,7 +176,7 @@ const en: Dictionary = {
   sortName: "Name",
   noResults: "No breed matches this filter.",
   atlasNote:
-    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. Antiquity and diversity are indices from 0 to 1.",
+    "At the top, the wolves: the wild root, not a breed. Village dogs are free-ranging and grouped by region, not by genetic affinity. The Tibetan Mastiff sits with the Asian dogs, not with the European mastiffs. The Cane Corso sits next to the Neapolitan Mastiff, not with the Italian livestock guardians. The Italian guardians have two sets of relatives: the dogs of the Middle East and, above all for Sila and Mannara, the German Shepherd. The plane shows the first. Antiquity and diversity are indices from 0 to 1.",
   dossier: "Profile",
   position: "Position on the plane",
   lineageAntiquity: "Antiquity of the lineage",
