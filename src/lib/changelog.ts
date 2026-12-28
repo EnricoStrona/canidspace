@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.16.0",
+    date: "2026-12-28",
+    it: ["La schermata iniziale riporta l’autore del progetto, con il link al suo sito."],
+    en: ["The opening screen names the author of the project, with a link to the author’s site."],
+  },
+  {
     version: "1.15.0",
     date: "2026-12-28",
     it: ["La data di una fonte non è più presentata come l’inizio di una razza. Ogni scheda separa la prima testimonianza, l’origine (quasi sempre sconosciuta) e la nascita della razza moderna.", "Sulla mappa una luce sfumata sale da ogni tipo di cane: esisteva già prima della data mostrata. Le razze di cui si conosce la creazione non ce l’hanno.", "Fonti lette per intero: 36 voci corrette, fra cui Dalmata, Ratter di Praga e cani di villaggio dell’Africa.", "Lupi alle loro età: indiano e himalayano oltre 100.000 anni, orientale circa 67.000."],

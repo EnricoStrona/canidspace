@@ -21,7 +21,7 @@ import { ProfileText } from "@/components/canis/ProfileText";
 import { flightStick } from "@/components/canis/input";
 import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
 import { ANCIENT_TYPES, descendants } from "@/data/ancient-types";
-import { APP_NAME, REPO_URL } from "@/lib/app-info";
+import { APP_NAME, AUTHOR_URL, REPO_URL } from "@/lib/app-info";
 import { RELEASES, VERSION } from "@/lib/changelog";
 import {
   LANGS,
@@ -203,6 +203,12 @@ function Intro() {
         </div>
         <h1 id="intro-title">{APP_NAME}</h1>
         <p className="lede">{t.description}</p>
+        <p className="signature">
+          {t.madeBy}{" "}
+          <a href={AUTHOR_URL} target="_blank" rel="noopener">
+            Enrico Strona, Il Tartufaio Gentile
+          </a>
+        </p>
         <ol className="encodings">
           <li>
             <span>{t.distance}</span>
