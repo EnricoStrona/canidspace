@@ -3,11 +3,10 @@
 Usage: python3 analysis/refine_layout.py analysis out_state.json   (about 5 minutes on 4 cores; needs numpy, scipy, joblib)
 
 Input: state.json (texts and groups), raw_distance.json (raw identity-by-state distances and the t-SNE plane to
-start from) and ../src/data/genetic-affinity.json (excess sharing).
+start from, made on 1 - kinship) and ../src/data/genetic-affinity.json (kinship, from kinship.py).
 1. A neighbour-joining tree of the raw distances gives the families that can be moved as one block.
 2. Breeds whose place contradicts their genetic sharing are found, alone and with their families.
 3. Each one is tried at other places. A move stays only if the whole map gets closer to the genetic data.
-4. The four Italian guardians have two almost equally good places. The one that agrees with the tree is used.
 """
 import json, os, sys
 os.environ.setdefault("OMP_NUM_THREADS", "1")
@@ -16,7 +15,6 @@ from joblib import Parallel, delayed
 from scipy.stats import rankdata
 
 GAP = 2.3
-ITALIAN = ["maremma", "mastino-abruzzese", "pastore-sila", "mannara"]
 
 
 def tree_families(raw, biggest=14):
@@ -43,14 +41,14 @@ def spread(Y, it=600):
 
 
 class Fidelity:
-    """How well a plane respects the excess sharing K (n x n) between entries of the given groups."""
+    """How well a plane respects the kinship K (n x n) between entries of the given groups."""
     def __init__(self, K, group):
         n = self.n = len(K); self.K = K; self.iu = np.triu_indices(n, 1); self.row = np.arange(n)[:, None]
         self.M = np.array([group == x for x in sorted(set(group))]).astype(float); self.size = self.M.sum(1)[None] - self.M.T
         Kz = K.copy(); np.fill_diagonal(Kz, -1e9); self.top = np.argsort(-Kz, 1)
         self.g10 = np.zeros((n, n)); self.g5 = np.zeros((n, n)); np.put_along_axis(self.g10, self.top[:, :10], 1, 1); np.put_along_axis(self.g5, self.top[:, :5], 1, 1)
         self.best = np.take_along_axis(K, self.top[:, :10], 1).mean(1); self.rank = rankdata(K[self.iu])
-        k = self.by_group(K); d = k[:, :, None] - k[:, None]; self.w = d * (d > .0015); self.tot = np.maximum(self.w.sum((1, 2)), 1e-9)
+        k = self.by_group(K); d = k[:, :, None] - k[:, None]; self.w = d * (d > .012); self.tot = np.maximum(self.w.sum((1, 2)), 1e-9)
 
     def by_group(self, A):
         B = A.copy(); np.fill_diagonal(B, 0); return (B @ self.M.T) / self.size
@@ -96,26 +94,14 @@ def climb(f, X, fam, par, rounds):
     return X
 
 
-def place(f, X, u):
-    """Best place for a block where its group order is contradicted by less than 12% (the region the tree points to)."""
-    rel = X[u] - X[u].mean(0); m = np.linalg.norm(rel, axis=1).max(); rel = rel * min(1, 8 / m); best = None
-    for x in np.arange(-75, 76, 5.):
-        for z in np.arange(-75, 76, 5.):
-            if np.hypot(x, z) > 78: continue
-            Y = X.copy(); Y[u] = np.array([x, z]) + rel; Y = spread(Y, 25); s = f.score(Y)
-            if f.parts(Y)[3][u].mean() < .12 and (best is None or s > best[0]): best = (s, x, z)
-    Y = X.copy(); Y[u] = np.array(best[1:]) + (X[u] - X[u].mean(0)) * .6; return spread(Y)
-
-
 if __name__ == "__main__":
     src, out = sys.argv[1], sys.argv[2]
     S = json.load(open(f"{src}/state.json")); R = json.load(open(f"{src}/raw_distance.json")); A = json.load(open(f"{src}/../src/data/genetic-affinity.json"))
     ids = R["ids"]; n = len(ids); assert ids == A["ids"]; low = lambda rows: (lambda M: M + M.T)(np.array([list(r[:i]) + [0] * (n - i) for i, r in enumerate(rows)], float))
-    # Italian guardians counted with the other guardians: the layout was made before the group was split
-    group = np.array([{"guardianoIT": "guardiano"}.get(S["entries"][i]["group"], S["entries"][i]["group"]) for i in ids])
-    f = Fidelity(low(A["affinity"]) / 1e4, group); fam = tree_families(low(R["raw"])); X0 = np.array(R["start"]); u = np.array([ids.index(i) for i in ITALIAN])
+    group = np.array([S["entries"][i]["group"] for i in ids])
+    f = Fidelity(low(A["affinity"]) / 1e4, group); fam = tree_families(low(R["raw"])); X0 = np.array(R["start"])
     with Parallel(n_jobs=min(4, os.cpu_count())) as par:
-        X = climb(f, X0, fam, par, 6); X = climb(f, place(f, X, u), fam, par, 2)
+        X = climb(f, X0, fam, par, 8)
     X = X - X.mean(0)
     for name, Y in (("start", X0), ("final", X)):
         k5, k10, rho, c, r = f.parts(Y); print(f"{name}: keep5 {k5:.3f} keep10 {k10:.3f} rho {rho:.3f} contradiction {c.mean():.3f} misplaced {f.misplaced(Y).sum()} score {f.score(Y):.4f}")
