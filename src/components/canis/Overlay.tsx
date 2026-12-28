@@ -831,7 +831,7 @@ function linkNote(item: LinkedBreed, t: Dictionary): string {
 /** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
 function ageRatio(a: number, b: number, t: Dictionary): string {
   const ratio = Math.max(a, b) / Math.min(a, b);
-  if (ratio < 1.1) return t.ageSame;
+  if (ratio < 1.1) return `${decimal(ratio, 2, t)} · ${t.ageSame}`;
   return t.ageTimes(ratio.toLocaleString(t.locale, { maximumFractionDigits: ratio < 10 ? 1 : 0 }));
 }
 
