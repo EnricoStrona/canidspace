@@ -38,7 +38,7 @@ import { useCanis } from "@/components/canis/store";
 import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
 
 /** Tacche dell'altezza, in anni: ogni due tacche l'età si moltiplica per dieci. */
-const AXIS_TICKS = [30, 100, 300, 1000, 3000, 10000, 30000].map((years) => ({ years, antiquity: ageHeight(years) }));
+const AXIS_TICKS = [30, 100, 300, 1000, 3000, 10000, 30000, 100000].map((years) => ({ years, antiquity: ageHeight(years) }));
 
 /** Abbastanza lontano da inquadrare due gruppi opposti anche su un telefono in verticale. */
 const MAX_RADIUS = 520;
@@ -377,14 +377,15 @@ function Descent() {
   return <primitive object={line} />;
 }
 
-const BRANCHES = BREEDS.flatMap(({ branch }, index) => (branch ? [index] : []));
+/** Le voci la cui altezza è la prima testimonianza del tipo: l'inizio è più indietro. Le razze create hanno invece un inizio. */
+const EARLIER = BREEDS.flatMap(({ ageKind }, index) => (ageKind === "type" ? [index] : []));
 /** Lunghezza uguale per tutte: non indica una data. */
-const BRANCH_LENGTH = 7;
-/** Sottile e tenue nell'insieme; un fascio largo, diverso dai legami, per la razza scelta o puntata. */
-const BRANCH_STYLE = { discreto: { width: 1.3, light: 0.5 }, attivo: { width: 26, light: 0.55 } } as const;
+const EARLIER_LENGTH = 7;
+/** Sottile e tenue nell'insieme; più larga, diversa dai legami, per la razza scelta o puntata. */
+const EARLIER_STYLE = { discreto: { width: 1.3, light: 0.4 }, attivo: { width: 9, light: 0.4 } } as const;
 
-/** Rami genetici separati da molto tempo: una luce che sale dalla nube e sfuma, senza arrivare a una data. */
-function Branches() {
+/** "Esisteva già": una luce che sale dalla prima testimonianza e sfuma, senza arrivare a una data. */
+function EarlierThanEvidence() {
   const signature = useRef("");
   const lines = useMemo(
     () =>
@@ -392,7 +393,7 @@ function Branches() {
         const line = fatLines("continuo");
         // I colori si sommano allo sfondo: il nero è trasparente, e la linea sfuma davvero.
         line.material.blending = THREE.AdditiveBlending;
-        line.material.linewidth = BRANCH_STYLE[tier].width;
+        line.material.linewidth = EARLIER_STYLE[tier].width;
         return { tier, line };
       }),
     [],
@@ -411,19 +412,19 @@ function Branches() {
     const scale = snapshot.antiquityScale;
     const active = snapshot.selected ?? snapshot.hovered;
     const levels = visibility(snapshot);
-    const next = [scale, active, ...BRANCHES.map((index) => levels[index])].join("|");
+    const next = [scale, active, ...EARLIER.map((index) => levels[index])].join("|");
     if (next === signature.current) return;
     signature.current = next;
     for (const { tier, line } of lines) {
       const positions: number[] = [];
       const colors: number[] = [];
-      for (const index of BRANCHES) {
-        const level = levels[index]! * BRANCH_STYLE[tier].light;
+      for (const index of EARLIER) {
+        const level = levels[index]! * EARLIER_STYLE[tier].light;
         if (level === 0 || scale <= 0.22 || (tier === "attivo") !== (index === active)) continue;
         const breed = BREEDS[index]!;
         const [x, y, z] = breedPosition(breed, scale);
         const color = new THREE.Color(CLADES[breed.clade].color);
-        positions.push(x, y, z, x, y + BRANCH_LENGTH * scale, z);
+        positions.push(x, y, z, x, y + EARLIER_LENGTH * scale, z);
         colors.push(...color.multiplyScalar(level).toArray(), 0, 0, 0);
       }
       fillFatLines(line, { positions: new Float32Array(positions), colors: new Float32Array(colors) }, 1);
@@ -1212,7 +1213,7 @@ function Scene() {
       <Ancestors />
       <AncientTypes />
       <Descent />
-      <Branches />
+      <EarlierThanEvidence />
       <CladeLabels />
       <NearbyNames />
       <Markers />

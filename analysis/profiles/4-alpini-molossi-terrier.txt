@@ -117,8 +117,9 @@ A mastiff of Majorca, once used against bulls and in fights. With the bans of th
 @mini-bull|Miniature Bull Terrier
 Versione piccola del Bull Terrier. All'inizio la differenza tra le due razze era decisa solo dal peso.
 The small version of the Bull Terrier. At first the difference between the two was decided only by weight.
-?Non abbiamo trovato un anno di partenza per la forma piccola: il valore è vicino a quello del Bull Terrier.
-?We found no starting year for the small form: the value is close to that of the Bull Terrier.
+~Un libro inglese del 1872 nomina il «small bull-terrier», senza descriverlo.
+~An English book of 1872 names the "small bull-terrier", without describing it.
+
 @olde-bulldogge|Olde English Bulldogge
 Razza americana recente, creata con incroci programmati per somigliare al bulldog inglese di un tempo.
 A recent American breed, made with planned crosses to look like the English bulldog of the past.
@@ -223,8 +224,11 @@ An Irish farm terrier with a soft, wheat-coloured coat.
 @teddy-roosevelt|Teddy Roosevelt Terrier
 Terrier americano a zampe corte, un tempo considerato una forma del Rat Terrier.
 A short-legged American terrier, once counted as a form of the Rat Terrier.
-?Il valore si basa sul Rat Terrier, con cui un tempo formava una sola razza, comune nelle fattorie americane negli anni Venti.
-?The value rests on the Rat Terrier, with which it once formed a single breed, common on American farms in the 1920s.
+~Il primo standard proprio è del 1996. Prima era contato con il Rat Terrier.
+~Its first standard of its own is of 1996. Before that it was counted with the Rat Terrier.
+?Quando siano comparse le zampe corte non è documentato.
+?When the short legs appeared is not documented.
+
 @toy-fox|Toy Fox Terrier
 Piccolo terrier americano nato dal Fox Terrier a pelo liscio, registrato come razza a sé dal 1936.
 A small American terrier descended from the Smooth Fox Terrier, registered as a breed of its own since 1936.
@@ -264,10 +268,9 @@ The smallest of the three schnauzers, made in the 19th century from the Standard
 @prague-ratter|Prague Ratter
 Cane ceco tra i più piccoli al mondo, usato un tempo contro i topi.
 A Czech dog, among the smallest in the world, once used against rats.
-~Secondo la storia raccontata dagli allevatori, cani di questo tipo erano alla corte di Carlo IV, nel Trecento.
-~According to the story told by breeders, dogs of this type were at the court of Charles IV in the 14th century.
-?La fonte è la letteratura della razza, non un documento dell'epoca. Va presa con prudenza.
-?The source is breed literature, not a document of the time. It should be taken with caution.
+?Gli allevatori raccontano che cani così erano alla corte di Carlo IV, nel Trecento. Nelle opere citate a sostegno non ne abbiamo trovato traccia.
+?Breeders tell that such dogs were at the court of Charles IV in the 14th century. We found no trace of this in the works quoted in support.
+
 @russian-toy|Russian Toy
 Minuscolo cane russo da compagnia, nato dall'English Toy Terrier. Ne esiste una varietà a pelo corto e una a pelo lungo.
 A tiny Russian companion dog, bred from the English Toy Terrier. It comes in a short-haired and a long-haired variety.

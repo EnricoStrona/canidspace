@@ -28,7 +28,7 @@ basset-artesien	basset					high	plausible
 basset-fauve	basset					high	plausible		
 bavarian-hound			1875	Wikipedia (de), Bayerischer Gebirgsschweißhund	https://de.wikipedia.org/wiki/Bayerischer_Gebirgsschweißhund	medium			Karg-Bebenburg crossed Hanover hounds with local Bracken 'at the end of the 19th c.'; year approximate, start of the last quarter
 beagle	hound-britain					medium	weak		Same work, size and region; continuity over 1,200 years not proven. Safer date: small hounds ('kenets') in The Master of Game, about 1410. Modern pack 1830s
-beauceron	shepherd-europe	1587		Wikipedia, Beauceron	https://en.wikipedia.org/wiki/Beauceron	medium	weak		The dog of 1379 is a large mastiff set on wolves, not clearly the ancestor of this breed.
+beauceron	shepherd-europe					medium	weak		The dog of 1379 is a large mastiff set on wolves, not clearly the ancestor of this breed. The date 1587 rests on an atlas of 1989 and is not verified; the name "berger de Beauce" is of 1809.
 bedlington	terrier	1782		Wikipedia, Bedlington Terrier	https://en.wikipedia.org/wiki/Bedlington_Terrier	medium	plausible		Standardised from old British working terriers. Local records of the single breed are later.
 bergamasco	shepherd-europe	1781		Wikipedia, Bergamasco Shepherd Dog	https://en.wikipedia.org/wiki/Bergamasco_Shepherd_Dog	medium	weak		French source for a dog of another region.
 berger-picard	shepherd-europe					medium	plausible		
@@ -86,7 +86,7 @@ caucasian	guardian-east					low	weak		Source from Epirus, far from this region.
 cavalier			1926	Wikipedia, Cavalier King Charles Spaniel	https://en.wikipedia.org/wiki/Cavalier_King_Charles_Spaniel	high			Rebuilt by selection from 1926 to look like 17th-c. toy spaniels; club 1928
 central-asian	guardian-east					low	weak		Source from Epirus, far from this region.
 cesky-fousek			1920	Wikipedia, Bohemian Wirehaired Pointing Griffon	https://en.wikipedia.org/wiki/Bohemian_Wirehaired_Pointing_Griffon	low			Almost extinct in the 1920s and rebuilt with German Shorthaired and Wirehaired Pointers. Year approximate.
-chart-polski	sighthound-europe	1250		Wikipedia, Polish Greyhound	https://en.wikipedia.org/wiki/Polish_Greyhound	medium	weak		Celtic source for an eastern European dog.
+chart-polski	sighthound-europe					medium	weak		Celtic source for an eastern European dog. The chronicle of Gallus Anonymus, quoted as first evidence, speaks only of hunting dogs. Rebuilt from the 1970s.
 chesapeake			1807	Wikipedia, Chesapeake Bay Retriever	https://en.wikipedia.org/wiki/Chesapeake_Bay_Retriever	medium			Traced to two pups rescued from a ship in 1807; account written in 1845
 chihuahua	lapdog-mexico					medium	weak		Maternal continuity with ancient Mexico (van Asch 2013), but only about 4% pre-contact ancestry (Bergstrom 2020). Ancient American ancestry is a small trace today: Ní Leathlobhair et al. 2018 (10.1126/science.aao4776).
 chinese-crested	hairless-mexico					low	weak		No old Chinese source found. Linked by the shared FOXI3 mutation with Mexican and Peruvian dogs (Drogemuller 2008, doi 10.1126/science.1162525).
@@ -99,9 +99,9 @@ continental-bulldog			2001	Wikipedia, Continental Bulldog	https://en.wikipedia.o
 coonhound	tree-dog					low	weak		Same work, but Lawson's dogs are curs hunting bear. Breed made from Bloodhound and Virginia foxhound, no date given
 coton	lapdog					low	weak		Madagascar; arrival by ship in the 16th-17th c. is only "possibly" (Wikipedia). European ancestors.
 cretan	hound-greek					high	plausible		Cretan dogs named by Xenophon.
-croatian-sheepdog	shepherd-europe	1374		Manuscript of 1374 in Dakovo, cited in Wikipedia	https://en.wikipedia.org/wiki/Croatian_Shepherd_Dog	low	weak		Wikipedia says 'reportedly'; manuscript not seen. Modern selection from about 1935.
+croatian-sheepdog	shepherd-europe					low	weak		Modern selection from about 1935. The manuscript of 1374 quoted by Wikipedia could not be traced: a history of the Đakovo estate gives that date for horses.
 curly	water-dog					medium	plausible		Curly English water-retrieving dog as in Caius; origin of the modern breed undocumented, shown by 1874
-dachshund		1700		Botigué et al. 2026, Nature	https://doi.org/10.1038/s41586-026-11383-w	medium	dna	300	A 16th-17th c. dog from Germany is genetically close and carries a short-leg variant; the latest date is used. The earth dog of the Bavarian law (about 748) is only a possible forerunner.
+dachshund		1657		Botigué et al. 2026, Nature	https://doi.org/10.1038/s41586-026-11383-w	medium	dna	300	A dog of Dachshund type from a German monastery, radiocarbon 1522-1657, is genetically close and carries a short-leg variant; the latest date is used. The study was read only in abstract and press reports. The earth dog of the Bavarian law (about 748) is only a possible forerunner.
 dalmatian	dalmatian					medium	plausible		Original not seen; painted 1600-1630 at the latest
 dandie-dinmont	terrier	1720		Wikipedia, Dandie Dinmont Terrier	https://en.wikipedia.org/wiki/Dandie_Dinmont_Terrier	medium	plausible		Standardised from old British working terriers. Local records of the single breed are later.
 deerhound	sighthound-europe	1527		Boece 1527, in Chest of Books	https://chestofbooks.com/animals/dogs/Sporting/Chapter-VIII-The-Deerhound.html	medium	plausible		
@@ -134,7 +134,7 @@ fila-sao-miguel	drover-dog	1820		Wikipedia, Saint Miguel Cattle Dog	https://en.w
 finnish-hound			1889	Finnish Hound, history, Nordic Kennel Union / Swedish Kennel Club	https://www.skk.se/en/NKU-home/nordic-dog-breeds/finland/finnish-hound/	medium			Year systematic selection began, not a recognition date; Wikipedia says 'in the 1800s'
 finnish-spitz	spitz-nordic					low	weak		Barking bird dog not described by Olaus; neighbour region. Olaus writes of "great dogs", so this source fits the large elk dogs better than this small breed.
 flatcoat			1860	Wikipedia, Flat-coated Retriever	https://en.wikipedia.org/wiki/Flat-coated_Retriever	medium			First examples about 1860, type fixed 20 years later
-fonnese	shepherd-europe	1850		Wikipedia, Cane Fonnese	https://en.wikipedia.org/wiki/Cane_Fonnese	medium	weak		French source for a dog of another region.
+fonnese	shepherd-europe	1774		Cetti 1774, quoted in the ENCI breed history	https://www.enci.it/media/7590/902.pdf	medium	weak		French source for a dog of another region.
 formosan	dog-southeast-asia					medium	weak		Same island, but bones only; Ahn 2023 does not date this breed.
 fox-terrier	terrier	1790		Wikipedia, Fox Terrier	https://en.wikipedia.org/wiki/Fox_Terrier	medium	plausible		1790 is the first recorded white terrier (Pitch); complete pedigrees only from 1870.
 french-bulldog			1850	Wikipedia, French Bulldog	https://en.wikipedia.org/wiki/French_Bulldog	medium			Miniature bulldogs by the middle of the 19th c., taken to France by Nottingham lace workers: year rounded.
@@ -193,7 +193,7 @@ kishu	dog-japan					medium	plausible		Generic Japanese dog; no early source for 
 korthals			1874	Wikipedia, Wirehaired Pointing Griffon	https://en.wikipedia.org/wiki/Wirehaired_Pointing_Griffon	high			E. K. Korthals's breeding line begins with the bitch Mouche, 1874
 kromfohrlander			1945	Wikipedia, Kromfohrländer	https://en.wikipedia.org/wiki/Kromfohrländer	high			Peter, found in 1945, x a Fox Terrier type bitch.
 kurzhaar	bird-dog					medium	plausible		Local German bird dogs mixed with Burgos-type pointers in the 19th c.; standard 1879
-kuvasz	guardian-west	1470		Wikipedia, Kuvasz	https://en.wikipedia.org/wiki/Kuvasz	medium	weak		Italian source for a Carpathian dog.
+kuvasz	guardian-west					medium	weak		Italian source for a Carpathian dog. The dogs of King Matthias, 15th century, are a tradition told by modern authors.
 labrador			1830	Wikipedia, Labrador Retriever	https://en.wikipedia.org/wiki/Labrador_Retriever	high			Developed in Britain from St John's water dogs imported by the 1830s
 laekenois	shepherd-europe					medium	weak		Varieties sorted by Reul in 1891 from local sheepdogs (Groenendael line from 1885). Neighbouring French source; Caius 1570 says Flemish sheep followed the shepherd.
 lagotto		1470		Wikipedia, Lagotto Romagnolo	https://en.wikipedia.org/wiki/Lagotto_Romagnolo	medium	plausible		Italian painting older than the type's text: Mantegna fresco 1465-1474, 'some similarity' to the breed; written sources from the 16th c.
@@ -246,7 +246,7 @@ pharaoh	hound-sicily	1647		Abela 1647, cited in Wikipedia, Pharaoh Hound	https:/
 plott			1750	Wikipedia, Plott Hound	https://en.wikipedia.org/wiki/Plott_Hound	medium			Family line from German hounds brought to North Carolina in 1750. Year approximate.
 podengo	podengo					medium	plausible		Name in 1199; 1400 was an approximation.
 podengo-pequeno	podengo					medium	plausible		The small size is not distinguished in 1199.
-pointer	bird-dog	1713		Wikipedia, Pointer (dog breed)	https://en.wikipedia.org/wiki/Pointer_(dog_breed)	medium	plausible		Continental type; in England pointers are recorded from 1713, probably from Spanish pointers
+pointer	bird-dog	1725		Tillemans, painting of 1725, in Arkwright 1902	https://archive.org/details/pointerhispredec00arkw	medium	plausible		Continental type; the painting of the Duke of Kingston's pointers is the first certain evidence in England.
 pomeranian	spitz-german	1764		Wikipedia, Pomeranian dog (Boswell diary, 2 Nov 1764)	https://en.wikipedia.org/wiki/Pomeranian_dog	low	weak		First record of the name found; the toy size is a 19th-c. result.
 pon	shepherd-europe					low	weak		Wikipedia's "thirteenth century" and the 1514 Gdansk story have no source found; no dated Polish text before 1900.
 pont-audemer			1850	Wikipedia, Pont-Audemer Spaniel	https://en.wikipedia.org/wiki/Pont-Audemer_Spaniel	low			Originated in the 19th century from water spaniels: middle of the century used. Year approximate.
@@ -255,12 +255,12 @@ poodle-small	water-dog					low	weak		Type of the large poodle; the toy size was 
 porcelaine	hound-celtic	1845		Wikipedia, Porcelaine	https://en.wikipedia.org/wiki/Porcelaine	high	plausible		
 portuguese-water	water-dog					low	weak		English source for an Iberian dog. The much-quoted monk's text of 1297 has no traceable original (Portuguese Wikipedia: 'probable reference')
 posavac	hound-celtic	1719		Wikipedia, Posavac Hound	https://en.wikipedia.org/wiki/Posavac_Hound	medium	weak		Celtic source for a dog of another region.
-prague-ratter		1377		Wikipedia, Prague Ratter, citing Karpfova and Dostal 1999	https://en.wikipedia.org/wiki/Prague_Ratter	low	weak		The gift of three ratters by Charles IV in 1377 rests on breed literature; Einhard and Gallus Anonymus are also claimed there. Not checked in an original.
+prague-ratter	pinscher					low	weak		German source for a Czech dog. The gift of three dogs in 1377 is not in the volume of Michelet on those years, and the chronicle of Gallus Anonymus does not mention these dogs.
 pudelpointer			1881	Wikipedia, Pudelpointer	https://en.wikipedia.org/wiki/Pudelpointer	high			Poodle x Pointer programme, documented
 pug	lapdog-china	990		Collier 1921, Dogs of China and Japan	https://archive.org/details/dogsofchinajapan00coll	low	weak		The tiny dogs of 624 are not described as pugs. First trace of the breed: Collier 1921, Dogs of China and Japan, 990. Lo-chiang dog given to a Song emperor about 990; Collier calls it "small, short-headed, short-legged" and only "very possibly" the pug. In Europe: Orange dog c. 1572 (tale), 1688 with William III, Buffon 1755. Type defined in part C.
 puli	shepherd-europe	1751		Canine Chronicle, Small Hungarian Sheepdogs	https://caninechronicle.com/?p=64335	medium	weak		First use of the name; an earlier description of Hungarian sheepdogs is credited to Papai Pariz (1649-1716). The type source is French.
 pumi	shepherd-europe	1801		Canine Chronicle, Small Hungarian Sheepdogs	https://caninechronicle.com/?p=64335	medium	weak		First use of the name; first drawing 1815. Arose from the Puli with other dogs, not by planned breeding.
-pyrenean-mastiff	guardian-west	1400		Wikipedia, Pyrenean Mastiff	https://en.wikipedia.org/wiki/Pyrenean_Mastiff	medium	weak		
+pyrenean-mastiff	guardian-west					medium	weak		Italian source for an Aragonese dog. No medieval document naming this breed was found; first dogs shown in Madrid in 1890.
 pyrenean-shepherd	shepherd-europe					medium	plausible		Same country, different region; no dated text on the small Pyrenean dog before the 20th c. was opened.
 rat-terrier			1920	Wikipedia, Rat Terrier	https://en.wikipedia.org/wiki/Rat_Terrier	low			Common on American farms in the 1920s and 1930s; no exact starting year. Year approximate.
 redbone			1840	Wikipedia, Redbone Coonhound	https://en.wikipedia.org/wiki/Redbone_Coonhound	medium			Foxhound and Bloodhound lines added to older red foxhounds about 1840
@@ -339,3 +339,7 @@ xigou	sighthound-china					medium	plausible		Ahn 2023 does not date this breed; 
 xolo	hairless-mexico					high	weak		Type is ancient; only about 3% pre-contact ancestry in the modern breed (Bergstrom 2020, doi 10.1126/science.aba9572). Ancient American ancestry is a small trace today: Ní Leathlobhair et al. 2018 (10.1126/science.aao4776).
 yorkshire			1850	Wikipedia, Yorkshire Terrier	https://en.wikipedia.org/wiki/Yorkshire_Terrier	medium			"Mid-19th century": year rounded; Huddersfield Ben is of the late 1860s.
 zagar	sighthound-east					medium	plausible		
+hallefors			1935	Swedish Kennel Club, Hälleforshund	https://www.skk.se/en/swedish-dog-breeds/halleforshund/	medium			Litter born in the late 1930s: 1935 is used.
+teddy-roosevelt			1996	Wikipedia (en), "Teddy Roosevelt Terrier"	https://en.wikipedia.org/wiki/Teddy_Roosevelt_Terrier	medium			First standard of its own. When the short legs appeared is not documented.
+catalburun		1930		Petek and Dinçel 2012; Oğrak et al.	https://dergipark.org.tr/	medium	plausible		Photographs and accounts from the 1930s; first year of the decade used. Older stories are not proven.
+mini-bull		1872		Walsh ("Stonehenge"), The Dogs of the British Islands, 1872	https://archive.org/details/dogsbritishisla02walsgoog	medium	plausible		Named, not described (p. 247-248).

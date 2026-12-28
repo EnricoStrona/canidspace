@@ -70,6 +70,9 @@ In Europe free-ranging dogs are now rare and often mixed with breed dogs. Here t
 @cane-villaggio-mediorientale|Dog10K|https://doi.org/10.5281/zenodo.8084059
 Cani liberi di Iran e Azerbaigian. Sono un buon punto di riferimento per leggere la posizione dei levrieri orientali e dei cani da guardiania turchi e caucasici.
 Free-ranging dogs of Iran and Azerbaijan. They are a good reference for reading the position of the eastern sighthounds and of the Turkish and Caucasian guardian dogs.
+!I cani di villaggio mediorientali di oggi sono un misto di cani locali antichi e cani europei (Bergström e colleghi, 2020).
+!Today's Middle Eastern village dogs are a mix of ancient local dogs and European dogs (Bergström and colleagues, 2020).
+
 @cane-villaggio-sudasiatico|Dog10K|https://doi.org/10.5281/zenodo.8084059
 Cani liberi di Nepal e Sri Lanka. Si riproducono senza il controllo delle persone, quindi non hanno uno standard né un registro.
 Free-ranging dogs of Nepal and Sri Lanka. They breed without human control, so they have no standard and no registry.
@@ -106,8 +109,8 @@ A guard dog from southern China, almost lost in the 20th century. The deep wrink
 @chow|Chow Chow
 Spitz robusto della Cina settentrionale, con il pelo molto fitto. È una delle razze più lontane da quelle europee.
 A sturdy spitz from northern China, with a very dense coat. It is one of the breeds most distant from the European ones.
-?Uno studio su nove Chow Chow fa risalire la sua linea a circa 8.300 anni fa (Yang e colleghi, 2017). È il momento in cui la linea si è separata dalle altre, non l'età della razza.
-?A study of nine Chow Chows dates its lineage to about 8,300 years ago (Yang and colleagues, 2017). That is when the lineage split from others, not the age of the breed.
+?Le date degli studi riguardano la separazione della linea: non dicono quando è nato questo tipo di cane.
+?The dates in the studies concern the split of the lineage: they do not say when this type of dog arose.
 @akita|Akita (dog breed)
 Grande spitz delle montagne del Giappone settentrionale. I suoi antenati aiutavano i cacciatori Matagi a seguire orsi, cinghiali e serow nella neve. Qui ci sono i cani di linea giapponese: l'Akita americano ha una scheda a parte.
 A large spitz from the mountains of northern Japan. Its ancestors helped the Matagi hunters track bear, boar and serow in the snow. These are Japanese-line dogs: the American Akita has its own profile.
@@ -117,8 +120,8 @@ The smallest of the six native Japanese dogs. It was bred for hunting, to flush 
 @tibetan-mastiff|Tibetan Mastiff
 Grande cane dal pelo folto del Tibet. L'aspetto ricorda un molosso, ma il DNA lo mette con i cani asiatici e non con i mastini europei.
 A large, heavily coated dog from Tibet. It looks like a mastiff, but its DNA places it with Asian dogs and not with European mastiffs.
-?La sua linea si sarebbe separata dalle altre circa 6.000 anni fa, ma la stima cambia molto con il metodo usato (Ahn e colleghi, 2023) e non dice quando nacque questo tipo di cane.
-?Its lineage may have split from others about 6,000 years ago, but the estimate changes a lot with the method used (Ahn and colleagues, 2023) and does not say when this type of dog arose.
+?Le date degli studi riguardano la separazione della linea: non dicono quando è nato questo tipo di cane.
+?The dates in the studies concern the split of the lineage: they do not say when this type of dog arose.
 @greenland|Greenland Dog
 Cane da slitta degli Inuit, ancora oggi allevato per il lavoro. I suoi antenati passarono dalla Siberia all'America e poi alla Groenlandia insieme alle persone.
 The sled dog of the Inuit, still bred for work today. Its ancestors moved from Siberia to America and then to Greenland together with people.

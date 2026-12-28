@@ -442,7 +442,7 @@ function Atlas({ open }: { open: boolean }) {
               <i className="line-key is-descent" /> {t.legendDescent}
             </li>
             <li>
-              <i className="line-key is-branch" /> {t.legendBranch}
+              <i className="line-key is-earlier" /> {t.legendEarlier}
             </li>
           </ul>
           <p className="caption">{t.linksHint}</p>

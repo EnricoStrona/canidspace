@@ -35,8 +35,8 @@ Coins of Segesta, in Sicily, show about 450 BC a slender hunting dog with uprigh
 -Una moneta mostra una forma, non una parentela, e secondo gli studi genetici la razza si è separata dalle altre solo negli ultimi due secoli.
 -A coin shows a shape, not kinship, and according to genetic studies the breed separated from the others only in the last two centuries.
 @podengo
-La parola «podengo» compare in Portogallo nel 1199, negli statuti della città di Guarda, senza una descrizione del cane.
-The word "podengo" appears in Portugal in 1199, in the charter of the town of Guarda, with no description of the dog.
+Gli statuti di alcuni comuni portoghesi, scritti fra il 1209 e il 1237, multano chi uccide un levriero, un podengo o un alano. Non descrivono il cane.
+The statutes of some Portuguese towns, written between 1209 and 1237, fine anyone who kills a sighthound, a podengo or an alaunt. They do not describe the dog.
 -La fonte è portoghese: per questa razza non ne abbiamo trovata una del posto.
 -The source is Portuguese: for this breed we found none from its own area.
 @limehound
@@ -61,8 +61,8 @@ In 1379 Jean de Brie, a French shepherd, explains how to teach the dog to stop t
 -La fonte viene dal nord della Francia e descrive un cane diverso da questo: dice solo che il mestiere esisteva già.
 -The source comes from northern France and describes a different dog: it only tells us that the job already existed.
 @lapdog-mexico
-Nel 1520 Hernán Cortés cita i piccoli cani che gli Aztechi allevavano.
-In 1520 Hernán Cortés mentions the small dogs that the Aztecs raised.
+Nel 1520 Hernán Cortés parla di piccoli cani che gli Aztechi allevavano per mangiarli. Non descrive cani da compagnia.
+In 1520 Hernán Cortés speaks of small dogs that the Aztecs raised for food. He does not describe companion dogs.
 -Il cane di oggi conserva solo una piccola traccia di quegli antenati: i cani precolombiani sono quasi scomparsi dopo l'arrivo degli europei.
 -Today's dog keeps only a small trace of those ancestors: pre-Columbian dogs almost vanished after Europeans arrived.
 @setter
@@ -116,8 +116,8 @@ Ceramics from Colima, in western Mexico, show hairless dogs by AD 200.
 -Il tipo senza pelo è antico, ma gli antenati dei cani di oggi sono quasi tutti europei.
 -The hairless type is ancient, but the ancestors of today's dogs are almost all European.
 @hairless-peru
-Cani senza pelo sono stati trovati negli scavi di Castillo de Huarmey, in Perù, di almeno 1.200 anni fa.
-Hairless dogs at least 1,200 years old were found in the excavations of Castillo de Huarmey, in Peru.
+Cani senza pelo compaiono sulla ceramica della costa peruviana entro il 600 d.C. Il primo resto datato, a Castillo de Huarmey, è di prima dell'870.
+Hairless dogs appear on pottery of the Peruvian coast by AD 600. The first dated remains, at Castillo de Huarmey, are from before 870.
 -Il tipo senza pelo è antico, ma del DNA dei cani precolombiani resta oggi solo una piccola traccia.
 -The hairless type is ancient, but only a small trace of pre-Columbian dog DNA is left today.
 @spaniel
@@ -140,8 +140,8 @@ Swedish soldiers coming home from the wars are believed to have brought the firs
 -È una storia ricostruita in tempi moderni, senza un documento dell'epoca.
 -This is a modern account, with no document of the time.
 @hound-russia
-Un decreto di Ivan il Terribile, del 1558, nomina i cani da seguita russi.
-A decree of Ivan the Terrible, of 1558, names Russian running hounds.
+Herberstein, in un libro del 1549, racconta la caccia del sovrano di Mosca con cani che seguono la traccia.
+Herberstein, in a book of 1549, tells of the ruler of Moscow hunting with dogs that follow the scent.
 @tree-dog
 Nel 1709 John Lawson racconta di cani americani che inseguono l'orso e abbaiano finché sale su un albero.
 In 1709 John Lawson tells of American dogs that chase the bear and bark until it climbs a tree.
@@ -154,11 +154,11 @@ In 1672 Nicolas Denys describes dogs of Acadia, now eastern Canada, trained to l
 Un piccolo spaniel dorme sul letto nella Venere di Urbino di Tiziano, del 1538.
 A small spaniel sleeps on the bed in Titian's Venus of Urbino, of 1538.
 @dalmatian
-Nel 1375 un vescovo di Đakovo, in Croazia, avrebbe descritto un cane bianco a macchie nere della Dalmazia. Il documento è citato da altri, non l'abbiamo letto.
-In 1375 a bishop of Đakovo, in Croatia, is said to have described a white dog of Dalmatia with black spots. The document is quoted by others; we have not read it.
+La prima immagine nota è in una pala d'altare di Veli Lošinj, in Croazia, dipinta fra il 1600 e il 1630. La prima descrizione scritta è del 1719.
+The first known image is in an altarpiece at Veli Lošinj, in Croatia, painted between 1600 and 1630. The first written description is of 1719.
 @newfoundland
-Il cane di Terranova è nominato nel 1766 nel diario del naturalista Joseph Banks.
-The Newfoundland dog is named in 1766 in the journal of the naturalist Joseph Banks.
+Nel 1766 il naturalista Joseph Banks scrive che i cani di Terranova sono famosi, ma che non ha trovato una razza distinta: quasi tutti erano incroci con il mastino.
+In 1766 the naturalist Joseph Banks writes that the dogs of Newfoundland are famous, but that he found no distinct breed: nearly all were crossed with mastiffs.
 @mastiff-britain
 Verso il 400 il poeta Claudiano parla di cani britannici capaci di spezzare il collo ai tori.
 About 400 the poet Claudian speaks of British dogs able to break the necks of bulls.
@@ -172,10 +172,10 @@ An English letter of 1631 or 1632 asks for bulldogs, used for bull-baiting.
 Nel 1387 Gaston Phébus parla dei cani dei macellai, che aiutano a condurre il bestiame.
 In 1387 Gaston Phébus speaks of butchers' dogs, which help to bring in the cattle.
 @pinscher
-Il pinscher a pelo liscio è nominato in Germania nel 1836. Fonti più vecchie quasi non ne parlano.
-The smooth-haired pinscher is named in Germany in 1836. Older sources barely mention it.
--La fonte è tedesca: per la Danimarca e la Svezia non ne abbiamo trovata una più antica.
--The source is German: we found no older one for Denmark and Sweden.
+Un «Pinscherhund» è raffigurato in un libro tedesco del 1834, e nel 1836 il pinscher a pelo liscio è descritto. Fonti più vecchie quasi non ne parlano.
+A "Pinscherhund" is pictured in a German book of 1834, and in 1836 the smooth-haired pinscher is described. Older sources barely mention it.
+-La fonte è tedesca: per questa razza non ne abbiamo trovata una del posto.
+-The source is German: for this breed we found none from its own area.
 @small-griffon
 Nel ritratto dei coniugi Arnolfini di van Eyck, del 1434, c'è un cagnolino a pelo ruvido.
 In van Eyck's Arnolfini Portrait, of 1434, there is a small rough-haired dog.
@@ -222,8 +222,8 @@ At Shuwaymis and Jubbah, in northern Arabia, rock engravings show hunting dogs w
 In Egitto disegni e modelli della XII dinastia, prima del 1800 a.C. circa, mostrano cani simili al Basenji.
 In Egypt drawings and models of the Twelfth Dynasty, before about 1800 BC, show Basenji-like dogs.
 @village-africa
-A Merimde, in Egitto, vivevano cani già prima del 4100 a.C. A sud del Sahara sono arrivati più tardi.
-At Merimde, in Egypt, dogs were living before 4100 BC. South of the Sahara they arrived later.
+A Merimde, in Egitto, vivevano cani già prima del 4500 a.C. Ossa ancora più vecchie, da Nabta Playa, potrebbero essere di sciacallo. A sud del Sahara i cani sono arrivati più tardi.
+At Merimde, in Egypt, dogs were living before 4500 BC. Even older bones, from Nabta Playa, may be of jackals. South of the Sahara dogs arrived later.
 @dingo
 Le ossa di dingo più antiche datate in Australia hanno circa 3.200 anni e vengono dalla grotta di Madura.
 The oldest dated dingo bones in Australia are about 3,200 years old and come from Madura Cave.

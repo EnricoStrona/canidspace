@@ -93,3 +93,13 @@
 .glossary dd {
   margin: 0;
 }
+
+/* La prima testimonianza non è l'inizio: oltre quel punto la barra sfuma. */
+.profile-text .meter {
+  display: flex;
+}
+
+.profile-text .meter i {
+  width: 14%;
+  opacity: 0.7;
+}

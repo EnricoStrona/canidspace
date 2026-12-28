@@ -8,40 +8,79 @@
 |---|---|---|
 | Position on the plane | Genetic relatedness between entries | Computed from public genotypes |
 | Cloud radius | Diversity inside the population (heterozygosity) | Computed |
-| Height | Age in years, on a logarithmic scale | Age of the dog type from historical or archaeological sources for 250 entries, from DNA for 15, year the breed was made for 97, **assumed** for 12 |
+| Height | Age in years, on a logarithmic scale | Age of the dog type from historical or archaeological sources for 252 entries (first evidence, not the beginning), from DNA for 20, year the breed was made for 99, **assumed** for 3 |
 
 374 entries: 315 computed on at least 3 animals, 49 computed on 1 or 2 animals ("uncertain"), 10 with no data, placed by hand ("estimate"): Arabian, Indian, Himalayan, Arctic, north-western, Mexican and eastern wolves, New Guinea singing dog, Jack Russell Terrier, Labradoodle.
 
 ## Height: age in years
 
-Ages run from 37 years (Labradoodle) to about 25,000 (living wolves), so a plain scale would flatten all modern breeds into one sheet. Height is therefore the logarithm of the age: `(ln age − ln 15) / (ln 40,000 − ln 15)`. Rising by the same distance multiplies the age by the same number; two ticks of the axis are a factor of ten.
+Ages run from 37 years (Labradoodle) to about 100,000 (Indian and Himalayan wolves), so a plain scale would flatten all modern breeds into one sheet. Height is therefore the logarithm of the age: `(ln age − ln 15) / (ln 120,000 − ln 15)`. Rising by the same distance multiplies the age by the same number; two ticks of the axis are a factor of ten.
 
-The age is that of the **type of dog** a breed belongs to, not the date on which a kennel club recognised it. Until version 1.7.0 club dates decided the height of many breeds. That was wrong: it put the Maremmano at 102 years and the Greyhound at 150. Club dates are now shown in the profile only. The age is one of four kinds:
+**The date of a source is not the beginning of a breed.** A text, a picture or a bone says that this type of dog already existed then. When it began is a separate question, and for most breeds nobody knows. So each of the 252 profiles built on a type gives three dates, kept apart:
 
-- **Age of the type** (250): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself, when it is older or when no source for the type fits. One rule for all: where a source for the type exists it gives the age even if the link with the breed is weak, and the profile says that it is weak and gives the first trace of the breed itself apart. Until version 1.13.0 ten entries did not follow it, among them Basenji, Borzoi, Whippet and Dogue de Bordeaux. It is a **minimum**: a type is older than its first description. "Oldest possible" in the table is our own estimate of an upper limit and does not affect the height.
-- **Estimate from DNA** (15): only for populations that are not a type made by people. Living wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329), maternal DNA only; [Silva et al. 2020](https://doi.org/10.1098/rspb.2020.1206) give about 36,000 for Eurasian wolves from whole genomes); village dogs of Asia and the Middle East 11,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)); European village dogs 4,000, the age from which the European population has been stable ([Botigué et al. 2026](https://doi.org/10.1038/s41586-026-11383-w)).
-- **Year the breed was made** (97): one rule for all. The year counts when a breed was made from known crosses, was rebuilt from few dogs or from other breeds, or was formed on another continent from imported dogs, *and* a date for this was found. Otherwise the age of the type is used. Many years are rounded: a decade counts from its first year, "mid-19th century" is 1850. The profile gives the certainty of the year. They come mostly from English Wikipedia articles.
-- **Assumed** (12): no source gives an age. Carolina Dog 500 years, Zerdava and Çatalburun 150, Hällefors Elkhound 60. The Indian and the Himalayan wolf are also here: they are much older than the other wolves (maternal lineages 200,000 to 700,000 years apart, and at the base of the others by genome, [Hennelly et al. 2021](https://doi.org/10.1111/mec.16127)), Loog et al. left them out of the dating, and they are drawn at 25,000 years only for simplicity. The same holds for the Mexican and the eastern wolf, not covered by that study, and for the wolves of Tajikistan, at the edge of its regions. Three breeds have no year of their own in any source we found and take a value close to that of a related breed: Miniature Bull Terrier 175 (Bull Terrier), Teddy Roosevelt Terrier 105 (Rat Terrier), Grand Anglo-Français Tricolore 150 (its white and orange sister breed).
+1. **First evidence**: the oldest source found for this type of dog. This is the height of the cloud, and it is a minimum.
+2. **Origin**: unknown for 242 entries. For 10 a study dates the split of the lineage, or a minimum for it; the profile gives the figure and says that it is a split (see below).
+3. **Modern breed**: the year of the first standard, club, stud book or registration, found for 234 of the 252. The kind of event is always named.
+
+On the map a soft light rises from each of these clouds and fades: the type is older than the height shown, by an unknown amount. All lights have the same length, which is not a date. The 99 breeds whose making is dated have no light.
+
+The type counts, not the date on which a kennel club recognised the breed. Until version 1.7.0 club dates decided the height of many breeds. That was wrong: it put the Maremmano at 102 years and the Greyhound at 150. The age is one of four kinds:
+
+- **First evidence of the type** (252): the oldest source we found that describes this type of dog, with the same work and, where stated, the same look or region; or the first record of the breed itself, when it is older or when no source for the type fits. One rule for all: where a source for the type exists it gives the age even if the link with the breed is weak, and the profile says that it is weak and gives the first trace of the breed itself apart. Until version 1.13.0 ten entries did not follow it, among them Basenji, Borzoi, Whippet and Dogue de Bordeaux. It is a **minimum**: a type is older than its first description. "Oldest possible" in the table is our own estimate of an upper limit and does not affect the height.
+- **Estimate from DNA** (20): only for populations that are not a type made by people. These are splits between populations, and the studies use different clocks, so they are not strictly comparable.
+  - Northern wolves, about 25,000 years, interval 14,000 to 33,000 ([Loog et al. 2020](https://doi.org/10.1111/mec.15329), maternal DNA only; [Silva et al. 2020](https://doi.org/10.1098/rspb.2020.1206) give about 36,000 for Eurasian wolves from whole genomes). The Mexican wolf belongs to the same northern lineage ([Fan et al. 2016](https://doi.org/10.1101/gr.197517.115)), and so do the wolves of Central Asia ([Hennelly et al. 2025](https://doi.org/10.1038/s42003-025-09379-9)).
+  - Indian and Himalayan wolves, more than 100,000 years (Hennelly et al. 2025, whole genomes). Loog et al. had left them out.
+  - Eastern wolf, about 67,000 years, with a very wide interval, 20,000 to 281,000 ([Vilaça et al. 2023](https://doi.org/10.1093/molbev/msad055)).
+  - Village dogs of Asia and the Middle East 11,000 ([Bergström et al. 2020](https://doi.org/10.1126/science.aba9572)); European village dogs 4,000, the age from which the European population has been stable ([Botigué et al. 2026](https://doi.org/10.1038/s41586-026-11383-w)).
+- **Year the breed was made** (99): one rule for all. The year counts when a breed was made from known crosses, was rebuilt from few dogs or from other breeds, or was formed on another continent from imported dogs, *and* a date for this was found. Otherwise the age of the type is used. Many years are rounded: a decade counts from its first year, "mid-19th century" is 1850. The profile gives the certainty of the year. They come mostly from English Wikipedia articles.
+- **Assumed** (3): no source gives an age. Carolina Dog 500 years, Zerdava 150, Grand Anglo-Français Tricolore 150 (the value of its white and orange sister breed).
 
 **The split of a lineage is not the age of a type.** Until version 1.11.0 some breeds took their age from a genetic split: 8,300 years for Chow Chow, Akita and Shar-Pei, about 6,000 for the Tibetan Mastiff, 8,300 for the dingo. This was wrong for two reasons. The split says when two populations separated, not when a dog had that work or shape. And reading the papers again, [Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9) date only the Chow Chow, from 9 dogs, and [Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982) give no date for the Japanese, Taiwanese, Thai and Balinese dogs. These entries now follow the same rule as all the others, so several are lower than before: the Tibetan Mastiff stands at Marco Polo, about 1298. Sled dogs keep their 9,500 years, because at Zhokhov there are dogs together with sled parts.
 
-**Documented late does not mean recent.** A breed can stand low because nobody described it earlier, while its genetic branch has long been separate. This is the case of the Basenji in central Africa, described only from 1617. The atlas marks such branches with a light that rises from the cloud and fades. It never reaches a date and does not change the height. `analysis/separate_lineages.py` applies the same two rules to all entries and writes `analysis/lineages.tsv` (24 entries):
+**Documented late does not mean recent.** A breed can stand low because nobody described it earlier, while its genetic branch has long been separate. This is the case of the Basenji in central Africa, described only from 1617. The profile says so under *Origin*; the height does not change. `analysis/separate_lineages.py` applies the same two rules to all entries and writes `analysis/lineages.tsv` (24 entries):
 
 - *published* (14): highly divergent in the trees of [vonHoldt et al. 2010](https://doi.org/10.1038/nature08837) or among the 14 breeds of [Larson et al. 2012](https://doi.org/10.1073/pnas.1203005109). The New Guinea singing dog is one of them: the atlas has no DNA of its own for it, so here the studies are the only evidence. The dingo rests on one dog in our data. One breed of the vonHoldt list is left out, the American Eskimo Dog: it was made about 1900 from German spitz dogs, and in our data it is not separate (rank 80 of 357).
 - *our data only* (10): traditional types with at least 3 dogs that share no more DNA with 188 European breeds, measured from the wolves, than the Samoyed does. The Samoyed is the published breed with the highest value except the Finnish Spitz, which in our data is less separate. Little sharing can also come from wolf ancestry, and chip markers were chosen in European breeds, so these are marked as less certain. The limit is a convention: the values run on without a gap. Azawakh, Tibetan Spaniel and Central Asian Shepherd are just inside it, Sarabi and Lhasa Apso just outside.
 
-Separate does not mean older. Larson et al. conclude that these breeds look distinct because they were isolated and mixed little, not because they are closer to the first dogs. Published dates of the splits are quoted in the profiles only: Basenji and Boxer branches about 12,100 years (10,900 to 13,100, [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016)), which depends on the assumed mutation rate; [Liu et al. 2018](https://doi.org/10.1093/molbev/msx258) put the ancestors of Nigerian dogs in Africa about 14,000 years ago, while [Bergström et al. 2020](https://doi.org/10.1126/science.aba9572) derive sub-Saharan dogs from the Levant of about 7,000 years ago.
+Separate does not mean older. Larson et al. conclude that these breeds look distinct because they were isolated and mixed little, not because they are closer to the first dogs.
+
+**Studies that date an origin.** Read in full, except Botigué et al. A split between two lineages is not the birth of a breed, so these figures appear in the profiles only and never set a height:
+
+| Study | What it dates | Caution |
+|---|---|---|
+| [Yang et al. 2017](https://doi.org/10.1186/s12864-017-3525-9) | Chow Chow from Chinese indigenous dogs, about 8,300 years | 9 dogs; the same model puts the dog-wolf split at 31,700 years |
+| [Ahn et al. 2023](https://doi.org/10.1016/j.isci.2023.106982) | Tibetan Mastiff, about 6,000 years | about 13,900 if the dog-wolf split is set at 35,000 years instead of 15,000 |
+| [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) | Basenji from Boxer, about 12,100 years (10,900 to 13,100) | depends on the assumed mutation rate |
+| [Zhang et al. 2020](https://doi.org/10.1038/s41467-020-14515-6) | Dingo from Indonesian village dogs, about 8,300 years (5,400 to 11,200) | bones in Australia are about 3,300 years old: the split may predate the arrival |
+| [Bergström et al. 2020](https://doi.org/10.1126/science.aba9572) | Five dog lineages already distinct at least 10,900 years ago, among them that of the New Guinea singing dog | a minimum shared by all five, not a date of its own |
+| [Sinding et al. 2020](https://doi.org/10.1126/science.aaz8599) | Sled dogs, continuity for at least 9,500 years; Greenland dogs isolated for about 850 | strongest for the Greenland dog; Husky and Malamute are more mixed |
+| [Smith et al. 2024](https://doi.org/10.1093/gbe/evae190) | Two modern Arctic lineages, about 12,800 years | a split between lineages, not the birth of the Husky |
+| [Botigué et al. 2026](https://doi.org/10.1038/s41586-026-11383-w) | Precursors of today's European lineages, from about 1,000 years ago | abstract and press text only |
+
+The age of ancient American dogs is not used for Chihuahua, Xoloitzcuintle, Peruvian hairless dog or Carolina Dog: European dogs replaced the pre-Columbian ones almost completely ([Ní Leathlobhair et al. 2018](https://doi.org/10.1126/science.aao4776)).
 
 **The Basenji.** Up to version 1.13.0 the atlas had it at 1843, a painting made in Europe. That was wrong. Andrew Battell, a captive in Angola and Loango about 1600, described small prick-eared hunting dogs, "red and dun", that cannot bark and wear wooden clappers; the text came out in 1617 ([Ravenstein's edition of 1901](https://archive.org/details/strangeadventure00battrich), p. 55-56 and 74). Basenji-like dogs are also depicted in Egypt from the Twelfth Dynasty ([Edwards et al. 2021](https://doi.org/10.1186/s12864-021-07493-6), citing another work; we have not checked the images). By the rule above the type stands at about 1800 BC, the end of that dynasty. This is a likeness in images and the link is marked weak: no study shows that the Basenji descends from the dogs of Egypt.
 
 **The Canaan Dog** stands at about 6000 BC for rock engravings of hunting dogs at Shuwaymis and Jubbah, in Arabia ([Guagnin et al. 2017](https://doi.org/10.1016/j.jaa.2017.10.003)). The authors see a close resemblance, date the engravings from their context to the 7th and possibly the 8th millennium BC, and leave open where those dogs came from. The link is marked weak.
 
-**Entry-by-entry check.** For version 1.14.0 all 374 entries, not a sample, were compared with their stated source by a second Claude agent that had not done the work: 336 confirmed, 24 to correct, 14 that could not be verified. We re-read the sources of the main corrections and applied 23; for the Thai Ridgeback the chapter cited does support the date already given, so it stays. Of the 14, six were already declared as assumptions, six became so, the Shiloh Shepherd has a new source, and the Prague Ratter keeps a source marked as weak. "Confirmed" means that the source says what the atlas reports, not that descent is proven. Some studies could be read only as abstracts, and some originals only through Wikipedia. No human expert has reviewed the atlas yet.
+**Entry-by-entry check.** A second Claude agent that had not done the work compared all 374 entries, not a sample, with their stated source, and then read the sources themselves in full wherever they could be opened. The second reading led to 36 corrections, applied in version 1.15.0; 23 change a height. Dropped because no text of the time supports them: the Dalmatian in 1375 (now an altarpiece of 1600-1630), the Prague Ratter in 1377 and the Polish Greyhound in 1250. No human expert has reviewed the atlas yet.
+
+Texts that could not be opened, and the entries that rest on them:
+
+| Text | Entries |
+|---|---|
+| Botigué et al. 2026, full article | European village dog, Dachshund; remarks on Greyhound and Galgo |
+| Clutton-Brock 1989 and 2001 (Tell Brak), Allsen 2006 | Saluki, Afghan Hound, Azawakh, Sloughi, Tazi, Zağar |
+| Johnson 1919, on the lost amphora with the word "Melita" | Maltese |
+| Götz 1834 and Reichenbach 1836, original volumes (passages transcribed on a breeder's site) | Pinscher, Schnauzer and relatives |
+| Statutes of Ribacôa, original text (cited by a study of 2023) | Podengo, small Podengo, Ibizan Hound |
+
+Gotland Hound and Kintamani also rest on modern sources only, and so do most of the years a breed was made and many dates of modern breeds, which come from Wikipedia, club pages or studies.
 
 **Two separate certainties.** Each entry with the age of a type has two. The profile puts them in words, under *Documented* and *Hypothesis*; the values are in the exported data:
 
 1. *How well the source describes this type of dog* (well, in part, poorly): work, shape and region.
-2. *Continuity up to today's breed*: `dna`, supported by ancient DNA for the last part of the way, with the number of years (8 entries); `plausible`, same work and region, not proven (135); `weak`, little evidence, a source from another region, or a line known to be broken or remade (107).
+2. *Continuity up to today's breed*: `dna`, supported by ancient DNA for the last part of the way, with the number of years (8 entries); `plausible`, same work and region, not proven (137); `weak`, little evidence, a source from another region, or a line known to be broken or remade (107).
 
 Where the source gives only the name or the work and not the look, as for terriers, British shepherd dogs or bulldogs, the first certainty is at most "in part".
 
@@ -54,7 +93,7 @@ Ancient DNA supports the sled dogs, above all the Greenland dog ([Sinding et al.
 |---|---|---|---|---|
 | [Sled dogs of Zhokhov, Arctic Siberia, about 7500 BC](https://doi.org/10.1126/science.aaz8599) | 4 | 9,525 | 12,000 | clear |
 | [Hunting dogs engraved at Shuwaymis and Jubbah, Arabia, before about 6000 BC](https://doi.org/10.1016/j.jaa.2017.10.003) | 1 | 8,025 | 10,000 | partial |
-| [Dogs of Merimde, Egypt, before 4100 BC](https://en.wikipedia.org/wiki/African_village_dog) | 1 | 6,125 | 7,000 | partial |
+| [Dogs of Merimde, Egypt, before 4500 BC](https://doi.org/10.1080/0067270X.2015.1006441) | 1 | 6,525 | 7,000 | partial |
 | [Dogs of Nanguanli, Taiwan, about 2850 BC](https://press-files.anu.edu.au/downloads/press/n2320/html/ch15.xhtml) | 1 | 4,875 | 7,000 | partial |
 | [Slender running dogs in Syria and in Egyptian tombs, about 2000 BC](https://en.wikipedia.org/wiki/Saluki) | 6 | 4,025 | 6,000 | partial |
 | [Basenji-like dogs in Egypt, Twelfth Dynasty, before about 1800 BC](https://doi.org/10.1186/s12864-021-07493-6) | 1 | 3,825 | 5,200 | partial |
@@ -74,18 +113,17 @@ Ancient DNA supports the sled dogs, above all the Greenland dog ([Sinding et al.
 | [Guard dogs in Han dynasty tombs, by AD 220](https://www.cambridge.org/core/product/79DDAB4B90A4B3AED24AC88C34E4AC4C/core-reader) | 2 | 1,806 | 4,700 | partial |
 | [Greyhounds in Han reliefs of Shandong, by AD 220](https://www.cambridge.org/core/product/79DDAB4B90A4B3AED24AC88C34E4AC4C/core-reader) | 1 | 1,806 | 3,000 | partial |
 | [British dogs that break the necks of bulls, in Claudian, about 400](https://www.gutenberg.org/ebooks/51444) | 1 | 1,626 | 2,400 | partial |
+| [Hairless dogs on pottery of the coast of Peru, by AD 600](https://doi.org/10.1016/j.jaa.2026.101767) | 1 | 1,426 | 3,500 | partial |
 | [Terracotta dogs (haniwa) of Japan, 5th-6th century](https://www.brooklynmuseum.org/opencollection/objects/127093) | 6 | 1,426 | 3,000 | partial |
 | [Two tiny dogs given to the Tang court in 624](https://archive.org/details/dogsofchinajapan00coll) | 4 | 1,402 | 2,200 | partial |
 | [Catch dogs for boar, bear and bull in the law of the Alamans, about 730](https://archive.org/details/legesalamannoru00lehmgoog) | 5 | 1,296 | 2,400 | partial |
 | ['spurihunt', the dog that follows the trail on a leash in the law of the Bavarians, about 748](https://legit.germ-ling.uni-bamberg.de/passages/170) | 1 | 1,278 | 2,000 | partial |
 | ['bibarhunt', the dog that hunts underground in the law of the Bavarians, about 748](https://legit.germ-ling.uni-bamberg.de/passages/171) | 0 | 1,278 | 2,000 | poor |
-| [Hairless dogs at Castillo de Huarmey, at least 1,200 years ago](https://fas.dartmouth.edu/news/2026/05/peruvian-hairless-dogs-discovered-ancient-site) | 1 | 1,200 | 3,500 | partial |
-| [Podengo named in the charter of Guarda, Portugal, 1199](https://observador.pt/especiais/como-os-caes-chegaram-a-portugal/) | 3 | 827 | 2,500 | partial |
+| [Podengo in the town statutes of Ribacôa, Portugal, 1209-1237](https://www.ull.es/revistas/index.php/cemyr/article/view/16a) | 3 | 789 | 2,500 | partial |
 | [Partridge dogs that 'set' game, described by Albertus Magnus, about 1260](https://archive.org/details/pointerhispredec00arkw) | 11 | 766 | 1,300 | clear |
 | [Shepherd dog in the medieval Welsh laws, manuscript of about 1285](https://archive.org/details/welshmedievallaw00howeuoft) | 8 | 741 | 1,080 | partial |
 | [Tibetan mastiffs described by Marco Polo, about 1298](https://gutenberg.org/ebooks/12410) | 1 | 728 | 6,000 | clear |
 | [Sleuth-hound tracking Robert Bruce in Barbour's poem, 1375](https://www.gutenberg.org/ebooks/44292) | 1 | 651 | 1,300 | partial |
-| [White dog of Dalmatia with black spots described by the Bishop of Đakovo, 1375](https://en.wikipedia.org/wiki/Dalmatian_(dog)) | 1 | 651 | 1,000 | partial |
 | [Shepherd's dog that stops the sheep, described by Jean de Brie, 1379](https://archive.org/details/lebonbergeroulev00brie) | 25 | 647 | 2,400 | partial |
 | [Spaniels taught to couch for netting partridge, Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 4 | 639 | 1,000 | partial |
 | ['hound for the hawk' or spaniel from Spain, described by Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 11 | 639 | 1,300 | clear |
@@ -97,17 +135,18 @@ Ancient DNA supports the sled dogs, above all the Greenland dog ([Sinding et al.
 | [The word "Spitzhund" appears in 1450, as an insult](https://archive.org/details/geschichteundbes2beck) | 6 | 576 | 2,000 | poor |
 | [Small dogs of the Aztecs mentioned by Hernán Cortés, 1520](https://en.wikipedia.org/wiki/Chihuahua_(dog)) | 1 | 506 | 1,520 | partial |
 | [Toy spaniel in Titian's Venus of Urbino, 1538](https://en.wikipedia.org/wiki/King_Charles_Spaniel) | 1 | 488 | 1,000 | partial |
+| [Scent hounds in the hunt of Vasili III, Herberstein, 1549](https://archive.org/details/notesuponrussiab02herbuoft) | 1 | 477 | 1,000 | partial |
 | [Scandinavian elk-hunting dogs described by Olaus Magnus, 1555](https://distantreader.org/stacks/earlyprint/txt/B26436.txt) | 9 | 471 | 3,000 | partial |
-| ['gonchie' hounds in a decree of Ivan the Terrible, 1558](https://ru.wikipedia.org/wiki/Гончие_собаки) | 1 | 468 | 1,000 | partial |
 | [Earth-going bassets of Flanders and Artois described by Jacques du Fouilloux, 1561](https://archive.org/details/lavnerie00fouigoog) | 4 | 465 | 1,000 | clear |
 | [Curly-coated water dog described by John Caius, 1570](https://gutenberg.org/ebooks/27050) | 6 | 456 | 2,000 | clear |
 | [Scent hounds brought to Sweden by returning soldiers, from 1611](https://www.skk.se/en/nku-home/nordic-dog-breeds/sweden/smaland-hound) | 1 | 415 | 1,000 | poor |
+| [Spotted dog in the altarpiece of Veli Lošinj, 1600-1630](https://www.fci.be/Nomenclature/Standards/153g06-en.pdf) | 1 | 396 | 1,000 | partial |
 | [Bulldogs requested in the letter of Prestwich Eaton, 1631-32](https://en.wikipedia.org/wiki/Bulldog) | 1 | 395 | 1,000 | partial |
 | [Dogs of Acadia trained to lure ducks and fetch them, Nicolas Denys, 1672](https://archive.org/details/descriptionnatur00deny) | 1 | 354 | 1,000 | partial |
 | [American dogs that trail a bear and bark until it trees, John Lawson, 1709](https://www.gutenberg.org/ebooks/1838) | 3 | 317 | 1,000 | partial |
 | [Small Tibetan lion dogs sent to the Qing emperors, by 1722](https://archive.org/details/dogsofchinajapan00coll) | 3 | 304 | 1,500 | poor |
 | [Newfoundland dog in the journal of Joseph Banks, 1766](https://en.wikipedia.org/wiki/Newfoundland_dog) | 1 | 260 | 500 | partial |
-| [Smooth-haired Pinscher named by Reichenbach, 1836](https://en.wikipedia.org/wiki/German_Pinscher) | 6 | 190 | 1,000 | partial |
+| ["Pinscherhund" pictured by Götz, 1834, and described by Reichenbach, 1836](https://www.wallenfels-pinscher.de/historie.html) | 7 | 192 | 1,000 | partial |
 | [Swiss farm dog described by Tschudi, 1853](https://archive.org/details/10430809bsb) | 4 | 173 | 2,000 | clear |
 <!-- /types:en -->
 
@@ -149,7 +188,7 @@ The base of an outline is the first evidence found. The top is the "oldest possi
 
 The dashed ovoid beside the wolves is a drawing, not an entry. No published genome has been identified as the direct ancestor of dogs and wolves, and the ancient wolves analysed by [Bergström et al. 2022](https://doi.org/10.1038/s41586-022-04824-9) are not direct ancestors of dogs. It therefore has no distances, closest entries or links and is not in the exported data. Its position on the plane is symbolic. Its height is on the age scale: the ovoid is widest at 30,000 years, within the 25,000 to 33,000 favoured by [Koch et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234), and spans 15,000 to 40,000, where most point estimates fall; the full interval of Koch et al. is wider, 16,000 to 64,000. That span is the uncertainty of the date, not the lifetime of the population.
 
-It is only a little above the wolves, and this is expected. The 25,000 years of the wolves are not the age of the species, which is far older, but the time when living wolf populations began to separate from a common population. [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) found that the wolf lineage went through a sharp bottleneck soon after it diverged from dogs, so the two events should be close, with the ancestor slightly older. The lower part of the ovoid falls below the wolves only because the dates come from different studies with different calibrations; it does not mean that the ancestor may be younger than the wolves drawn here.
+It is only a little above most wolves, and this is expected. The 25,000 years of the northern wolves are not the age of the species, which is far older, but the time when living wolf populations began to separate from a common population. [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) found that the wolf lineage went through a sharp bottleneck soon after it diverged from dogs, so the two events should be close, with the ancestor slightly older. The lower part of the ovoid falls below the wolves only because the dates come from different studies with different calibrations; it does not mean that the ancestor may be younger than those wolves. The Indian, Himalayan and eastern wolves stand higher because their branches left the other wolves earlier than the dogs did.
 
 ## Data
 
@@ -220,7 +259,7 @@ Everything else is dashed and *not confirmed*: links published by other studies 
 - Similarity between Asian or African breeds and wolves partly reflects the absence of European-breed ancestry, not recent crossing.
 - Breed names follow the source studies; a few dogs represent a whole breed.
 - Countries of origin are descriptive texts, not results. For 244 breeds added in this version they were checked against kennel-club documents and papers: 234 have a source, 10 do not and say "origin not verified" (`analysis/origins_checked.tsv`, one source per row). The fci.be site could not be reached, so FCI origins were read in the publications of its Romanian and French member clubs. For the 120 entries of the first version both origin and period were checked: 1 origin and 6 periods have no source and say "not verified" (`analysis/first_version_checked.tsv`). "Period not verified" marks missing dates.
-- **Checking the ages.** For version 1.12.0 a second AI agent that had not done the work compared the ages with their sources, and its corrections were applied. This is not a peer review by human experts. It could not recheck: Oppian, the Shoku Nihongi, the coins of Segesta, the haniwa figures, Alfonso XI's Libro de la Montería, Cortés, the decree of 1558, the original letter of the bishop of Đakovo, the paintings of Titian, Carpaccio, Mantegna and van Eyck, the books of Clutton-Brock and Allsen, the full text of Botigué et al. 2026, and the page on the Shiloh Shepherd. Wikipedia pages were compared with the year used, not with the sources they cite.
+- **Checking the ages.** Done by a second AI agent, not by human experts: see *Entry-by-entry check*, with the list of texts that could not be opened.
 
 ---
 
@@ -238,7 +277,7 @@ Sono scritti per educatori cinofili, non per genetisti. Ogni scheda dice, in que
 
 - **Posizione sul piano:** parentela genetica, calcolata da genotipi pubblici.
 - **Raggio della nube:** diversità interna (eterozigosi), calcolata. Più la nube è larga, più la popolazione è varia.
-- **Altezza:** età in anni, su scala logaritmica. Per 250 voci è l'età del tipo di cane da fonti storiche o archeologiche, per 15 una stima dal DNA, per 97 l'anno di creazione, per 12 un'**ipotesi**.
+- **Altezza:** età in anni, su scala logaritmica. Per 252 voci è la prima testimonianza del tipo di cane (non il suo inizio), per 20 una stima dal DNA, per 99 l'anno di creazione, per 3 un'**ipotesi**.
 
 374 voci: 315 calcolate su almeno 3 animali, 49 su 1 o 2 ("incerte"), 10 senza dati e messe a mano ("stima").
 
@@ -261,34 +300,69 @@ Sulle stesse 110 voci, le 5 razze più affini che restano fra le 5 più vicine s
 
 ## L'altezza: età in anni
 
-Le età vanno dai 37 anni del Labradoodle ai circa 25.000 dei lupi di oggi. Su una scala normale tutte le razze moderne sarebbero schiacciate in un solo strato, quindi l'altezza è il logaritmo dell'età: salire della stessa distanza moltiplica l'età per lo stesso numero, e ogni due tacche l'età diventa dieci volte più grande.
+Le età vanno dai 37 anni del Labradoodle ai circa 100.000 dei lupi indiano e himalayano. Su una scala normale tutte le razze moderne sarebbero schiacciate in un solo strato, quindi l'altezza è il logaritmo dell'età: salire della stessa distanza moltiplica l'età per lo stesso numero, e ogni due tacche l'età diventa dieci volte più grande.
 
-L'età è quella del **tipo di cane** a cui la razza appartiene, non la data in cui un registro come ENCI o FCI l'ha riconosciuta. Fino alla versione 1.7.0 quelle date decidevano l'altezza di molte razze. Era sbagliato: il Maremmano risultava di 102 anni e il Greyhound di 150. Ora le date dei registri si leggono solo nella scheda. L'età è di quattro tipi:
+**La data di una fonte non è l'inizio di una razza.** Un testo, un'immagine o un osso dicono che in quel momento quel tipo di cane esisteva già. Quando sia cominciato è un'altra domanda, e per quasi tutte le razze nessuno lo sa. Le 252 schede basate su un tipo danno quindi tre date distinte:
 
-- **Età del tipo** (250 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, se è più antica o se nessuna fonte del tipo è adatta. Una regola sola per tutte: se esiste una fonte del tipo, dà l'età anche quando il legame con la razza è debole; la scheda lo dice e riporta a parte la prima traccia della razza. Fino alla versione 1.13.0 dieci voci non la seguivano, fra cui Basenji, Borzoi, Whippet e Dogue de Bordeaux. È un'età **minima**: un tipo è più antico della sua prima descrizione. "Al massimo", nella tabella, è una nostra stima del limite superiore e non cambia l'altezza.
-- **Stima dal DNA** (15 voci): solo per popolazioni che non sono un tipo creato dall'uomo, cioè lupi e cani di villaggio. Le fonti sono nella sezione inglese.
-- **Anno di creazione** (97 voci): una regola sola per tutte. L'anno conta quando una razza è nata da incroci noti, è stata ricostruita da pochi cani o da altre razze, o si è formata in un altro continente da cani importati, *e* ne abbiamo trovato la data. Altrimenti vale l'età del tipo. Molti anni sono arrotondati: un decennio conta dal primo anno, "metà Ottocento" è il 1850. La scheda dice quanto sono certi.
-- **Ipotesi** (12 voci): nessuna fonte dà un'età. Carolina Dog 500 anni, Zerdava e Çatalburun 150, Hälleforshund 60. Ci sono anche il lupo indiano e quello himalayano: sono linee molto più antiche degli altri lupi ([Hennelly e colleghi, 2021](https://doi.org/10.1111/mec.16127)), lo studio usato per gli altri li ha esclusi, e stanno a 25.000 anni solo per semplicità. Vale anche per il lupo messicano e quello orientale, non compresi in quello studio, e per i lupi del Tagikistan, al confine delle sue regioni. Tre razze non hanno un anno proprio e prendono un valore vicino a quello di una razza affine: Bull Terrier miniatura 175 (Bull Terrier), Teddy Roosevelt Terrier 105 (Rat Terrier), Grand anglo-français tricolore 150 (la razza sorella bianco e arancio).
+1. **Prima testimonianza**: la fonte più antica trovata per quel tipo di cane. È l'altezza della nube, ed è un minimo.
+2. **Origine**: sconosciuta per 242 voci. Per 10 uno studio data la separazione della linea, o un suo minimo; la scheda riporta la cifra e dice che è una separazione (vedi sotto).
+3. **Razza moderna**: l'anno del primo standard, club, libro genealogico o riconoscimento, trovato per 234 delle 252. La scheda dice sempre di quale evento si tratta.
+
+Sulla mappa da ognuna di queste nubi sale una luce che sfuma: il tipo è più antico dell'altezza mostrata, ma non sappiamo di quanto. Le luci sono tutte uguali e la lunghezza non è una data. Le 99 razze di cui si conosce la creazione non hanno la luce.
+
+Conta il tipo, non la data in cui un registro come ENCI o FCI ha riconosciuto la razza. Fino alla versione 1.7.0 quelle date decidevano l'altezza di molte razze. Era sbagliato: il Maremmano risultava di 102 anni e il Greyhound di 150. L'età è di quattro tipi:
+
+- **Prima testimonianza del tipo** (252 voci): la fonte più antica trovata che descrive quel tipo di cane, con lo stesso lavoro e, dove è detto, lo stesso aspetto o la stessa regione; oppure la prima testimonianza della razza, se è più antica o se nessuna fonte del tipo è adatta. Una regola sola per tutte: se esiste una fonte del tipo, dà l'età anche quando il legame con la razza è debole; la scheda lo dice e riporta a parte la prima traccia della razza. Fino alla versione 1.13.0 dieci voci non la seguivano, fra cui Basenji, Borzoi, Whippet e Dogue de Bordeaux. È un'età **minima**: un tipo è più antico della sua prima descrizione. "Al massimo", nella tabella, è una nostra stima del limite superiore e non cambia l'altezza.
+- **Stima dal DNA** (20 voci): solo per popolazioni che non sono un tipo creato dall'uomo, cioè lupi e cani di villaggio. Sono separazioni fra popolazioni, calcolate con orologi diversi, quindi confrontabili solo in modo approssimativo. Lupi del Nord circa 25.000 anni, compresi il messicano e quelli dell'Asia centrale; lupi indiano e himalayano oltre 100.000 ([Hennelly e colleghi, 2025](https://doi.org/10.1038/s42003-025-09379-9)); lupo orientale circa 67.000, con un intervallo molto ampio, da 20.000 a 281.000 ([Vilaça e colleghi, 2023](https://doi.org/10.1093/molbev/msad055)). Le altre fonti sono nella sezione inglese.
+- **Anno di creazione** (99 voci): una regola sola per tutte. L'anno conta quando una razza è nata da incroci noti, è stata ricostruita da pochi cani o da altre razze, o si è formata in un altro continente da cani importati, *e* ne abbiamo trovato la data. Altrimenti vale l'età del tipo. Molti anni sono arrotondati: un decennio conta dal primo anno, "metà Ottocento" è il 1850. La scheda dice quanto sono certi.
+- **Ipotesi** (3 voci): nessuna fonte dà un'età. Carolina Dog 500 anni, Zerdava 150, Grand anglo-français tricolore 150 (il valore della razza sorella bianco e arancio).
 
 **La separazione di una linea non è l'età di un tipo.** Fino alla versione 1.11.0 alcune razze avevano l'età di una separazione genetica: 8.300 anni per Chow Chow, Akita e Shar-Pei, circa 6.000 per il Mastino tibetano. Era sbagliato: la separazione dice quando due popolazioni si sono divise, non quando un cane aveva quel lavoro o quella forma. Inoltre, riletti gli studi, gli 8.300 anni riguardano solo il Chow Chow (9 cani), e per i cani giapponesi, taiwanesi, thailandesi e balinesi non c'è una data. Ora vale la stessa regola per tutti, e alcune voci scendono: il Mastino tibetano sta a Marco Polo, 1298 circa. I cani da slitta restano a 9.500 anni, perché a Zhokhov ci sono cani insieme a parti di slitte.
 
-**Documentato tardi non vuol dire recente.** Una razza può stare in basso perché nessuno l'ha descritta prima, mentre il suo ramo genetico è separato da molto tempo. È il caso del Basenji nell'Africa centrale, descritto solo dal 1617. L'atlante segna questi rami con una luce che sale dalla nube e sfuma: non arriva a una data e non cambia l'altezza. Le stesse due regole valgono per tutte le voci (`analysis/separate_lineages.py`, 24 voci in `analysis/lineages.tsv`):
+**Documentato tardi non vuol dire recente.** Una razza può stare in basso perché nessuno l'ha descritta prima, mentre il suo ramo genetico è separato da molto tempo. È il caso del Basenji nell'Africa centrale, descritto solo dal 1617. La scheda lo dice sotto *Origine*; l'altezza non cambia. Le stesse due regole valgono per tutte le voci (`analysis/separate_lineages.py`, 24 voci in `analysis/lineages.tsv`):
 
 - *secondo studi pubblicati* (14): molto divergenti in [vonHoldt e colleghi, 2010](https://doi.org/10.1038/nature08837) o fra le 14 razze di [Larson e colleghi, 2012](https://doi.org/10.1073/pnas.1203005109). Per il cane canoro della Nuova Guinea non abbiamo DNA nostro e per il dingo un solo cane. Dalla lista di vonHoldt è escluso l'American Eskimo Dog: è nato intorno al 1900 da spitz tedeschi e nei nostri dati non è separato (posto 80 su 357);
 - *solo secondo i nostri dati* (10): tipi tradizionali con almeno 3 cani che hanno in comune con 188 razze europee non più DNA del Samoiedo. È un risultato meno certo: può dipendere anche da antenati lupi e dai marcatori, scelti su razze europee. Il confine è convenzionale, perché i valori scorrono senza un salto: Azawakh, Tibetan Spaniel e Pastore dell'Asia centrale sono appena dentro, Sarabi e Lhasa Apso appena fuori.
 
-Separato non vuol dire più antico: secondo Larson queste razze appaiono distinte perché sono rimaste isolate, non perché siano più vicine ai primi cani. Le date pubblicate delle separazioni compaiono solo nelle schede. Quella del Basenji, circa 12.100 anni ([Freedman e colleghi, 2014](https://doi.org/10.1371/journal.pgen.1004016)), dipende dal ritmo di mutazione supposto.
+Separato non vuol dire più antico: secondo Larson queste razze appaiono distinte perché sono rimaste isolate, non perché siano più vicine ai primi cani.
+
+**Gli studi che datano un'origine.** Li abbiamo letti per intero, tranne Botigué. La separazione fra due linee non è la nascita di una razza: queste cifre compaiono solo nelle schede e non decidono l'altezza.
+
+| Studio | Che cosa data | Cautela |
+|---|---|---|
+| [Yang 2017](https://doi.org/10.1186/s12864-017-3525-9) | Chow Chow dai cani indigeni cinesi, circa 8.300 anni | 9 cani; lo stesso modello mette la separazione cane-lupo a 31.700 anni |
+| [Ahn 2023](https://doi.org/10.1016/j.isci.2023.106982) | Mastino tibetano, circa 6.000 anni | circa 13.900 se la separazione cane-lupo si pone a 35.000 anni invece che a 15.000 |
+| [Freedman 2014](https://doi.org/10.1371/journal.pgen.1004016) | Basenji dal Boxer, circa 12.100 anni (10.900-13.100) | dipende dal ritmo di mutazione supposto |
+| [Zhang 2020](https://doi.org/10.1038/s41467-020-14515-6) | Dingo dai cani di villaggio indonesiani, circa 8.300 anni (5.400-11.200) | le ossa in Australia hanno circa 3.300 anni: la separazione può precedere l'arrivo |
+| [Bergström 2020](https://doi.org/10.1126/science.aba9572) | Cinque linee di cani già distinte almeno 10.900 anni fa, fra cui quella del cane canoro | è un minimo comune alle cinque, non una data propria |
+| [Sinding 2020](https://doi.org/10.1126/science.aaz8599) | Cani da slitta, continuità da almeno 9.500 anni; groenlandesi isolati da circa 850 | vale soprattutto per il groenlandese; Husky e Malamute sono più mescolati |
+| [Smith 2024](https://doi.org/10.1093/gbe/evae190) | Due linee artiche di oggi, circa 12.800 anni | separazione di linee, non nascita dell'Husky |
+| [Botigué 2026](https://doi.org/10.1038/s41586-026-11383-w) | Precursori delle linee europee di oggi, da circa 1.000 anni | letti solo riassunto e comunicato |
+
+L'età dei cani americani antichi non è usata per Chihuahua, Xoloitzcuintle, Cane nudo peruviano e Carolina Dog: i cani europei hanno sostituito quasi del tutto quelli precolombiani ([Ní Leathlobhair 2018](https://doi.org/10.1126/science.aao4776)).
 
 **Il Basenji.** Fino alla versione 1.13.0 l'atlante lo metteva al 1843, un dipinto fatto in Europa: era sbagliato. Andrew Battell, prigioniero in Angola e nel Loango intorno al 1600, descrive piccoli cani da caccia rossicci con le orecchie dritte, che non abbaiano e portano battagli di legno; il testo esce nel 1617. Cani simili al Basenji sono raffigurati anche in Egitto dalla XII dinastia ([Edwards e colleghi, 2021](https://doi.org/10.1186/s12864-021-07493-6), che citano un altro lavoro: le immagini non le abbiamo controllate). Con la regola detta sopra il tipo sta al 1800 a.C. circa, la fine di quella dinastia. È una somiglianza nelle immagini e il legame è segnato come debole: nessuno studio mostra che il Basenji discenda dai cani dell'Egitto.
 
 **Il Cane di Canaan** sta al 6000 a.C. circa per le incisioni di cani da caccia di Shuwaymis e Jubbah, in Arabia ([Guagnin e colleghi, 2017](https://doi.org/10.1016/j.jaa.2017.10.003)). Gli autori notano una forte somiglianza, datano le incisioni dal contesto e non sanno da dove venissero quei cani. Il legame è segnato come debole.
 
-**Controllo voce per voce.** Per la versione 1.14.0 tutte le 374 voci, non un campione, sono state confrontate con la fonte dichiarata da un secondo agente Claude che non aveva fatto il lavoro: 336 confermate, 24 da correggere, 14 non verificabili. Abbiamo riletto le fonti delle correzioni principali e ne abbiamo applicate 23; per il Thai Ridgeback il capitolo citato sostiene la data che c'era già. Delle 14, sei erano già dichiarate ipotesi, sei lo sono diventate, lo Shiloh ha una fonte nuova e il Ratter di Praga resta con una fonte segnata come debole. "Confermata" vuol dire che la fonte dice ciò che l'atlante riporta, non che la discendenza sia dimostrata. Alcuni studi si potevano leggere solo nel riassunto, alcuni originali solo tramite Wikipedia. Nessun esperto umano ha ancora rivisto l'atlante.
+**Controllo voce per voce.** Un secondo agente Claude, che non aveva fatto il lavoro, ha confrontato tutte le 374 voci con la fonte dichiarata e poi ha letto per intero le fonti che si potevano aprire. La seconda lettura ha portato 36 correzioni, applicate nella versione 1.15.0; 23 cambiano l'altezza. Tolte perché nessun testo dell'epoca le sostiene: il Dalmata nel 1375 (ora una pala d'altare del 1600-1630), il Ratter di Praga nel 1377 e il Levriero polacco nel 1250. Nessun esperto umano ha ancora rivisto l'atlante.
+
+Testi che non si sono potuti aprire, e voci che vi si appoggiano:
+
+| Testo | Voci |
+|---|---|
+| Botigué e colleghi 2026, articolo completo | Cane di villaggio europeo, Bassotto; note su Greyhound e Galgo |
+| Clutton-Brock 1989 e 2001 (Tell Brak), Allsen 2006 | Saluki, Levriero afgano, Azawakh, Sloughi, Tazi, Zağar |
+| Johnson 1919, sull'anfora perduta con la parola «Melita» | Maltese |
+| Götz 1834 e Reichenbach 1836, volumi originali (brani trascritti dal sito di un allevamento) | Pinscher, Schnauzer e affini |
+| Statuti di Ribacôa, testo originale (citati da uno studio del 2023) | Podengo, Podengo piccolo, Podenco ibicenco |
+
+Anche Segugio di Gotland e Kintamani si appoggiano solo a fonti moderne, e così la maggior parte degli anni di creazione e molte date delle razze moderne, che vengono da Wikipedia, club o studi.
 
 **Due certezze separate.** Ogni voce con l'età di un tipo ne ha due. La scheda le dice a parole, sotto *Documentato* e *Ipotesi*; i valori sono nei dati esportati:
 
 1. *Quanto la fonte descrive questo tipo di cane* (bene, in parte, poco): lavoro, forma, regione.
-2. *Continuità fino alla razza di oggi*: sostenuta dal DNA antico per l'ultimo tratto, con il numero di anni (8 voci); plausibile, cioè stesso lavoro e stessa regione, ma non dimostrata (135); incerta, con prove scarse, una fonte di un'altra regione o una linea interrotta o ricostruita (107).
+2. *Continuità fino alla razza di oggi*: sostenuta dal DNA antico per l'ultimo tratto, con il numero di anni (8 voci); plausibile, cioè stesso lavoro e stessa regione, ma non dimostrata (137); incerta, con prove scarse, una fonte di un'altra regione o una linea interrotta o ricostruita (107).
 
 Se la fonte dà solo il nome o il lavoro e non l'aspetto, come per terrier, cani da pastore britannici e bulldog, la prima certezza è al massimo "in parte".
 
@@ -301,7 +375,7 @@ Il DNA antico sostiene i cani da slitta, soprattutto quello della Groenlandia, i
 |---|---|---|---|---|
 | [Cani da slitta di Zhokhov, Siberia artica, circa 7500 a.C.](https://doi.org/10.1126/science.aaz8599) | 4 | 9.525 | 12.000 | chiara |
 | [Cani da caccia incisi a Shuwaymis e Jubbah, Arabia, prima del 6000 a.C. circa](https://doi.org/10.1016/j.jaa.2017.10.003) | 1 | 8.025 | 10.000 | parziale |
-| [Cani di Merimde, Egitto, prima del 4100 a.C.](https://en.wikipedia.org/wiki/African_village_dog) | 1 | 6.125 | 7.000 | parziale |
+| [Cani di Merimde, Egitto, prima del 4500 a.C.](https://doi.org/10.1080/0067270X.2015.1006441) | 1 | 6.525 | 7.000 | parziale |
 | [Cani di Nanguanli, Taiwan, circa 2850 a.C.](https://press-files.anu.edu.au/downloads/press/n2320/html/ch15.xhtml) | 1 | 4.875 | 7.000 | parziale |
 | [Cani snelli da corsa in Siria e nelle tombe egizie, circa 2000 a.C.](https://en.wikipedia.org/wiki/Saluki) | 6 | 4.025 | 6.000 | parziale |
 | [Cani simili al Basenji in Egitto, XII dinastia, prima del 1800 a.C. circa](https://doi.org/10.1186/s12864-021-07493-6) | 1 | 3.825 | 5.200 | parziale |
@@ -321,18 +395,17 @@ Il DNA antico sostiene i cani da slitta, soprattutto quello della Groenlandia, i
 | [Cani da guardia nelle tombe Han, entro il 220 d.C.](https://www.cambridge.org/core/product/79DDAB4B90A4B3AED24AC88C34E4AC4C/core-reader) | 2 | 1.806 | 4.700 | parziale |
 | [Levrieri nei rilievi Han dello Shandong, entro il 220 d.C.](https://www.cambridge.org/core/product/79DDAB4B90A4B3AED24AC88C34E4AC4C/core-reader) | 1 | 1.806 | 3.000 | parziale |
 | [Cani britannici che spezzano il collo ai tori, in Claudiano, 400 circa](https://www.gutenberg.org/ebooks/51444) | 1 | 1.626 | 2.400 | parziale |
+| [Cani nudi sulla ceramica della costa del Perù, entro il 600 d.C.](https://doi.org/10.1016/j.jaa.2026.101767) | 1 | 1.426 | 3.500 | parziale |
 | [Cani di terracotta (haniwa) del Giappone, V-VI secolo](https://www.brooklynmuseum.org/opencollection/objects/127093) | 6 | 1.426 | 3.000 | parziale |
 | [Due cani minuscoli donati alla corte Tang nel 624](https://archive.org/details/dogsofchinajapan00coll) | 4 | 1.402 | 2.200 | parziale |
 | [Cani da presa per cinghiali, orsi e tori nella legge degli Alamanni, 730 circa](https://archive.org/details/legesalamannoru00lehmgoog) | 5 | 1.296 | 2.400 | parziale |
 | [«spurihunt», cane che segue la traccia al guinzaglio nella legge dei Bavari, 748 circa](https://legit.germ-ling.uni-bamberg.de/passages/170) | 1 | 1.278 | 2.000 | parziale |
 | [«bibarhunt», cane che caccia sotto terra nella legge dei Bavari, 748 circa](https://legit.germ-ling.uni-bamberg.de/passages/171) | 0 | 1.278 | 2.000 | debole |
-| [Cani nudi a Castillo de Huarmey, almeno 1.200 anni fa](https://fas.dartmouth.edu/news/2026/05/peruvian-hairless-dogs-discovered-ancient-site) | 1 | 1.200 | 3.500 | parziale |
-| [Podengo nominato negli statuti di Guarda, Portogallo, 1199](https://observador.pt/especiais/como-os-caes-chegaram-a-portugal/) | 3 | 827 | 2.500 | parziale |
+| [Podengo negli statuti dei comuni di Ribacôa, Portogallo, 1209-1237](https://www.ull.es/revistas/index.php/cemyr/article/view/16a) | 3 | 789 | 2.500 | parziale |
 | [Cani da pernice che «puntano», descritti da Alberto Magno, 1260 circa](https://archive.org/details/pointerhispredec00arkw) | 11 | 766 | 1.300 | chiara |
 | [Cane da pastore delle leggi medievali gallesi, manoscritto del 1285 circa](https://archive.org/details/welshmedievallaw00howeuoft) | 8 | 741 | 1.080 | parziale |
 | [Mastini tibetani descritti da Marco Polo, 1298 circa](https://gutenberg.org/ebooks/12410) | 1 | 728 | 6.000 | chiara |
 | [«sleuth-hound» che segue le tracce di Robert Bruce nel poema di Barbour, 1375](https://www.gutenberg.org/ebooks/44292) | 1 | 651 | 1.300 | parziale |
-| [Cane della Dalmazia bianco a macchie nere descritto dal vescovo di Đakovo, 1375](https://en.wikipedia.org/wiki/Dalmatian_(dog)) | 1 | 651 | 1.000 | parziale |
 | [Cane del pastore che ferma le pecore, descritto da Jean de Brie, 1379](https://archive.org/details/lebonbergeroulev00brie) | 25 | 647 | 2.400 | parziale |
 | [Spaniel addestrati a coricarsi per la caccia con la rete, Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 4 | 639 | 1.000 | parziale |
 | [«chien d'oisel» o spaniel venuto dalla Spagna, descritto da Gaston Phébus, 1387](https://gutenberg.org/ebooks/43452) | 11 | 639 | 1.300 | chiara |
@@ -344,17 +417,18 @@ Il DNA antico sostiene i cani da slitta, soprattutto quello della Groenlandia, i
 | [La parola «Spitzhund» compare nel 1450, come insulto](https://archive.org/details/geschichteundbes2beck) | 6 | 576 | 2.000 | debole |
 | [Piccoli cani degli Aztechi citati da Hernán Cortés, 1520](https://en.wikipedia.org/wiki/Chihuahua_(dog)) | 1 | 506 | 1.520 | parziale |
 | [Piccolo spaniel nella Venere di Urbino di Tiziano, 1538](https://en.wikipedia.org/wiki/King_Charles_Spaniel) | 1 | 488 | 1.000 | parziale |
+| [Cani che seguono la traccia nella caccia di Vasilij III, Herberstein, 1549](https://archive.org/details/notesuponrussiab02herbuoft) | 1 | 477 | 1.000 | parziale |
 | [Cani da alce scandinavi descritti da Olao Magno, 1555](https://distantreader.org/stacks/earlyprint/txt/B26436.txt) | 9 | 471 | 3.000 | parziale |
-| [«cani gončie» in un decreto di Ivan il Terribile, 1558](https://ru.wikipedia.org/wiki/Гончие_собаки) | 1 | 468 | 1.000 | parziale |
 | [Bassotti da tana di Fiandra e Artois descritti da Jacques du Fouilloux, 1561](https://archive.org/details/lavnerie00fouigoog) | 4 | 465 | 1.000 | chiara |
 | [Cane da acqua a pelo riccio descritto da John Caius, 1570](https://gutenberg.org/ebooks/27050) | 6 | 456 | 2.000 | chiara |
 | [Segugi portati in Svezia dai soldati, dal 1611](https://www.skk.se/en/nku-home/nordic-dog-breeds/sweden/smaland-hound) | 1 | 415 | 1.000 | debole |
+| [Cane a macchie nella pala d'altare di Veli Lošinj, 1600-1630](https://www.fci.be/Nomenclature/Standards/153g06-en.pdf) | 1 | 396 | 1.000 | parziale |
 | [Bulldog richiesti nella lettera di Prestwich Eaton, 1631-32](https://en.wikipedia.org/wiki/Bulldog) | 1 | 395 | 1.000 | parziale |
 | [Cani dell'Acadia addestrati ad attirare le anatre e a riportarle, Nicolas Denys, 1672](https://archive.org/details/descriptionnatur00deny) | 1 | 354 | 1.000 | parziale |
 | [Cani americani che seguono l'orso e abbaiano finché sale sull'albero, John Lawson, 1709](https://www.gutenberg.org/ebooks/1838) | 3 | 317 | 1.000 | parziale |
 | [Piccoli cani leone tibetani donati agli imperatori Qing, entro il 1722](https://archive.org/details/dogsofchinajapan00coll) | 3 | 304 | 1.500 | debole |
 | [Cane di Terranova nel diario di Joseph Banks, 1766](https://en.wikipedia.org/wiki/Newfoundland_dog) | 1 | 260 | 500 | parziale |
-| [Pinscher a pelo liscio citato da Reichenbach, 1836](https://en.wikipedia.org/wiki/German_Pinscher) | 6 | 190 | 1.000 | parziale |
+| [«Pinscherhund» raffigurato da Götz, 1834, e descritto da Reichenbach, 1836](https://www.wallenfels-pinscher.de/historie.html) | 7 | 192 | 1.000 | parziale |
 | [Cane da cascina svizzero descritto da Tschudi, 1853](https://archive.org/details/10430809bsb) | 4 | 173 | 2.000 | chiara |
 <!-- /types:it -->
 
@@ -398,7 +472,7 @@ La base della sagoma è la prima testimonianza trovata. La cima è l'età "al ma
 
 L'ovoide tratteggiato accanto ai lupi è un disegno, non una voce. Nessun genoma pubblicato è stato riconosciuto come progenitore diretto di cane e lupo, e i lupi antichi analizzati da [Bergström et al. 2022](https://doi.org/10.1038/s41586-022-04824-9) non sono antenati diretti dei cani. Non ha quindi distanze, razze affini né legami, non compare nei dati esportati. La posizione sul piano è simbolica. L'altezza invece è sulla scala delle età: l'ovoide è più largo a 30.000 anni, dentro i 25.000–33.000 preferiti da [Koch et al. 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6805234), e va da 15.000 a 40.000, dove cade la maggior parte delle stime (l'intervallo completo di Koch è più ampio, da 16.000 a 64.000). L'estensione è l'incertezza della data, non la durata della popolazione.
 
-È solo poco sopra i lupi, ed è quello che ci si aspetta. I 25.000 anni dei lupi non sono l'età della specie, molto più antica, ma il momento in cui i lupi di oggi hanno cominciato a separarsi da una popolazione comune. Secondo [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) la linea dei lupi si è ridotta bruscamente poco dopo la separazione dai cani: i due eventi dovrebbero quindi essere vicini, col progenitore un po' più antico. La parte bassa dell'ovoide scende sotto i lupi solo perché le date vengono da studi con tarature diverse; non vuol dire che il progenitore possa essere più giovane dei lupi disegnati qui.
+È solo poco sopra la maggior parte dei lupi, ed è quello che ci si aspetta. I 25.000 anni dei lupi del Nord non sono l'età della specie, molto più antica, ma il momento in cui i lupi di oggi hanno cominciato a separarsi da una popolazione comune. Secondo [Freedman et al. 2014](https://doi.org/10.1371/journal.pgen.1004016) la linea dei lupi si è ridotta bruscamente poco dopo la separazione dai cani: i due eventi dovrebbero quindi essere vicini, col progenitore un po' più antico. La parte bassa dell'ovoide scende sotto i lupi solo perché le date vengono da studi con tarature diverse; non vuol dire che il progenitore possa essere più giovane di quei lupi. I lupi indiano, himalayano e orientale stanno più in alto perché i loro rami si sono staccati dagli altri lupi prima dei cani.
 
 ## Gruppi, legami, limiti
 
@@ -408,4 +482,4 @@ L'ovoide tratteggiato accanto ai lupi è un disegno, non una voce. Nessun genoma
 - I marcatori del chip sono stati scelti su razze europee: sottostimano la diversità di lupi e cani asiatici e africani.
 - Alcune razze sono rappresentate da pochissimi cani.
 - I paesi d'origine sono testi descrittivi. Per 244 razze aggiunte li abbiamo controllati su documenti di club cinofili e articoli: 234 hanno una fonte, 10 no e riportano "origine non verificata" (`analysis/origins_checked.tsv`). Il sito fci.be non era raggiungibile: le origini FCI sono lette nelle pubblicazioni dei club membri rumeno e francese. Per le 120 voci della prima versione sono stati controllati origine e periodo: 1 origine e 6 periodi sono senza fonte e riportano "non verificato" (`analysis/first_version_checked.tsv`).
-- **Controllo delle età.** Per la versione 1.12.0 un secondo agente di IA, che non aveva svolto il lavoro, ha confrontato le età con le fonti, e le sue correzioni sono state applicate. Non è una revisione di esperti umani. Non ha potuto ricontrollare: Oppiano, lo Shoku Nihongi, le monete di Segesta, le figure haniwa, il Libro de la Montería di Alfonso XI, Cortés, il decreto del 1558, la lettera originale del vescovo di Đakovo, i dipinti di Tiziano, Carpaccio, Mantegna e van Eyck, i libri di Clutton-Brock e Allsen, il testo completo di Botigué e colleghi 2026 e la pagina sullo Shiloh Shepherd. Le pagine di Wikipedia sono state confrontate con l'anno usato, non con le fonti che citano.
+- **Controllo delle età.** Lo ha fatto un secondo agente di IA, non esperti umani: vedi *Controllo voce per voce*, con l'elenco dei testi che non si sono potuti aprire.

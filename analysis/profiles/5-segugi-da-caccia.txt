@@ -13,10 +13,11 @@ A small English hare hound. For its nose it is also widely used in border checks
 @dachshund|Dachshund
 Cane tedesco lungo e basso, fatto per entrare nelle tane. Il nome vuol dire «cane da tasso».
 A long, low German dog made to go down burrows. The name means "badger dog".
-~Un cane tedesco del Cinque-Seicento, studiato con il DNA antico, è già vicino al Bassotto e porta una variante delle zampe corte (Botigué e colleghi, 2026).
-~A German dog of the 16th–17th century, studied through ancient DNA, is already close to the Dachshund and carries a variant for short legs (Botigué and colleagues, 2026).
 ?Una legge bavarese del 748 circa nomina un «bibarhunt», cane da castoro, che alcuni leggono come cane da tana. È solo un possibile precursore, quindi non è contato nell'età.
 ?A Bavarian law of about 748 names a "bibarhunt", a beaver dog, which some read as an earth dog. It is only a possible forerunner, so it is not counted in the age.
+~Un cane di tipo bassotto, trovato in un monastero tedesco e datato fra il 1522 e il 1657, è già vicino al Bassotto anche nel DNA e porta una variante delle zampe corte.
+~A dog of Dachshund type, found in a German monastery and dated between 1522 and 1657, is already close to the Dachshund in its DNA too and carries a variant for short legs.
+
 @coonhound|Black and Tan Coonhound
 Segugio americano nero e focato per la caccia al procione. Nasce da Bloodhound e foxhound della Virginia.
 An American black-and-tan hound for hunting raccoons. It comes from Bloodhounds and Virginia foxhounds.
@@ -194,6 +195,11 @@ A small bird dog from Brittany, in north-western France. It was recognised as a 
 @catalburun|Wikipedia (en), "Tarsus çatalburun"|https://en.wikipedia.org/wiki/Tarsus_%C3%A7atalburun
 Cane da ferma turco della zona di Tarso, usato per la pernice. Ha il naso diviso in due, un tratto raro: il nome vuol dire «naso a forchetta».
 A Turkish pointing dog from the area of Tarsus, used for partridge. It has a split nose, a rare trait: the name means "forked nose".
+~Fotografie e racconti lo documentano intorno a Tarso dagli anni Trenta del Novecento.
+~Photographs and accounts document it around Tarsus from the 1930s.
+?Si raccontano storie più antiche, ma non sono provate.
+?Older stories are told, but they are not proven.
+
 @cesky-fousek|Český Fousek
 Cane da caccia ceco a pelo duro, con barba e baffi. Ferma e riporta la selvaggina.
 A Czech wire-haired hunting dog with beard and moustache. It points and retrieves game.

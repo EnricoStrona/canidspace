@@ -125,7 +125,7 @@ console.log("9. Testi inglesi (breeds.en.ts)");
 for (const b of BREEDS) {
   const en = BREEDS_EN[b.id];
   if (!en) warn(`${b.id}: manca il testo inglese, l'app mostra l'italiano`);
-  else for (const k of ["name", "origin", "formed", "about", "note", "ageKnown", "ageGuess", "divNote"]) if (!en[k] && b[k]) err(`${b.id}: campo inglese "${k}" vuoto`);
+  else for (const k of ["name", "origin", "formed", "about", "note", "ageKnown", "startNote", "modernNote", "ageGuess", "divNote"]) if (!en[k] && b[k]) err(`${b.id}: campo inglese "${k}" vuoto`);
 }
 for (const id of Object.keys(BREEDS_EN)) if (!ids.has(id)) warn(`testo inglese per una voce inesistente: "${id}"`);
 for (const id of CLADE_ORDER) if (!CLADES_EN[id]) warn(`gruppo "${id}" senza testo inglese`);
@@ -150,6 +150,13 @@ for (const b of BREEDS) {
   if (b.positionStatus !== want) err(`${b.id}: posizione "${b.positionStatus}", attesa "${want}"`);
   if (Math.abs(b.antiquity - ageHeight(b.age)) > 0.001) err(`${b.id}: la quota non corrisponde all'età di ${b.age} anni`);
   if (b.ageKind !== "assumed" && !b.ageSource) err(`${b.id}: età "${b.ageKind}" senza fonte`);
+  // Prima testimonianza, origine e razza moderna: tre date separate, tutte presenti per ogni tipo e mai per le altre voci.
+  if (b.ageKind === "type") {
+    if (!b.ageKnown || !b.startNote || !b.startStatus || !b.modernNote) err(`${b.id}: manca prima testimonianza, origine o razza moderna`);
+    if (b.startStatus === "study" && !b.startSources?.length) err(`${b.id}: origine stimata senza fonte`);
+    if (b.ageYear && !b.modernSource) err(`${b.id}: anno della razza moderna senza fonte`);
+    if (b.ageYear && b.ageYear < 2026 - b.age) err(`${b.id}: razza moderna (${b.ageYear}) prima della prima testimonianza`);
+  } else if (b.startNote || b.modernNote || b.branch) err(`${b.id}: origine o razza moderna su una voce che non è un tipo`);
   if (b.ageKind === "founding" && !(b.ageYear && b.ageEvent)) err(`${b.id}: età documentata senza anno o evento`);
   if (b.ageRange && b.ageKind !== "founding" && (b.age < b.ageRange[0] || b.age > b.ageRange[1])) err(`${b.id}: età fuori dal suo intervallo`);
   for (const key of b.sources) if (!SOURCES[key]) err(`${b.id}: fonte sconosciuta "${key}"`);

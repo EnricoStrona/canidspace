@@ -54,20 +54,16 @@ name_en = lambda i: en_old[i]["name"] if i in ov else en_name(newid[i])
 # "lineage": split of the population dated from DNA by a published study.
 # "founding": the year in which a breed was made, by known crosses or planned selection.
 # "assumed": nothing found, so the typical age of the kind of population is used and said so.
-YEAR, AGE_MIN, AGE_MAX = 2026, 15, 40000
+YEAR, AGE_MIN, AGE_MAX = 2026, 15, 120000
 ages = {r["id"]: r for r in csv.DictReader(open(f"{src}/ages.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 height = lambda years: round(math.log(years / AGE_MIN) / math.log(AGE_MAX / AGE_MIN), 4)
 TYPES = {r["type"]: r for r in csv.DictReader(open(f"{src}/types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 breed_types = {r["id"]: r for r in csv.DictReader(open(f"{src}/breed_types.tsv"), delimiter="\t", quoting=csv.QUOTE_NONE)}
 since = lambda year: YEAR - year - (1 if year < 0 else 0)   # there is no year 0
 # Nothing found: a plausible order of magnitude, declared as an assumption.
-ASSUMED = {"carolina-dog": 500, "zerdava": 150, "catalburun": 150, "hallefors": 60,
-           # far older than the other wolves (Hennelly et al. 2021, 10.1111/mec.16127): drawn beside them, the notes say so
-           "lupo-indiano": 25000, "lupo-tibetano": 25000,
-           # not covered by Loog et al. 2020, which dates the other wolves
-           "lupo-messicano": 25000, "lupo-orientale": 25000, "lupo-pamir": 25000,
-           # no year of their own in any source: that of the breed they come from, or of the sister breed
-           "mini-bull": 175, "teddy-roosevelt": 105, "anglo-francais-tricolore": 150}
+ASSUMED = {"carolina-dog": 500, "zerdava": 150,
+           # no year of its own in any source: that of its sister breed
+           "anglo-francais-tricolore": 150}
 def age_of(i):
     r, k = ages.get(i), breed_types.get(i)
     club = dict(ageEvent=r["event"], ageYear=int(r["value"])) if r and r["kind"] != "lineage" else {}
@@ -115,15 +111,21 @@ for i in allid:
     kin = pt.kin(i, d, near, [D[x]["group"] == g for x in d["near"][:3]] if d else [], text["dna"])
     known, guess = pt.age(i, dict(age, clade=g), text, TYPE_TEXTS); varied = pt.diversity(i, d, div, MEDIAN)
     form = pt.formed(dict(age, clade=g))
-    (branch_it, branch_en), branch_src = pt.lineage(i, LINEAGES[i]) if i in LINEAGES else (("", ""), [])
-    branch = dict(branch=LINEAGES[i]["evidence"], branchNote=branch_it, branchSources=branch_src) if branch_it else {}
+    past, past_en = {}, {}
+    if age["ageKind"] == "type":   # three separate dates: first evidence (ageKnown), origin, modern breed
+        status, begun, begun_src = pt.start(i, LINEAGES.get(i)); born = pt.modern(i, ages.get(i))
+        past = dict(startStatus=status, startNote=begun[0], startSources=begun_src, modernNote=born[0])
+        if i in ages: past["modernSource"] = dict(label=ages[i]["source_name"], url=ages[i]["source_url"])
+        if i in LINEAGES: past["branch"] = LINEAGES[i]["evidence"]
+        past_en = dict(startNote=begun[1], modernNote=born[1])
+    else: assert i not in LINEAGES, i
     said = " ".join((*kin, *guess, *varied, *text["about"]))
-    if "Talenti" in said and "talenti2018" not in so: so.append("talenti2018")
+    if ("Talenti" in said or i in pt.SPLIT_TALENTI) and "talenti2018" not in so: so.append("talenti2018")
     if "Caniglia" in said: so.append("caniglia2018")
     rows.append(dict(id=i, name=ni, clade=g, antiquity=height(age["age"]), **age, diversity=div, origin=oi, formed=form[0], ox=round(x - cen[g][0], 2), oz=round(z - cen[g][1], 2),
-        about=text["about"][0], aboutSource=text["source"], note=kin[0], ageKnown=known[0], ageGuess=guess[0], divNote=varied[0], **branch,
+        about=text["about"][0], aboutSource=text["source"], note=kin[0], ageKnown=known[0], ageGuess=guess[0], divNote=varied[0], **past,
         positionStatus=st_, diversityStatus="uncertain" if d and d.get("divU") else st_, samples=d["n"] if d else 0, sources=so))
-    ens[i] = dict(name=ne, origin=oe, formed=form[1], about=text["about"][1], note=kin[1], ageKnown=known[1], ageGuess=guess[1], divNote=varied[1], **(dict(branchNote=branch_en) if branch_en else {}))
+    ens[i] = dict(name=ne, origin=oe, formed=form[1], about=text["about"][1], note=kin[1], ageKnown=known[1], ageGuess=guess[1], divNote=varied[1], **past_en)
 rows.sort(key=lambda r: order.index(r["clade"]))
 SRC = {
 "ali2020": ("Ali et al. 2020, PLOS Genetics", "https://doi.org/10.1371/journal.pgen.1008956"),
@@ -143,7 +145,7 @@ tail = re.sub(r"(INITIAL_VIEW = \{\s+tx: )[-\d.]+(,\s+ty: )[\d.]+(,\s+tz: )[-\d.
 for a, b in (("* 3.55", "* 2.3"), ("distance < 9)", "distance < 8)"), ("distance < 18)", "distance < 16)"), ("distance < 32)", "distance < 40)")):
     assert a in tail, a
     tail = tail.replace(a, b)
-tail = tail.replace("export const ANTIQUITY_SPAN = 26;", f"""export const ANTIQUITY_SPAN = 52;
+tail = tail.replace("export const ANTIQUITY_SPAN = 26;", f"""export const ANTIQUITY_SPAN = 59.24;
 
 /** Estremi della scala delle età, in anni. */
 export const AGE_MIN = {AGE_MIN};
@@ -226,14 +228,19 @@ export type Breed = {{
   aboutSource: {{ label: string; url: string }};
   /** Cosa dice il DNA sulle parentele. */
   note: string;
-  /** Età: cosa dicono i documenti o il DNA. Vuoto se non dicono nulla. */
+  /** Per i tipi: la prima testimonianza. Altrimenti l'anno di creazione o la stima dal DNA. Vuoto se non c'è nulla. */
   ageKnown: string;
   /** Età: cosa resta un'ipotesi. */
   ageGuess: string;
   /** Ramo separato da molto tempo dalle razze europee: study = secondo studi pubblicati, data = solo secondo i nostri dati. */
   branch?: "study" | "data";
-  branchNote?: string;
-  branchSources?: readonly {{ label: string; url: string }}[];
+  /** Solo per i tipi: origine. study = uno studio la stima, unknown = nessuna stima trovata. La prima testimonianza non è mai l'origine. */
+  startStatus?: "study" | "unknown";
+  startNote?: string;
+  startSources?: readonly {{ label: string; url: string }}[];
+  /** Solo per i tipi: nascita della razza moderna (standard, club, libro genealogico o riconoscimento). */
+  modernNote?: string;
+  modernSource?: {{ label: string; url: string }};
   /** Quanto la razza è varia rispetto alle altre. */
   divNote: string;
   positionStatus: Status;
@@ -270,7 +277,7 @@ open(f"{out}/breeds.ts", "w").write(o)
 e = '''// File generato da analysis/build_catalogue.py. Generated: do not edit by hand.
 import type { CladeId } from "./breeds";
 
-export type BreedText = { name: string; origin: string; formed: string; about: string; note: string; ageKnown: string; ageGuess: string; divNote: string; branchNote?: string };
+export type BreedText = { name: string; origin: string; formed: string; about: string; note: string; ageKnown: string; ageGuess: string; divNote: string; startNote?: string; modernNote?: string };
 
 export const BREEDS_EN: Readonly<Record<string, BreedText>> = {
 ''' + "".join(f"  {q(r['id'])}: {ts(ens[r['id']])},\n" for r in rows) + "};\n\nexport const CLADES_EN: Readonly<Partial<Record<CladeId, { label: string; hint: string }>>> = {\n" + "".join(f"  {g}: {ts(dict(label=G[g][1], hint=G[g][3]))},\n" for g in order) + "};\n\nexport const INSIGHTS_EN: Readonly<Record<string, { label: string; detail: string }>> = {\n" + "".join(f"  {q(k)}: {ts(dict(label=v[2], detail=v[3]))},\n" for k, v in INS.items()) + "};\n"

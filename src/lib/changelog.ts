@@ -13,6 +13,12 @@ export type Release = {
  */
 export const RELEASES: readonly Release[] = [
   {
+    version: "1.15.0",
+    date: "2026-12-28",
+    it: ["La data di una fonte non è più presentata come l’inizio di una razza. Ogni scheda separa la prima testimonianza, l’origine (quasi sempre sconosciuta) e la nascita della razza moderna.", "Sulla mappa una luce sfumata sale da ogni tipo di cane: esisteva già prima della data mostrata. Le razze di cui si conosce la creazione non ce l’hanno.", "Fonti lette per intero: 36 voci corrette, fra cui Dalmata, Ratter di Praga e cani di villaggio dell’Africa.", "Lupi alle loro età: indiano e himalayano oltre 100.000 anni, orientale circa 67.000."],
+    en: ["The date of a source is no longer presented as the beginning of a breed. Each profile separates the first evidence, the origin (almost always unknown) and the birth of the modern breed.", "On the map a soft light rises from every type of dog: it already existed before the date shown. Breeds whose making is dated do not have it.", "Sources read in full: 36 entries corrected, among them Dalmatian, Prague Ratter and African village dogs.", "Wolves at their own ages: Indian and Himalayan over 100,000 years, eastern about 67,000."],
+  },
+  {
     version: "1.14.0",
     date: "2026-12-27",
     it: ["Tutte le 374 voci sono state confrontate una per una con la loro fonte. Corrette 23 schede; per altre 6 l’età ora è dichiarata come ipotesi.", "L’età segue una regola sola: conta la fonte più antica del tipo di cane, anche se il legame con la razza è debole, e la scheda lo dice. Cambiano così, fra gli altri, Basenji, Borzoi e Whippet.", "Una luce che sale segna 24 voci con un ramo genetico separato da molto tempo da quelli europei. Non indica una data: separato non vuol dire più antico."],

@@ -12,7 +12,7 @@ mkdirSync("export", { recursive: true });
 const doc = {
   titolo: "CanidSpace — Campo genetico delle razze canine",
   descrizione: "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves.",
-  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = quota da 0 a 1, logaritmo dell'età in anni; tipo_eta: founding = anno di creazione, type = prima fonte che descrive quel tipo di cane (età minima), lineage = stima dal DNA, assumed = ipotesi. certezza_fonte (high, medium, low): quanto la fonte descrive quel tipo di cane; continuita con la razza di oggi: dna = sostenuta da DNA antico almeno in parte, plausible = non dimostrata, weak = incerta. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
+  note: "Posizioni calcolate da distanze genetiche (metodo in docs/METHOD.md). diversity = eterozigosi relativa; antiquity = quota da 0 a 1, logaritmo dell'età in anni; tipo_eta: founding = anno di creazione, type = prima testimonianza di quel tipo di cane: dice che esisteva già, non quando è nato (età minima), lineage = stima dal DNA, assumed = ipotesi. Per i tipi tre date restano separate: prima_testimonianza_testo, origine_tipo (origine_tipo_stato: study = stimata da uno studio, unknown = nessuna stima trovata) e razza_moderna (standard, club, libro genealogico o riconoscimento; in evento_eta e anno). certezza_fonte (high, medium, low): quanto la fonte descrive quel tipo di cane; continuita con la razza di oggi: dna = sostenuta da DNA antico almeno in parte, plausible = non dimostrata, weak = incerta. Stato di ogni valore: measured, uncertain (meno di 3 animali), estimate.",
   fonti: SOURCES,
   cladi: CLADE_ORDER.map((id) => ({ id, ...CLADES[id] })),
   razze: BREEDS.map((b) => ({
@@ -40,10 +40,14 @@ const doc = {
     descrizione: b.about,
     fonte_descrizione: b.aboutSource,
     nota: b.note,
-    eta_documentata: b.ageKnown,
+    prima_testimonianza_testo: b.ageKind === "type" ? b.ageKnown : undefined,
+    eta_documentata: b.ageKind === "type" ? undefined : b.ageKnown,
+    origine_tipo_stato: b.startStatus,
+    origine_tipo: b.startNote,
+    origine_tipo_fonti: b.startSources,
+    razza_moderna: b.modernNote,
+    razza_moderna_fonte: b.modernSource,
     ramo_separato: b.branch,
-    ramo_nota: b.branchNote,
-    ramo_fonti: b.branchSources,
     eta_ipotesi: b.ageGuess,
     nota_diversita: b.divNote,
     stato_posizione: b.positionStatus,
@@ -58,10 +62,10 @@ writeFileSync("export/canis-dataset.json", JSON.stringify(doc, null, 2));
 
 // ── 2. CSV ────────────────────────────────────────────────────────────────
 const esc = (s) => `"${String(s).replace(/"/g, '""')}"`;
-const header = "id;nome;clade;eta_anni;tipo_eta;certezza_fonte;continuita;fonte_eta;antichita;diversita;origine;formazione;x;z;descrizione;nota;eta_documentata;eta_ipotesi;nota_diversita;stato_posizione;campioni";
+const header = "id;nome;clade;eta_anni;tipo_eta;certezza_fonte;continuita;fonte_eta;antichita;diversita;origine;formazione;x;z;descrizione;nota;testimonianza_o_eta;origine_tipo;razza_moderna;eta_ipotesi;nota_diversita;stato_posizione;campioni";
 const lines = [header];
 for (const b of BREEDS) {
-  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageCertainty ?? "", b.ageContinuity ?? "", b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.about, b.note, b.ageKnown, b.ageGuess, b.divNote, b.positionStatus, b.samples].map(esc).join(";"));
+  lines.push([b.id, b.name, b.clade, b.age, b.ageKind, b.ageCertainty ?? "", b.ageContinuity ?? "", b.ageSource?.url ?? "", b.antiquity, b.diversity, b.origin, b.formed, CLADES[b.clade].x + b.ox, CLADES[b.clade].z + b.oz, b.about, b.note, b.ageKnown, b.startNote ?? "", b.modernNote ?? "", b.ageGuess, b.divNote, b.positionStatus, b.samples].map(esc).join(";"));
 }
 writeFileSync("export/canis-dataset.csv", "\ufeff" + lines.join("\n"));
 
@@ -72,7 +76,7 @@ const rows = BREEDS.map((b, i) => {
   return `<tr data-q="${esc(b.name + " " + b.origin + " " + CLADES[b.clade].label).replace(/"/g, "").toLowerCase()}">
     <td><span class="dot" style="background:${sw(b.clade)}"></span>${b.name}</td>
     <td>${CLADES[b.clade].label}</td>
-    <td class="num">${b.ageKind === "founding" ? "" : "~"}${b.age}</td>
+    <td class="num">${b.ageKind === "founding" ? "" : b.ageKind === "type" ? "≥" : "~"}${b.age}</td>
     <td class="num">${b.diversity.toFixed(2)}</td>
     <td>${b.origin}</td>
     <td class="dim">${b.about} ${b.note}</td>
@@ -84,7 +88,7 @@ const scatter = BREEDS.map((b) => {
   const x = 60 + b.diversity * 820;
   const y = 420 - b.antiquity * 360;
   return `<circle cx="${x}" cy="${y}" r="${3 + b.diversity * 7}" fill="${sw(b.clade)}" opacity="0.75">
-    <title>${b.name} — ${b.age} anni, diversità ${b.diversity.toFixed(2)}</title></circle>`;
+    <title>${b.name} — ${b.ageKind === "type" ? "esisteva già " + b.age + " anni fa" : b.age + " anni"}, diversità ${b.diversity.toFixed(2)}</title></circle>`;
 }).join("");
 
 const legend = CLADE_ORDER.map((id) => `<span class="lg"><i class="dot" style="background:${sw(id)}"></i>${CLADES[id].label}</span>`).join(" ");
@@ -139,7 +143,7 @@ const html = `<!doctype html>
   </div>
   <input type="search" id="q" placeholder="Cerca una razza, origine o gruppo…" oninput="filtra()">
   <table id="tbl">
-    <thead><tr><th>Razza</th><th>Gruppo</th><th>Età (anni; ~ stima)</th><th>Diversità</th><th>Origine</th><th>Nota</th></tr></thead>
+    <thead><tr><th>Razza</th><th>Gruppo</th><th>Età minima (anni; ≥ esisteva già; ~ stima)</th><th>Diversità</th><th>Origine</th><th>Nota</th></tr></thead>
     <tbody>${rows}</tbody>
   </table>
 </div>

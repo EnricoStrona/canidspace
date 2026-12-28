@@ -70,13 +70,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
     note: {
       it: {
         name: "Levrieri d’Oriente",
-        when: "Siria ed Egitto. Da circa il 2000 a.C.",
+        when: "Siria ed Egitto. Già raffigurati verso il 2000 a.C.",
         notes: ["Cani dal corpo snello, fatti per inseguire la preda correndo e guardandola. Li mostrano uno scheletro di Tell Brak, in Siria, e le tombe egizie. Le due testimonianze sono citate da Wikipedia: non abbiamo letto gli originali. In Egitto cani da caccia snelli, i «tesem», ci sono già verso il 3000 a.C., ma con orecchie dritte e coda arricciata: un tipo diverso.", BASIS_EAST.it, SPAN.it],
         source: { label: "Clutton-Brock 1989 e Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
       en: {
         name: "Eastern sighthounds",
-        when: "Syria and Egypt. From about 2000 BC.",
+        when: "Syria and Egypt. Already depicted about 2000 BC.",
         notes: ["Slender dogs, built to chase prey by running and watching it. A skeleton from Tell Brak, Syria, and Egyptian tombs show them. Both are cited by Wikipedia: we have not read the originals. In Egypt slender hunting dogs, the “tesem”, appear already about 3000 BC, but with upright ears and a curled tail: a different type.", BASIS_EAST.en, SPAN.en],
         source: { label: "Clutton-Brock 1989 and Allsen 2006, in Wikipedia", url: "https://en.wikipedia.org/wiki/Saluki" },
       },
@@ -336,13 +336,13 @@ export const ANCIENT_TYPES: readonly AncientType[] = [
     note: {
       it: {
         name: "Cagnolini di Melita",
-        when: "Grecia e Roma. Da circa il 500 a.C.",
+        when: "Grecia e Roma. Già noti verso il 500 a.C.",
         notes: ["Un piccolo cane «di Melita» era dipinto su un’anfora greca, oggi perduta. Verso l’84 d.C. Marziale dedica un epigramma a una cagnolina della Gallia.", "È un tipo antico, non una linea dimostrata: il Maltese di oggi non ha un legame documentato con quei cani e forse viene da pochi antenati di circa due secoli fa.", SPAN.it],
         source: { label: "Wikipedia, Maltese dog", url: "https://en.wikipedia.org/wiki/Maltese_dog" },
       },
       en: {
         name: "Melitaean lapdogs",
-        when: "Greece and Rome. From about 500 BC.",
+        when: "Greece and Rome. Already known about 500 BC.",
         notes: ["A small “Melitaean” dog was painted on a Greek amphora, now lost. About AD 84 Martial wrote an epigram on a little bitch from Gaul.", "This is an ancient type, not a proven line: today’s Maltese has no documented link to those dogs and may come from a few ancestors of about two centuries ago.", SPAN.en],
         source: { label: "Wikipedia, Maltese dog", url: "https://en.wikipedia.org/wiki/Maltese_dog" },
       },
