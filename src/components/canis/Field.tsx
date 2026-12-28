@@ -11,13 +11,14 @@ import {
   BREEDS,
   CLADES,
   CLADE_ORDER,
+  BREED_INDEX,
   INITIAL_VIEW,
   breedPosition,
   cloudRadius,
   orbitPosition,
   type Breed,
 } from "@/data/breeds";
-import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
+import { isHidden, isMatch } from "@/components/canis/filter";
 import { connected, reachable, visibility } from "@/components/canis/focus";
 import { Ancestors } from "@/components/canis/Ancestor";
 import { AncientTypes } from "@/components/canis/AncientTypes";
@@ -32,7 +33,9 @@ import {
 } from "@/components/canis/geometry";
 import { flightStick, hasKey, injectionActive, physicalKeys, setInjectedKeys } from "@/components/canis/input";
 import { LabelLayout, ScreenLabel } from "@/components/canis/labels";
+import { GENETIC_NEIGHBOURS } from "@/components/canis/catalog";
 import { LINKS, isConfirmed, type Link } from "@/components/canis/links";
+import { normalizeQuery } from "@/components/canis/search";
 import type { ControlsProbe } from "@/components/canis/probe";
 import { useCanis } from "@/components/canis/store";
 import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
@@ -42,6 +45,12 @@ const AXIS_TICKS = [30, 100, 300, 1000, 3000, 10000, 30000, 100000].map((years) 
 
 /** Abbastanza lontano da inquadrare due gruppi opposti anche su un telefono in verticale. */
 const MAX_RADIUS = 520;
+/** Distanza minima con cui si inquadra una razza scelta. */
+const MIN_FOCUS = 26;
+/** Parenti più lontani di così, in unità del campo, non entrano nell'inquadratura. */
+const FOCUS_REACH = 40;
+/** Il centro della vista può scendere sotto la base: serve quando la scheda copre la parte bassa dello schermo. */
+const MIN_TARGET_Y = -90;
 
 /** Mezzo lato della griglia: contiene tutte le razze, qualunque sia la disposizione. */
 const FIELD_HALF =
@@ -717,6 +726,8 @@ function CameraRig() {
   const seenFocus = useRef(useCanis.getState().focusToken);
   // null: la prima inquadratura è immediata, senza animazione.
   const seenHome = useRef<number | null>(null);
+  /** Razza appena scelta sul campo: si inquadra senza mai avvicinarsi oltre la distanza attuale. */
+  const picked = useRef(false);
   const seenFrame = useRef(useCanis.getState().frameToken);
   const skipSync = useRef(false);
   const reduced = useRef(false);
@@ -843,8 +854,7 @@ function CameraRig() {
             snapshot.select(hit, false);
             if (ancient) snapshot.setAncient(ancient);
             if (hit != null) {
-              const position = breedPosition(BREEDS[hit]!, snapshot.antiquityScale);
-              scratch.current.desiredTarget.set(position[0], position[1], position[2]);
+              picked.current = true;
             }
           }
         }
@@ -1011,7 +1021,7 @@ function CameraRig() {
       if (open) points.push(markPoint(open, open.high, state.antiquityScale));
       const view = frameView(points, desiredPhi.current, desiredTheta.current, perspective, freeSpan(gl.domElement));
       bag.desiredTarget.copy(view.target);
-      desiredRadius.current = clamp(view.radius, 12, MAX_RADIUS);
+      desiredRadius.current = Math.min(view.radius, MAX_RADIUS);
     };
 
     if (state.homeToken !== seenHome.current) {
@@ -1019,6 +1029,18 @@ function CameraRig() {
       seenHome.current = state.homeToken;
       desiredPhi.current = INITIAL_VIEW.phi;
       desiredTheta.current = INITIAL_VIEW.theta;
+      if (perspective.aspect < 0.8) {
+        // Schermo alto e stretto: si guarda più dall'alto e dal lato in cui il campo occupa meno larghezza.
+        desiredPhi.current = 0.95;
+        const points = ALL_BREEDS.map((index) => new THREE.Vector3(...breedPosition(BREEDS[index]!, state.antiquityScale)));
+        const free = freeSpan(gl.domElement);
+        let best = Infinity;
+        for (let step = 0; step < 12; step++) {
+          const angle = INITIAL_VIEW.theta + (step * Math.PI) / 6;
+          const { radius: needed } = frameView(points, desiredPhi.current, angle, perspective, free);
+          if (needed < best) [best, desiredTheta.current] = [needed, angle];
+        }
+      }
       frameBreeds(ALL_BREEDS);
       if (first) {
         bag.target.copy(bag.desiredTarget);
@@ -1026,15 +1048,18 @@ function CameraRig() {
       }
     }
 
-    if (state.focusToken !== seenFocus.current) {
+    if (state.focusToken !== seenFocus.current || picked.current) {
+      const keepDistance = state.focusToken === seenFocus.current;
       seenFocus.current = state.focusToken;
-      if (state.selected != null) {
-        const breed = BREEDS[state.selected];
-        if (breed) {
-          const position = breedPosition(breed, state.antiquityScale);
-          bag.desiredTarget.set(position[0], position[1], position[2]);
-          desiredRadius.current = clamp(7.5 + cloudRadius(breed.diversity) * state.diversityScale * 3.5, 6, 34);
-        }
+      picked.current = false;
+      if (state.selected != null && state.mode === "orbit") {
+        const points = withRelatives(state.selected).map(
+          (index) => new THREE.Vector3(...breedPosition(BREEDS[index]!, state.antiquityScale)),
+        );
+        const least = keepDistance ? Math.max(MIN_FOCUS, desiredRadius.current) : MIN_FOCUS;
+        const view = frameView(points, desiredPhi.current, desiredTheta.current, perspective, freeSpan(gl.domElement), least);
+        bag.desiredTarget.copy(view.target);
+        desiredRadius.current = Math.min(view.radius, MAX_RADIUS);
       }
     }
 
@@ -1113,7 +1138,7 @@ function CameraRig() {
         desiredTheta.current += dt * 0.045;
       }
       bag.desiredTarget.x = clamp(bag.desiredTarget.x, -140, 140);
-      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
+      bag.desiredTarget.y = clamp(bag.desiredTarget.y, MIN_TARGET_Y, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
       bag.desiredTarget.z = clamp(bag.desiredTarget.z, -140, 140);
       const damp = 1 - Math.exp(-dt * (reduced.current ? 14 : 5.5));
       theta.current += angleDelta(desiredTheta.current, theta.current) * damp;
@@ -1139,36 +1164,64 @@ function CameraRig() {
   return null;
 }
 
-/** Fascia orizzontale non coperta dai pannelli laterali: centro (−1…1) e larghezza (0…1) sul canvas. */
-function freeSpan(canvas: HTMLElement): { center: number; width: number } {
+/** La razza e, fra le cinque più simili nel DNA, quelle abbastanza vicine sulla mappa. */
+function withRelatives(index: number): number[] {
+  const breed = BREEDS[index]!;
+  const from = new THREE.Vector3(...breedPosition(breed, 1));
+  const near = (GENETIC_NEIGHBOURS?.[breed.id] ?? []).slice(0, 5).flatMap(({ id }) => {
+    const other = BREED_INDEX[id];
+    if (other === undefined) return [];
+    return from.distanceTo(new THREE.Vector3(...breedPosition(BREEDS[other]!, 1))) <= FOCUS_REACH ? [other] : [];
+  });
+  return [index, ...near];
+}
+
+type FreeArea = { centerX: number; centerY: number; width: number; height: number };
+
+/** Parte del canvas non coperta dai pannelli: centro (−1…1) e dimensioni (0…1). */
+function freeSpan(canvas: HTMLElement): FreeArea {
   const stage = canvas.getBoundingClientRect();
   let left = stage.left;
   let right = stage.right;
+  let sheetTop = stage.bottom;
   for (const panel of document.querySelectorAll(".panel-atlas, .panel-dossier, .ancient-card")) {
     const rect = panel.getBoundingClientRect();
-    // Assente o a tutta larghezza (foglio sul telefono): non è una colonna laterale.
-    if (rect.width === 0 || rect.width > stage.width * 0.6) continue;
+    if (rect.width === 0) continue;
+    if (rect.width > stage.width * 0.6) {
+      // Foglio a tutta larghezza, sul telefono: resta libera la parte sopra.
+      sheetTop = Math.min(sheetTop, rect.top);
+      continue;
+    }
     if (rect.left + rect.width / 2 < stage.left + stage.width / 2) left = Math.max(left, rect.right);
     else right = Math.min(right, rect.left);
   }
-  if (right - left < stage.width * 0.2) return { center: 0, width: 1 };
-  // Mezza etichetta per lato, senza togliere più di un terzo dello spazio.
-  const inset = Math.min(56, (right - left) / 6);
-  left += inset;
-  right -= inset;
-  return {
-    center: (left + right - stage.left - stage.right) / stage.width,
-    width: (right - left) / stage.width,
-  };
+  const area: FreeArea = { centerX: 0, centerY: 0, width: 1, height: 0.8 };
+  if (right - left >= stage.width * 0.2) {
+    // Mezza etichetta per lato, senza togliere più di un terzo dello spazio.
+    const inset = Math.min(56, (right - left) / 6);
+    area.centerX = (left + right - stage.left - stage.right) / stage.width;
+    area.width = (right - left - inset * 2) / stage.width;
+  }
+  if (sheetTop < stage.bottom) {
+    const bar = document.querySelector(".topbar")?.getBoundingClientRect().bottom ?? stage.top;
+    const top = Math.max(stage.top, bar);
+    const inset = Math.min(24, (sheetTop - top) / 6);
+    if (sheetTop - top >= stage.height * 0.15) {
+      area.centerY = (stage.top + stage.bottom - top - sheetTop) / stage.height;
+      area.height = (sheetTop - top - inset * 2) / stage.height;
+    }
+  }
+  return area;
 }
 
-/** Bersaglio e distanza con cui tutti i punti cadono nella fascia libera, senza cambiare angolo di vista. */
+/** Bersaglio e distanza con cui tutti i punti cadono nella parte libera, senza cambiare angolo di vista. */
 function frameView(
   points: THREE.Vector3[],
   phi: number,
   theta: number,
   camera: THREE.PerspectiveCamera,
-  free: { center: number; width: number },
+  free: FreeArea,
+  least = 12,
 ): { target: THREE.Vector3; radius: number } {
   // Margine per le nubi e le etichette, in unità del campo.
   const pad = 6;
@@ -1187,12 +1240,16 @@ function frameView(
   const tanY = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
   const tanX = tanY * camera.aspect;
   // half.z: i punti più vicini alla camera sono quelli che occupano più schermo.
-  const radius = half.z + Math.max((half.x + pad) / (tanX * free.width), (half.y + pad) / (tanY * 0.8));
-  // Il centro va spostato di lato quanto basta per cadere fra i pannelli.
-  const shift = free.center * tanX * radius;
+  const radius = Math.max(
+    least,
+    half.z + Math.max((half.x + pad) / (tanX * free.width), (half.y + pad) / (tanY * free.height)),
+  );
+  // Il centro va spostato quanto basta per cadere nella parte libera.
+  const shiftX = free.centerX * tanX * radius;
+  const shiftY = free.centerY * tanY * radius;
   const target = new THREE.Vector3()
-    .addScaledVector(right, middle.x - shift)
-    .addScaledVector(up, middle.y)
+    .addScaledVector(right, middle.x - shiftX)
+    .addScaledVector(up, middle.y - shiftY)
     .addScaledVector(back, middle.z);
   return { target, radius };
 }

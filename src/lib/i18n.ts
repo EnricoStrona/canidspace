@@ -1,5 +1,5 @@
 import { create } from "zustand";
-import { CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
+import { BREEDS, CLADES, INSIGHTS, type Breed, type CladeId } from "@/data/breeds";
 import { BREEDS_EN, CLADES_EN, INSIGHTS_EN, type BreedText } from "@/data/breeds.en";
 import { APP_DESCRIPTION, APP_NAME } from "@/lib/app-info";
 
@@ -46,7 +46,13 @@ const it = {
   orbit: "Orbita",
   fly: "Volo",
   wholeView: "Vista intera",
-  howToRead: "Come si legge",
+  findBreed: "Trova una razza",
+  find: "Cerca",
+  clearSearch: "Cancella la ricerca",
+  howToRead: "Come si legge la mappa",
+  startFrom: "Curiosità da cui partire",
+  adjustView: "Regola la vista",
+  chosenGroups: (n: number) => `${n} ${n === 1 ? "scelto" : "scelti"}`,
   plane: "Piano",
   radius: "Raggio",
   height: "Quota",
@@ -69,15 +75,15 @@ const it = {
   descendsFrom: "Tipo antico da cui può discendere",
   ancientTypes: "Tipi antichi",
   linksHint: "Scegli una razza o un tipo antico per mettere in evidenza solo i suoi legami.",
-  groupsTitle: "Isola uno o più gruppi",
+  groupsTitle: "Gruppi di razze",
   all: "Tutti",
   dimOthers: "Mostra gli altri attenuati",
   frame: "Inquadra",
-  search: "Cerca una razza",
+  search: "Nome della razza o del gruppo",
   breedCount: (n: number) => `${n} ${n === 1 ? "voce" : "voci"}`,
   sort: "Ordina",
   sortName: "Nome",
-  noResults: "Nessuna razza con questo filtro.",
+  noResults: "Nessuna razza trovata. Prova con un altro nome, con il paese o con il gruppo.",
   ancients: {
     ancestor: {
       name: "Progenitore di cane e lupo",
@@ -91,9 +97,9 @@ const it = {
     },
   },
   atlasNote: [
-    ["Tre date diverse", "Prima testimonianza: il documento o il reperto più vecchio che abbiamo trovato. Dice che quel tipo di cane esisteva già, non che è nato allora. Origine: quando è comparso. Quasi sempre non si sa; se uno studio la stima, la scheda lo riporta. Razza moderna: quando sono arrivati lo standard, il club o il registro."],
+    ["Tre date diverse", "Prima testimonianza: il documento o il reperto più vecchio che abbiamo trovato. Dice che quel tipo di cane esisteva già, non che è nato allora. Origine: quando è comparso. Quasi sempre non si sa; se uno studio la stima, la scheda lo riporta. Razza moderna: quando sono arrivati lo standard o il club."],
     ["Che cosa mostra l’altezza", "La prima testimonianza del tipo, cioè dei cani con lo stesso lavoro e una forma simile, come i guardiani del gregge. Una luce sale dalla nube e sfuma: l’inizio è più indietro, non sappiamo quanto. La luce è lunga uguale per tutti, perché non indica una data."],
-    ["E le razze recenti", "Le razze create con incroci voluti, ricostruite o nate in un altro continente contano dall’anno di creazione, e non hanno la luce. Le date dei registri, come ENCI e FCI, compaiono nella scheda ma non decidono l’altezza."],
+    ["E le razze recenti", "Le razze create con incroci voluti, ricostruite o nate in un altro continente contano dall’anno di creazione, e non hanno la luce. I registri non contano: dicono quando una razza è stata iscritta, non da quando esiste né di chi è parente."],
     ["Perché la scala è compressa", "Se ogni anno avesse lo stesso spazio, il Pastore tedesco (127 anni) e i guardiani italiani (già presenti 2.060 anni fa) sarebbero schiacciati in basso, sotto i lupi. Per questo ogni salto uguale in altezza moltiplica gli anni per lo stesso numero."],
     ["Antico non vuol dire puro", "Che le razze di oggi discendano senza interruzioni dai cani antichi non è quasi mai dimostrato. Quando c’è una prova, o quando manca, la scheda lo dice."],
     ["Le sagome dorate", "Sono i tipi antichi. Scegliendone uno compaiono linee a puntini verso le razze che possono discenderne. La larghezza è una stima: quella dei cani di villaggio di oggi, che si accoppiano liberamente."],
@@ -115,7 +121,7 @@ const it = {
   internalDiversity: "Diversità interna",
   status: { measured: "misurato dal DNA", uncertain: "incerto: pochi campioni", estimate: "stima, non misurato" },
   samples: (n: number) => `${n} ${n === 1 ? "animale analizzato" : "animali analizzati"}`,
-  links: "Legami",
+  links: "Legami disegnati",
   noLinks: "Nessun legame in catalogo.",
   hiddenGroup: "gruppo nascosto",
   linkStatus: { measured: "confermato", published: "da uno studio", estimate: "non confermato" },
@@ -123,15 +129,21 @@ const it = {
   comparedWith: (name: string) => `Rispetto a ${name}`,
   planeDistance: "Distanza nel piano",
   geneticDistance: "Distanza genetica",
-  geneticNote: "Più il numero è basso, più il DNA è simile. Circa 0,31 vuol dire nessuna parentela particolare.",
-  fieldIndex: "Indice sul campo",
+  geneticNote: "Il numero è la distanza genetica: più è basso, più il DNA è simile. Circa 0,31 vuol dire nessuna parentela particolare.",
+  kinship: { close: "parente stretto", relative: "parente", light: "legame leggero", none: "nessuna parentela particolare" },
+  onMap: (units: string, closeness: string, share: string) => `${units} · ${closeness} (${share} su 100)`,
+  diversityWords: ["molto poco varia", "poco varia", "nella media", "varia", "molto varia"] as readonly string[],
+  diversityOf: (value: string) => `diversità ${value}`,
+  moreDiverse: (value: string, name: string) => `${value} · più varia: ${name}`,
+  scaleWord: { off: "azzerata", less: "ridotta", normal: "normale", more: "ampliata" },
   antiquityGap: "Rapporto fra le età minime",
   diversityGap: "Divario di diversità",
   nearestPlane: "Più vicine nel piano",
   nearestGenetic: "Le cinque più simili nel DNA",
   deselect: "Deseleziona",
-  heightNote: (height: string) =>
-    `Quota attuale ${height}. Passa su un’altra razza per misurare la distanza.`,
+  heightNote: (height: string, age: string) =>
+    `Altezza sulla mappa: ${height} (${age}).`,
+  compareHint: "Con il mouse, passa su un’altra razza per confrontarla con questa.",
   up: "Sale",
   down: "Scende",
   fast: "Rapido",
@@ -153,12 +165,12 @@ const it = {
   sourceDna: "DNA",
   glossaryTitle: "Parole tecniche in breve",
   glossary: [
-    ["Tipo di cane e razza", "Il tipo sono cani con lo stesso lavoro e una forma simile, anche senza pedigree. La razza ha uno standard e un registro, e quasi sempre è più giovane del tipo."],
+    ["Tipo di cane e razza", "Il tipo sono cani con lo stesso lavoro e una forma simile, anche senza pedigree. La razza è allevata a parte, secondo uno standard, e quasi sempre è più giovane del tipo."],
     ["Parenti nel DNA", "Due razze sono parenti se nel DNA si somigliano più di due razze qualsiasi. Vuol dire antenati in comune, non che una discende dall’altra."],
     ["Diversità interna", "Quanto variano i geni tra i cani della stessa razza. Il numero è l’eterozigosi: quante volte le due copie di un tratto di DNA, una dal padre e una dalla madre, sono diverse. Più è alto, più la razza è varia."],
     ["Consanguineità (F)", "Quanto sono imparentati i genitori di un cane. Zero vuol dire per niente, 0,25 è il valore atteso per i cuccioli di due fratelli."],
     ["Collo di bottiglia", "Un momento in cui sono rimasti pochissimi cani. Tutti i successivi discendono da loro, e la diversità persa non torna da sola."],
-    ["Prima testimonianza, origine, razza moderna", "La prima testimonianza è il testo, l’immagine o il reperto più vecchio che abbiamo trovato: quel tipo di cane c’era già. L’origine è quando è comparso, e quasi sempre non si conosce. La razza moderna nasce con lo standard, il club o il registro."],
+    ["Prima testimonianza, origine, razza moderna", "La prima testimonianza è il testo, l’immagine o il reperto più vecchio che abbiamo trovato: quel tipo di cane c’era già. L’origine è quando è comparso, e quasi sempre non si conosce. La razza moderna nasce con lo standard o il club."],
     ["Documentato, confermato, ipotesi", "Documentato: lo dice un testo, un reperto o uno studio. Confermato, per un legame: lo mostra il nostro DNA, con almeno 3 cani per razza e una somiglianza molto sopra il normale. Ipotesi: è plausibile, ma nessuno l’ha dimostrato."],
   ] as readonly (readonly [string, string])[],
 };
@@ -201,7 +213,13 @@ const en: Dictionary = {
   orbit: "Orbit",
   fly: "Fly",
   wholeView: "Full view",
-  howToRead: "How to read it",
+  findBreed: "Find a breed",
+  find: "Search",
+  clearSearch: "Clear the search",
+  howToRead: "How to read the map",
+  startFrom: "Curiosities to start from",
+  adjustView: "Adjust the view",
+  chosenGroups: (n) => `${n} chosen`,
   plane: "Plane",
   radius: "Radius",
   height: "Height",
@@ -224,15 +242,15 @@ const en: Dictionary = {
   descendsFrom: "Ancient type it may descend from",
   ancientTypes: "Ancient types",
   linksHint: "Choose a breed or an ancient type to highlight only its links.",
-  groupsTitle: "Isolate one or more groups",
+  groupsTitle: "Groups of breeds",
   all: "All",
   dimOthers: "Show the others dimmed",
   frame: "Frame",
-  search: "Search for a breed",
+  search: "Name of the breed or group",
   breedCount: (n) => `${n} ${n === 1 ? "entry" : "entries"}`,
   sort: "Sort",
   sortName: "Name",
-  noResults: "No breed matches this filter.",
+  noResults: "No breed found. Try another name, the country or the group.",
   ancients: {
     ancestor: {
       name: "Ancestor of dogs and wolves",
@@ -246,9 +264,9 @@ const en: Dictionary = {
     },
   },
   atlasNote: [
-    ["Three different dates", "First evidence: the oldest document or find we located. It says that this type of dog already existed, not that it began then. Origin: when it appeared. This is nearly always unknown; where a study estimates it, the profile reports it. Modern breed: when the standard, the club or the register came."],
+    ["Three different dates", "First evidence: the oldest document or find we located. It says that this type of dog already existed, not that it began then. Origin: when it appeared. This is nearly always unknown; where a study estimates it, the profile reports it. Modern breed: when the standard or the club came."],
     ["What height shows", "The first evidence of the type, that is, of dogs with the same work and a similar shape, such as flock guardians. A light rises from the cloud and fades: the beginning lies further back, we do not know how far. The light has the same length for all, because it does not mark a date."],
-    ["And recent breeds", "Breeds made by planned crosses, rebuilt, or born on another continent count from the year they were made, and have no light. The dates of registers such as ENCI and FCI appear in the profile but do not decide the height."],
+    ["And recent breeds", "Breeds made by planned crosses, rebuilt, or born on another continent count from the year they were made, and have no light. Registers do not count: they say when a breed was entered, not since when it exists or whose relative it is."],
     ["Why the scale is compressed", "If every year took the same space, the German Shepherd (127 years) and the Italian guardians (already there 2,060 years ago) would be squashed at the bottom, far below the wolves. So each equal step in height multiplies the years by the same number."],
     ["Ancient does not mean pure", "That today’s breeds descend from ancient dogs without a break is hardly ever proven. The profile says when there is evidence and when there is none."],
     ["The golden outlines", "They are the ancient types. Choosing one shows dotted lines to the breeds that may descend from it. The width is an estimate: that of today’s village dogs, which mate freely."],
@@ -270,7 +288,7 @@ const en: Dictionary = {
   internalDiversity: "Internal diversity",
   status: { measured: "measured from DNA", uncertain: "uncertain: few samples", estimate: "estimate, not measured" },
   samples: (n) => `${n} ${n === 1 ? "animal" : "animals"} analysed`,
-  links: "Links",
+  links: "Links drawn",
   noLinks: "No links in the catalogue.",
   hiddenGroup: "hidden group",
   linkStatus: { measured: "confirmed", published: "from a study", estimate: "not confirmed" },
@@ -278,14 +296,20 @@ const en: Dictionary = {
   comparedWith: (name) => `Compared with ${name}`,
   planeDistance: "Distance on the plane",
   geneticDistance: "Genetic distance",
-  geneticNote: "The lower the number, the more similar the DNA. About 0.31 means no particular kinship.",
-  fieldIndex: "Field index",
+  geneticNote: "The number is the genetic distance: the lower it is, the more similar the DNA. About 0.31 means no particular kinship.",
+  kinship: { close: "close relative", relative: "relative", light: "light tie", none: "no particular kinship" },
+  onMap: (units, closeness, share) => `${units} · ${closeness} (${share} out of 100)`,
+  diversityWords: ["very little diversity", "little diversity", "average", "diverse", "very diverse"],
+  diversityOf: (value) => `diversity ${value}`,
+  moreDiverse: (value, name) => `${value} · more diverse: ${name}`,
+  scaleWord: { off: "set to zero", less: "reduced", normal: "normal", more: "enlarged" },
   antiquityGap: "Ratio of the minimum ages",
   diversityGap: "Diversity gap",
   nearestPlane: "Nearest on the plane",
   nearestGenetic: "The five most similar in DNA",
   deselect: "Deselect",
-  heightNote: (height) => `Current height ${height}. Hover over another breed to measure the distance.`,
+  heightNote: (height, age) => `Height on the map: ${height} (${age}).`,
+  compareHint: "With the mouse, hover over another breed to compare it with this one.",
   up: "Up",
   down: "Down",
   fast: "Fast",
@@ -307,12 +331,12 @@ const en: Dictionary = {
   sourceDna: "DNA",
   glossaryTitle: "Technical words in brief",
   glossary: [
-    ["Type of dog and breed", "A type is a set of dogs with the same work and a similar shape, even without a pedigree. A breed has a standard and a register, and is almost always younger than the type."],
+    ["Type of dog and breed", "A type is a set of dogs with the same work and a similar shape, even without a pedigree. A breed is bred apart, to a standard, and is almost always younger than the type."],
     ["Relatives in the DNA", "Two breeds are relatives if their DNA is more alike than that of any two breeds. It means shared ancestors, not that one descends from the other."],
     ["Internal diversity", "How much genes vary among dogs of the same breed. The number is heterozygosity: how often the two copies of a stretch of DNA, one from the father and one from the mother, differ. The higher it is, the more diverse the breed."],
     ["Inbreeding (F)", "How related a dog’s parents are. Zero means not at all, 0.25 is the value expected for puppies of two siblings."],
     ["Bottleneck", "A time when very few dogs were left. All later ones descend from them, and the lost diversity does not come back by itself."],
-    ["First evidence, origin, modern breed", "The first evidence is the oldest text, image or find we located: that type of dog was already there. The origin is when it appeared, and it is nearly always unknown. The modern breed begins with the standard, the club or the register."],
+    ["First evidence, origin, modern breed", "The first evidence is the oldest text, image or find we located: that type of dog was already there. The origin is when it appeared, and it is nearly always unknown. The modern breed begins with the standard or the club."],
     ["Documented, confirmed, hypothesis", "Documented: a text, a find or a study says so. Confirmed, for a link: our DNA data show it, with at least 3 dogs per breed and a likeness far above normal. Hypothesis: it is plausible, but nobody has proven it."],
   ],
 };
@@ -345,7 +369,20 @@ export function firstSeen(breed: Breed, t: Dictionary): string {
 
 /** La stessa età in breve, per gli elenchi. */
 export function ageShort(breed: Breed, t: Dictionary): string {
-  return `${isExact(breed) ? "" : isMinimum(breed) ? "≥" : "~"}${shownAge(breed).toLocaleString(t.locale)}`;
+  return `${isExact(breed) ? "" : isMinimum(breed) ? "≥" : "~"}${t.years(shownAge(breed))}`;
+}
+
+/** Decimali con la virgola o il punto, secondo la lingua. */
+export function decimal(value: number, digits: number, t: Dictionary): string {
+  return value.toLocaleString(t.locale, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+}
+
+const DIVERSITIES = BREEDS.map(({ diversity }) => diversity).sort((a, b) => a - b);
+
+/** La parola viene dal confronto con tutte le voci, divise in cinque parti uguali. */
+export function diversityWord(diversity: number, t: Dictionary): string {
+  const below = DIVERSITIES.filter((value) => value < diversity).length;
+  return t.diversityWords[Math.min(4, Math.floor((below / DIVERSITIES.length) * 5))]!;
 }
 
 export function word(value: string, lang: Lang): string {

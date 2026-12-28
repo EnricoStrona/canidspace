@@ -685,6 +685,64 @@ input[type="range"]::-moz-range-thumb {
   outline: none;
 }
 
+.panel-atlas > .search {
+  flex: none;
+  margin: 12px 16px 10px;
+}
+
+.panel-atlas > .panel-scroll {
+  padding-top: 0;
+}
+
+.fold {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.fold > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 44px;
+  font-weight: 560;
+  list-style: none;
+  cursor: pointer;
+}
+
+.fold > summary::-webkit-details-marker {
+  display: none;
+}
+
+.fold > summary::after {
+  content: "+";
+  color: var(--color-muted);
+  font-size: 1.2rem;
+}
+
+.fold[open] > summary::after {
+  content: "−";
+}
+
+.fold > summary small {
+  margin-left: 8px;
+  color: var(--color-subtle);
+  font-weight: 400;
+}
+
+.fold-body {
+  padding-bottom: 14px;
+}
+
+.search-note {
+  margin: 10px 0 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--color-surface-2);
+  color: var(--color-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
 .list-meta {
   display: flex;
   align-items: center;
@@ -885,6 +943,34 @@ input[type="range"]::-moz-range-thumb {
   font-size: 0.78rem;
 }
 
+.kin-list em {
+  flex: none;
+  max-width: 8.4rem;
+  color: var(--color-fg);
+  text-align: right;
+}
+
+.kin-list em small {
+  display: block;
+  color: var(--color-subtle);
+  font-size: 0.75rem;
+}
+
+.kin-bar {
+  display: block;
+  height: 4px;
+  margin-top: 6px;
+  border-radius: 999px;
+  background: var(--color-bg);
+  overflow: hidden;
+}
+
+.kin-bar > i {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+}
+
 .row-actions {
   display: flex;
   gap: 8px;
@@ -1043,6 +1129,20 @@ input[type="range"]::-moz-range-thumb {
     width: auto;
     max-height: min(74dvh, 680px);
     border-radius: 24px 24px 0 0;
+  }
+
+  /* Altezza fissa: il foglio non cambia misura mentre si scrive. */
+  .panel-atlas {
+    height: min(74dvh, 680px);
+  }
+
+  /* La scheda lascia in vista la razza scelta e i suoi parenti. */
+  .panel-dossier {
+    max-height: 56dvh;
+  }
+
+  .panel-dossier .breed-photo img {
+    max-height: 180px;
   }
 
   .panel-atlas.is-open,
