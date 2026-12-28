@@ -316,6 +316,17 @@ h3,
   line-height: 1.5;
 }
 
+.signature {
+  margin: 0 0 18px;
+  color: var(--color-muted);
+  font-size: 0.95rem;
+}
+
+.signature a {
+  color: var(--color-fg);
+  text-underline-offset: 3px;
+}
+
 .encodings {
   display: grid;
   gap: 10px;
