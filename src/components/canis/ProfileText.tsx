@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { CLADES, type Breed } from "@/data/breeds";
 import { ancientTypeOf } from "@/data/ancient-types";
 import { SOURCES, provenance, type Status } from "@/components/canis/catalog";
-import { ageText, breedText, firstSeen, useLang, useT } from "@/lib/i18n";
+import { ageText, breedText, decimal, diversityWord, firstSeen, useLang, useT } from "@/lib/i18n";
 import "./profile-text.css";
 
 const AGE_TAG = { founding: "measured", type: "uncertain", lineage: "uncertain", assumed: "estimate" } as const;
@@ -54,7 +54,7 @@ export function ProfileText({ breed, index, onAncient }: { breed: Breed; index: 
         ) : null}
       </Part>
 
-      <Part title={t.internalDiversity} aside={breed.diversity.toLocaleString(t.locale, { minimumFractionDigits: 2 })} bar={{ value: breed.diversity, color }} status={info.diversityStatus}>
+      <Part title={t.internalDiversity} aside={`${decimal(breed.diversity, 2, t)} · ${diversityWord(breed.diversity, t)}`} bar={{ value: breed.diversity, color }} status={info.diversityStatus}>
         <p>{text.divNote}</p>
       </Part>
 

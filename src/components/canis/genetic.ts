@@ -2,6 +2,25 @@ import { useEffect, useState } from "react";
 
 import { GENETIC_NEIGHBOURS } from "@/data/breeds";
 
+/**
+ * Dove finisce una parola e ne comincia un'altra, in distanza genetica. "none" è il livello
+ * che nove coppie qualsiasi su dieci non raggiungono; gli altri due sono quelli dei testi
+ * delle schede (analysis/profile_texts.py).
+ */
+export type Kinship = "close" | "relative" | "light" | "none";
+const KINSHIP_LIMITS = { unrelated: 0.311, light: 0.306, relative: 0.295, close: 0.265 };
+
+export function kinship(distance: number): Kinship {
+  if (distance <= KINSHIP_LIMITS.close) return "close";
+  if (distance <= KINSHIP_LIMITS.relative) return "relative";
+  return distance <= KINSHIP_LIMITS.light ? "light" : "none";
+}
+
+/** Somiglianza da 0 (coppia qualsiasi) a 1 (le coppie più affini), per le barre. */
+export function likeness(distance: number): number {
+  return Math.min(1, Math.max(0, (KINSHIP_LIMITS.unrelated - distance) / 0.12));
+}
+
 type Affinity = { ids: string[]; affinity: number[][] };
 type Lookup = (a: string, b: string) => number | null;
 

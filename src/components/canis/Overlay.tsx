@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import { Compass, Navigation, RotateCcw, Search, X } from "lucide-react";
 import {
   BREEDS,
@@ -12,11 +12,13 @@ import {
   distanceWord,
   nearestBreeds,
   planeDistance,
+  type Breed,
 } from "@/data/breeds";
 import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES } from "@/components/canis/catalog";
 import { isHidden, isMatch } from "@/components/canis/filter";
 import { BreedPhoto } from "@/components/canis/BreedPhoto";
-import { useGeneticDistance } from "@/components/canis/genetic";
+import { kinship, likeness, useGeneticDistance } from "@/components/canis/genetic";
+import { searchNote, searchRanks } from "@/components/canis/search";
 import { ProfileText } from "@/components/canis/ProfileText";
 import { flightStick } from "@/components/canis/input";
 import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
@@ -30,6 +32,8 @@ import {
   breedText,
   cladeHint,
   cladeLabel,
+  decimal,
+  diversityWord,
   initLang,
   insightText,
   setLang,
@@ -37,6 +41,7 @@ import {
   useT,
   word,
   type Dictionary,
+  type Lang,
 } from "@/lib/i18n";
 import { useCanis, type LinkMode, type SortKey } from "@/components/canis/store";
 
@@ -156,7 +161,7 @@ export function Overlay() {
       ) : (
         <>
           <TopBar locked={locked} />
-          {sheet !== "none" ? (
+          {sheet === "atlas" ? (
             <button className="scrim" type="button" aria-label={t.closePanel} onClick={() => useCanis.getState().setSheet("none")} />
           ) : null}
           <Atlas open={sheet === "atlas"} />
@@ -167,17 +172,17 @@ export function Overlay() {
               <strong>{breedText(hoveredBreed, lang).name}</strong>
               <span>
                 {selectedBreed && hoverDistance != null
-                  ? `${t.geneticDistance} ${hoverDistance.toFixed(3)}`
+                  ? `${t.geneticDistance} ${kinText(hoverDistance, t)}`
                   : selectedBreed
-                  ? `${planeDistance(selectedBreed, hoveredBreed).toFixed(1)} u · ${word(distanceWord(planeDistance(selectedBreed, hoveredBreed)), lang)}`
+                  ? `${t.planeDistance} ${mapDistance(planeDistance(selectedBreed, hoveredBreed), t, lang)}`
                   : cladeLabel(hoveredBreed.clade, lang)}
               </span>
             </div>
           ) : null}
           {mode === "fly" ? <div className="crosshair" aria-hidden="true" /> : null}
           {mode === "fly" && sheet === "none" ? <FlyDock /> : null}
-          {selectedBreed && sheet !== "dossier" ? (
-            <button className="selection-chip" type="button" onClick={() => useCanis.getState().setSheet("dossier")}>
+          {selectedBreed && sheet === "none" ? (
+            <button className="selection-chip" type="button" onClick={() => showBreed(selectedBreed.id)}>
               <i className="swatch" style={{ background: CLADES[selectedBreed.clade].color }} />
               {breedText(selectedBreed, lang).name}
             </button>
@@ -284,7 +289,8 @@ function TopBar({ locked }: { locked: boolean }) {
           aria-pressed={sheet === "atlas"}
           onClick={() => setSheet(sheet === "atlas" ? "none" : "atlas")}
         >
-          {t.atlas}
+          <Search size={16} strokeWidth={1.75} aria-hidden="true" />
+          {t.find}
         </button>
         <div className="seg" role="group" aria-label={t.navigation}>
           <button
@@ -329,12 +335,19 @@ function Atlas({ open }: { open: boolean }) {
   const linkMode = useCanis((state) => state.linkMode);
   const listRef = useRef<HTMLDivElement>(null);
 
+  const searching = query.trim() !== "";
+  const note = searchNote(query, lang);
+
   const rows = useMemo(() => {
+    const ranks = searchRanks(query);
     const items = BREEDS.map((breed, index) => ({ breed, index })).filter(({ index }) =>
       isMatch(index, { groups, query }),
     );
     const selectedBreed = selected != null ? BREEDS[selected] : undefined;
     items.sort((a, b) => {
+      // Prima le voci che rispondono meglio alla ricerca, poi l'ordine scelto.
+      const better = ranks.get(a.index)! - ranks.get(b.index)!;
+      if (better !== 0) return better;
       if (sort === "name") return breedText(a.breed, lang).name.localeCompare(breedText(b.breed, lang).name, lang);
       if (sort === "diversity") return b.breed.diversity - a.breed.diversity;
       if (sort === "distance" && selectedBreed) {
@@ -361,195 +374,218 @@ function Atlas({ open }: { open: boolean }) {
   return (
     <aside className={open ? "panel panel-atlas is-open" : "panel panel-atlas"} aria-label={t.atlas}>
       <div className="panel-head">
-        <h2>{t.howToRead}</h2>
+        <h2>{t.findBreed}</h2>
         <LangSwitch className="mobile-only" />
         <button className="icon-x mobile-only" type="button" aria-label={t.close} onClick={() => useCanis.getState().setSheet("none")}>
           <X size={18} strokeWidth={1.75} />
         </button>
       </div>
+      <label className="search">
+        <Search size={16} strokeWidth={1.75} aria-hidden="true" />
+        <input
+          id="breed-search"
+          type="search"
+          placeholder={t.search}
+          aria-label={t.search}
+          value={query}
+          onChange={(event) => {
+            useCanis.getState().setQuery(event.target.value);
+            if (listRef.current) listRef.current.scrollTop = 0;
+          }}
+          onKeyDown={(event) => {
+            const first = rows[0];
+            if (event.key === "Enter" && searching && first) showBreed(first.breed.id);
+          }}
+          autoComplete="off"
+        />
+      </label>
       <div className="panel-scroll" ref={listRef}>
-        <ul className="legend-list">
-          <li>
-            <b>{t.plane}</b> {POSITION_COUNTS ? t.planeLegendData : t.planeLegend}
-          </li>
-          <li>
-            <b>{t.radius}</b> {POSITION_COUNTS ? t.radiusLegendData : t.radiusLegend}
-          </li>
-          <li>
-            <b>{t.height}</b> {t.heightLegend}
-          </li>
-        </ul>
-        <div className="chips">
-          {INSIGHTS.map((insight) => (
-            <button key={insight.id} className="chip" type="button" onClick={() => showBreed(insight.id)}>
-              <small>{insightText(insight, lang).label}</small>
-              {insightText(insight, lang).detail}
-            </button>
-          ))}
-        </div>
-        <label className="slider">
-          <span>
-            {t.antiquityScale}
-            <em>{antiquityScale.toFixed(2)}</em>
-          </span>
-          <input
-            type="range"
-            min={0}
-            max={1.5}
-            step={0.01}
-            value={antiquityScale}
-            onChange={(event) => useCanis.getState().setAntiquityScale(Number(event.target.value))}
-          />
-        </label>
-        <label className="slider">
-          <span>
-            {t.diversityScale}
-            <em>{diversityScale.toFixed(2)}</em>
-          </span>
-          <input
-            type="range"
-            min={0.2}
-            max={1.8}
-            step={0.01}
-            value={diversityScale}
-            onChange={(event) => useCanis.getState().setDiversityScale(Number(event.target.value))}
-          />
-        </label>
-        <p className="caption">
-          {antiquityScale < 0.08
-            ? t.captionFlat
-            : diversityScale < 0.35
-              ? t.captionPoint
-              : t.captionDefault}
-        </p>
-        <section className="control" aria-labelledby="links-title">
-          <h3 id="links-title">{t.linksTitle}</h3>
-          <div className="seg" role="group" aria-labelledby="links-title">
-            {LINK_MODES.map((id) => (
-              <button
-                key={id}
-                className={linkMode === id ? "is-on" : ""}
-                type="button"
-                aria-pressed={linkMode === id}
-                onClick={() => useCanis.getState().setLinkMode(id)}
-              >
-                {t.linkModes[id]}
-              </button>
-            ))}
-          </div>
-          <ul className="link-legend">
-            <li>
-              <i className="line-key" /> {t.legendConfirmed}
-            </li>
-            <li>
-              <i className="line-key is-dashed" /> {t.legendUnconfirmed}
-            </li>
-            <li>
-              <i className="line-key is-descent" /> {t.legendDescent}
-            </li>
-            <li>
-              <i className="line-key is-earlier" /> {t.legendEarlier}
-            </li>
-          </ul>
-          <p className="caption">{t.linksHint}</p>
-        </section>
-        <section className="control" aria-labelledby="ancient-title">
-          <h3 id="ancient-title">{t.ancientTypes}</h3>
-          <ul className="ancient-list">
-            {ANCIENT_TYPES.map(({ id, note }) => (
-              <li key={id}>
-                <button type="button" className="text-link" onClick={() => showAncient(id)}>
-                  {note[lang].name}
-                </button>
+        {searching ? null : (
+          <>
+            <Fold title={t.howToRead}>
+            <ul className="legend-list">
+              <li>
+                <b>{t.plane}</b> {POSITION_COUNTS ? t.planeLegendData : t.planeLegend}
               </li>
-            ))}
-          </ul>
-        </section>
-        <section className="control" aria-labelledby="groups-title">
-          <h3 id="groups-title">{t.groupsTitle}</h3>
-          <div className="clade-row" role="group" aria-labelledby="groups-title">
-            <button
-              className={groups.length === 0 ? "chip is-on" : "chip"}
-              type="button"
-              aria-pressed={groups.length === 0}
-              onClick={() => useCanis.getState().clearGroups()}
-            >
-              {t.all}
-            </button>
-            {CLADE_ORDER.map((id) => (
-              <button
-                key={id}
-                className={groups.includes(id) ? "chip is-on" : "chip"}
-                type="button"
-                aria-pressed={groups.includes(id)}
-                onClick={() => useCanis.getState().toggleGroup(id)}
-              >
-                <i className="swatch" style={{ background: CLADES[id].color }} />
-                {cladeLabel(id, lang)}
-              </button>
-            ))}
-          </div>
-          {groups.length > 0 && groups.length <= 3 ? (
-            <ul className="group-hints">
-              {groups.map((id) => (
-                <li key={id}>
-                  <b>{cladeLabel(id, lang)}</b> {cladeHint(id, lang)}
-                </li>
-              ))}
+              <li>
+                <b>{t.radius}</b> {POSITION_COUNTS ? t.radiusLegendData : t.radiusLegend}
+              </li>
+              <li>
+                <b>{t.height}</b> {t.heightLegend}
+              </li>
             </ul>
-          ) : null}
-          {groups.length > 0 ? (
-            <div className="isolate-row">
-              <label>
-                <input
-                  type="checkbox"
-                  checked={!hideOthers}
-                  onChange={(event) => useCanis.getState().setHideOthers(!event.target.checked)}
-                />
-                {t.dimOthers}
-              </label>
-              <button
-                className="btn ghost"
-                type="button"
-                onClick={() => {
-                  const api = useCanis.getState();
-                  api.frameBreeds(BREEDS.flatMap((breed, index) => (groups.includes(breed.clade) ? [index] : [])));
-                  api.setSheet("none");
-                }}
-              >
-                {t.frame}
-              </button>
+            {t.atlasNote.map(([title, text]) => (
+              <p key={title} className="fine-print">
+                <b>{title}.</b> {text}
+              </p>
+            ))}
+            </Fold>
+            <Fold title={t.groupsTitle} note={groups.length > 0 ? t.chosenGroups(groups.length) : undefined}>
+    <div className="clade-row" role="group" aria-label={t.groupsTitle}>
+                <button
+                  className={groups.length === 0 ? "chip is-on" : "chip"}
+                  type="button"
+                  aria-pressed={groups.length === 0}
+                  onClick={() => useCanis.getState().clearGroups()}
+                >
+                  {t.all}
+                </button>
+                {CLADE_ORDER.map((id) => (
+                  <button
+                    key={id}
+                    className={groups.includes(id) ? "chip is-on" : "chip"}
+                    type="button"
+                    aria-pressed={groups.includes(id)}
+                    onClick={() => useCanis.getState().toggleGroup(id)}
+                  >
+                    <i className="swatch" style={{ background: CLADES[id].color }} />
+                    {cladeLabel(id, lang)}
+                  </button>
+                ))}
+              </div>
+              {groups.length > 0 && groups.length <= 3 ? (
+                <ul className="group-hints">
+                  {groups.map((id) => (
+                    <li key={id}>
+                      <b>{cladeLabel(id, lang)}</b> {cladeHint(id, lang)}
+                    </li>
+                  ))}
+                </ul>
+              ) : null}
+              {groups.length > 0 ? (
+                <div className="isolate-row">
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={!hideOthers}
+                      onChange={(event) => useCanis.getState().setHideOthers(!event.target.checked)}
+                    />
+                    {t.dimOthers}
+                  </label>
+                  <button
+                    className="btn ghost"
+                    type="button"
+                    onClick={() => {
+                      const api = useCanis.getState();
+                      api.frameBreeds(BREEDS.flatMap((breed, index) => (groups.includes(breed.clade) ? [index] : [])));
+                      api.setSheet("none");
+                    }}
+                  >
+                    {t.frame}
+                  </button>
+                </div>
+              ) : null}
+            </Fold>
+            <Fold title={t.ancientTypes}>
+    <ul className="ancient-list">
+                {ANCIENT_TYPES.map(({ id, note }) => (
+                  <li key={id}>
+                    <button type="button" className="text-link" onClick={() => showAncient(id)}>
+                      {note[lang].name}
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </Fold>
+            <Fold title={t.startFrom}>
+            <div className="chips">
+              {INSIGHTS.map((insight) => (
+                <button key={insight.id} className="chip" type="button" onClick={() => showBreed(insight.id)}>
+                  <small>{insightText(insight, lang).label}</small>
+                  {insightText(insight, lang).detail}
+                </button>
+              ))}
             </div>
-          ) : null}
-        </section>
-        <label className="search">
-          <Search size={16} strokeWidth={1.75} aria-hidden="true" />
-          <input
-            id="breed-search"
-            type="search"
-            placeholder={t.search}
-            aria-label={t.search}
-            value={query}
-            onChange={(event) => useCanis.getState().setQuery(event.target.value)}
-            autoComplete="off"
-          />
-        </label>
-        <div className="list-meta">
-          <span>
-            {t.breedCount(rows.length)}
-          </span>
-          <label>
-            <span className="sr-only">{t.sort}</span>
-            <select value={sort} onChange={(event) => useCanis.getState().setSort(event.target.value as SortKey)}>
-              <option value="antiquity">{t.antiquity}</option>
-              <option value="diversity">{t.diversity}</option>
-              <option value="name">{t.sortName}</option>
-              <option value="distance">{t.distance}</option>
-            </select>
-          </label>
-        </div>
+            </Fold>
+            <Fold title={t.adjustView}>
+            <label className="slider">
+              <span>
+                {t.antiquityScale}
+                <em>{scaleText(antiquityScale, t)}</em>
+              </span>
+              <input
+                type="range"
+                min={0}
+                max={1.5}
+                step={0.01}
+                value={antiquityScale}
+                onChange={(event) => useCanis.getState().setAntiquityScale(Number(event.target.value))}
+              />
+            </label>
+            <label className="slider">
+              <span>
+                {t.diversityScale}
+                <em>{scaleText(diversityScale, t)}</em>
+              </span>
+              <input
+                type="range"
+                min={0.2}
+                max={1.8}
+                step={0.01}
+                value={diversityScale}
+                onChange={(event) => useCanis.getState().setDiversityScale(Number(event.target.value))}
+              />
+            </label>
+            <p className="caption">
+              {antiquityScale < 0.08
+                ? t.captionFlat
+                : diversityScale < 0.35
+                  ? t.captionPoint
+                  : t.captionDefault}
+            </p>
+            <section className="control" aria-labelledby="links-title">
+              <h3 id="links-title">{t.linksTitle}</h3>
+              <div className="seg" role="group" aria-labelledby="links-title">
+                {LINK_MODES.map((id) => (
+                  <button
+                    key={id}
+                    className={linkMode === id ? "is-on" : ""}
+                    type="button"
+                    aria-pressed={linkMode === id}
+                    onClick={() => useCanis.getState().setLinkMode(id)}
+                  >
+                    {t.linkModes[id]}
+                  </button>
+                ))}
+              </div>
+              <ul className="link-legend">
+                <li>
+                  <i className="line-key" /> {t.legendConfirmed}
+                </li>
+                <li>
+                  <i className="line-key is-dashed" /> {t.legendUnconfirmed}
+                </li>
+                <li>
+                  <i className="line-key is-descent" /> {t.legendDescent}
+                </li>
+                <li>
+                  <i className="line-key is-earlier" /> {t.legendEarlier}
+                </li>
+              </ul>
+              <p className="caption">{t.linksHint}</p>
+            </section>
+            </Fold>
+          </>
+        )}
+        {note ? <p className="search-note">{note}</p> : null}
+        {rows.length > 0 ? (
+          <div className="list-meta">
+            <span>
+              {t.breedCount(rows.length)}
+            </span>
+            <label>
+              <span className="sr-only">{t.sort}</span>
+              <select value={sort} onChange={(event) => useCanis.getState().setSort(event.target.value as SortKey)}>
+                <option value="antiquity">{t.antiquity}</option>
+                <option value="diversity">{t.diversity}</option>
+                <option value="name">{t.sortName}</option>
+                <option value="distance">{t.distance}</option>
+              </select>
+            </label>
+          </div>
+        ) : null}
         <ul className="breed-list">
-          {rows.length === 0 ? <li className="empty">{t.noResults}</li> : null}
+          {rows.length === 0 && !note ? <li className="empty">{t.noResults}</li> : null}
           {rows.map(({ breed, index }) => {
             const active = index === selected;
             const hot = index === hovered;
@@ -558,7 +594,10 @@ function Atlas({ open }: { open: boolean }) {
                 <button
                   className={active ? "breed is-on" : hot ? "breed is-hot" : "breed"}
                   type="button"
-                  onMouseEnter={() => useCanis.getState().setHovered(index)}
+                  onMouseMove={(event) => {
+                    // Se è l'elenco a scorrere sotto un puntatore fermo, la razza non è stata indicata.
+                    if ((event.movementX || event.movementY) && !hot) useCanis.getState().setHovered(index);
+                  }}
                   onMouseLeave={() => {
                     if (useCanis.getState().hovered === index) useCanis.getState().setHovered(null);
                   }}
@@ -574,18 +613,13 @@ function Atlas({ open }: { open: boolean }) {
                   </span>
                   <span className="breed-nums">
                     <b title={t.ageKind[breed.ageKind]}>{ageShort(breed, t)}</b>
-                    <small>{breed.diversity.toFixed(2)}</small>
+                    <small title={diversityWord(breed.diversity, t)}>{t.diversityOf(decimal(breed.diversity, 2, t))}</small>
                   </span>
                 </button>
               </li>
             );
           })}
         </ul>
-        {t.atlasNote.map(([title, text]) => (
-          <p key={title} className="fine-print">
-            <b>{title}.</b> {text}
-          </p>
-        ))}
       </div>
     </aside>
   );
@@ -638,6 +672,41 @@ function Dossier({ open }: { open: boolean }) {
           </p>
           <BreedPhoto id={breed.id} name={text.name} />
           <ProfileText breed={breed} index={selected} onAncient={showAncient} />
+          <div className="compare">
+            <h4>{genetic ? t.nearestGenetic : t.nearestPlane}</h4>
+            {genetic ? <p className="caption">{t.geneticNote}</p> : null}
+            <ul className="near-list kin-list">
+              {near.map((item) => {
+                const neighbor = BREEDS[item.index];
+                if (!neighbor) return null;
+                return (
+                  <li key={neighbor.id}>
+                    <button type="button" onClick={() => showBreed(neighbor.id)}>
+                      <i className="swatch" style={{ background: CLADES[neighbor.clade].color }} />
+                      <span>
+                        {breedText(neighbor, lang).name}
+                        {genetic ? (
+                          <i className="kin-bar" aria-hidden="true">
+                            <i style={{ width: `${Math.max(3, likeness(item.distance) * 100)}%`, background: CLADES[neighbor.clade].color }} />
+                          </i>
+                        ) : null}
+                      </span>
+                      <em>
+                        {genetic ? (
+                          <>
+                            {t.kinship[kinship(item.distance)]}
+                            <small>{decimal(item.distance, 3, t)}</small>
+                          </>
+                        ) : (
+                          mapDistance(item.distance, t, lang)
+                        )}
+                      </em>
+                    </button>
+                  </li>
+                );
+              })}
+            </ul>
+          </div>
           <div className="compare">
             <h4>
               {t.links} ({linked.length})
@@ -694,52 +763,21 @@ function Dossier({ open }: { open: boolean }) {
               <h4>{t.comparedWith(breedText(other, lang).name)}</h4>
               {geneticDistance != null ? (
                 <>
-                  <CompareRow label={t.geneticDistance} value={geneticDistance.toFixed(3)} />
+                  <CompareRow label={t.geneticDistance} value={kinText(geneticDistance, t)} />
                   <p className="caption">{t.geneticNote}</p>
                 </>
               ) : null}
-              <CompareRow
-                label={t.planeDistance}
-                value={`${planeDistance(breed, other).toFixed(1)} u · ${word(distanceWord(planeDistance(breed, other)), lang)}`}
-              />
-              <CompareRow
-                label={t.fieldIndex}
-                value={`${Math.round((planeDistance(breed, other) / MAX_PLANE_DISTANCE) * 100)} / 100`}
-              />
+              <CompareRow label={t.planeDistance} value={mapDistance(planeDistance(breed, other), t, lang)} />
               <CompareRow
                 label={t.antiquityGap}
                 value={ageRatio(breed.age, other.age, t)}
               />
               <CompareRow
                 label={t.diversityGap}
-                value={Math.abs(breed.diversity - other.diversity).toFixed(2)}
+                value={diversityGap(breed, other, t, lang)}
               />
             </div>
-          ) : (
-            <div className="compare">
-              <h4>{genetic ? t.nearestGenetic : t.nearestPlane}</h4>
-              {genetic ? <p className="caption">{t.geneticNote}</p> : null}
-              <ul className="near-list">
-                {near.map((item) => {
-                  const neighbor = BREEDS[item.index];
-                  if (!neighbor) return null;
-                  return (
-                    <li key={neighbor.id}>
-                      <button type="button" onClick={() => showBreed(neighbor.id)}>
-                        <i className="swatch" style={{ background: CLADES[neighbor.clade].color }} />
-                        <span>{breedText(neighbor, lang).name}</span>
-                        <em>
-                          {genetic
-                            ? item.distance.toFixed(3)
-                            : `${item.distance.toFixed(1)} u · ${word(distanceWord(item.distance), lang)}`}
-                        </em>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          )}
+          ) : null}
           <div className="row-actions">
             <button className="btn primary" type="button" onClick={() => useCanis.getState().frameSelected()}>
               {t.frame}
@@ -749,10 +787,46 @@ function Dossier({ open }: { open: boolean }) {
             </button>
           </div>
           <p className="fine-print">
-            {t.heightNote(breedPosition(breed, antiquityScale)[1].toFixed(1))}
+            {t.heightNote(decimal(breedPosition(breed, antiquityScale)[1], 1, t), ageText(breed, t).toLowerCase())}
+            <span className="desktop-only"> {t.compareHint}</span>
           </p>
       </div>
     </aside>
+  );
+}
+
+/** Numero e parola insieme: "0,283 · parente". */
+function kinText(distance: number, t: Dictionary): string {
+  return `${decimal(distance, 3, t)} · ${t.kinship[kinship(distance)]}`;
+}
+
+function mapDistance(distance: number, t: Dictionary, lang: Lang): string {
+  return t.onMap(decimal(distance, 1, t), word(distanceWord(distance), lang), String(Math.round((distance / MAX_PLANE_DISTANCE) * 100)));
+}
+
+function diversityGap(a: Breed, b: Breed, t: Dictionary, lang: Lang): string {
+  const gap = decimal(Math.abs(a.diversity - b.diversity), 2, t);
+  if (gap === decimal(0, 2, t)) return `${gap} · ${t.ageSame}`;
+  return t.moreDiverse(gap, breedText(a.diversity > b.diversity ? a : b, lang).name);
+}
+
+function scaleText(scale: number, t: Dictionary): string {
+  const { off, less, normal, more } = t.scaleWord;
+  return `${decimal(scale, 2, t)} · ${scale < 0.005 ? off : scale < 0.995 ? less : scale > 1.005 ? more : normal}`;
+}
+
+/** Una parte del pannello che si apre solo quando serve. */
+function Fold({ title, note, children }: { title: string; note?: string; children: ReactNode }) {
+  return (
+    <details className="fold">
+      <summary>
+        <span>
+          {title}
+          {note ? <small>{note}</small> : null}
+        </span>
+      </summary>
+      <div className="fold-body">{children}</div>
+    </details>
   );
 }
 
@@ -763,7 +837,7 @@ function linkNote(item: LinkedBreed, t: Dictionary): string {
 /** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
 function ageRatio(a: number, b: number, t: Dictionary): string {
   const ratio = Math.max(a, b) / Math.min(a, b);
-  if (ratio < 1.1) return t.ageSame;
+  if (ratio < 1.1) return `${decimal(ratio, 2, t)} · ${t.ageSame}`;
   return t.ageTimes(ratio.toLocaleString(t.locale, { maximumFractionDigits: ratio < 10 ? 1 : 0 }));
 }
 
