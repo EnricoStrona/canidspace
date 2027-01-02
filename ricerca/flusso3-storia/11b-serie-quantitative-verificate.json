@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "flusso": "Flusso 3 — Serie storiche e censimenti quantitativi realmente documentati",
+  "aggiornato_il": "2027-01-01",
+  "regola_metodologica": "Contiene ESCLUSIVAMENTE serie storiche o punti demografici/fenotipici dotati di misure quantitative reali e comparabili in fonti primarie o studi peer-reviewed. Non sono ammesse curve percentuali stimate a occhio. Per tutti gli altri record CANIS la rappresentazione temporale deve usare le fasi qualitative documentate in 09-diversita-interna-e-evidenze-399.json e gli eventi di 10-registro-eventi-trasformazione-e-colli-di-bottiglia.json, raccordando a parte gli indicatori genomici attuali del Flusso 1.",
+  "serie_fenotipiche_quantitative": [
+    {
+      "serie_id": "serie-terranova-frequenze-mantello-1785-1890",
+      "canis_ids_correlati": ["terranova", "landseer"],
+      "entita_fantasma_correlata": "ghost-greater-newfoundland-pezzato",
+      "titolo": "Inversione vittoriana delle frequenze cromatiche del Terranova in Gran Bretagna (1785-1890)",
+      "unita_misura": "percentuale_annunci_descrittivi_datati (%)",
+      "indicatore_misurato": "Frequenza fenotipica del mantello (pezzato recessivo MITF s^p vs solido dominante S) su annunci britannici coevi",
+      "avvertenza_non_equivalenza_genetica": "Misura la selezione direzionale su un singolo locus mendeliano (MITF), NON l'eterozigosi genomica globale (che in Parker 2017 risulta oggi Ho=0.2371 per il Terranova).",
+      "fonte": "bondeson-2015",
+      "punti": [
+        {
+          "periodo": "1785-1839",
+          "anno_centrale": 1812,
+          "pezzato_bianco_nero_pct": 82.5,
+          "pezzato_bianco_marrone_pct": 17.5,
+          "nero_solido_pct": 0,
+          "marrone_solido_pct": 0,
+          "nota": "Quasi totalita' di cani pezzati (tipo oggi chiamato Landseer); assenza virtuale di Terranova neri solidi nei registri di smarrimento britannici."
+        },
+        {
+          "periodo": "1840-1859",
+          "anno_centrale": 1850,
+          "pezzato_bianco_nero_pct": 45,
+          "pezzato_bianco_marrone_pct": 5,
+          "nero_solido_pct": 48,
+          "marrone_solido_pct": 2,
+          "nota": "Rapida affermazione della preferenza estetica vittoriana per il mantello nero uniforme alle prime esposizioni."
+        },
+        {
+          "periodo": "1860-1890",
+          "anno_centrale": 1875,
+          "pezzato_bianco_nero_pct": 15,
+          "pezzato_bianco_marrone_pct": 0,
+          "nero_solido_pct": 80,
+          "marrone_solido_pct": 5,
+          "nota": "Predominio dell'allele dominante Solid (S) nell'allevamento britannico (Newfoundland Club 1886), premessa della successiva tutela continentale separata del Landseer ECT (FCI #226, 1960)."
+        }
+      ]
+    }
+  ],
+  "colli_di_bottiglia_demografici_quantificati": [
+    {
+      "canis_id": "kromfohrlander",
+      "anno": 1945,
+      "fondatori_documentati_n": 2,
+      "dettaglio": "Intera razza fondata a Siegen (Germania) da due soli individui ('Peter', meticcio griffone/fox terrier trovato dalle truppe USA, e 'Fiffi').",
+      "fonti": ["archivi-fci-kc-akc-enci", "meadows-2023"]
+    },
+    {
+      "canis_id": "american-hairless-terrier",
+      "anno": 1972,
+      "fondatori_documentati_n": 1,
+      "dettaglio": "Tratto nudo recessivo (gene SGK3) originato da una singola femmina mutante ('Josephine') nata in una cucciolata di Rat Terrier a Trout, Louisiana (con successivo outcross ricorrente su Rat Terrier a pelo raso).",
+      "raccordo_flusso1": "Ho=0.2528 in Parker 2017 grazie al mantenimento di linee rivestite di Rat Terrier (Ho=0.3277).",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "biewer-terrier",
+      "anno": 1984,
+      "fondatori_documentati_n": 2,
+      "dettaglio": "Fondato nel 1984 a Hunsrück da due cuccioli Yorkshire Terrier portatori dell'allele piebald recessivo ('Schneeflöckchen von Friedheck' e linea dei coniugi Biewer).",
+      "fonti": ["meadows-2023", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "lundehund",
+      "anno": 1963,
+      "fondatori_documentati_n": 6,
+      "dettaglio": "Dopo le epidemie di cimurro a Værøy/Måstad (~1943 e ~1963), l'intera popolazione mondiale discende da 5-6 soggetti strettamente imparentati (avvio outcrossing controllato NKK dal 2014).",
+      "fonti": ["bovenkerk-2021-lundehund", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "pekingese",
+      "anno": 1860,
+      "fondatori_documentati_n": 5,
+      "dettaglio": "Cinque esemplari prelevati nel saccheggio del Palazzo d'Estate di Pechino (ottobre 1860) formarono il nucleo iniziale britannico, integrato da pochissime importazioni fine '800 (es. Ah Cum 1896).",
+      "raccordo_flusso1": "Ho=0.2292 in Parker 2017.",
+      "fonti": ["iconografia-est-asia-classica", "parker-2017", "rawdon-lee-1893"]
+    },
+    {
+      "canis_id": "shih-tzu",
+      "anno": 1930,
+      "fondatori_documentati_n": 14,
+      "dettaglio": "Genealogia moderna occidentale interamente riconducibile a 14 fondatori (7 maschi e 7 femmine importati da Cina in UK/Norvegia negli anni '30) più un singolo outcross documentato con Pechinese nel 1952.",
+      "raccordo_flusso1": "Ho=0.2335 in Parker 2017.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "cane-lupo-cecoslovacco",
+      "anno": 1958,
+      "fondatori_documentati_n": 4,
+      "dettaglio": "4 lupi carpatici (Brita 1958, Argo, Šarik 1972, Lejdy 1983) incrociati con linee da lavoro di Pastore Tedesco della guardia di frontiera cecoslovacca; libro chiuso dal 1983.",
+      "fonti": ["storia-razze-moderne-sintesi", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "saarloos",
+      "anno": 1935,
+      "fondatori_documentati_n": 3,
+      "dettaglio": "Fondato a Dordrecht da Leendert Saarloos su 1 maschio di Pastore Tedesco ('Gerard van der Fransenum') e 2 lupe euroasiatiche dello zoo di Rotterdam ('Fleur' 1935 e 'Fleur II' 1963).",
+      "fonti": ["storia-razze-moderne-sintesi", "frantz-2016", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "lupo-messicano",
+      "anno": 1980,
+      "fondatori_documentati_n": 7,
+      "dettaglio": "Popolazione selvatica estinta in natura e salvata tramite riproduzione in cattività a partire da soli 7 fondatori certificati provenienti da 3 linee (McBride, Ghost Ranch, Aragon).",
+      "fonti": ["bergstrom-2022"]
+    },
+    {
+      "canis_id": "billy",
+      "anno": 1946,
+      "fondatori_documentati_n": 2,
+      "dettaglio": "Ricostruito dopo la Seconda Guerra Mondiale da Anthony Hublot du Rivault a partire dagli unici 2 esemplari superstiti (con limitati outcross su Porcelaine e Harrier).",
+      "fonti": ["le-couteulx-1890", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "swedish-vallhund",
+      "anno": 1942,
+      "fondatori_documentati_n": 6,
+      "dettaglio": "Salvato dall'estinzione nel 1942 in Västergötland da Björn von Rosen e Karl-Gustaf Zetterstén a partire da 5-7 soggetti rurali superstiti (1 maschio 'Mopsen' e poche femmine).",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "polish-lowland-sheepdog",
+      "anno": 1950,
+      "fondatori_documentati_n": 8,
+      "dettaglio": "Ricostruito in Polonia nel secondo dopoguerra (Danuta Hryniewicz) a partire da 8 fondatori registrati (2 maschi e 6 femmine, capostipite 'Smok').",
+      "fonti": ["archivi-fci-kc-akc-enci", "meadows-2023"]
+    },
+    {
+      "canis_id": "sussex-spaniel",
+      "anno": 1945,
+      "fondatori_documentati_n": 8,
+      "dettaglio": "Salvato alla fine della Seconda Guerra Mondiale dall'allevatrice inglese Joy Freer a partire dagli unici 8 esemplari superstiti.",
+      "fonti": ["rawdon-lee-1893", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "leonberger",
+      "anno": 1922,
+      "fondatori_documentati_n": 8,
+      "dettaglio": "Dopo la Prima Guerra Mondiale sopravvissero in Germania circa 8 riproduttori (di cui 5 femmine gravide/fertili raccolte da Stadelmann e Josenhans per ricostruire la razza).",
+      "raccordo_flusso1": "Ho=0.2512 in Parker 2017.",
+      "fonti": ["strebel-1904", "parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "chinook",
+      "anno": 1981,
+      "fondatori_documentati_n": 11,
+      "dettaglio": "Nel 1981 restavano al mondo appena 11 esemplari (di cui solo 3-4 fertili), da cui prese avvio il programma di salvataggio con outcross controllato UKC.",
+      "raccordo_flusso1": "Ho=0.2241 in Parker 2017.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "havanese",
+      "anno": 1974,
+      "fondatori_documentati_n": 11,
+      "dettaglio": "L'intera popolazione moderna occidentale discende in larga misura da 11 cani portati negli Stati Uniti da famiglie esuli cubane negli anni '70 (piu' un piccolo nucleo in Costa Rica).",
+      "raccordo_flusso1": "Ho=0.2736 in Parker 2017.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "german-spaniel",
+      "anno": 1897,
+      "fondatori_documentati_n": 11,
+      "dettaglio": "Ricostruito da Rudolf Friess e Friedrich Roberth a fine Ottocento selezionando 11 soggetti capostipiti ('Stöberer', attorno a 'Lord Augusta 1834L') dalle foreste bavaresi e sveve.",
+      "fonti": ["strebel-1904", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "vizsla",
+      "anno": 1920,
+      "fondatori_documentati_n": 12,
+      "dettaglio": "Al termine della Prima Guerra Mondiale il censimento cinofilo ungherese del 1920 individuo' appena una dozzina di riproduttori tipici per rifondare il registro moderno.",
+      "raccordo_flusso1": "Ho=0.2519 in Parker 2017.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "mastiff",
+      "anno": 1946,
+      "fondatori_documentati_n": 14,
+      "dettaglio": "Alla fine della Seconda Guerra Mondiale in Gran Bretagna sopravvivevano appena 14 English Mastiff adulti (di cui una sola femmina giovane fertile, 'Nydia of Frithend'), rendendo necessarie importazioni da Canada/USA e outcross con Bullmastiff/San Bernardo.",
+      "raccordo_flusso1": "Ho=0.2229 in Parker 2017.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "canis_id": "entlebucher-mountain-dog",
+      "anno": 1926,
+      "fondatori_documentati_n": 16,
+      "dettaglio": "Alla fondazione del club svizzero (1926, Albert Heim e Franz Schertenleib) furono reperiti soltanto 16 soggetti tipici nella valle dell'Entlebuch per avviare l'allevamento in purezza.",
+      "fonti": ["heim-1914", "archivi-fci-kc-akc-enci"]
+    }
+  ],
+  "datazioni_genomiche_storiche_pubblicate": [
+    {
+      "canis_ids": ["greenland"],
+      "metodo": "aDNA genoma nucleare (Zhokhov ~9.500 BP -> Qimmeq)",
+      "stima_temporale": "~9.500 BP - presente",
+      "fonte": "sinding-2018-2020"
+    },
+    {
+      "canis_ids": ["galgo-espanol", "greyhound", "dachshund"],
+      "metodo": "aDNA europeo medievale (divergenza precursori di lignaggio)",
+      "stima_temporale": "~1.000 BP (~1000 d.C.)",
+      "fonte": "botigue-2026"
+    },
+    {
+      "canis_ids": ["dalmata"],
+      "metodo": "Tratti di omozigosi (ROH) e Ne=69",
+      "stima_temporale": "~515 - 1.459 anni fa (coerente col XIV-XVI sec.)",
+      "fonte": "vasiliadis-2020"
+    },
+    {
+      "canis_ids": ["pharaoh", "ibizan", "cirneco"],
+      "metodo": "Genomica comparata hound mediterranei",
+      "stima_temporale": "Separazione negli ultimi ~200 anni (stacco Cirneco/Pharaoh ~1950 in Talenti 2018)",
+      "fonte": "perini-2023"
+    },
+    {
+      "canis_ids": ["gsd", "bergamasco", "pastore-oropa", "lupino-gigante", "pastore-lessinia", "cane-paratore"],
+      "metodo": "Condivisione aplotipica IBD (Talenti 2018)",
+      "stima_temporale": "1859 - 1867 d.C.",
+      "fonte": "talenti-2018"
+    },
+    {
+      "canis_ids": ["volpino", "pomeranian"],
+      "metodo": "Condivisione aplotipica IBD (Talenti 2018)",
+      "stima_temporale": "~1876 d.C.",
+      "fonte": "talenti-2018"
+    }
+  ]
+}

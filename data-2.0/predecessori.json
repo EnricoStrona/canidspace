@@ -1,0 +1,354 @@
+{
+ "nota": "Periodi trascritti a mano da epoca_etichetta delle schede del Flusso 3: sono le date delle testimonianze, non l'origine delle popolazioni. inizio_incerto = la fonte indica solo un secolo o un'epoca. doppioni = voci del prototipo riunite con quelle del Flusso 3.",
+ "voci": {
+  "ent-cani-villaggio-pariah-eurasia-africa": {
+   "breve": "Cani di villaggio liberi",
+   "breve_en": "Free village dogs",
+   "da": -9000,
+   "a": 2027,
+   "inizio_incerto": true
+  },
+  "ent-cani-villaggio-postcoloniali-americhe": {
+   "breve": "Cani di villaggio delle Americhe",
+   "breve_en": "Village dogs of the Americas",
+   "da": 1492,
+   "a": 2027,
+   "inizio_incerto": false
+  },
+  "ghost-techichi-itzcuintli-precolombiani": {
+   "breve": "Cani precolombiani",
+   "breve_en": "Pre-Columbian dogs",
+   "da": -7900,
+   "a": 1600,
+   "inizio_incerto": false
+  },
+  "ent-cani-rurali-asiatici-orientali": {
+   "breve": "Cani rurali dell'Asia orientale",
+   "breve_en": "Rural dogs of East Asia",
+   "da": 1789,
+   "a": 1950,
+   "inizio_incerto": true
+  },
+  "ent-matagi-inu-giapponesi": {
+   "breve": "Cani da caccia giapponesi (Matagi)",
+   "breve_en": "Japanese hunting dogs (Matagi)",
+   "da": 1185,
+   "a": 1928,
+   "inizio_incerto": true
+  },
+  "ent-do-khyi-guardiani-asiatici": {
+   "breve": "Guardiani tibetani e delle steppe",
+   "breve_en": "Tibetan and steppe guardians",
+   "da": 1298,
+   "a": 1950,
+   "inizio_incerto": true
+  },
+  "ent-levrieri-beduini-steppa": {
+   "breve": "Levrieri del deserto e della steppa",
+   "breve_en": "Desert and steppe sighthounds",
+   "da": 706,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-podenci-mediterranei-coniglio": {
+   "breve": "Cani da coniglio mediterranei",
+   "breve_en": "Mediterranean rabbit dogs",
+   "da": 1500,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-levrieri-europei-medievali-moderni": {
+   "breve": "Levrieri europei",
+   "breve_en": "European sighthounds",
+   "da": 1000,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-continuum-artico-slitta": {
+   "breve": "Cani da slitta artici",
+   "breve_en": "Arctic sled dogs",
+   "da": -7500,
+   "a": 1950,
+   "inizio_incerto": false
+  },
+  "ent-spitz-nordici-laika-caccia": {
+   "breve": "Spitz nordici da caccia",
+   "breve_en": "Nordic hunting spitz",
+   "da": 1200,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-spitz-europei-fattoria-chiatta": {
+   "breve": "Spitz da fattoria e chiatta",
+   "breve_en": "Farm and barge spitz",
+   "da": 1450,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-pastori-britannici-collie-cur": {
+   "breve": "Cani da pastore britannici",
+   "breve_en": "British shepherds' dogs",
+   "da": 1285,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ent-stock-pastori-conduttori-continentali": {
+   "breve": "Cani da conduzione continentali",
+   "breve_en": "Continental herding dogs",
+   "da": 1379,
+   "a": 1899,
+   "inizio_incerto": false
+  },
+  "ent-segugi-muta-europei": {
+   "breve": "Segugi da muta europei",
+   "breve_en": "European pack hounds",
+   "da": 1387,
+   "a": 1890,
+   "inizio_incerto": false
+  },
+  "ent-bassetti-teckel-condrodisplasici": {
+   "breve": "Bassetti e cani da tana",
+   "breve_en": "Bassets and earth dogs",
+   "da": 1561,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-segugi-coloniali-nordamericani": {
+   "breve": "Segugi coloniali americani",
+   "breve_en": "Colonial American hounds",
+   "da": 1650,
+   "a": 1880,
+   "inizio_incerto": false
+  },
+  "ent-terrier-tana-isole-britanniche": {
+   "breve": "Terrier da lavoro britannici",
+   "breve_en": "British working terriers",
+   "da": 1410,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ghost-old-black-and-tan-terrier": {
+   "breve": "Black and Tan Terrier",
+   "breve_en": "Black and Tan Terrier",
+   "da": 1790,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ghost-bull-and-terrier": {
+   "breve": "Bull and Terrier",
+   "breve_en": "Bull and Terrier",
+   "da": 1800,
+   "a": 1880,
+   "inizio_incerto": false
+  },
+  "ent-cani-maculati-carrozza-dalmata": {
+   "breve": "Cani maculati da carrozza",
+   "breve_en": "Spotted carriage dogs",
+   "da": 1500,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-cani-acqua-ricci-europei": {
+   "breve": "Cani d'acqua a pelo riccio",
+   "breve_en": "Curly water dogs",
+   "da": 1570,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ent-spaniel-epagneul-cerca": {
+   "breve": "Spaniel da cerca",
+   "breve_en": "Land spaniels",
+   "da": 1387,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ghost-st-johns-water-dog": {
+   "breve": "Cane da pesca di St. John's",
+   "breve_en": "St. John's Water Dog",
+   "da": 1830,
+   "a": 1985,
+   "inizio_incerto": true
+  },
+  "ent-molossi-guardia-presa-europei": {
+   "breve": "Molossi da guardia e da presa",
+   "breve_en": "European mastiffs and catch dogs",
+   "da": 1410,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ghost-alaunt-medievale": {
+   "breve": "Alano medievale (Alaunt)",
+   "breve_en": "Medieval Alaunt",
+   "da": 1387,
+   "a": 1600,
+   "inizio_incerto": false
+  },
+  "ent-bovari-alpini-metzgerhund": {
+   "breve": "Bovari alpini e cani da macellaio",
+   "breve_en": "Alpine drovers and butchers' dogs",
+   "da": 1600,
+   "a": 1913,
+   "inizio_incerto": true
+  },
+  "ghost-bullenbeisser": {
+   "breve": "Bullenbeisser",
+   "breve_en": "Bullenbeisser",
+   "da": 1500,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ghost-old-english-bulldog": {
+   "breve": "Antico bulldog inglese",
+   "breve_en": "Old English Bulldog",
+   "da": 1631,
+   "a": 1860,
+   "inizio_incerto": false
+  },
+  "ent-cani-palazzo-monastero-estasia": {
+   "breve": "Cani di palazzo e monastero",
+   "breve_en": "Palace and monastery dogs",
+   "da": 624,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ent-bichon-barbichon-rinascimentali": {
+   "breve": "Piccoli cani bianchi da compagnia",
+   "breve_en": "Small white companion dogs",
+   "da": 1500,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-spaniel-griffoni-nani-corti": {
+   "breve": "Spaniel e griffoni nani di corte",
+   "breve_en": "Toy spaniels and court griffons",
+   "da": 1538,
+   "a": 1900,
+   "inizio_incerto": false
+  },
+  "ghost-paisley-clydesdale-terrier": {
+   "breve": "Paisley Terrier",
+   "breve_en": "Paisley Terrier",
+   "da": 1800,
+   "a": 1918,
+   "inizio_incerto": true
+  },
+  "ent-guardiani-transumanza-eurasiatica": {
+   "breve": "Guardiani delle greggi",
+   "breve_en": "Flock guardians",
+   "da": -37,
+   "a": 1950,
+   "inizio_incerto": false
+  },
+  "ent-braccoidi-continentali-ferma": {
+   "breve": "Cani da ferma continentali",
+   "breve_en": "Continental pointing dogs",
+   "da": 1260,
+   "a": 1800,
+   "inizio_incerto": false
+  },
+  "ghost-greater-newfoundland-pezzato": {
+   "breve": "Terranova storico pezzato",
+   "breve_en": "Old piebald Newfoundland",
+   "da": 1766,
+   "a": 1850,
+   "inizio_incerto": false
+  },
+  "ghost-leithund-tedesco": {
+   "breve": "Leithund tedesco",
+   "breve_en": "German Leithund",
+   "da": 748,
+   "a": 1810,
+   "inizio_incerto": false
+  },
+  "ent-stallpinscher-rattieri-mitteleuropei": {
+   "breve": "Cani da stalla e rattieri tedeschi",
+   "breve_en": "German stable and ratting dogs",
+   "da": 1600,
+   "a": 1895,
+   "inizio_incerto": true
+  },
+  "ent-setting-spaniel-pointer-britannici": {
+   "breve": "Cani da ferma britannici",
+   "breve_en": "British setting dogs",
+   "da": 1570,
+   "a": 1859,
+   "inizio_incerto": false
+  },
+  "ent-pastori-carpatico-pannonici": {
+   "breve": "Cani da pastore ungheresi",
+   "breve_en": "Hungarian shepherds' dogs",
+   "da": 1600,
+   "a": 1930,
+   "inizio_incerto": true
+  },
+  "ent-terrier-fattoria-americani": {
+   "breve": "Terrier da fattoria americani",
+   "breve_en": "American farm terriers",
+   "da": 1800,
+   "a": 1930,
+   "inizio_incerto": true
+  },
+  "ghost-talbot-chien-blanc": {
+   "breve": "Talbot e cani bianchi del re",
+   "breve_en": "Talbot and the king's white hounds",
+   "da": 1561,
+   "a": 1790,
+   "inizio_incerto": true
+  },
+  "ghost-chien-gris-saint-louis": {
+   "breve": "Cani grigi di San Luigi",
+   "breve_en": "Grey hounds of Saint Louis",
+   "da": 1561,
+   "a": 1700,
+   "inizio_incerto": true
+  },
+  "ent-cani-austronesiani-polinesiani": {
+   "breve": "Cani delle isole del Pacifico",
+   "breve_en": "Pacific island dogs",
+   "da": -1500,
+   "a": 1900,
+   "inizio_incerto": true
+  },
+  "ent-lignaggio-australasiatico-libero": {
+   "breve": "Dingo e cani della Nuova Guinea",
+   "breve_en": "Dingoes and New Guinea dogs",
+   "da": -6000,
+   "a": 2027,
+   "inizio_incerto": true
+  },
+  "ghost-cane-palude-romagnolo": {
+   "breve": "Cane da palude romagnolo",
+   "breve_en": "Romagna marsh dog",
+   "da": 1600,
+   "a": 1920,
+   "inizio_incerto": true
+  },
+  "ghost-cane-ospizio-san-bernardo-antico": {
+   "breve": "Cane dell'Ospizio del San Bernardo",
+   "breve_en": "Old St Bernard Hospice dog",
+   "da": 1695,
+   "a": 1855,
+   "inizio_incerto": false
+  },
+  "ghost-tweed-water-spaniel": {
+   "breve": "Tweed Water Spaniel",
+   "breve_en": "Tweed Water Spaniel",
+   "da": 1800,
+   "a": 1900,
+   "inizio_incerto": true
+  }
+ },
+ "doppioni": {
+  "ghost-cani-precolombiani": "ghost-techichi-itzcuintli-precolombiani",
+  "ghost-cani-grembo-bichon-melitaeus": "ent-bichon-barbichon-rinascimentali",
+  "ghost-cani-pesca-terranova": "ghost-st-johns-water-dog",
+  "ghost-bovari-alpini-metzgerhund": "ent-bovari-alpini-metzgerhund",
+  "ghost-bull-and-terrier-arena": "ghost-bull-and-terrier",
+  "ghost-molossi-presa-europei": "ent-molossi-guardia-presa-europei",
+  "ghost-guardiani-transumanza-mediterranea": "ent-guardiani-transumanza-eurasiatica",
+  "ghost-levrieri-afro-asiatici": "ent-levrieri-beduini-steppa",
+  "ghost-podenci-mediterranei": "ent-podenci-mediterranei-coniglio",
+  "ghost-cani-carrozza-dalmata": "ent-cani-maculati-carrozza-dalmata"
+ },
+ "regola_date": "da = anno della testimonianza più antica che abbiamo, non l'inizio della popolazione."
+}

@@ -1,0 +1,3612 @@
+{
+  "schema_version": "1.0",
+  "flusso": "Flusso 3 — Registro centralizzato dei predecessori e delle entita' storiche (deduplicato)",
+  "aggiornato_il": "2027-01-01",
+  "regola_deduplicazione": "Ogni entita' storica condivisa da piu' record CANIS e' registrata una sola volta qui e collegata ai record moderni tramite 04-relazioni-predecessori-popolazioni.json.",
+  "riepilogo_livelli": {
+    "totale_entita": 58,
+    "A_informazione_principale": 32,
+    "B_entita_storica_fantasma": 18,
+    "C_materiale_documentale_secondario": 8
+  },
+  "entita": [
+    {
+      "id": "ent-canis-lupus-complesso",
+      "nome": "Complesso selvatico Canis lupus (Pleistocene medio - Olocene)",
+      "varianti_denominazione": [
+        "Grey Wolf",
+        "Canis lupus",
+        "Lupo grigio"
+      ],
+      "natura_entita": "taxon_biologico",
+      "periodo": "~406 ka - oggi",
+      "anno_riferimento_ce": -404500,
+      "area_geografica": "Eurasia e Nord America",
+      "descrizione": "Specie selvatica politipica da cui si sono differenziati i cani domestici nel Pleistocene superiore (40-20 ka, nucleo eurasiatico orientale + componente sud-occidentale Dual Ancestry), oltre a essere coinvolta in incroci intenzionali del XX secolo.",
+      "fonti": [
+        "iurino-2022",
+        "bergstrom-2022",
+        "larson-2026"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Nessun lupo regionale vivente rappresenta da solo la popolazione ancestrale esatta del Pleistocene superiore da cui sono nati i cani.",
+      "record_canis_collegati": []
+    },
+    {
+      "id": "ent-cani-villaggio-pariah-eurasia-africa",
+      "nome": "Popolazioni libere di cani di villaggio / Pariah (Eurasia e Africa)",
+      "varianti_denominazione": [
+        "Free-breeding village dogs",
+        "Pariah dogs",
+        "Shensi / Baladi / Street dogs"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "Olocene antico - oggi",
+      "anno_riferimento_ce": -9000,
+      "area_geografica": "Vicino Oriente, Africa, Asia meridionale/orientale, Europa sud-orientale",
+      "descrizione": "Popolazioni canine commensali a riproduzione libera, alta eterozigosi (Ho ~0.34-0.36 in Spatola 2022) e selezione naturale/antropica debole, non derivate dall'inselvatichimento di razze moderne bensì substrato pre-razza.",
+      "fonti": [
+        "shannon-2015",
+        "boyko-2009",
+        "meadows-2023",
+        "menzel-1960"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Le popolazioni attuali presentano gradi variabili di flusso genico moderno con cani occidentali importati, soprattutto in America e Oceania.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "cane-villaggio-centroasiatico",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-villaggio-estasiatico",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-villaggio-africano",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-villaggio-europeo",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "basenji",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "canaan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-afghanistan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-azerbaijan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-bulgaria",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-cambodia",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-china",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-congo",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-iran",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-kenya",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-liberia",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-myanmar",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-nepal",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-sri-lanka",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-tajikistan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-thailand",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-uzbekistan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-lignaggio-australasiatico-libero",
+      "nome": "Popolazione canina libera australasiatica (ramo Dingo / Nuova Guinea)",
+      "varianti_denominazione": [
+        "Australasian Sahul dog lineage",
+        "Warrigal"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "~8.000-3.500 BP - oggi",
+      "anno_riferimento_ce": -1500,
+      "area_geografica": "Sud-Est asiatico insulare, Nuova Guinea, Australia",
+      "descrizione": "Ramo canino antico trasportato dall'uomo attraverso l'arcipelago indo-malese fino a Nuova Guinea e Australia prima della diffusione dell'agricoltura intensiva e rimasto isolato fino al contatto europeo.",
+      "fonti": [
+        "wang-2016",
+        "bergstrom-2020"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "In Australia e Nuova Guinea è in corso introgressione moderna con cani domestici europei.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "dingo",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "ngsd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-continuum-artico-slitta",
+      "nome": "Continuum artico dei cani da slitta indigeni (Siberia - Alaska - Groenlandia)",
+      "varianti_denominazione": [
+        "Arctic sled dog continuum",
+        "Qimmeq",
+        "Chukchi/Inuit sled dogs"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "~9.500 BP (Zhokhov) - XIX/XX sec.",
+      "anno_riferimento_ce": -7500,
+      "area_geografica": "Siberia artica, Chukotka, Alaska, Artico canadese, Groenlandia",
+      "descrizione": "Popolazioni polivalenti da traino su ghiaccio e caccia artica mantenute dai popoli paleosiberiani, Chukchi, Yupik e Inuit. Unico complesso con continuità genetica millenaria dimostrata da aDNA (Zhokhov ~9.500 BP -> Qimmeq).",
+      "fonti": [
+        "sinding-2018-2020",
+        "feuerborn-2021",
+        "feuerborn-2025"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Mentre il Greenland Dog conserva alta continuità in situ, Siberian Husky e Alaskan Malamute derivano da sotto-campioni importati in Nord America durante la corsa all'oro del Nome/Yukon (1896-1910).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "greenland",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "husky",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "malamute",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "samoyed",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "chinook",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-alaska",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-spitz-nordici-laika-caccia",
+      "nome": "Spitz nordici e Laika venatori/pastorali della Fennoscandia e taiga",
+      "varianti_denominazione": [
+        "Nordic hunting spitz",
+        "Fennoscandian Laika/Buhund/Lapphund stock"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "Medioevo / Età moderna (attestazioni scritte dal XIII-XVI sec.) - XIX sec.",
+      "anno_riferimento_ce": 1200,
+      "area_geografica": "Norvegia, Svezia, Finlandia, Carelia, Islanda",
+      "descrizione": "Cani tipo spitz di taglia medio-piccola a coda arrotolata impiegati nelle foreste boreali per caccia ad alce e tetraonidi a latrato, conduzione renne (Sami) e guardia di fattoria.",
+      "fonti": [
+        "olao-magno-1555",
+        "buffon-1755",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La suddivisione in oltre dieci razze nazionali scandinave e finniche è frutto della cinofilia nazionale tra 1880 e 1950.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "elkhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "finnish-spitz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lundehund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "icelandic-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "swedish-vallhund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hallefors-elkhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "norrbottenspitz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "norwegian-buhund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "swedish-elkhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "swedish-lapphund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "swedish-white-elkhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "turkish-zerdava",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-spitz-europei-fattoria-chiatta",
+      "nome": "Spitz europei continentali da fattoria, vigneto e chiatta (Chien-Loup / Pommer / Volpino)",
+      "varianti_denominazione": [
+        "Deutscher Spitz pre-standard",
+        "Chien-Loup di Buffon",
+        "Cane del Quirinale / Cane da pagliaio"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XV-XIX sec.",
+      "anno_riferimento_ce": 1500,
+      "area_geografica": "Germania (Pomerania, Renania, Württemberg), Paesi Bassi, Italia centro-settentrionale",
+      "descrizione": "Popolazione diffusa di piccoli e medi spitz vigili impiegati come sentinelle d'allarme su chiatte fluviali, carri, vigneti e cortili rurali, nonché come cani da compagnia nelle taglie minori.",
+      "fonti": [
+        "buffon-1755",
+        "strebel-1904",
+        "talenti-2018"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La datazione IBD di Talenti (2018) colloca attorno al ~1876 la separazione genetica effettiva tra Pomerania e Volpino Italiano.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "keeshond",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pomeranian",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "volpino",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "american-eskimo-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "schipperke",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-giant-spitz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-spitz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-spitz-klein",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-spitz-mittel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "japanese-spitz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-matagi-inu-giapponesi",
+      "nome": "Matagi-inu e cani montani da caccia dell'arcipelago giapponese (Nihon-ken pre-standard)",
+      "varianti_denominazione": [
+        "Matagi-inu",
+        "Ji-inu",
+        "Nihon-ken regionali"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "Medioevo giapponese - Periodo Edo/Meiji (fino al censimento Nippo 1928)",
+      "anno_riferimento_ce": 1600,
+      "area_geografica": "Montagne di Honshu, Shikoku e Hokkaido (Giappone)",
+      "descrizione": "Popolazioni regionali di spitz venatori dei cacciatori tradizionali Matagi, impiegate su orso, cinghiale e cervo, differenziate per valli montane prima dell'occidentalizzazione Meiji.",
+      "fonti": [
+        "nippo-1928",
+        "iconografia-est-asia-classica",
+        "niemann-2021"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "L'Akita subì incroci pesanti con Tosa/molossi occidentali per i combattimenti a Odate (fine XIX sec.) prima del recupero Nippo.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "akita",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "shiba",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "american-akita",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hokkaido",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kai-ken",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kishu",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "shikoku",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-rurali-asiatici-orientali",
+      "nome": "Cani rurali polivalenti della Cina meridionale e del Sud-Est asiatico (Tang Dog / Songshi / Ridgeback)",
+      "varianti_denominazione": [
+        "Tang Gou",
+        "Chinese rural Chow/Shar-Pei stock",
+        "Southeast Asian pariah-spitz"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "Età storica cinese - XIX/XX sec.",
+      "anno_riferimento_ce": 1750,
+      "area_geografica": "Guangdong e Cina meridionale, Taiwan, Thailandia orientale, Bali",
+      "descrizione": "Ceppi rurali basali est-asiatici impiegati per guardia di villaggio, caccia, derattizzazione e talora uso alimentare, da cui sono stati selezionati Chow Chow, Shar-Pei moderno, Thai Ridgeback, Kintamani e Formosan Mountain Dog.",
+      "fonti": [
+        "parker-2017",
+        "bergstrom-2020",
+        "bewick-1790"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Lo Shar-Pei occidentale moderno non riflette il Tang Dog da lavoro tradizionale ma un collo di bottiglia estremo degli anni '70 su soggetti iper-rugosi.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "sharpei",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "chow",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "formosan-mountain-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kintamani",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "thai-ridgeback",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-palazzo-monastero-estasia",
+      "nome": "Piccoli cani brachicefali e a pelo lungo delle corti e dei monasteri sino-tibetani e giapponesi",
+      "varianti_denominazione": [
+        "Chinese Palace / Sleeve Dogs",
+        "Tibetan monastery dogs (Apso)",
+        "Chin di corte Edo"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "Dinastie Tang/Ming/Qing (VII-XIX sec.)",
+      "anno_riferimento_ce": 1650,
+      "area_geografica": "Pechino, Lhasa/Tibet, corti giapponesi, scambi olandesi VOC (Carlino)",
+      "descrizione": "Rete di piccoli cani da compagnia, status e allarme monastico scambiati come tributi diplomatici tra monasteri tibetani, Città Proibita cinese, shogunato giapponese e mercanti europei (XVI-XIX sec.).",
+      "fonti": [
+        "iconografia-est-asia-classica",
+        "parker-2017",
+        "storia-concetto-razza-ottocento-xxi"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "I ritratti settecenteschi (es. Hogarth per il Carlino) mostrano musi e arti nettamente meno estremi degli ipertipi moderni.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "pekingese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pug",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "shih-tzu",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "japanese-chin",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lhasa-apso",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "tibetan-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "tibetan-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-do-khyi-guardiani-asiatici",
+      "nome": "Do-Khyi e grandi guardiani pastorali dell'altopiano tibetano e delle steppe centroasiatiche",
+      "varianti_denominazione": [
+        "Do-Khyi",
+        "Alabai / Choban Iti",
+        "Bankhar nomade"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "Medioevo (attestato in Marco Polo ~1298) - XX sec.",
+      "anno_riferimento_ce": 1298,
+      "area_geografica": "Tibet, Himalaya, Mongolia, steppe kazako-turkmene, Caucaso",
+      "descrizione": "Grandi cani rustici legati agli accampamenti nomadi e alle greggi transumanti d'alta quota e di steppa, con adattamenti fisiologici all'ipossia nel ramo tibetano (EPAS1).",
+      "fonti": [
+        "marco-polo-1298",
+        "castiglione-shi-junquan-1747",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Geneticamente il Mastino Tibetano appartiene al polo est-asiatico basale, mentre i guardiani centroasiatici/caucasici/anatolici fanno ponte verso il bacino mediterraneo-occidentale.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "tibetan-mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "central-asian-shepherd-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-mongolian-bankhar-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-guardiani-transumanza-eurasiatica",
+      "nome": "Guardiani da gregge della transumanza mediterranea, pirenaica, carpatica e anatolica",
+      "varianti_denominazione": [
+        "Canis pastoralis bianco (Columella)",
+        "Cani da pecora transumanti",
+        "Çoban Köpeği"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "I sec. d.C. (Columella) / Medioevo (Crescenzi 1305) - XIX/XX sec.",
+      "anno_riferimento_ce": 60,
+      "area_geografica": "Appennini, Pirenei, Penisola Iberica, Balcani, Carpazi, Anatolia, Iran",
+      "descrizione": "Grandi cani da protezione anti-lupo operanti lungo le grandi vie della transumanza, spesso selezionati sul mantello chiaro/bianco per distinguerli dai predatori al crepuscolo e muniti di collari chiodati (roccale/carlanca).",
+      "fonti": [
+        "columella-i-dc",
+        "crescenzi-1300",
+        "talenti-2018",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Condividono funzione antica e spesso affinità mediterranea, ma non costituiscono un singolo albero monofiletico (es. Kuvasz/Komondor clusterizzano nel clade ungherese in Talenti 2018).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "maremma",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "mastino-abruzzese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pastore-sila",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "mannara",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "fonnese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "anatolian-shepherd-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "great-pyrenees",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "komondor",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kuvasz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "akbash",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "caucasian-ovcharka",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "estrela-mountain-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kangal",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kars",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "polish-tatra-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pyrenean-mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sarabi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sarplaninac",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "slovak-cuvac",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "south-russian-ovcharka",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "spanish-mastiff",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "turkish-mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-levrieri-beduini-steppa",
+      "nome": "Levrieri nomadi del deserto e della steppa (Salūqī / Ḥurr / Sloughi / Tazy / Xigou)",
+      "varianti_denominazione": [
+        "Saluqi",
+        "El Hor",
+        "Tazi / Taigan",
+        "Sloughi maghrebino"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "VI-VIII sec. d.C. (poesia araba e affreschi Tang 706 d.C.) - XIX sec.",
+      "anno_riferimento_ce": 700,
+      "area_geografica": "Penisola Arabica, Siria, Iraq, Iran, Asia Centrale, Cina settentrionale, Maghreb, Sahel",
+      "descrizione": "Levrieri da caccia a vista allevati da tribù nomadi in simbiosi con la falconeria su gazzella e lepre, caratterizzati da alta variabilità regionale (pelo raso o frangiato) ed elevata eterozigosi nei ceppi originari.",
+      "fonti": [
+        "castiglione-shi-junquan-1747",
+        "parker-2017",
+        "archeozoologia-classica-sintesi"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Distinti geneticamente dai levrieri celtico-britannici (clade uk-rural); nessuna continuità genetica dimostrata coi cani dell'Egitto faraonico.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "saluki",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "afghan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "azawakh",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sloughi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "xigou-china",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "tazi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-podenci-mediterranei-coniglio",
+      "nome": "Cani mediterranei ed insulari da caccia al coniglio (Podenci / Cirnechi / Kelb tal-Fenek)",
+      "varianti_denominazione": [
+        "Podenco / Podengo",
+        "Tal-Fenek",
+        "Cirneco di Sicilia"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "Età moderna - XIX sec. (separazione in razze chiuse negli ultimi ~200 anni)",
+      "anno_riferimento_ce": 1800,
+      "area_geografica": "Baleari, Penisola Iberica, Malta, Sicilia, Creta",
+      "descrizione": "Cani rustici leggeri a orecchie erette selezionati dai cacciatori rurali e insulari per scovare e catturare senza fucile il coniglio selvatico su pietraie laviche e macchia mediterranea.",
+      "fonti": [
+        "perini-2023",
+        "talenti-2018",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La genomica (Perini 2023; Larson 2012) smentisce l'origine fenicio-faraonica diretta: la divergenza fra Pharaoh Hound, Ibizan e Cirneco risale agli ultimi ~200 anni.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "pharaoh",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "ibizan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cirneco",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cretan-tracer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "portuguese-podengo",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "portuguese-podengo-pequeno",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-levrieri-europei-medievali-moderni",
+      "nome": "Levrieri europei da corsa e caccia nobiliare (Lévrier / Greyhound / Galgo / Chart)",
+      "varianti_denominazione": [
+        "Lévrier medievale",
+        "Running Gaze-hound",
+        "Galgo iberico",
+        "Psovaya Borzaya"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "~1000 d.C. (divergenza genomica medievale Botigué 2026) - XIX sec.",
+      "anno_riferimento_ce": 1000,
+      "area_geografica": "Penisola Iberica, Francia, Isole Britanniche, Europa centrale, Russia",
+      "descrizione": "Complesso europeo di levrieri da inseguimento a vista su lepre, cervo e lupo, prerogativa venatoria nobiliare dal Pieno Medioevo (con ponte paleogenomico documentato ~1.000 BP verso Galgo e Greyhound).",
+      "fonti": [
+        "botigue-2026",
+        "gaston-phebus-1387",
+        "edward-norwich-1406",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "I giganti a pelo ruvido (Irish Wolfhound, in parte Deerhound e Borzoi) subirono forti ricostruzioni o incroci nell'Ottocento.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "greyhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "whippet",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "borzoi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "deerhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "wolfhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "levriero-meridionale",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "galgo-espanol",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hortaya-borzaya",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "magyar-agar",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "polish-greyhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-stock-pastori-conduttori-continentali",
+      "nome": "Stock agrario continentale dei cani da conduzione (Schäferhund / Kuhhund / Berger / Pastori alpino-appenninici)",
+      "varianti_denominazione": [
+        "Chien de Berger (Buffon 1755)",
+        "Altdeutsche Hütehunde",
+        "Pastori conduttori alpini"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "VII sec. (Leggi germaniche) / 1465 (Kuhhund) - fine XIX sec. (IBD 1859-1867)",
+      "anno_riferimento_ce": 1465,
+      "area_geografica": "Germania, Belgio, Paesi Bassi, Francia, arco alpino, Italia settentrionale e centrale",
+      "descrizione": "Vasto continuum europeo di cani da conduzione ovina e bovina caratterizzato da estrema plasticità di mantello (raso, lungo, duro, cordato), colore e portamento d'orecchie, selezionato solo per tempra e capacità lavorativa fino alle chiusure nazionali del 1891-1899.",
+      "fonti": [
+        "leggi-germaniche-vii",
+        "nassauisches-weisthum-1465",
+        "buffon-1755",
+        "talenti-2018",
+        "stephanitz-1901"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Talenti (2018) dimostra geneticamente che la condivisione IBD fra Pastore Tedesco e pastori conduttori italiani data proprio al 1859-1867, appena prima della chiusura dei libri.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "beauceron",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "briard",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "malinois",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "gsd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bergamasco",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pastore-oropa",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lupino-gigante",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pastore-lessinia",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-paratore",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lupo-italiano",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "altdeutsche-hutehunde",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "belgian-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bouvier-des-flandres",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "picardy-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "belgian-tervuren",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "belgian-laekenois",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bohemian-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bouvier-des-ardennes",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "catalan-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "croatian-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dutch-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "east-european-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "groenendael",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hovawart",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "old-german-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "polish-lowland-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "portuguese-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pyrenean-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "saint-miguel-cattle-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "schapendoes",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "shiloh-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "white-swiss-shepherd-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-pastori-carpatico-pannonici",
+      "nome": "Cani da conduzione a pelo riccio/cordato del bacino pannonico (Puli / Pumi / Mudi)",
+      "varianti_denominazione": [
+        "Juhászkutya pannonici",
+        "Puli pre-standard"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVII-XIX sec. (censimenti pastorali ungheresi; Emil Raitsits inizio XX sec.)",
+      "anno_riferimento_ce": 1750,
+      "area_geografica": "Ungheria e bacino carpatico-pannonico",
+      "descrizione": "Piccoli e medi cani agili da conduzione ravvicinata nella puszta ungherese, con incroci storici nel XVIII-XIX sec. con pastori/terrier franco-tedeschi (da cui emergono Pumi e Mudi distinti dal Puli).",
+      "fonti": [
+        "parker-2017",
+        "archivi-fci-kc-akc-enci"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La tradizione dell'arrivo immutato con le tribù magiare nel IX secolo non è dimostrata da aDNA.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "puli",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pumi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "mudi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-pastori-britannici-collie-cur",
+      "nome": "Collie, Shepherd's Dog e Drover's Cur rurali delle Isole Britanniche",
+      "varianti_denominazione": [
+        "Scotch Collie",
+        "English Shepherd's Dog",
+        "Drover's Cur / Heeler"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVI sec. (Caius 1570) - XIX sec. (Bewick 1790, Burns 1786)",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Scozia, confini anglo-scozzesi (Borders), Inghilterra, Galles, poi Australia e Nord America",
+      "descrizione": "Popolazioni pastorali britanniche da conduzione ovina su brughiera e spinta di bovini/oche verso i mercati urbani (droving), esportate nell'Ottocento in Australia, Nuova Zelanda e Stati Uniti dove diedero origine a Kelpie, Cattle Dog, Aussie ed English Shepherd.",
+      "fonti": [
+        "caius-1570",
+        "burns-1786",
+        "bewick-1790",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Le mostre vittoriane (dopo il 1860) crearono una frattura netta tra Rough Collie/Sheltie da esposizione e il working Border Collie registrato nell'ISDS (1906).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "cattle-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "border-collie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "rough-collie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sheltie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "aussie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bearded-collie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cardigan-welsh-corgi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "australian-kelpie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "old-english-sheepdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pembroke-welsh-corgi",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "english-shepherd",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lancashire-heeler",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-bovari-alpini-metzgerhund",
+      "nome": "Bovari tricolori alpini e Metzgerhund (cani da macellaio e carretto svizzero-svevi)",
+      "varianti_denominazione": [
+        "Metzgerhund",
+        "Sennenhund pre-Heim",
+        "Küherhund"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVII-XIX sec. (prima della codificazione 1885-1913)",
+      "anno_riferimento_ce": 1750,
+      "area_geografica": "Alpi e Prealpi svizzere, Svevia/Rottweil, Germania meridionale",
+      "descrizione": "Robusti cani tricolori o nero-focati usati da malgari e macellai per condurre bovini ai mercati, fare la guardia al denaro nel collare e trainare i carretti del latte.",
+      "fonti": [
+        "heim-1914",
+        "strebel-1904",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "L'origine diretta dai molossi delle legioni romane attraversanti le Alpi è una tradizione ottocentesca non dimostrata geneticamente.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "rottweiler",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bernese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "greater-swiss-mountain-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "appenzeller-sennenhund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "entlebucher-mountain-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-molossi-guardia-presa-europei",
+      "nome": "Molossi europei da guardia, masseria e caccia grossa (Mastiff / Dogue / Mastín / Cane da presa)",
+      "varianti_denominazione": [
+        "Bandog / Mastive (Caius)",
+        "Mâtin / Dogue (Buffon)",
+        "Cane di masseria meridionale",
+        "Perro de Presa iberico"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XV-XIX sec.",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Inghilterra, Francia, Spagna, Italia meridionale, Germania, Danimarca",
+      "descrizione": "Grandi cani mesomorfi-molossoidi impiegati per custodia di tenute e masserie, presa di bovini bradi e caccia al cinghiale/cervo, caratterizzati prima dell'Ottocento da cranio largo ma muso funzionale non estremo.",
+      "fonti": [
+        "caius-1570",
+        "velazquez-las-meninas-1656",
+        "buffon-1755",
+        "parker-2017",
+        "talenti-2018"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Molte razze molossoidi moderne (English Mastiff post-WWII, Mastino Napoletano post-1946, Dogue de Bordeaux, Broholmer) sono passate per ricostruzioni da pochissimi individui.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "neapolitan",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-corso",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dogue",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "great-dane",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "boxer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bullmastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bulldog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "french-bulldog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "boerboel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "american-bulldog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "broholmer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dogo-argentino",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dogo-canario",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "majorca-mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "tosa-inu",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-segugi-muta-europei",
+      "nome": "Grandi e medi segugi europei da pista e da muta (Chiens courants / Running Hounds / Bracken)",
+      "varianti_denominazione": [
+        "Chien courant",
+        "Chien de Saint-Hubert storico",
+        "Bracke mitteleuropea",
+        "Segugio padano-appenninico"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XIV-XIX sec. (Gaston Phébus 1387; Du Fouilloux 1561; Le Couteulx 1890)",
+      "anno_riferimento_ce": 1387,
+      "area_geografica": "Francia, Belgio, Italia, Germania, Svizzera, Scandinavia, Balcani, Gran Bretagna",
+      "descrizione": "Complesso ricchissimo di segugi da seguita a pelo raso e ruvido (griffoni/segugi forti), allevati in mute signorili o in piccoli nuclei rurali per cervo, cinghiale, lepre e volpe.",
+      "fonti": [
+        "gaston-phebus-1387",
+        "du-fouilloux-1561",
+        "le-couteulx-1890",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Nell'Ottocento quasi tutte le mute francesi ed europee ricevettero innesti di Foxhound inglese per aumentare velocità e taglia.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "bloodhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "otterhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "rhodesian",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "beagle",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "segugio-forte",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "segugio-raso",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "ariegeois",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "artois-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bavarian-mountain-scent-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "billy",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "blue-gascony-griffon",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "briquet-griffon-vendeen",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bruno-jura-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "english-foxhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "estonian-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "finnish-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "gotland-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "grand-bleu-de-gascogne",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "grand-griffon-vendeen",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "great-anglo-french-tricolour-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "great-anglo-french-white-and-orange-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "griffon-fauve-de-bretagne",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "griffon-nivernais",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hamiltonstovare",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hanoverian-scenthound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "harrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hellenic-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "petit-bleu-de-gascogne",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "porcelaine",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "posavac-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "russian-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "slovensky-kopov",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "swiss-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "zagar",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-bassetti-teckel-condrodisplasici",
+      "nome": "Segugi condrodisplasici europei da tana e seguita lenta (Bassets / Dachshund-Teckel / Dachsbracke)",
+      "varianti_denominazione": [
+        "Bassets (Du Fouilloux / Buffon)",
+        "Dachskriecher / Teckel"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "~1000 d.C. (divergenza genomica precursori Bassotto, Botigué 2026) / XVI-XIX sec.",
+      "anno_riferimento_ce": 1561,
+      "area_geografica": "Germania, Francia, Svizzera, Austria, poi Svezia (Drever) e UK (Basset Hound)",
+      "descrizione": "Segugi selezionati per arti corti (varianti retrogene FGF4) così da entrare nelle tane di tasso/volpe o inseguire caprioli e lepri a passo d'uomo nei boschi fitti.",
+      "fonti": [
+        "botigue-2026",
+        "du-fouilloux-1561",
+        "buffon-1755",
+        "strebel-1904"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "L'ipertipo molto lungo e pesante del Basset Hound moderno nasce in Gran Bretagna a fine XIX-XX sec. (con incrocio Bloodhound), ben distinto dai Basset francesi da caccia.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "basset",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dachshund",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "petit-basset-griffon-vendeen",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "alpine-dachsbracke",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "basset-artesien-normand",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "basset-fauve-de-bretagne",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "drever",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "grand-basset-griffon-vendeen",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "small-swiss-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-segugi-coloniali-nordamericani",
+      "nome": "Foxhound coloniali, Coonhound e Treeing Cur del Nord America",
+      "varianti_denominazione": [
+        "Virginia Hounds",
+        "Old Southern Coonhounds",
+        "Mountain/Catahoula Curs"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "1650-1880 (Maryland, Virginia, Appalachi, Louisiana)",
+      "anno_riferimento_ce": 1785,
+      "area_geografica": "Stati Uniti orientali e meridionali",
+      "descrizione": "Popolazioni venatorie nordamericane nate dall'adattamento di Foxhound inglesi, irlandesi, segugi francesi (dono Lafayette 1785) e Bloodhound/segugi tedeschi (Plott) alla caccia notturna su albero (procione, opossum, puma, orso).",
+      "fonti": [
+        "washington-journals-1785",
+        "parker-2017",
+        "archivi-fci-kc-akc-enci"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La separazione formale delle 6 razze Coonhound per colore/linea genealogica avviene nel registro UKC/AKC nel XX secolo.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "coonhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "american-foxhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "redbone-coonhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bluetick-coonhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "catahoula-leopard-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "mountain-cur",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "plott-hound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "treeing-walker-coonhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-braccoidi-continentali-ferma",
+      "nome": "Braccoidi, Perdigueros e Griffoni da ferma/uccellagione dell'Europa continentale",
+      "varianti_denominazione": [
+        "Canis avicularius",
+        "Les Braques (Buffon)",
+        "Perdiguero iberico",
+        "Hühnerhund / Vorstehhund",
+        "Griffone a pelo duro"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XIV-XVIII sec. (dalla caccia con rete/falcone al fucile a pietra focaia)",
+      "anno_riferimento_ce": 1578,
+      "area_geografica": "Italia settentrionale, Spagna, Portogallo, Francia, Germania, Boemia, Ungheria, Paesi Bassi",
+      "descrizione": "Cani da ferma a pelo raso o ispido sviluppati per localizzare al vento quaglie, starne e pernici, inizialmente fermandole sotto la rete e dal XVII-XVIII sec. per il tiro a volo.",
+      "fonti": [
+        "crescenzi-1300",
+        "stradano-1578",
+        "valvasone-1591",
+        "aldrovandi-1637",
+        "buffon-1755"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Nell'Ottocento quasi tutti i bracchi continentali (specialmente tedeschi e francesi) furono incrociati col Pointer e i Setter britannici per alleggerire la cerca.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "bracco",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "spinone",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "weimaraner",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "brittany",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-shorthaired-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-wirehaired-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "large-munsterlander",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "vizsla",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "wirehaired-pointing-griffon",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "ariege-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "auvergne-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bourbonnais-pointing-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "braques-francais",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "catalburun",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cesky-fousek",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dutch-partridge-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "portuguese-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "saint-usuge-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "slovakian-wirehaired-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "small-munsterlander",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "stabyhoun",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-setting-spaniel-pointer-britannici",
+      "nome": "Setting Spaniel e Pointer delle Isole Britanniche",
+      "varianti_denominazione": [
+        "Index / Setter (Caius 1570)",
+        "Old Spanish-English Pointer",
+        "Red & White Setting Dog"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XVI-XIX sec. (Caius 1570 -> Newcastle Show 1859)",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Inghilterra, Irlanda, Scozia",
+      "descrizione": "Cani britannici da ferma veloce: i Setter derivati dagli spaniel da rete ('setting spaniels') e l'English Pointer formato nel XVIII sec. innestando Foxhound/Greyhound sui Perdigueros spagnoli importati dopo la guerra di successione spagnola (1713).",
+      "fonti": [
+        "caius-1570",
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Dal 1859 forte divergenza tra ceppi da Field Trial e ceppi da esposizione.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "english-setter",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "gordon-setter",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "irish-setter",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "english-pointer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "irish-red-and-white-setter",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-spaniel-epagneul-cerca",
+      "nome": "Spaniel ed Épagneul europei da cerca e scovo (Land Spaniels)",
+      "varianti_denominazione": [
+        "Espainel (Gaston Phébus 1387)",
+        "Cocking & Springing Spaniel",
+        "Épagneul continentale"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XIV-XIX sec.",
+      "anno_riferimento_ce": 1387,
+      "area_geografica": "Francia, Penisola Iberica, Gran Bretagna, Paesi Bassi, Germania (Wachtelhund)",
+      "descrizione": "Cani a pelo lungo/ondulato per lo scovo nel sottobosco; in Gran Bretagna i Land Spaniel restarono un pool congiunto (separato per peso sotto/sopra 25 lb tra Cocker e Springer) fino al 1892-1902, mentre sul continente molti Épagneul acquisirono la ferma.",
+      "fonti": [
+        "gaston-phebus-1387",
+        "edward-norwich-1406",
+        "caius-1570",
+        "buffon-1755",
+        "rawdon-lee-1893"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Il Cocker Americano e le linee da show del Cocker/Field/Clumber hanno subito severi restringimenti estetici nel XX sec.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "springer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cocker",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "toller",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cocker-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "field-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "blue-picardy-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "boykin-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "clumber-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "french-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "picardy-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "pont-audemer-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sussex-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "welsh-springer-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-acqua-ricci-europei",
+      "nome": "Continuum europeo dei cani d'acqua a pelo riccio (Canis aquaticus / Barbet / Pudel / Turco)",
+      "varianti_denominazione": [
+        "Canis aquaticus",
+        "Barbet",
+        "Pudelhund",
+        "Water-spaniel (Caius)",
+        "Perro de Agua / Cão de Água"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XVI-XIX sec. (Caius 1570; Aldrovandi 1637; Buffon 1755)",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Francia, Germania, Italia settentrionale, Spagna, Portogallo, Irlanda, Paesi Bassi",
+      "descrizione": "Cani rustici a mantello lanoso/riccio idrorepellente (spesso tosati sul treno posteriore per agevolare il nuoto), impiegati per riporto in palude, pesca costiera e talora conduzione ovina (Spagna).",
+      "fonti": [
+        "caius-1570",
+        "aldrovandi-1637",
+        "buffon-1755",
+        "parker-2017",
+        "morsiani-lagotto-1996"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Le bonifiche idrauliche e l'ascesa dei Retriever britannici nell'Ottocento ridussero quasi all'estinzione la maggior parte dei ceppi regionali.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "poodle",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "portuguese-water",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "irish-water",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lagotto",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "miniature-poodle",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "toy-poodle",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "american-water-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "barbet",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "spanish-water-dog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-terrier-tana-isole-britanniche",
+      "nome": "Working Terrier regionali delle Isole Britanniche (Highlands, Borders, Galles, Irlanda, Inghilterra)",
+      "varianti_denominazione": [
+        "Terrarius (Caius 1570)",
+        "Scotch Rough Terrier",
+        "Wire/Smooth Fox-terrier rurale",
+        "Irish working terrier"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVI-XIX sec.",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Scozia, Inghilterra, Galles, Irlanda",
+      "descrizione": "Piccoli cani coraggiosi da tana e derattizzazione rurale, originariamente privi di uniformità cromatica (cucciolate scozzesi miste sabbia, crema, tigrato e scuro) prima della frammentazione vittoriana in oltre 25 razze chiuse.",
+      "fonti": [
+        "caius-1570",
+        "bewick-1790",
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Alcune razze (Yorkshire, Airedale, Bedlington, Kerry Blue, Cesky, Sealyham) nacquero da incroci documentati del XIX-XX sec. con segugi, cani d'acqua o bichon.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "airedale",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "fox-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "jrt",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cairn",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "scottish",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "westie",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "yorkshire",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "australian-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bedlington-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "border-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "glen-of-imaal-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "irish-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "kerry-blue-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "norfolk-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "norwich-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "parson-russell-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "soft-coated-wheaten-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "silky-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "brazilian-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dandie-dinmont-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-hunting-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lakeland-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "patterdale-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "ratonero-bodeguero-andaluz",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "sealyham-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "skye-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "smooth-fox-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "welsh-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-terrier-fattoria-americani",
+      "nome": "Feist e Rat Terrier da fattoria nordamericani",
+      "varianti_denominazione": [
+        "American Farm Rat Terrier",
+        "Feist"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XIX - inizio XX sec.",
+      "anno_riferimento_ce": 1885,
+      "area_geografica": "Stati Uniti rurali (Midwest e Sud)",
+      "descrizione": "Piccoli terrier polivalenti delle fattorie americane ottenuti incrociando Smooth Fox Terrier e Manchester/White English Terrier con Whippet, Levriero Italiano e Beagle per caccia ai roditori e piccola selvaggina.",
+      "fonti": [
+        "parker-2017",
+        "archivi-fci-kc-akc-enci"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Da questo pool aperto (Ho=0.328 nel Rat Terrier!) sono stati ritagliati Toy Fox Terrier, Teddy Roosevelt Terrier e, per singola mutazione nel 1972, l'American Hairless Terrier.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "rat-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "toy-fox-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "teddy-roosevelt-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-stallpinscher-rattieri-mitteleuropei",
+      "nome": "Stallpinscher e rattieri da scuderia mitteleuropei (pelo raso e pelo duro)",
+      "varianti_denominazione": [
+        "Stallpinscher",
+        "Rattenfänger",
+        "Rauhhaariger & Glatthaariger Pinscher",
+        "Krysařík"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVII-XIX sec. (prima del Pinscher-Schnauzer-Klub 1895)",
+      "anno_riferimento_ce": 1800,
+      "area_geografica": "Germania meridionale, Boemia, Austria, Danimarca/Svezia meridionale",
+      "descrizione": "Cani di media e piccola taglia impiegati in scuderie, birrifici e carrozze per eliminare i ratti e dare l'allarme; soggetti a pelo raso (Pinscher) e duro (Schnauzer) nascevano originariamente nello stesso ceppo.",
+      "fonti": [
+        "strebel-1904",
+        "parker-2017",
+        "archivi-fci-kc-akc-enci"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Il Dobermann (anni 1890) e lo Schnauzer Gigante/Russo Nero includono incroci massicci con Rottweiler, Pastori, Alani e Greyhound/Airedale.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "doberman-pinscher",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "giant-schnauzer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "miniature-pinscher",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "miniature-schnauzer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "standard-schnauzer",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "affenpinscher",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "danish-swedish-farmdog",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "german-pinscher",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "prague-ratter",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-maculati-carrozza-dalmata",
+      "nome": "Cani maculati da scorta, carrozza e caccia (Coach Dog / Braque du Bengale / Canis dalmaticus)",
+      "varianti_denominazione": [
+        "Dalmatian / Coach Dog (Bewick 1790)",
+        "Braque du Bengale (Buffon 1755)",
+        "Canis dalmaticus"
+      ],
+      "natura_entita": "razza_storica",
+      "periodo": "XVI-XIX sec. (coerente con stima ROH ~500 anni, Vasiliadis 2020)",
+      "anno_riferimento_ce": 1755,
+      "area_geografica": "Area adriatico-dalmata, Italia, Francia e scuderie britanniche",
+      "descrizione": "Cane braccoide a mantello bianco punteggiato, attestato in archivi ecclesiastici dalmati e trattati settecenteschi, divenuto celebre in Gran Bretagna come cane da scorta per carrozze e cavalli.",
+      "fonti": [
+        "vasiliadis-2020",
+        "buffon-1755",
+        "bewick-1790"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La selezione estetica ottocentesca sulla distribuzione uniforme delle macchie (e l'incrocio moderno backcross LUA 1973) ha profondamente segnato il pool genetico (Ne~69).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "bull-terrier",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dalmata",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "elo",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ent-bichon-barbichon-rinascimentali",
+      "nome": "Complesso rinascimentale e moderno dei Bichon / Barbichon mediterranei ed europei",
+      "varianti_denominazione": [
+        "Bichon / Barbichon",
+        "Cane bolognese/maltese di corte",
+        "Blanquito de la Habana",
+        "Chien Lion"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XVI-XIX sec. (Aldrovandi 1637; Buffon 1755; corti europee e rotte coloniali)",
+      "anno_riferimento_ce": 1550,
+      "area_geografica": "Italia, Francia, Spagna/Tenerife, Cuba, Madagascar/Réunion",
+      "descrizione": "Piccoli cani da compagnia bianchi a pelo lungo, riccio o tosato 'a leoncino', scambiati tra corti europee e portati lungo le rotte marittime verso Caraibi (Havanese) e Oceano Indiano (Coton de Tuléar).",
+      "fonti": [
+        "aldrovandi-1637",
+        "buffon-1755",
+        "parker-2017",
+        "talenti-2018"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "La distinzione moderna fra Maltese, Bolognese, Bichon Frisé, Havanese, Coton e Löwchen poggia su chiusure genealogiche novecentesche spesso da pochi superstiti.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "maltese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bolognese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "bichon-frise",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "coton-de-tulear",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "havanese",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "lowchen",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "russian-tsvetnaya-bolonka",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-spaniel-griffoni-nani-corti",
+      "nome": "Spaniel nani (Épagneuls Nains / Comforters), Griffoni da scuderia belgi e piccoli Levrieri di corte",
+      "varianti_denominazione": [
+        "Comforter (Caius 1570)",
+        "Dwarf Spaniel / Phalène",
+        "Smousje di Bruxelles",
+        "Piccolo Levriero rinascimentale"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XVI-XIX sec. (Tiziano 1538; Caius 1570; Van Dyck 1635)",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Italia, Francia, Belgio/Fiandre, Inghilterra",
+      "descrizione": "Piccoli cani da grembo delle corti europee: spaniel nani a orecchie pendenti (Phalène) o poi erette (Papillon), piccoli levrieri da salotto e piccoli griffoni rattieri di Bruxelles incrociati nell'800 con Carlino e King Charles.",
+      "fonti": [
+        "caius-1570",
+        "parker-2017",
+        "storia-concetto-razza-ottocento-xxi"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Il King Charles Spaniel subì nell'Ottocento incroci brachicefali con Carlino/Chin; il Cavalier fu poi ricreato artificialmente dal 1926.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "papillon",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "italian-greyhound",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cavalier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "brussels-griffon",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "brussels-griffon-smooth",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "continental-toy-spaniel-phalene",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "english-toy-spaniel",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ghost-st-johns-water-dog",
+      "nome": "St. John's Water Dog (Lesser Newfoundland)",
+      "varianti_denominazione": [
+        "St. John's Dog",
+        "Lesser Labrador / Newfoundland Fisherman's Dog"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "XVIII sec. - anni 1980 (estinzione degli ultimi due maschi a Terranova)",
+      "anno_riferimento_ce": 1814,
+      "area_geografica": "Penisola di Avalon / St. John's (Terranova, Canada) e porto di Poole (Dorset, UK)",
+      "descrizione": "Cane da lavoro a pelo corto denso, spesso nero con macchie bianche al petto e zampe ('tuxedo'), usato dai pescatori di merluzzo di Terranova per recuperare reti e cime. Decimato dallo Sheep Protection Act di Terranova (tassa sui cani) e dal Quarantine Act britannico (1895).",
+      "fonti": [
+        "bondeson-2015",
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Estinto come popolazione viva a fine Novecento; nessun genoma in spazio v1.0, ma predecessore fondativo documentato con certezza archivistica di Labrador, Flat-Coated, Curly-Coated, Chesapeake e Golden Retriever.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "labrador",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "flatcoat",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "golden",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "chesapeake",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "toller",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "curly-coated-retriever",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-greater-newfoundland-pezzato",
+      "nome": "Terranova storico pezzato pre-vittoriano (1766-1839)",
+      "varianti_denominazione": [
+        "Old Piebald Newfoundland Dog"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "1766 - ~1850 (assorbito/diviso fra Terranova nero solido e Landseer ECT)",
+      "anno_riferimento_ce": 1800,
+      "area_geografica": "Terranova e Gran Bretagna",
+      "descrizione": "Popolazione originaria importata da Terranova in Gran Bretagna: l'analisi archivistica quantitativa di Bondeson (2015) dimostra che tra 1785 e 1839 era quasi al 100% pezzata (80-85% bianco-nera, 15-20% bianco-marrone) prima della rapidissima selezione vittoriana dell'allele nero solido (80% entro il 1860-1890).",
+      "fonti": [
+        "bondeson-2015",
+        "bewick-1790",
+        "burns-1786"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Popolazione storica pre-biforcazione ricostruita su dati d'archivio coevi (Times Digital Archive 1785-1890).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "terranova",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "landseer",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-old-english-bulldog",
+      "nome": "Old English Bulldog da bull-baiting (pre-1835)",
+      "varianti_denominazione": [
+        "Old English Baiting Bulldog"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "XVII sec. - ~1840/1860 (estinto dopo il Cruelty to Animals Act 1835)",
+      "anno_riferimento_ce": 1790,
+      "area_geografica": "Inghilterra ( e ceppi emigrati nelle colonie americane)",
+      "descrizione": "Cane da presa atletico, arti più lunghi, torace profondo ma non ipertrofico e muso prognato ma capace di respirazione sotto sforzo prolungato nell'arena contro i tori.",
+      "fonti": [
+        "uk-cruelty-act-1835",
+        "bewick-1790",
+        "stonehenge-1859",
+        "storia-concetto-razza-ottocento-xxi"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Non va confuso con la moderna ricostruzione americana del 1971 ('Olde English Bulldogge' di David Leavitt, che è invece un incrocio moderno nel catalogo CANIS!).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "boxer",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "bullmastiff",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "bulldog",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "french-bulldog",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "american-bulldog",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-bull-and-terrier",
+      "nome": "Bull-and-Terrier britannico dell'Ottocento",
+      "varianti_denominazione": [
+        "Bull and Terrier",
+        "Half-and-Half",
+        "Pit Dog vittoriano"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "~1800 - ~1880",
+      "anno_riferimento_ce": 1830,
+      "area_geografica": "Midlands inglesi (Birmingham, Staffordshire), Londra, Irlanda, Nord-Est USA",
+      "descrizione": "Popolazione ibrida funzionale creata incrociando Old English Bulldog e working terrier britannici per unire forza di presa e agilità nelle fosse di ratting e dog-fighting.",
+      "fonti": [
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Predecessore storico comune e documentato di Bull Terrier, Miniature Bull Terrier, Staffordshire Bull Terrier, Amstaff e Boston Terrier.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "staffordshire",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "bull-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "american-staffordshire-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "boston-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "miniature-bull-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ghost-bullenbeisser",
+      "nome": "Bullenbeisser (Brabanter e Danziger Bullenbeisser)",
+      "varianti_denominazione": [
+        "Bärenbeisser",
+        "Brabanter Bullenbeisser",
+        "Danziger Bullenbeisser"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "XVI sec. - ~1900 (assorbito nel Boxer e nell'Alano)",
+      "anno_riferimento_ce": 1820,
+      "area_geografica": "Germania, Brabante/Fiandre, Prussia orientale",
+      "descrizione": "Cane da presa centroeuropeo impiegato nella caccia al cinghiale/cervo e dai macellai per immobilizzare i bovini; la varietà minore del Brabante, incrociata con l'English Bulldog a Monaco (anni 1880-1895), è il predecessore diretto documentato del Boxer.",
+      "fonti": [
+        "strebel-1904",
+        "parker-2017"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Estinto come popolazione autonoma per assorbimento cinotecnico a fine Ottocento.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "great-dane",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "boxer",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-alaunt-medievale",
+      "nome": "Alaunt medievale europeo (Alaunt gentil, veautre, de boucherie)",
+      "varianti_denominazione": [
+        "Alan / Alano medievale",
+        "Alaunt de boucherie",
+        "Alaunt veautre"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XIV-XVI sec. (Gaston Phébus 1387; Edward of Norwich 1410)",
+      "anno_riferimento_ce": 1387,
+      "area_geografica": "Francia, Spagna, Inghilterra, Italia",
+      "descrizione": "Grande cane da presa e corsa descritto nei trattati venatori bassomedievali in tre sottotipi: 'gentil' (simile a un potente levriero), 'veautre' (da caccia a cinghiale e orso) e 'de boucherie' (conduttore/guardiano di bovini per i macellai).",
+      "fonti": [
+        "gaston-phebus-1387",
+        "edward-norwich-1406"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Documenta un morfotipo funzionale bassomedievale cruciale per capire la storia di molossi e alani europei, ma l'ipotesi etimologica della discendenza diretta dai nomadi Alani del V sec. non è provata geneticamente.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "mastiff",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "cane-corso",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "dogue",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "great-dane",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ghost-cane-palude-romagnolo",
+      "nome": "Cane da palude / da acqua delle Valli di Comacchio e Romagna (can da paltàn / lagòt antico)",
+      "varianti_denominazione": [
+        "Can da paltàn",
+        "Lagòt dei vallaroli",
+        "Cane da valle romagnolo"
+      ],
+      "natura_entita": "landrace",
+      "periodo": "XVII sec. - fine XIX / inizio XX sec. (estinto nella funzione acquatica dopo le bonifiche)",
+      "anno_riferimento_ce": 1820,
+      "area_geografica": "Valli di Comacchio, Ravenna, Lugo e pianura romagnola",
+      "descrizione": "Piccolo cane rustico a pelo fitto ricciuto e impermeabile che accompagnava sui 'battana' (barchini a fondo piatto) i vallaroli romagnoli per il riporto continuo di folaghe e anatre; la bonifica progressiva delle valli (1870-1960) ne estinse la funzione acquatica spingendone la riconversione integrale alla cerca del tartufo.",
+      "fonti": [
+        "morsiani-lagotto-1996",
+        "aldrovandi-1637",
+        "talenti-2018"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Predecessore regionale diretto del Lagotto Romagnolo; durante la riconversione otto-novecentesca non si possono escludere sporadici incroci rurali con spinoni/barboni/bracchi prima della chiusura del recupero anni '70.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "lagotto",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-cane-ospizio-san-bernardo-antico",
+      "nome": "Cane dell'Ospizio del Gran San Bernardo pre-1830 (pelo corto / Alpine Mastiff)",
+      "varianti_denominazione": [
+        "Barry-Typ",
+        "Hospiz-Hund antico",
+        "Alpine Mastiff"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "~1695 - 1830/1855",
+      "anno_riferimento_ce": 1800,
+      "area_geografica": "Colle del Gran San Bernardo (Valais, Svizzera / Valle d'Aosta)",
+      "descrizione": "Cane da pista nella neve e guardia d'ospizio molto più agile, asciutto e a pelo raso rispetto al San Bernardo moderno (come mostra il celebre Barry I, 1800-1814, conservato tassidermizzato a Berna). Dopo le valanghe e l'elevata consanguineità del 1816-1830 fu incrociato nel 1855 con il Terranova, introducendo il pelo lungo e la mole gigante.",
+      "fonti": [
+        "heim-1914",
+        "stonehenge-1859"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Esemplare tassidermizzato di Barry I (Naturhistorisches Museum Bern, modificato nel 1923 ma studiato anche su cranio originale) conferma la profonda trasformazione morfologica post-1855.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "saint-bernard",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-talbot-chien-blanc",
+      "nome": "Talbot e Chiens Blancs du Roi (grandi segugi bianchi franco-britannici)",
+      "varianti_denominazione": [
+        "Talbot Hound",
+        "Chiens blancs du Roi / Greffier"
+      ],
+      "natura_entita": "razza_storica",
+      "periodo": "XV-XVIII sec. (Du Fouilloux 1561; Caius 1570)",
+      "anno_riferimento_ce": 1561,
+      "area_geografica": "Francia (mute reali Valois/Borbone) e Inghilterra",
+      "descrizione": "Grandi segugi bianchi a orecchie lunghe e grande olfatto derivati da un soggetto bianco di ceppo Saint-Hubert; scomparsi come stirpe pura tra fine Settecento e Rivoluzione Francese, contribuirono storicamente a Porcelaine, Billy, Grand Blanc/Anglo-Français e Foxhound/Bloodhound.",
+      "fonti": [
+        "du-fouilloux-1561",
+        "caius-1570",
+        "le-couteulx-1890"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": " stirpe venatoria di corte ben descritta nei trattati, ma il contributo genetico preciso alle singole razze moderne è mediato dalle ricostruzioni ottocentesche.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "billy",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "porcelaine",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ghost-chien-gris-saint-louis",
+      "nome": "Chien Gris de Saint-Louis (segugio grigio-lepre a pelo ruvido)",
+      "varianti_denominazione": [
+        "Chien Gris",
+        "Segugio grigio reale francese"
+      ],
+      "natura_entita": "razza_storica",
+      "periodo": "XIII-XVII sec. (descritto da Carlo IX e Du Fouilloux 1561)",
+      "anno_riferimento_ce": 1561,
+      "area_geografica": "Francia",
+      "descrizione": "Antica stirpe di segugi francesi a mantello grigio-fulvo ruvido usata nelle mute reali prima dell'ascesa dei Chiens Blancs; citata nei trattati venatori come contributo storico ai Griffon Vendéen e Nivernais.",
+      "fonti": [
+        "du-fouilloux-1561",
+        "le-couteulx-1890"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "La tradizione che Luigi IX li avesse portati dalla Tartaria durante la Crociata è un racconto eziologico rinascimentale non verificabile.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "grand-griffon-vendeen",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "griffon-nivernais",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ghost-leithund-tedesco",
+      "nome": "Leithund (segugio tedesco da pista a lassa)",
+      "varianti_denominazione": [
+        "Leithund",
+        "Spürhund signorile"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "Medioevo - inizio XIX sec.",
+      "anno_riferimento_ce": 1700,
+      "area_geografica": "Corti principesche tedesche e austriache (Turingia/Weimar, Hannover, Baviera)",
+      "descrizione": "Segugio pesante da traccia silenziosa condotto a lunga cinghia dal cacciatore per localizzare il cervo prima della battuta; con il declino delle cacce feudali nell'Ottocento confluì nell'Hanoverian Scenthound (e quindi nel Bavarian Mountain Scent Hound) e nella genesi storica attribuita al Weimaraner.",
+      "fonti": [
+        "strebel-1904",
+        "storia-razze-moderne-sintesi"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Nel caso del Weimaraner, la genetica moderna (clade pointer-setter in Parker 2017) mostra forte affinità coi bracchi continentali oltre al retaggio del Leithund.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "weimaraner",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "hanoverian-scenthound",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-old-black-and-tan-terrier",
+      "nome": "Old English Black-and-Tan Terrier e White English Terrier",
+      "varianti_denominazione": [
+        "Black and Tan Rough/Smooth Terrier",
+        "Old White English Terrier"
+      ],
+      "natura_entita": "razza_storica",
+      "periodo": "XVIII - fine XIX sec.",
+      "anno_riferimento_ce": 1840,
+      "area_geografica": "Inghilterra (Lancashire, Manchester, Londra, Galles)",
+      "descrizione": "Ceppi storici fondamentali dei terrier inglesi da ratting: il tipo nero-focato a pelo ruvido è il precursore diretto del Welsh Terrier e contribuì all'Airedale e al Jagdterrier; il tipo liscio (incrociato col Whippet) generò il Manchester Terrier; il tipo bianco (estinto entro ~1900 per sordità/fragilità dopo il divieto di taglio orecchie 1895) fu usato per creare Bull Terrier, Fox Terrier, Jack Russell e Boston Terrier.",
+      "fonti": [
+        "bewick-1790",
+        "stonehenge-1859",
+        "rawdon-lee-1893"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Il White English Terrier si estinse poco dopo l'iscrizione nei primi Stud Book del Kennel Club.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "airedale",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "bull-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "toy-manchester-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "english-toy-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "manchester-terrier-standard",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "russian-toy",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "welsh-terrier",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-paisley-clydesdale-terrier",
+      "nome": "Paisley Terrier / Clydesdale Terrier (terrier setoso dei tessitori scozzesi)",
+      "varianti_denominazione": [
+        "Paisley Terrier",
+        "Clydesdale Terrier",
+        "Waterside Terrier"
+      ],
+      "natura_entita": "razza_storica",
+      "periodo": "XIX sec. - inizio XX sec. (estinto in Scozia dopo la WWI)",
+      "anno_riferimento_ce": 1865,
+      "area_geografica": "Valle del Clyde / Glasgow / Paisley (Scozia) ed emigrazione nello Yorkshire",
+      "descrizione": "Varietà scozzese dello Skye Terrier selezionata dagli operai tessili per mantello lungo, blu-acciaio e setoso; portata dagli immigrati scozzesi nelle filande dello Yorkshire (Huddersfield Ben, nato 1865), costituisce il predecessore diretto documentato dello Yorkshire Terrier (e tramite esso di Silky e Australian Terrier).",
+      "fonti": [
+        "rawdon-lee-1893",
+        "kc-stud-book-1874"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Scomparve come razza autonoma quando lo Yorkshire Terrier ne assorbì la nicchia espositiva.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "yorkshire",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "silky-terrier",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "skye-terrier",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-tweed-water-spaniel",
+      "nome": "Tweed Water Spaniel (cane d'acqua color fegato dei confini anglo-scozzesi)",
+      "varianti_denominazione": [
+        "Tweed Spaniel",
+        "Ladykirk Water Dog"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "Inizio-metà XIX sec. (estinto a fine XIX sec.)",
+      "anno_riferimento_ce": 1868,
+      "area_geografica": "Fiume Tweed / Berwickshire (confine Scozia-Inghilterra)",
+      "descrizione": "Cane da riporto acquatico a pelo riccio color fegato/sabbia chiaro; la femmina 'Belle' (incrociata nel 1868 con il retriever giallo 'Nous' nei registri manoscritti di Lord Tweedmouth a Guisachan) è uno dei due fondatori primari documentati del Golden Retriever.",
+      "fonti": [
+        "stonehenge-1859",
+        "rawdon-lee-1893"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Documentato nei registri genealogici di Guisachan (1868-1890, resi pubblici nel 1952 da Elma Stonex e dal conte di Ilchester).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "golden",
+          "tipo_relazione": "predecessore_documentato",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-vertragus-celtico-romano",
+      "nome": "Vertragus (levriero celtico-romano dell'antichità)",
+      "varianti_denominazione": [
+        "Vertragus",
+        "Veltris (Lex Salica)"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "I-VI sec. d.C. (Marziale 86 d.C.; Arriano ~140 d.C.; Lex Salica ~510 d.C.)",
+      "anno_riferimento_ce": 140,
+      "area_geografica": "Gallia, Hispania, Britannia romana",
+      "descrizione": "Levriero veloce allevato dalle popolazioni celtiche per la caccia a vista alla lepre in pianura, descritto in dettaglio da Arriano (a pelo raso o irsuto) e tutelato come 'veltris' nelle leggi franche.",
+      "fonti": [
+        "marziale-i-dc",
+        "arriano-ii-dc",
+        "lex-salica-vi",
+        "archeozoologia-classica-sintesi"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Documenta con certezza il tipo funzionale antico in Europa occidentale (e il ponte linguistico *vertragus -> veltro), ma il ponte genomico continuo verso Galgo/Greyhound è per ora dimostrato solo dal Medioevo (~1.000 BP, Botigué 2026).",
+      "record_canis_collegati": []
+    },
+    {
+      "id": "ghost-segusius-gallo-romano",
+      "nome": "Canis segusius (segugio da traccia gallo-romano e franco)",
+      "varianti_denominazione": [
+        "Segusius",
+        "Canis segusius magister"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "II-VII sec. d.C. (Arriano ~140 d.C.; Lex Salica ~510 d.C.; Leggi Bavaresi VII sec.)",
+      "anno_riferimento_ce": 510,
+      "area_geografica": "Gallia, arco alpino, regni franco-germanici",
+      "descrizione": "Cane da caccia selezionato per finezza d'olfatto e vocalizzazione sulla pista della lepre e del cervo, già distinto giuridicamente e funzionalmente dal levriero veloce (veltris) nei codici barbarici.",
+      "fonti": [
+        "arriano-ii-dc",
+        "lex-salica-vi",
+        "leggi-germaniche-vii"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Origine certa del termine 'segugio' e del tipo funzionale altomedievale; non dimostra discendenza lineare senza incroci verso una singola razza moderna.",
+      "record_canis_collegati": []
+    },
+    {
+      "id": "ghost-techichi-itzcuintli-precolombiani",
+      "nome": "Popolazioni canine precolombiane americane (lignaggio A2b: Itzcuintli, Xoloitzcuintli antico, Viringo)",
+      "varianti_denominazione": [
+        "Itzcuintli",
+        "Tlalchichi / Techichi",
+        "Perro sin pelo Moche/Chimú",
+        "Arctic-derived pre-contact American dogs"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "~10.000 BP - XVI sec. d.C. (quasi totale sostituzione genomica dopo il 1492)",
+      "anno_riferimento_ce": 1200,
+      "area_geografica": "Mesoamerica e regione andina",
+      "descrizione": "Popolazioni canine indigene delle Americhe appartenenti a un lignaggio sorella dei cani artici siberiani (mtDNA A2b), documentate da osteologia, aDNA, ceramiche Colima/Moche e cronache del XVI sec. (Sahagún).",
+      "fonti": [
+        "bergstrom-2020",
+        "perri-2021-pnas",
+        "sahagun-1577"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Quasi estinte sul piano genomico nucleare (>90-96% di sostituzione europea nei moderni Xoloitzcuintli, Chihuahua e Peruviano nudo, salvo l'allele della nudità FOXI3 e tracce residue pre-contatto).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "xolo",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "alto"
+        },
+        {
+          "canis_id": "chihuahua",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "peruvian-hairless",
+          "tipo_relazione": "contributo_ancestrale_probabile",
+          "livello_attendibilita": "alto"
+        }
+      ]
+    },
+    {
+      "id": "ghost-turnspit-canis-vertigus",
+      "nome": "Turnspit Dog / Vernepator (cane da ruota del girarrosto)",
+      "varianti_denominazione": [
+        "Turnspit",
+        "Vernepator / Canis vertigus (Caius / Linneo)",
+        "Kitchen Dog"
+      ],
+      "natura_entita": "tipo_funzionale",
+      "periodo": "XVI sec. (Caius 1570) - metà XIX sec. (estinto con i girarrosti meccanici)",
+      "anno_riferimento_ce": 1650,
+      "area_geografica": "Gran Bretagna (specialmente Galles e Inghilterra occidentale)",
+      "descrizione": "Piccolo cane lungo a zampe corte e storte selezionato esclusivamente per correre per ore dentro una ruota a parete azionando lo spiedo nelle grandi cucine. Esemplare tassidermizzato 'Whiskey' conservato ad Abergavenny Museum.",
+      "fonti": [
+        "caius-1570",
+        "linneo-1758",
+        "bewick-1790"
+      ],
+      "livello_attendibilita": "alto",
+      "livello_consegna_flusso2": "B_entita_storica_fantasma",
+      "limitazioni": "Caso storico paradigmatico di estinzione totale per obsolescenza tecnologica della funzione; spesso accostato per convergenza condrodisplasica a Corgi/Glen of Imaal senza prova genetica di continuità.",
+      "record_canis_collegati": []
+    },
+    {
+      "id": "doc-melitaeus-classico",
+      "nome": "Melitaeus catulus (denominazione greco-romana di piccolo cane da grembo)",
+      "varianti_denominazione": [
+        "Kynidion Melitaion",
+        "Catella Melitaea",
+        "Issa (Marziale)"
+      ],
+      "natura_entita": "denominazione_letteraria",
+      "periodo": "V sec. a.C. - II sec. d.C.",
+      "anno_riferimento_ce": -450,
+      "area_geografica": "Mondo greco e romano (attribuito dalle fonti antiche a Malta o Meleda)",
+      "descrizione": "Etichetta antica per piccoli cani da compagnia (sia tipo spitz a orecchie erette su vasi attici, sia a pelo lungo in epoca imperiale). Attesta la funzione cortigiana antica, non la continuità genealogica col Maltese moderno.",
+      "fonti": [
+        "marziale-i-dc",
+        "bartnik-2024",
+        "archeozoologia-classica-sintesi"
+      ],
+      "livello_attendibilita": "alto_come_attestazione_basso_come_genealogia",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Mantenere nelle note storiche di Maltese/Bichon, NON rappresentare come antenato genetico.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "maltese",
+          "tipo_relazione": "denominazione_storica_condivisa",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "bolognese",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-tesem-egizio",
+      "nome": "Raffigurazioni egizie di cani tipo Tesem (levrieroidi/pariah a orecchie erette e coda arricciata)",
+      "varianti_denominazione": [
+        "Tesem",
+        "Hound of Anubis (mito moderno)"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "IV-II millennio a.C.",
+      "anno_riferimento_ce": -2400,
+      "area_geografica": "Egitto antico",
+      "descrizione": "Iconografia funeraria e venatoria egizia di cani snelli a orecchie erette; usata nel Novecento per battezzare il 'Pharaoh Hound' (Kelb tal-Fenek maltese), ma priva di qualsiasi legame genetico dimostrato.",
+      "fonti": [
+        "brassard-2023",
+        "perini-2023",
+        "iconografia-mediterraneo-vicino-oriente"
+      ],
+      "livello_attendibilita": "smentito_come_genealogia_moderna",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Solo riferimento storiografico per spiegare la genesi del mito moderno.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "saluki",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "pharaoh",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "smentito_geneticamente"
+        },
+        {
+          "canis_id": "ibizan",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "smentito_geneticamente"
+        }
+      ]
+    },
+    {
+      "id": "doc-rilievi-assiri-ninive",
+      "nome": "Grandi molossoidi nei rilievi della caccia reale di Assurbanipal a Ninive",
+      "varianti_denominazione": [
+        "Molossi assiri di Ninive"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "~645 a.C.",
+      "anno_riferimento_ce": -645,
+      "area_geografica": "Ninive, Assiria (Iraq settentrionale)",
+      "descrizione": "Bassorilievi neo-assiri (British Museum) raffiguranti grandi cani muscolosi tenuti al guinzaglio nella caccia al leone e agli onagri. Attestano l'uso antico di cani pesanti da presa in Mesopotamia, non una genealogia continua verso Mastiff, Cane Corso o Mastino Napoletano.",
+      "fonti": [
+        "iconografia-mediterraneo-vicino-oriente",
+        "archeozoologia-classica-sintesi"
+      ],
+      "livello_attendibilita": "smentito_come_genealogia_moderna",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Non usare come predecessore genealogico delle razze molossoidi moderne.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "mastiff",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "smentito_geneticamente"
+        },
+        {
+          "canis_id": "neapolitan",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "smentito_geneticamente"
+        }
+      ]
+    },
+    {
+      "id": "doc-incisioni-shuwaymis-jubbah",
+      "nome": "Incisioni rupestri di cani da caccia di Shuwaymis e Jubbah",
+      "varianti_denominazione": [
+        "Shuwaymis/Jubbah rock art dogs"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "~9.000-8.000 BP",
+      "anno_riferimento_ce": -6500,
+      "area_geografica": "Ha'il, Arabia Saudita nord-occidentale",
+      "descrizione": "349 cani incisi su roccia (alcuni tenuti con cinghie in vita e con mantello pezzato), morfologicamente affini al tipo pariah mediorientale.",
+      "fonti": [
+        "guagnin-perri-2017"
+      ],
+      "livello_attendibilita": "alto_come_attestazione_archeologica",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Attesta caccia assistita e morfotipo pariah olocenico in Arabia, non la razza moderna Canaan Dog (selezionata nel 1934).",
+      "record_canis_collegati": [
+        {
+          "canis_id": "canaan",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-monete-siceliote-segesta",
+      "nome": "Raffigurazioni canine sulle monete di Segesta, Erice e Panormo",
+      "varianti_denominazione": [
+        "Cane di Segesta / Crimiso"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "V-IV sec. a.C.",
+      "anno_riferimento_ce": -420,
+      "area_geografica": "Sicilia occidentale",
+      "descrizione": "Didracme e bronzi sicelioti raffiguranti il dio fluviale Crimiso in forma di cane snello a muso acuminato. Tradizionalmente citati per il Cirneco dell'Etna, ma la separazione genetica moderna del Cirneco è recente (Perini 2023; Talenti 2018).",
+      "fonti": [
+        "perini-2023",
+        "talenti-2018",
+        "archeozoologia-classica-sintesi"
+      ],
+      "livello_attendibilita": "basso_come_genealogia",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Simbolo numismatico antico, non prova di continuità di razza.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "cirneco",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "smentito_geneticamente"
+        }
+      ]
+    },
+    {
+      "id": "doc-cane-arnolfini-1434",
+      "nome": "Piccolo cane ispido nel Ritratto dei coniugi Arnolfini (Jan van Eyck, 1434)",
+      "varianti_denominazione": [
+        "Arnolfini dog"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "1434",
+      "anno_riferimento_ce": 1434,
+      "area_geografica": "Bruges, Fiandre",
+      "descrizione": "Piccolo cane domestico a pelo duro fulvo-grigio in primo piano nel dipinto di Jan van Eyck; documenta la presenza di piccoli cani irsuti da compagnia/ratteria nelle case mercantili fiamminghe del XV sec., cinque secoli prima della creazione del Griffone di Bruxelles.",
+      "fonti": [
+        "van-eyck-arnolfini-1434"
+      ],
+      "livello_attendibilita": "alto_come_iconografia_basso_come_pedigree",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Singola testimonianza pittorica; non identificare anacronisticamente come Griffone di Bruxelles moderno.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "brussels-griffon",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-camera-sposi-mantegna-1474",
+      "nome": "Cani di corte (molosso Rubino, levrieri e cagnolino riccio) nella Camera degli Sposi di Mantegna",
+      "varianti_denominazione": [
+        "Rubino di Ludovico Gonzaga",
+        "Cane riccio di Mantegna"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "1465-1474",
+      "anno_riferimento_ce": 1474,
+      "area_geografica": "Mantova, Italia",
+      "descrizione": "Affreschi di Palazzo Ducale a Mantova che attestano la coesistenza a corte di grandi cani da presa, levrieri e piccoli cani a pelo riccio nell'Italia padana del Quattrocento.",
+      "fonti": [
+        "mantegna-camera-sposi-1474"
+      ],
+      "livello_attendibilita": "alto_come_iconografia",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Attestazione visiva di morfotipi padani rinascimentali, non prova genealogica diretta per Lagotto o Mastino.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "cane-corso",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "lagotto",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-terrecotte-han-cina",
+      "nome": "Statuette funerarie canine in terracotta della dinastia Han",
+      "varianti_denominazione": [
+        "Han Dynasty tomb dogs"
+      ],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "206 a.C. - 220 d.C.",
+      "anno_riferimento_ce": 50,
+      "area_geografica": "Cina",
+      "descrizione": "Modelli fittili da guardia tombale a coda arrotolata, torace profondo e muso quadrato; documentano antichi cani da guardia cinesi morfologicamente compatibili col ceppo Chow/Tang, senza provare continuità di standard.",
+      "fonti": [
+        "iconografia-est-asia-classica"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "C_materiale_documentale_secondario",
+      "limitazioni": "Testimonianza archeologica di morfotipo antico.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "chow",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-villaggio-postcoloniali-americhe",
+      "nome": "Cani di villaggio delle Americhe dopo il 1492",
+      "varianti_denominazione": [
+        "Post-colonial American village dogs"
+      ],
+      "natura_entita": "popolazione",
+      "periodo": "XVI secolo - oggi",
+      "anno_riferimento_ce": 1500,
+      "area_geografica": "America centrale e meridionale",
+      "descrizione": "Popolazioni libere delle Americhe, in gran parte di ascendenza europea, con un contributo dei cani precolombiani stimato molto piccolo.",
+      "fonti": [
+        "shannon-2015"
+      ],
+      "livello_attendibilita": "moderato",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "L'ascendenza precolombiana in Chihuahua e Xoloitzcuintle è al più di pochi punti percentuali negli studi genomici; il legame non va letto come discendenza diretta.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "xolo",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "chihuahua",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "chinese-crested",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "peruvian-hairless",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-belize",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-costa-rica",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-cuba",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-mexico",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-peru",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-turks-and-caicos-islands",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "doc-segusius-gallo-romano",
+      "nome": "Segusius nelle leggi germaniche",
+      "varianti_denominazione": [],
+      "natura_entita": "denominazione_letteraria",
+      "periodo": "VI-VIII secolo",
+      "anno_riferimento_ce": 600,
+      "area_geografica": "Europa occidentale",
+      "descrizione": "Nome di un cane da caccia su pista citato nelle leggi altomedievali.",
+      "fonti": [
+        "lex-salica-vi",
+        "leggi-germaniche-vii"
+      ],
+      "livello_attendibilita": "basso",
+      "livello_consegna_flusso2": "C_solo_ricerca",
+      "limitazioni": "Un nome antico non prova la continuità con i segugi di oggi.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "segugio-forte",
+          "tipo_relazione": "denominazione_storica_condivisa",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "segugio-raso",
+          "tipo_relazione": "denominazione_storica_condivisa",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "bracco",
+          "tipo_relazione": "denominazione_storica_condivisa",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-affreschi-tang-xigou-706",
+      "nome": "Levrieri negli affreschi Tang",
+      "varianti_denominazione": [],
+      "natura_entita": "singola_testimonianza_o_raffigurazione",
+      "periodo": "706 d.C.",
+      "anno_riferimento_ce": 706,
+      "area_geografica": "Shaanxi, Cina",
+      "descrizione": "Cani di tipo levriero raffigurati in scene di caccia.",
+      "fonti": [
+        "iconografia-est-asia-classica"
+      ],
+      "livello_attendibilita": "basso",
+      "livello_consegna_flusso2": "C_solo_ricerca",
+      "limitazioni": "La somiglianza delle figure non prova discendenza.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "xigou-china",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    },
+    {
+      "id": "doc-vertragus-celtico-romano",
+      "nome": "Vertragus celtico-romano",
+      "varianti_denominazione": [],
+      "natura_entita": "denominazione_letteraria",
+      "periodo": "I-VI secolo d.C.",
+      "anno_riferimento_ce": 150,
+      "area_geografica": "Gallia e mondo romano",
+      "descrizione": "Cane veloce da inseguimento a vista descritto da autori antichi, tra cui Arriano.",
+      "fonti": [
+        "arriano-ii-dc"
+      ],
+      "livello_attendibilita": "basso",
+      "livello_consegna_flusso2": "C_solo_ricerca",
+      "limitazioni": "Convergenza di funzione; il legame genetico con i levrieri odierni è documentato solo dal Medioevo.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "greyhound",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        },
+        {
+          "canis_id": "galgo-espanol",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "basso"
+        }
+      ]
+    },
+    {
+      "id": "doc-turnspit-canis-vertigus",
+      "nome": "Cane girarrosto (turnspit)",
+      "varianti_denominazione": [],
+      "natura_entita": "denominazione_letteraria",
+      "periodo": "XVI-XIX secolo",
+      "anno_riferimento_ce": 1570,
+      "area_geografica": "Isole Britanniche",
+      "descrizione": "Piccolo cane impiegato nella ruota del girarrosto.",
+      "fonti": [
+        "caius-1570"
+      ],
+      "livello_attendibilita": "basso",
+      "livello_consegna_flusso2": "C_solo_ricerca",
+      "limitazioni": "Il legame con singole razze attuali è tradizione locale, non verificata.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "glen-of-imaal-terrier",
+          "tipo_relazione": "somiglianza_morfologica_o_funzionale",
+          "livello_attendibilita": "ipotetico"
+        }
+      ]
+    },
+    {
+      "id": "ent-cani-austronesiani-polinesiani",
+      "nome": "Cani portati dalle migrazioni austronesiane e polinesiane",
+      "varianti_denominazione": [],
+      "natura_entita": "popolazione",
+      "periodo": "Olocene recente - XIX secolo",
+      "anno_riferimento_ce": -1500,
+      "area_geografica": "Sud-est asiatico insulare e Pacifico",
+      "descrizione": "Cani al seguito delle popolazioni che hanno colonizzato le isole del Pacifico, poi fortemente mescolati con cani europei.",
+      "fonti": [
+        "shannon-2015"
+      ],
+      "livello_attendibilita": "basso",
+      "livello_consegna_flusso2": "A_informazione_principale",
+      "limitazioni": "Nei cani liberi di oggi l'introgressione europea è forte: il legame è indicativo.",
+      "record_canis_collegati": [
+        {
+          "canis_id": "villaggio-fiji",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-french-polynesia",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        },
+        {
+          "canis_id": "villaggio-philippines",
+          "tipo_relazione": "relazione_storica_plausibile",
+          "livello_attendibilita": "moderato"
+        }
+      ]
+    }
+  ]
+}

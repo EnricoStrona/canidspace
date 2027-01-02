@@ -1,0 +1,331 @@
+{
+ "nota": "Legami dei canidi preistorici, rimessi il 2027-01-02. L'unione con il catalogo 1.16 li aveva tolti perche' quelle voci non c'erano nella 1.16. Elenco e prove: controllo-regressioni/legami-preistorici.json. documentato = linea piena (DNA); ipotesi = tratteggio. non_disegnati: gli studi non li reggono, non rimetterli senza una fonte nuova. Li porta nell'app scripts/preistoria.mjs, ultimo passo di data:build.",
+ "legami": [
+  {
+   "da": "canis-etruscus",
+   "a": "canis-mosbachensis",
+   "segno": "ipotesi",
+   "tipo": "possibile discendenza",
+   "tipo_en": "possible descent",
+   "testo": "Lo suggeriscono i fossili, ma uno studio del 2020 lo mette in dubbio. Nessun DNA.",
+   "testo_en": "Fossils suggest it, but a 2020 study casts doubt on it. No DNA.",
+   "fonti": [
+    "tedford-2009",
+    "bartolini-lucenti-2020"
+   ]
+  },
+  {
+   "da": "canis-mosbachensis",
+   "a": "lupo-euroasiatico",
+   "segno": "ipotesi",
+   "tipo": "probabile antenato",
+   "tipo_en": "probable ancestor",
+   "testo": "Molti studiosi considerano il lupo di Mosbach l'antenato del lupo grigio. Lo dice la forma delle ossa, non il DNA.",
+   "testo_en": "Many scholars consider the Mosbach wolf the ancestor of the grey wolf. The shape of the bones says so, not DNA.",
+   "fonti": [
+    "iurino-2022",
+    "bartolini-lucenti-2020"
+   ]
+  },
+  {
+   "da": "canis-mosbachensis",
+   "a": "canis-variabilis",
+   "segno": "ipotesi",
+   "tipo": "forse la stessa specie",
+   "tipo_en": "perhaps the same species",
+   "testo": "Una revisione del 2018 considera variabilis la forma asiatica del lupo di Mosbach.",
+   "testo_en": "A 2018 review considers variabilis the Asian form of the Mosbach wolf.",
+   "fonti": [
+    "jiangzuo-2018"
+   ]
+  },
+  {
+   "da": "canis-variabilis",
+   "a": "cane-zhokhov",
+   "segno": "ipotesi",
+   "tipo": "ipotesi discussa",
+   "tipo_en": "debated hypothesis",
+   "testo": "Un breve tratto di DNA materno, letto in un canide siberiano attribuito con dubbio a variabilis, somiglia a quello di una linea di cani. È un indizio debole: non prova che variabilis sia un antenato del cane.",
+   "testo_en": "A short stretch of maternal DNA, read in a Siberian canid doubtfully assigned to variabilis, resembles that of one dog line. It is a weak clue: it does not prove that variabilis is an ancestor of the dog.",
+   "fonti": [
+    "lee-2015"
+   ]
+  },
+  {
+   "da": "lupo-euroasiatico",
+   "a": "cane-erralla",
+   "segno": "ipotesi",
+   "tipo": "possibile discendenza da un lupo estinto",
+   "tipo_en": "possible descent from an extinct wolf",
+   "testo": "Il cane non viene dal lupo di oggi: discende da una popolazione di lupi grigi estinta, che nessuno ha ancora trovato. Qui il lupo attuale la rappresenta soltanto.",
+   "testo_en": "The dog does not come from the living wolf: it descends from an extinct population of grey wolves that nobody has found yet. Here the living wolf only stands in for it.",
+   "fonti": [
+    "bergstrom-2022",
+    "hervella-2022"
+   ]
+  },
+  {
+   "da": "canis-lupus-spelaeus",
+   "a": "lupo-euroasiatico",
+   "segno": "ipotesi",
+   "tipo": "parentela",
+   "tipo_en": "kinship",
+   "testo": "È una forma del lupo grigio vissuta nell'era glaciale. Non è provato che sia un antenato dei lupi di oggi o dei cani.",
+   "testo_en": "It is a form of grey wolf that lived in the Ice Age. It is not proven to be an ancestor of today's wolves or of dogs.",
+   "fonti": [
+    "marciszak-2023",
+    "perri-2016"
+   ]
+  },
+  {
+   "da": "lupo-honshu",
+   "a": "lupo-euroasiatico",
+   "segno": "ipotesi",
+   "tipo": "parentela",
+   "tipo_en": "kinship",
+   "testo": "Era un lupo grigio, ma più vicino ai lupi siberiani dell'era glaciale che al lupo euroasiatico di oggi.",
+   "testo_en": "It was a grey wolf, but closer to the Siberian wolves of the Ice Age than to today's Eurasian wolf.",
+   "fonti": [
+    "niemann-2021"
+   ]
+  },
+  {
+   "da": "lupo-honshu",
+   "a": "akita",
+   "segno": "documentato",
+   "tipo": "mescolanza, non discendenza",
+   "tipo_en": "admixture, not descent",
+   "testo": "Il lupo giapponese ha DNA in comune con i cani dell'Asia orientale, Akita compreso. Vuol dire che si sono mescolati, non che l'Akita discende da quel lupo.",
+   "testo_en": "The Japanese wolf shares DNA with East Asian dogs, the Akita included. It means they mixed, not that the Akita descends from that wolf.",
+   "fonti": [
+    "niemann-2021",
+    "gojobori-2024"
+   ]
+  },
+  {
+   "da": "lupo-honshu",
+   "a": "shiba",
+   "segno": "documentato",
+   "tipo": "mescolanza, non discendenza",
+   "tipo_en": "admixture, not descent",
+   "testo": "Il lupo giapponese ha DNA in comune con i cani dell'Asia orientale, Shiba compreso. Vuol dire che si sono mescolati, non che lo Shiba discende da quel lupo.",
+   "testo_en": "The Japanese wolf shares DNA with East Asian dogs, the Shiba included. It means they mixed, not that the Shiba descends from that wolf.",
+   "fonti": [
+    "niemann-2021",
+    "gojobori-2024"
+   ]
+  },
+  {
+   "da": "cane-erralla",
+   "a": "cane-bonn-oberkassel",
+   "segno": "ipotesi",
+   "tipo": "forse la stessa linea materna",
+   "tipo_en": "perhaps the same maternal line",
+   "testo": "Avrebbero la stessa linea materna. Di Erralla però restano solo brevi frammenti di DNA.",
+   "testo_en": "They would share the same maternal line. Of Erralla, however, only short fragments of DNA remain.",
+   "fonti": [
+    "hervella-2022",
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-erralla",
+   "a": "cane-kesslerloch",
+   "segno": "ipotesi",
+   "tipo": "possibile parentela",
+   "tipo_en": "possible kinship",
+   "testo": "È plausibile, perché tutti e due sono vicini al cane di Bonn-Oberkassel. Non conosciamo un confronto diretto.",
+   "testo_en": "It is plausible, because both are close to the Bonn-Oberkassel dog. We know of no direct comparison.",
+   "fonti": [
+    "hervella-2022",
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-pinarbasi",
+   "a": "cane-kesslerloch",
+   "segno": "documentato",
+   "tipo": "stessa popolazione",
+   "tipo_en": "same population",
+   "testo": "Hanno la stessa linea materna e vengono da una sola popolazione, diffusa dall'Anatolia all'Europa.",
+   "testo_en": "They share the same maternal line and come from one population, spread from Anatolia to Europe.",
+   "fonti": [
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-bonn-oberkassel",
+   "a": "cane-kesslerloch",
+   "segno": "documentato",
+   "tipo": "stessa linea materna",
+   "tipo_en": "same maternal line",
+   "testo": "Il DNA materno li mette nello stesso gruppo. Di Bonn-Oberkassel manca il resto del DNA.",
+   "testo_en": "Maternal DNA puts them in the same group. The rest of the DNA is missing for Bonn-Oberkassel.",
+   "fonti": [
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-pinarbasi",
+   "a": "lupo-iraniano",
+   "segno": "ipotesi",
+   "tipo": "possibile mescolanza",
+   "tipo_en": "possible admixture",
+   "testo": "Ha DNA in comune con un lupo iraniano di circa 2.700 anni fa. Il lupo iraniano di oggi lo rappresenta soltanto.",
+   "testo_en": "It shares DNA with an Iranian wolf of about 2,700 years ago. Today's Iranian wolf only stands in for it.",
+   "fonti": [
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-kesslerloch",
+   "a": "cane-newgrange",
+   "segno": "ipotesi",
+   "tipo": "possibile continuità",
+   "tipo_en": "possible continuity",
+   "testo": "I cani europei mostrano una certa continuità dai tempi di Kesslerloch ({quando:cane-kesslerloch}). Non abbiamo letto un confronto diretto con Newgrange.",
+   "testo_en": "European dogs show some continuity since the time of Kesslerloch ({quando:cane-kesslerloch}). We have not read a direct comparison with Newgrange.",
+   "fonti": [
+    "larson-2026"
+   ]
+  },
+  {
+   "da": "cane-kesslerloch",
+   "a": "cane-villaggio-europeo",
+   "segno": "ipotesi",
+   "tipo": "continuità parziale",
+   "tipo_en": "partial continuity",
+   "testo": "È più vicino ai cani europei di oggi che a quelli asiatici, ma dopo di lui sono arrivati altri cani.",
+   "testo_en": "It is closer to today's European dogs than to Asian ones, but other dogs arrived after it.",
+   "fonti": [
+    "larson-2026"
+   ]
+  },
+  {
+   "da": "cane-newgrange",
+   "a": "cane-villaggio-europeo",
+   "segno": "ipotesi",
+   "tipo": "continuità parziale",
+   "tipo_en": "partial continuity",
+   "testo": "Appartiene al ramo dei cani dell'Eurasia occidentale, ma dopo di lui sono arrivati altri cani.",
+   "testo_en": "It belongs to the branch of western Eurasian dogs, but other dogs arrived after it.",
+   "fonti": [
+    "frantz-2016",
+    "larson-2026"
+   ]
+  },
+  {
+   "da": "cane-zhokhov",
+   "a": "greenland",
+   "segno": "documentato",
+   "tipo": "stessa linea",
+   "tipo_en": "same line",
+   "testo": "È il legame più solido: il DNA mostra una linea di cani da slitta già presente {quando:cane-zhokhov} e arrivata fino a oggi.",
+   "testo_en": "It is the most solid link: DNA shows a line of sled dogs already present {quando:cane-zhokhov} and still here today.",
+   "fonti": [
+    "sinding-2018-2020"
+   ]
+  },
+  {
+   "da": "cane-zhokhov",
+   "a": "husky",
+   "segno": "documentato",
+   "tipo": "stessa linea, con mescolanze",
+   "tipo_en": "same line, with admixture",
+   "testo": "Il DNA lo avvicina al cane di Zhokhov, con apporti di altri cani.",
+   "testo_en": "DNA places it close to the Zhokhov dog, with contributions from other dogs.",
+   "fonti": [
+    "sinding-2018-2020"
+   ]
+  },
+  {
+   "da": "cane-zhokhov",
+   "a": "malamute",
+   "segno": "documentato",
+   "tipo": "stessa linea, con mescolanze",
+   "tipo_en": "same line, with admixture",
+   "testo": "Il DNA lo avvicina al cane di Zhokhov, con apporti di altri cani.",
+   "testo_en": "DNA places it close to the Zhokhov dog, with contributions from other dogs.",
+   "fonti": [
+    "sinding-2018-2020"
+   ]
+  }
+ ],
+ "non_disegnati": [
+  {
+   "da": "canis-variabilis",
+   "a": "lupo-euroasiatico",
+   "motivo": "Jiangzuo 2018 (letto solo in sintesi): parente stretto, non antenato diretto del lupo grigio.",
+   "fonti": [
+    "jiangzuo-2018"
+   ]
+  },
+  {
+   "da": "canis-variabilis",
+   "a": "lupo-tibetano",
+   "motivo": "Lee 2015 avvicina al lupo himalayano altri canidi siberiani, non variabilis.",
+   "fonti": [
+    "lee-2015"
+   ]
+  },
+  {
+   "da": "canis-mosbachensis",
+   "a": "cane-erralla",
+   "motivo": "Nessuno studio letto lo sostiene. Il legame passa dal lupo grigio.",
+   "fonti": [
+    "iurino-2022",
+    "bergstrom-2022"
+   ]
+  },
+  {
+   "da": "cane-pinarbasi",
+   "a": "lupo-arabo",
+   "motivo": "Lo studio scarta di proposito i lupi sauditi, perché hanno già DNA di cane.",
+   "fonti": [
+    "marsh-2026"
+   ]
+  },
+  {
+   "da": "cane-basura",
+   "a": "cane-kesslerloch",
+   "motivo": "Ci sono solo orme: nessun DNA e nessun osso.",
+   "fonti": [
+    "desario-2026"
+   ]
+  },
+  {
+   "da": "cane-basura",
+   "a": "cane-bonn-oberkassel",
+   "motivo": "Ci sono solo orme: nessun DNA e nessun osso.",
+   "fonti": [
+    "desario-2026"
+   ]
+  }
+ ],
+ "tappe": {
+  "wolf-event-1-8ma": [
+   "canis-etruscus"
+  ],
+  "canis-mosbachensis": [
+   "canis-mosbachensis"
+  ],
+  "canis-variabilis-360ka": [
+   "canis-variabilis"
+  ],
+  "erralla-17ka": [
+   "cane-erralla"
+  ],
+  "bonn-oberkassel-basura-kesslerloch": [
+   "cane-pinarbasi",
+   "cane-bonn-oberkassel",
+   "cane-basura",
+   "cane-kesslerloch"
+  ],
+  "cinque-lignaggi-11ka": [
+   "cane-zhokhov"
+  ],
+  "neolitico-dual-ancestry-amy2b": [
+   "cane-newgrange"
+  ]
+ }
+}

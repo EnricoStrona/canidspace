@@ -1,0 +1,410 @@
+{
+  "schema_version": "1.1",
+  "flusso": "Flusso 3 — Registro delle trasformazioni funzionali storiche documentate",
+  "aggiornato_il": "2027-01-01",
+  "totale_trasformazioni": 27,
+  "trasformazioni": [
+    {
+      "trasformazione_id": "trf-001",
+      "canis_id": "lagotto",
+      "da_funzione_id": "caccia-riporto-acquatico",
+      "a_funzione_id": "rilevamento-tartufi",
+      "periodo": "Fine XIX - prima meta' XX sec.",
+      "area_geografica": "Valli di Comacchio e Romagna",
+      "causa_storica": "Bonifiche idrauliche delle paludi romagnole e scomparsa della caccia in barchino",
+      "effetto_documentato": "Selezione mirata sull'olfatto ipogeo e perdita intenzionale dell'istinto venatorio acquatico (valore 0 nello standard moderno)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "morsiani-lagotto-1996",
+        "talenti-2018"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-002",
+      "canis_id": "bulldog",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1835 - 1890",
+      "area_geografica": "Gran Bretagna",
+      "causa_storica": "Divieto legale del bull-baiting (Cruelty to Animals Act 1835) e nascita delle esposizioni canine (1859)",
+      "effetto_documentato": "Cessazione documentata del combattimento (0) e riconversione estetica con brachicefalia estrema e BOAS",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "uk-cruelty-act-1835",
+        "stonehenge-1859",
+        "storia-concetto-razza-ottocento-xxi"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-003",
+      "canis_id": "bull-terrier",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "esposizione-conformazione",
+      "periodo": "1860 - 1920",
+      "area_geografica": "Birmingham / Gran Bretagna",
+      "causa_storica": "Divieti legali e selezione di James Hinks per un cane bianco da esposizione",
+      "effetto_documentato": "Cessazione del combattimento (0), profilo cranico 'egg-head' progressivo e fortissima perdita di eterozigosi (Ho=0.1481 in Parker 2017)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "rawdon-lee-1893",
+        "parker-2017"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-004",
+      "canis_id": "miniature-bull-terrier",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "Fine XIX - XX sec.",
+      "area_geografica": "Inghilterra",
+      "causa_storica": "Divieto dei rat-pits/dog-fighting e selezione in taglia ridotta da esposizione e compagnia",
+      "effetto_documentato": "Cessazione del combattimento (0) e fissazione come razza autonoma (Ho=0.1738 in Parker 2017)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "rawdon-lee-1893",
+        "parker-2017"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-005",
+      "canis_id": "staffordshire",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1935 - presente",
+      "area_geografica": "Staffordshire / Gran Bretagna",
+      "causa_storica": "Divieti legali e riconoscimento The Kennel Club (1935) con selezione su docilita' verso l'uomo",
+      "effetto_documentato": "Cessazione legale del combattimento (0) nel circuito standardizzato KC/FCI",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "uk-cruelty-act-1835",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-006",
+      "canis_id": "american-staffordshire-terrier",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "esposizione-conformazione",
+      "periodo": "1936 - presente",
+      "area_geografica": "Stati Uniti d'America",
+      "causa_storica": "Iscrizione AKC (1936) per separare ufficialmente le linee da esposizione/compagnia dai registri da pit-fighting",
+      "effetto_documentato": "Cessazione del combattimento (0) nello standard AKC/FCI #286",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci",
+        "parker-2017"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-007",
+      "canis_id": "boston-terrier",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1870 - 1893",
+      "area_geografica": "Boston, Massachusetts (USA)",
+      "causa_storica": "Incroci miniaturizzanti e selezione borghese ('American Gentleman') fino al riconoscimento AKC 1893",
+      "effetto_documentato": "Abbandono completo delle origini pit-fighting (0) a favore di taglia piccola da compagnia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci",
+        "parker-2017"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-008",
+      "canis_id": "sharpei",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1973 - presente",
+      "area_geografica": "Guangdong / Hong Kong -> USA",
+      "causa_storica": "Salvataggio internazionale (Matgo Law 1973) orientato al mercato espositivo occidentale",
+      "effetto_documentato": "Cessazione dell'uso da combattimento (0) e selezione estrema sull'ipertipo rugoso (HAS2)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "parker-2017",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-009",
+      "canis_id": "akita",
+      "da_funzione_id": "caccia-presa-grossa",
+      "a_funzione_id": "combattimento-arena-baiting",
+      "periodo": "1868 - 1908 (epoca Meiji)",
+      "area_geografica": "Odate / Prefettura di Akita (Giappone)",
+      "causa_storica": "Diffusione dei combattimenti organizzati a Odate e incroci con Tosa/molossi occidentali",
+      "effetto_documentato": "Aumento della mole e alterazione del tipo spitz Matagi originario",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "nippo-1928",
+        "iconografia-est-asia-classica"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-010",
+      "canis_id": "akita",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "guardia-proprieta-insediamenti",
+      "periodo": "1908 - 1955",
+      "area_geografica": "Giappone",
+      "causa_storica": "Divieto dei combattimenti e designazione a Monumento Naturale (1931), seguita dal recupero post-WWII",
+      "effetto_documentato": "Cessazione documentata dei combattimenti (0) e rifocalizzazione su guardia e compagnia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "nippo-1928",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-011",
+      "canis_id": "american-akita",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1945 - 1972",
+      "area_geografica": "Giappone -> Stati Uniti d'America",
+      "causa_storica": "Importazione post-bellica della linea Dewa negli USA come cane da compagnia e guardia",
+      "effetto_documentato": "Cessazione dei combattimenti (0) e fissazione AKC (1972) / FCI #344 (1999)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "nippo-1928",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-012",
+      "canis_id": "tosa-inu",
+      "da_funzione_id": "combattimento-arena-baiting",
+      "a_funzione_id": "guardia-proprieta-insediamenti",
+      "periodo": "Fine XX - XXI sec. (giurisdizioni FCI occidentali)",
+      "area_geografica": "Europa, Nord America, Australia",
+      "causa_storica": "Legislazioni penali nazionali contro i combattimenti tra animali (mentre in alcune prefetture giapponesi persiste il token ritualizzato)",
+      "effetto_documentato": "Divieto legale del combattimento (0 nelle giurisdizioni occidentali) e restrizioni normative",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-013",
+      "canis_id": "poodle",
+      "da_funzione_id": "caccia-riporto-acquatico",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "XVIII - XX sec.",
+      "area_geografica": "Francia, Germania, Europa",
+      "causa_storica": "Diffusione dei Retriever britannici nella caccia in acqua e successo come cane da salotto, circo ed esposizione",
+      "effetto_documentato": "La tosatura funzionale da nuoto ('a leone') si trasforma in toelettatura estetica da ring",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "buffon-1755",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-014",
+      "canis_id": "weimaraner",
+      "da_funzione_id": "caccia-pista-olfattiva",
+      "a_funzione_id": "caccia-ferma",
+      "periodo": "XIX sec. (consolidato 1890-1897)",
+      "area_geografica": "Turingia / Weimar (Germania)",
+      "causa_storica": "Declino delle cacce feudali col Leithund e diffusione della caccia col fucile da piuma",
+      "effetto_documentato": "Riconversione a cane da ferma polivalente con libro genealogico chiuso dal 1897",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "strebel-1904",
+        "storia-razze-moderne-sintesi"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-015",
+      "canis_id": "dalmata",
+      "da_funzione_id": "scorta-carrozze-carovane",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "Inizio XX sec.",
+      "area_geografica": "Gran Bretagna, USA, Europa",
+      "causa_storica": "Sostituzione delle carrozze a cavalli con i veicoli a motore",
+      "effetto_documentato": "Cessazione della funzione di coaching dog (0 moderno) e selezione sulle macchie (Ne=69, Vasiliadis 2020)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "bewick-1790",
+        "vasiliadis-2020"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-016",
+      "canis_id": "gsd",
+      "da_funzione_id": "cond-ovini-caprini",
+      "a_funzione_id": "difesa-personale-polizia-militare",
+      "periodo": "1899 - 1920",
+      "area_geografica": "Germania, poi mondiale",
+      "causa_storica": "Industrializzazione, calo della pastorizia tedesca e scelta strategica di Max von Stephanitz (SV)",
+      "effetto_documentato": "Riconversione a cane di servizio militare/polizia/guida e frattura linee lavoro vs show",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "stephanitz-1901",
+        "storia-razze-moderne-sintesi"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-017",
+      "canis_id": "saarloos",
+      "da_funzione_id": "difesa-personale-polizia-militare",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1935 - 1975",
+      "area_geografica": "Paesi Bassi",
+      "causa_storica": "L'eredità comportamentale lupina (prudenza/evitamento dell'estraneo) rese la razza inadatta alla difesa aggressiva di polizia ipotizzata inizialmente",
+      "effetto_documentato": "Abbandono dell'uso di polizia/attacco (0) a favore di compagnia esperta (e temporaneo uso storico come cane guida)",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "storia-razze-moderne-sintesi",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-018",
+      "canis_id": "lundehund",
+      "da_funzione_id": "caccia-tana",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "Fine XIX - meta' XX sec.",
+      "area_geografica": "Isole Lofoten / Værøy (Norvegia)",
+      "causa_storica": "Introduzione delle reti da uccellagione e tutela legale della pulcinella di mare",
+      "effetto_documentato": "Cessazione della caccia in falesia (0), bottleneck a 5-6 fondatori e outcrossing NKK dal 2014",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "bovenkerk-2021-lundehund"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-019",
+      "canis_id": "otterhound",
+      "da_funzione_id": "caccia-pista-olfattiva",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1978 - presente",
+      "area_geografica": "Gran Bretagna",
+      "causa_storica": "Divieto legale della caccia alla lontra nel Regno Unito (1978)",
+      "effetto_documentato": "Cessazione della caccia specialistica alla lontra (0) e vulnerabilita' demografica",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-020",
+      "canis_id": "bouvier-des-flandres",
+      "da_funzione_id": "trazione-carretto-soma",
+      "a_funzione_id": "difesa-personale-polizia-militare",
+      "periodo": "WWI - meta' XX sec.",
+      "area_geografica": "Fiandre (Belgio)",
+      "causa_storica": "Motorizzazione e divieto legale del traino canino su strada in Belgio, uniti all'impiego militare nella WWI",
+      "effetto_documentato": "Cessazione del traino di carretti/zangole (0) e selezione per difesa, polizia e compagnia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-021",
+      "canis_id": "rottweiler",
+      "da_funzione_id": "cond-bovini-droving",
+      "a_funzione_id": "difesa-personale-polizia-militare",
+      "periodo": "1900 - 1914",
+      "area_geografica": "Germania",
+      "causa_storica": "Divieto del trasporto su strada dei bovini e avvento della ferrovia",
+      "effetto_documentato": "Cessazione del traino carretto urbano (0) e rilancio dal 1910 come cane di polizia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "strebel-1904",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-022",
+      "canis_id": "yorkshire",
+      "da_funzione_id": "controllo-nocivi-ratting",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1870 - 1900",
+      "area_geografica": "Yorkshire / Gran Bretagna",
+      "causa_storica": "Successo nelle esposizioni vittoriane e selezione per taglia toy e mantello lungo da salotto",
+      "effetto_documentato": "Miniaturizzazione estrema e abbandono della derattizzazione nelle filande",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "rawdon-lee-1893",
+        "kc-stud-book-1874"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-023",
+      "canis_id": "saint-bernard",
+      "da_funzione_id": "soccorso-alpino-valanghe",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1855 - XX sec.",
+      "area_geografica": "Svizzera / Europa",
+      "causa_storica": "Incrocio col Terranova (1855), trafori alpini e selezione espositiva sulla mole gigante",
+      "effetto_documentato": "Trasformazione dal cane agile da pista (Barry I) a gigante da compagnia ed esposizione",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "heim-1914",
+        "stonehenge-1859"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-024",
+      "canis_id": "portuguese-water",
+      "da_funzione_id": "pesca-assistenza-reti",
+      "a_funzione_id": "compagnia-familiare-moderna",
+      "periodo": "1930 - 1970",
+      "area_geografica": "Algarve (Portogallo) -> USA",
+      "causa_storica": "Meccanizzazione della pesca costiera portoghese",
+      "effetto_documentato": "Crollo numerico e salvataggio come cane da compagnia ed esposizione",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "archivi-fci-kc-akc-enci",
+        "parker-2017"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-025",
+      "canis_id": "terranova",
+      "da_funzione_id": "pesca-assistenza-reti",
+      "a_funzione_id": "soccorso-acquatico",
+      "periodo": "1780 - 1890",
+      "area_geografica": "Terranova -> Gran Bretagna",
+      "causa_storica": "Importazione nelle tenute britanniche e selezione vittoriana su mole e mantello nero solido",
+      "effetto_documentato": "Passaggio da ausiliario dei pescatori a cane da salvataggio nautico e compagnia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "bondeson-2015",
+        "bewick-1790"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-026",
+      "canis_id": "labrador",
+      "da_funzione_id": "pesca-assistenza-reti",
+      "a_funzione_id": "caccia-riporto-acquatico",
+      "periodo": "1814 - 1903",
+      "area_geografica": "Terranova -> Gran Bretagna",
+      "causa_storica": "Importazione dello St. John's Dog nelle tenute venatorie britanniche",
+      "effetto_documentato": "Specializzazione come retriever venatorio e poi cane guida/rilevamento",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "rawdon-lee-1893",
+        "archivi-fci-kc-akc-enci"
+      ]
+    },
+    {
+      "trasformazione_id": "trf-027",
+      "canis_id": "husky",
+      "da_funzione_id": "trazione-slitta",
+      "a_funzione_id": "corse-cinodromo-sport",
+      "periodo": "1908 - 1930",
+      "area_geografica": "Chukotka -> Alaska (Nome)",
+      "causa_storica": "Gare All-Alaska Sweepstakes (1908) e staffetta del siero di Nome (1925)",
+      "effetto_documentato": "Passaggio dal traino di sussistenza artico allo sleddog sportivo e alla compagnia",
+      "livello_evidenza": "alto",
+      "fonti": [
+        "feuerborn-2021",
+        "archivi-fci-kc-akc-enci"
+      ]
+    }
+  ]
+}

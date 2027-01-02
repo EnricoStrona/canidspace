@@ -1,790 +1,229 @@
-import { useEffect, useMemo, useRef, useState } from "react";
-import { Compass, Navigation, RotateCcw, Search, X } from "lucide-react";
-import {
-  BREEDS,
-  BREED_INDEX,
-  CLADES,
-  CLADE_ORDER,
-  INSIGHTS,
-  MAX_PLANE_DISTANCE,
-  PARTICLE_TOTAL,
-  breedPosition,
-  distanceWord,
-  nearestBreeds,
-  planeDistance,
-} from "@/data/breeds";
-import { GENETIC_NEIGHBOURS, POSITION_COUNTS, SOURCES } from "@/components/canis/catalog";
-import { isHidden, isMatch } from "@/components/canis/filter";
-import { BreedPhoto } from "@/components/canis/BreedPhoto";
-import { useGeneticDistance } from "@/components/canis/genetic";
-import { ProfileText } from "@/components/canis/ProfileText";
+// Cornice dell'app: barra in alto, introduzione e crediti, pannelli attorno allo spazio.
+import { useEffect, useRef, useState } from "react";
+import { Box, Clock, Dog, HelpCircle, RotateCcw, Search, Table2 } from "lucide-react";
+import { About } from "@/components/canis/About";
+import { Atlas } from "@/components/canis/Atlas";
+import { Dossier } from "@/components/canis/Dossier";
+import { HoverCard } from "@/components/canis/HoverCard";
 import { flightStick } from "@/components/canis/input";
-import { linkedBreeds, type LinkedBreed } from "@/components/canis/links";
-import { ANCIENT_TYPES, descendants } from "@/data/ancient-types";
-import { APP_NAME, AUTHOR_URL, REPO_URL } from "@/lib/app-info";
-import { RELEASES, VERSION } from "@/lib/changelog";
-import {
-  LANGS,
-  ageShort,
-  ageText,
-  breedText,
-  cladeHint,
-  cladeLabel,
-  initLang,
-  insightText,
-  setLang,
-  useLang,
-  useT,
-  word,
-  type Dictionary,
-} from "@/lib/i18n";
-import { useCanis, type LinkMode, type SortKey } from "@/components/canis/store";
+import { focusTaxonById } from "@/components/canis/navigate";
+import { useCanis, type CameraPreset } from "@/components/canis/store";
+import { TimelineRail } from "@/components/canis/TimelineRail";
+import { TAXA, taxonColor, taxonGroupLabel, taxonName } from "@/data/dataset";
+import { loadDistances } from "@/data/distances";
+import { PAST_BY_ID } from "@/data/past";
+import { version } from "../../../package.json";
+import { MESSAGES } from "@/i18n/messages";
+import { loadEnglish } from "@/i18n/tr";
 
-function showBreed(id: string): void {
-  const index = BREED_INDEX[id];
-  if (index === undefined) return;
-  const api = useCanis.getState();
-  api.reveal(index);
-  // La riga premuta può sparire senza "mouseleave".
-  api.setHovered(null);
-  api.select(index, true);
-  if (window.matchMedia("(max-width: 860px)").matches) api.setSheet("dossier");
-}
-
-const LINK_MODES: readonly LinkMode[] = ["nascosti", "discreti", "evidenti"];
-
-function LangSwitch({ className = "" }: { className?: string }) {
-  const t = useT();
-  const lang = useLang();
-  return (
-    <div className={`seg lang-switch ${className}`} role="group" aria-label={t.language}>
-      {LANGS.map((id) => (
-        <button
-          key={id}
-          className={lang === id ? "is-on" : ""}
-          type="button"
-          lang={id}
-          aria-label={id === "it" ? "Italiano" : "English"}
-          aria-pressed={lang === id}
-          onClick={() => setLang(id)}
-        >
-          {id.toUpperCase()}
-        </button>
-      ))}
-    </div>
-  );
-}
-
-function SourceList({ keys }: { keys: readonly string[] }) {
-  const t = useT();
-  const known = keys.flatMap((key) => (SOURCES[key] ? [{ key, ...SOURCES[key] }] : []));
-  if (known.length === 0) return null;
-  return (
-    <details className="sources">
-      <summary>
-        {t.sources} ({known.length})
-      </summary>
-      <ul>
-        {known.map(({ key, label, url }) => (
-          <li key={key}>
-            <a href={url} target="_blank" rel="noreferrer">
-              {label}
-            </a>
-          </li>
-        ))}
-      </ul>
-    </details>
-  );
-}
-
-/** Versione attuale; aprendola, l'elenco delle modifiche. */
-function VersionNotes() {
-  const t = useT();
-  const lang = useLang();
-  const day = (date: string) =>
-    new Date(`${date}T12:00:00`).toLocaleDateString(lang, { day: "numeric", month: "long", year: "numeric" });
-  return (
-    <details className="sources">
-      <summary>
-        {t.version} {VERSION} · {day(RELEASES[0]!.date)}
-      </summary>
-      <ul>
-        {RELEASES.map((release) => (
-          <li key={release.version}>
-            <b>{release.version}</b> · {day(release.date)}. {release[lang].join(" ")}
-          </li>
-        ))}
-      </ul>
-    </details>
-  );
-}
-
-export function Overlay() {
-  const t = useT();
-  const lang = useLang();
-  const intro = useCanis((state) => state.intro);
-  const mode = useCanis((state) => state.mode);
-  const sheet = useCanis((state) => state.sheet);
-  const selected = useCanis((state) => state.selected);
-  const hovered = useCanis((state) => state.hovered);
-  const [locked, setLocked] = useState(false);
+export function Overlay({ webglFailed }: { webglFailed: string | null }) {
+  const lang = useCanis((s) => s.lang);
+  const intro = useCanis((s) => s.intro);
+  const viewMode = useCanis((s) => s.viewMode);
+  const navMode = useCanis((s) => s.navMode);
+  const mobileSheet = useCanis((s) => s.mobileSheet);
+  const selected = useCanis((s) => s.selected);
+  const compared = useCanis((s) => s.compared.length);
+  const past = useCanis((s) => s.selectedGhostId);
+  const mutt = useCanis((s) => s.muttOpen);
+  const colorScheme = useCanis((s) => s.colorScheme);
+  const en = lang === "en";
 
   useEffect(() => {
-    initLang();
+    document.documentElement.lang = lang;
+    document.title = lang === "en" ? "CanidSpace: dog breeds by their DNA" : "CanidSpace: le razze dei cani secondo il DNA";
+    if (lang === "en") void loadEnglish().then(() => useCanis.setState({ englishReady: true }));
+  }, [lang]);
+
+  useEffect(() => {
+    loadDistances().then(() => useCanis.setState({ distancesReady: true })).catch(() => { /* il confronto lo dice */ });
+  }, []);
+
+  useEffect(() => {
     try {
-      if (sessionStorage.getItem("canis-intro") === "1") useCanis.getState().dismissIntro();
+      if (sessionStorage.getItem("canis-v2-intro") === "1") useCanis.setState({ intro: false });
     } catch {
-      /* ignore */
+      /* senza memoria di sessione l'introduzione si rivede */
     }
   }, []);
 
-  useEffect(() => {
-    const sync = () => setLocked(document.pointerLockElement != null);
-    document.addEventListener("pointerlockchange", sync);
-    return () => document.removeEventListener("pointerlockchange", sync);
-  }, []);
-
-  const selectedBreed = selected != null ? BREEDS[selected] : undefined;
-  const hoveredBreed = hovered != null ? BREEDS[hovered] : undefined;
-  const hoverDistance = useGeneticDistance(selectedBreed?.id, hoveredBreed?.id);
-  const live = selectedBreed ? `${breedText(selectedBreed, lang).name}. ${ageText(selectedBreed, t)}.` : "";
+  const taxon = selected != null ? TAXA[selected] : undefined;
+  const entity = past ? PAST_BY_ID.get(past) : undefined;
+  const dossierOpen = taxon != null || compared >= 2 || entity != null || mutt;
+  const chip = mutt
+    ? { color: "#ffd97a", name: en ? "Your mutt" : "Il tuo meticcio" }
+    : entity
+      ? { color: entity.color, name: entity.name[lang] }
+      : taxon
+        ? { color: taxonColor(taxon, colorScheme), name: taxonName(taxon, lang) }
+        : null;
 
   return (
-    <div className="hud">
+    <div className={dossierOpen ? "hud has-dossier" : "hud"}>
       {intro ? (
-        <Intro />
+        <About />
       ) : (
         <>
-          <TopBar locked={locked} />
-          {sheet !== "none" ? (
-            <button className="scrim" type="button" aria-label={t.closePanel} onClick={() => useCanis.getState().setSheet("none")} />
+          <TopBar webglFailed={webglFailed} />
+          {mobileSheet !== "none" ? (
+            <button className="scrim" type="button" aria-label={en ? "Close the panel" : "Chiudi il pannello"} onClick={() => useCanis.getState().setMobileSheet("none")} />
           ) : null}
-          <Atlas open={sheet === "atlas"} />
-          <Dossier open={sheet === "dossier"} />
-          {hoveredBreed && hovered !== selected ? (
-            <div className="hover-chip" aria-hidden="true">
-              <i className="swatch" style={{ background: CLADES[hoveredBreed.clade].color }} />
-              <strong>{breedText(hoveredBreed, lang).name}</strong>
-              <span>
-                {selectedBreed && hoverDistance != null
-                  ? `${t.geneticDistance} ${hoverDistance.toFixed(3)}`
-                  : selectedBreed
-                  ? `${planeDistance(selectedBreed, hoveredBreed).toFixed(1)} u · ${word(distanceWord(planeDistance(selectedBreed, hoveredBreed)), lang)}`
-                  : cladeLabel(hoveredBreed.clade, lang)}
-              </span>
-            </div>
+          {viewMode === "3d" ? (
+            <>
+              <Atlas open={mobileSheet === "atlas"} />
+              <TimelineRail dossierOpen={dossierOpen} mobileOpen={mobileSheet === "timeline"} onSelectTaxonById={(id) => focusTaxonById(id, false)} />
+              <PlaneDock />
+              {navMode === "fly" ? <div className="crosshair" aria-hidden="true" /> : null}
+              {navMode === "fly" && mobileSheet === "none" ? <FlyDock /> : null}
+            </>
           ) : null}
-          {mode === "fly" ? <div className="crosshair" aria-hidden="true" /> : null}
-          {mode === "fly" && sheet === "none" ? <FlyDock /> : null}
-          {selectedBreed && sheet !== "dossier" ? (
-            <button className="selection-chip" type="button" onClick={() => useCanis.getState().setSheet("dossier")}>
-              <i className="swatch" style={{ background: CLADES[selectedBreed.clade].color }} />
-              {breedText(selectedBreed, lang).name}
+          {viewMode === "3d" || viewMode === "table" ? <Dossier open={mobileSheet === "dossier"} /> : null}
+          <HoverCard />
+          {chip && mobileSheet === "none" ? (
+            <button className="selection-chip" type="button" onClick={() => useCanis.getState().setMobileSheet("dossier")}>
+              <i className="swatch" style={{ background: chip.color }} /> {chip.name}
             </button>
           ) : null}
         </>
       )}
-      <p className="sr-only" aria-live="polite">
-        {live}
-      </p>
+      <p className="sr-only" aria-live="polite">{taxon ? `${taxonName(taxon, lang)}. ${taxonGroupLabel(taxon, colorScheme, lang)}.` : (entity?.name[lang] ?? "")}</p>
     </div>
   );
 }
 
-function Intro() {
-  const t = useT();
-  const lang = useLang();
-  return (
-    <div className="intro-layer">
-      <section className="panel intro-card" aria-labelledby="intro-title">
-        <div className="intro-top">
-          <p className="kicker">{t.introKicker}</p>
-          <LangSwitch />
-        </div>
-        <h1 id="intro-title">{APP_NAME}</h1>
-        <p className="lede">{t.description}</p>
-        <p className="signature">
-          {t.madeBy}{" "}
-          <a href={AUTHOR_URL} target="_blank" rel="noopener">
-            Enrico Strona, Il Tartufaio Gentile
-          </a>
-        </p>
-        <ol className="encodings">
-          <li>
-            <span>{t.distance}</span>
-            {t.distanceIntro}
-          </li>
-          <li>
-            <span>{t.diversity}</span>
-            {t.diversityIntro}
-          </li>
-          <li>
-            <span>{t.antiquity}</span>
-            {t.antiquityIntro}
-          </li>
-        </ol>
-        <p className="fine-print">
-          {POSITION_COUNTS
-            ? t.introCounts(POSITION_COUNTS.measured, POSITION_COUNTS.uncertain, POSITION_COUNTS.estimate)
-            : t.introDraft}{" "}
-          {POSITION_COUNTS ? `${t.planeLimits} ` : null}
-          {t.introTotal(BREEDS.length, PARTICLE_TOTAL.toLocaleString(lang))}
-        </p>
-        <SourceList keys={Object.keys(SOURCES)} />
-        <VersionNotes />
-        <p className="sources">
-          <a href={REPO_URL} target="_blank" rel="noreferrer">
-            {t.repoLink}
-          </a>
-        </p>
-        <button className="btn primary intro-enter" type="button" onClick={() => useCanis.getState().dismissIntro()}>
-          {t.enter}
-        </button>
-      </section>
-    </div>
-  );
-}
+function TopBar({ webglFailed }: { webglFailed: string | null }) {
+  const lang = useCanis((s) => s.lang);
+  const viewMode = useCanis((s) => s.viewMode);
+  const navMode = useCanis((s) => s.navMode);
+  const sheet = useCanis((s) => s.mobileSheet);
+  const mutt = useCanis((s) => s.muttOpen);
+  const api = useCanis.getState;
+  const en = lang === "en";
+  const toggle = (which: "atlas" | "timeline") => api().setMobileSheet(sheet === which ? "none" : which);
 
-function TopBar({ locked }: { locked: boolean }) {
-  const t = useT();
-  const mode = useCanis((state) => state.mode);
-  const setMode = useCanis((state) => state.setMode);
-  const home = useCanis((state) => state.home);
-  const sheet = useCanis((state) => state.sheet);
-  const setSheet = useCanis((state) => state.setSheet);
   return (
     <header className="topbar">
-      <div className="brand">
-        <p className="kicker">{t.fieldKicker}</p>
+      <div className="brand-box">
+        <p className="kicker">{en ? "Genetic field" : "Campo genetico"}</p>
         <div className="brand-row">
-          <h1>{APP_NAME}</h1>
-          <button
-            className="version"
-            type="button"
-            title={t.versionHint}
-            aria-label={`${t.versionHint}: ${VERSION}`}
-            onClick={() => useCanis.getState().openIntro()}
-          >
-            v{VERSION}
-          </button>
+          <button type="button" className="brand" title={en ? "What CanidSpace is" : "Che cos'è CanidSpace"} onClick={() => api().openIntro()}>CanidSpace</button>
+          <button type="button" className="version" title={en ? "Version, credits and sources" : "Versione, crediti e fonti"} onClick={() => api().openIntro()}>v{version}</button>
         </div>
       </div>
-      <p className="hint">
-        {mode === "orbit"
-          ? t.hintOrbit
-          : locked
-            ? t.hintFly
-            : t.hintFlyUnlocked}
-      </p>
+      {viewMode === "3d" ? (
+        <p className="hint">
+          {navMode === "orbit"
+            ? en ? "Drag to rotate · scroll or Q/E to zoom · WASD to move" : "Trascina per ruotare · scroll o Q/E per lo zoom · WASD per spostarti"
+            : en ? "Click the field, then look with the mouse · WASD · Space up · C down" : "Clicca il campo, poi guarda con il mouse · WASD · Spazio sale · C scende"}
+        </p>
+      ) : null}
+
       <div className="top-actions">
-        <LangSwitch className="desktop-only" />
-        <button
-          className="btn ghost mobile-only"
-          type="button"
-          aria-pressed={sheet === "atlas"}
-          onClick={() => setSheet(sheet === "atlas" ? "none" : "atlas")}
-        >
-          {t.atlas}
-        </button>
-        <div className="seg" role="group" aria-label={t.navigation}>
-          <button
-            className={mode === "orbit" ? "is-on" : ""}
-            type="button"
-            aria-pressed={mode === "orbit"}
-            onClick={() => setMode("orbit")}
-          >
-            <Compass size={16} strokeWidth={1.75} aria-hidden="true" />
-            {t.orbit}
-          </button>
-          <button
-            className={mode === "fly" ? "is-on" : ""}
-            type="button"
-            aria-pressed={mode === "fly"}
-            onClick={() => setMode("fly")}
-          >
-            <Navigation size={16} strokeWidth={1.75} aria-hidden="true" />
-            {t.fly}
+        {viewMode === "3d" ? (
+          <>
+            <button className="btn ghost mobile-only" type="button" aria-pressed={sheet === "atlas"} onClick={() => toggle("atlas")}>
+              <Search size={15} aria-hidden="true" /> <span>{en ? "Dogs" : "Cani"}</span>
+            </button>
+            <button className="btn ghost mobile-only" type="button" aria-pressed={sheet === "timeline"} onClick={() => toggle("timeline")}>
+              <Clock size={15} aria-hidden="true" /> <span>{en ? "Time" : "Tempo"}</span>
+            </button>
+          </>
+        ) : null}
+
+        <div className="seg view-seg" role="group" aria-label={en ? "View" : "Vista"}>
+          {webglFailed ? null : (
+            <button className={viewMode !== "table" ? "is-on" : ""} type="button" aria-pressed={viewMode === "3d"} aria-label={en ? "3D space" : "Spazio 3D"} onClick={() => api().setViewMode("3d")}>
+              <Box size={14} aria-hidden="true" /> <span>{en ? "3D space" : "Spazio 3D"}</span>
+            </button>
+          )}
+          <button className={viewMode === "table" ? "is-on" : ""} type="button" aria-pressed={viewMode === "table"} aria-label={en ? "List" : "Elenco"} onClick={() => api().setViewMode("table")}>
+            <Table2 size={14} aria-hidden="true" /> <span>{en ? "List" : "Elenco"}</span>
           </button>
         </div>
-        <button className="btn ghost icon-btn" type="button" aria-label={t.wholeView} onClick={() => home()}>
-          <RotateCcw size={16} strokeWidth={1.75} aria-hidden="true" />
-          <span>{t.wholeView}</span>
+
+        {webglFailed ? null : (
+          <button className="btn mutt-btn" type="button" aria-pressed={mutt} onClick={() => api().setMuttOpen(!mutt)}>
+            <Dog size={15} aria-hidden="true" /> <span className="long">{en ? "Place your mutt" : "Trova il tuo meticcio"}</span><span className="short">{en ? "Mutt" : "Meticcio"}</span>
+          </button>
+        )}
+
+        {viewMode === "3d" ? (
+          <button className="btn ghost icon-only" type="button" title={en ? "Back to the whole space" : "Torna a tutto lo spazio"} aria-label={en ? "Back to the whole space" : "Torna a tutto lo spazio"} onClick={() => api().home()}>
+            <RotateCcw size={15} aria-hidden="true" />
+          </button>
+        ) : null}
+        <div className="seg lang-seg" role="group" aria-label={en ? "Language" : "Lingua"}>
+          {(["it", "en"] as const).map((l) => (
+            <button key={l} type="button" className={lang === l ? "is-on" : ""} aria-pressed={lang === l} onClick={() => api().setLang(l)}>{l.toUpperCase()}</button>
+          ))}
+        </div>
+        <button className="btn ghost icon-only" type="button" title={en ? "Help, credits and sources" : "Aiuto, crediti e fonti"} aria-label={en ? "Help, credits and sources" : "Aiuto, crediti e fonti"} onClick={() => api().openIntro()}>
+          <HelpCircle size={16} aria-hidden="true" />
         </button>
       </div>
     </header>
   );
 }
 
-function Atlas({ open }: { open: boolean }) {
-  const t = useT();
-  const lang = useLang();
-  const query = useCanis((state) => state.query);
-  const groups = useCanis((state) => state.groups);
-  const hideOthers = useCanis((state) => state.hideOthers);
-  const sort = useCanis((state) => state.sort);
-  const selected = useCanis((state) => state.selected);
-  const hovered = useCanis((state) => state.hovered);
-  const antiquityScale = useCanis((state) => state.antiquityScale);
-  const diversityScale = useCanis((state) => state.diversityScale);
-  const linkMode = useCanis((state) => state.linkMode);
-  const listRef = useRef<HTMLDivElement>(null);
-
-  const rows = useMemo(() => {
-    const items = BREEDS.map((breed, index) => ({ breed, index })).filter(({ index }) =>
-      isMatch(index, { groups, query }),
-    );
-    const selectedBreed = selected != null ? BREEDS[selected] : undefined;
-    items.sort((a, b) => {
-      if (sort === "name") return breedText(a.breed, lang).name.localeCompare(breedText(b.breed, lang).name, lang);
-      if (sort === "diversity") return b.breed.diversity - a.breed.diversity;
-      if (sort === "distance" && selectedBreed) {
-        if (a.index === selected) return -1;
-        if (b.index === selected) return 1;
-        return planeDistance(selectedBreed, a.breed) - planeDistance(selectedBreed, b.breed);
-      }
-      return b.breed.antiquity - a.breed.antiquity;
-    });
-    return items;
-  }, [groups, lang, query, selected, sort]);
-
-  useEffect(() => {
-    if (selected == null || !listRef.current) return;
-    const node = listRef.current.querySelector<HTMLElement>(`#breed-${selected}`);
-    const parent = listRef.current;
-    if (!node) return;
-    const parentRect = parent.getBoundingClientRect();
-    const nodeRect = node.getBoundingClientRect();
-    if (nodeRect.top < parentRect.top) parent.scrollTop -= parentRect.top - nodeRect.top;
-    else if (nodeRect.bottom > parentRect.bottom) parent.scrollTop += nodeRect.bottom - parentRect.bottom;
-  }, [selected]);
+function PlaneDock() {
+  const lang = useCanis((s) => s.lang);
+  const active = useCanis((s) => s.cameraPreset);
+  const setPreset = useCanis((s) => s.setCameraPreset);
+  const home = useCanis((s) => s.home);
+  const t = MESSAGES[lang];
+  const planes: { id: CameraPreset; label: string; keyHint: string }[] = [
+    { id: "front", label: t.planes.front, keyHint: "1" },
+    { id: "back", label: t.planes.back, keyHint: "2" },
+    { id: "right", label: t.planes.right, keyHint: "3" },
+    { id: "left", label: t.planes.left, keyHint: "4" },
+    { id: "top", label: t.planes.top, keyHint: "5" },
+    { id: "bottom", label: t.planes.bottom, keyHint: "6" },
+  ];
 
   return (
-    <aside className={open ? "panel panel-atlas is-open" : "panel panel-atlas"} aria-label={t.atlas}>
-      <div className="panel-head">
-        <h2>{t.howToRead}</h2>
-        <LangSwitch className="mobile-only" />
-        <button className="icon-x mobile-only" type="button" aria-label={t.close} onClick={() => useCanis.getState().setSheet("none")}>
-          <X size={18} strokeWidth={1.75} />
+    <div className="plane-dock" role="group" aria-label="Camera planes">
+      {planes.map((p) => (
+        <button
+          key={p.id}
+          type="button"
+          className={active === p.id ? "is-on" : ""}
+          aria-pressed={active === p.id}
+          title={`${p.label} (${p.keyHint})`}
+          onClick={() => setPreset(p.id)}
+        >
+          {p.label}
         </button>
-      </div>
-      <div className="panel-scroll" ref={listRef}>
-        <ul className="legend-list">
-          <li>
-            <b>{t.plane}</b> {POSITION_COUNTS ? t.planeLegendData : t.planeLegend}
-          </li>
-          <li>
-            <b>{t.radius}</b> {POSITION_COUNTS ? t.radiusLegendData : t.radiusLegend}
-          </li>
-          <li>
-            <b>{t.height}</b> {t.heightLegend}
-          </li>
-        </ul>
-        <div className="chips">
-          {INSIGHTS.map((insight) => (
-            <button key={insight.id} className="chip" type="button" onClick={() => showBreed(insight.id)}>
-              <small>{insightText(insight, lang).label}</small>
-              {insightText(insight, lang).detail}
-            </button>
-          ))}
-        </div>
-        <label className="slider">
-          <span>
-            {t.antiquityScale}
-            <em>{antiquityScale.toFixed(2)}</em>
-          </span>
-          <input
-            type="range"
-            min={0}
-            max={1.5}
-            step={0.01}
-            value={antiquityScale}
-            onChange={(event) => useCanis.getState().setAntiquityScale(Number(event.target.value))}
-          />
-        </label>
-        <label className="slider">
-          <span>
-            {t.diversityScale}
-            <em>{diversityScale.toFixed(2)}</em>
-          </span>
-          <input
-            type="range"
-            min={0.2}
-            max={1.8}
-            step={0.01}
-            value={diversityScale}
-            onChange={(event) => useCanis.getState().setDiversityScale(Number(event.target.value))}
-          />
-        </label>
-        <p className="caption">
-          {antiquityScale < 0.08
-            ? t.captionFlat
-            : diversityScale < 0.35
-              ? t.captionPoint
-              : t.captionDefault}
-        </p>
-        <section className="control" aria-labelledby="links-title">
-          <h3 id="links-title">{t.linksTitle}</h3>
-          <div className="seg" role="group" aria-labelledby="links-title">
-            {LINK_MODES.map((id) => (
-              <button
-                key={id}
-                className={linkMode === id ? "is-on" : ""}
-                type="button"
-                aria-pressed={linkMode === id}
-                onClick={() => useCanis.getState().setLinkMode(id)}
-              >
-                {t.linkModes[id]}
-              </button>
-            ))}
-          </div>
-          <ul className="link-legend">
-            <li>
-              <i className="line-key" /> {t.legendConfirmed}
-            </li>
-            <li>
-              <i className="line-key is-dashed" /> {t.legendUnconfirmed}
-            </li>
-            <li>
-              <i className="line-key is-descent" /> {t.legendDescent}
-            </li>
-            <li>
-              <i className="line-key is-earlier" /> {t.legendEarlier}
-            </li>
-          </ul>
-          <p className="caption">{t.linksHint}</p>
-        </section>
-        <section className="control" aria-labelledby="ancient-title">
-          <h3 id="ancient-title">{t.ancientTypes}</h3>
-          <ul className="ancient-list">
-            {ANCIENT_TYPES.map(({ id, note }) => (
-              <li key={id}>
-                <button type="button" className="text-link" onClick={() => showAncient(id)}>
-                  {note[lang].name}
-                </button>
-              </li>
-            ))}
-          </ul>
-        </section>
-        <section className="control" aria-labelledby="groups-title">
-          <h3 id="groups-title">{t.groupsTitle}</h3>
-          <div className="clade-row" role="group" aria-labelledby="groups-title">
-            <button
-              className={groups.length === 0 ? "chip is-on" : "chip"}
-              type="button"
-              aria-pressed={groups.length === 0}
-              onClick={() => useCanis.getState().clearGroups()}
-            >
-              {t.all}
-            </button>
-            {CLADE_ORDER.map((id) => (
-              <button
-                key={id}
-                className={groups.includes(id) ? "chip is-on" : "chip"}
-                type="button"
-                aria-pressed={groups.includes(id)}
-                onClick={() => useCanis.getState().toggleGroup(id)}
-              >
-                <i className="swatch" style={{ background: CLADES[id].color }} />
-                {cladeLabel(id, lang)}
-              </button>
-            ))}
-          </div>
-          {groups.length > 0 && groups.length <= 3 ? (
-            <ul className="group-hints">
-              {groups.map((id) => (
-                <li key={id}>
-                  <b>{cladeLabel(id, lang)}</b> {cladeHint(id, lang)}
-                </li>
-              ))}
-            </ul>
-          ) : null}
-          {groups.length > 0 ? (
-            <div className="isolate-row">
-              <label>
-                <input
-                  type="checkbox"
-                  checked={!hideOthers}
-                  onChange={(event) => useCanis.getState().setHideOthers(!event.target.checked)}
-                />
-                {t.dimOthers}
-              </label>
-              <button
-                className="btn ghost"
-                type="button"
-                onClick={() => {
-                  const api = useCanis.getState();
-                  api.frameBreeds(BREEDS.flatMap((breed, index) => (groups.includes(breed.clade) ? [index] : [])));
-                  api.setSheet("none");
-                }}
-              >
-                {t.frame}
-              </button>
-            </div>
-          ) : null}
-        </section>
-        <label className="search">
-          <Search size={16} strokeWidth={1.75} aria-hidden="true" />
-          <input
-            id="breed-search"
-            type="search"
-            placeholder={t.search}
-            aria-label={t.search}
-            value={query}
-            onChange={(event) => useCanis.getState().setQuery(event.target.value)}
-            autoComplete="off"
-          />
-        </label>
-        <div className="list-meta">
-          <span>
-            {t.breedCount(rows.length)}
-          </span>
-          <label>
-            <span className="sr-only">{t.sort}</span>
-            <select value={sort} onChange={(event) => useCanis.getState().setSort(event.target.value as SortKey)}>
-              <option value="antiquity">{t.antiquity}</option>
-              <option value="diversity">{t.diversity}</option>
-              <option value="name">{t.sortName}</option>
-              <option value="distance">{t.distance}</option>
-            </select>
-          </label>
-        </div>
-        <ul className="breed-list">
-          {rows.length === 0 ? <li className="empty">{t.noResults}</li> : null}
-          {rows.map(({ breed, index }) => {
-            const active = index === selected;
-            const hot = index === hovered;
-            return (
-              <li key={breed.id} id={`breed-${index}`}>
-                <button
-                  className={active ? "breed is-on" : hot ? "breed is-hot" : "breed"}
-                  type="button"
-                  onMouseEnter={() => useCanis.getState().setHovered(index)}
-                  onMouseLeave={() => {
-                    if (useCanis.getState().hovered === index) useCanis.getState().setHovered(null);
-                  }}
-                  onFocus={() => useCanis.getState().setHovered(index)}
-                  onClick={() => showBreed(breed.id)}
-                >
-                  <i className="swatch" style={{ background: CLADES[breed.clade].color }} />
-                  <span className="breed-copy">
-                    <strong>{breedText(breed, lang).name}</strong>
-                    <small>
-                      {breedText(breed, lang).origin} · {cladeLabel(breed.clade, lang)}
-                    </small>
-                  </span>
-                  <span className="breed-nums">
-                    <b title={t.ageKind[breed.ageKind]}>{ageShort(breed, t)}</b>
-                    <small>{breed.diversity.toFixed(2)}</small>
-                  </span>
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-        {t.atlasNote.map(([title, text]) => (
-          <p key={title} className="fine-print">
-            <b>{title}.</b> {text}
-          </p>
-        ))}
-      </div>
-    </aside>
+      ))}
+      <button
+        type="button"
+        className={active === "iso" ? "is-on" : ""}
+        aria-pressed={active === "iso"}
+        title="3D (0)"
+        onClick={() => home()}
+      >
+        {t.planes.iso}
+      </button>
+    </div>
   );
 }
-
-/** Apre un tipo antico e lo inquadra con le razze che ne discendono. */
-function showAncient(id: string) {
-  const api = useCanis.getState();
-  api.setAncient(id);
-  api.frameBreeds(descendants(id));
-  api.setSheet("none");
-}
-
-function Dossier({ open }: { open: boolean }) {
-  const t = useT();
-  const lang = useLang();
-  const selected = useCanis((state) => state.selected);
-  const hovered = useCanis((state) => state.hovered);
-  const antiquityScale = useCanis((state) => state.antiquityScale);
-  const breed = selected != null ? BREEDS[selected] : undefined;
-  const other = hovered != null && hovered !== selected ? BREEDS[hovered] : undefined;
-  const groups = useCanis((state) => state.groups);
-  const hideOthers = useCanis((state) => state.hideOthers);
-  const geneticDistance = useGeneticDistance(breed?.id, other?.id);
-  if (!breed || selected == null) return null;
-  const linked = linkedBreeds(selected);
-  const text = breedText(breed, lang);
-  // Un piano non può rispettare tutte le distanze: se ci sono, valgono quelle genetiche.
-  const genetic = GENETIC_NEIGHBOURS?.[breed.id];
-  const near = genetic
-    ? genetic.flatMap(({ id, distance }) => (BREED_INDEX[id] === undefined ? [] : [{ index: BREED_INDEX[id], distance }]))
-    : nearestBreeds(selected, 3);
-
-  return (
-    <aside className={open ? "panel panel-dossier is-open" : "panel panel-dossier"} aria-label={t.dossier}>
-      <div className="panel-head">
-        <h2>{t.dossier}</h2>
-        <button className="icon-x mobile-only" type="button" aria-label={t.close} onClick={() => useCanis.getState().setSheet("none")}>
-          <X size={18} strokeWidth={1.75} />
-        </button>
-      </div>
-      <div className="panel-scroll">
-          <p className="clade-line">
-            <i className="swatch" style={{ background: CLADES[breed.clade].color }} />
-            {cladeLabel(breed.clade, lang)}
-          </p>
-          <h3 className="breed-title">{text.name}</h3>
-          <p className="meta">
-            {text.origin} · {text.formed}
-          </p>
-          <BreedPhoto id={breed.id} name={text.name} />
-          <ProfileText breed={breed} index={selected} onAncient={showAncient} />
-          <div className="compare">
-            <h4>
-              {t.links} ({linked.length})
-            </h4>
-            {linked.length === 0 ? <p className="empty">{t.noLinks}</p> : null}
-            <ul className="near-list">
-              {linked.map((item) => {
-                const { index } = item;
-                const target = BREEDS[index]!;
-                return (
-                  <li key={target.id}>
-                    <button
-                      type="button"
-                      className={index === hovered ? "is-hot" : ""}
-                      onMouseEnter={() => {
-                        if (!isHidden(index, { groups, hideOthers })) useCanis.getState().setHovered(index);
-                      }}
-                      onMouseLeave={() => {
-                        if (useCanis.getState().hovered === index) useCanis.getState().setHovered(null);
-                      }}
-                      onClick={() => showBreed(target.id)}
-                    >
-                      <i className="swatch" style={{ background: CLADES[target.clade].color }} />
-                      <span>{breedText(target, lang).name}</span>
-                      <em>
-                        {isHidden(index, { groups, hideOthers })
-                          ? t.hiddenGroup
-                          : linkNote(item, t)}
-                      </em>
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-            {linked.length > 0 ? (
-              <button
-                className="btn ghost frame-links"
-                type="button"
-                onClick={() => {
-                  const api = useCanis.getState();
-                  api.frameBreeds([
-                    selected,
-                    ...linked.map((item) => item.index).filter((index) => !isHidden(index, { groups, hideOthers })),
-                  ]);
-                  api.setSheet("none");
-                }}
-              >
-                {t.frameLinks}
-              </button>
-            ) : null}
-          </div>
-          {other ? (
-            <div className="compare">
-              <h4>{t.comparedWith(breedText(other, lang).name)}</h4>
-              {geneticDistance != null ? (
-                <>
-                  <CompareRow label={t.geneticDistance} value={geneticDistance.toFixed(3)} />
-                  <p className="caption">{t.geneticNote}</p>
-                </>
-              ) : null}
-              <CompareRow
-                label={t.planeDistance}
-                value={`${planeDistance(breed, other).toFixed(1)} u · ${word(distanceWord(planeDistance(breed, other)), lang)}`}
-              />
-              <CompareRow
-                label={t.fieldIndex}
-                value={`${Math.round((planeDistance(breed, other) / MAX_PLANE_DISTANCE) * 100)} / 100`}
-              />
-              <CompareRow
-                label={t.antiquityGap}
-                value={ageRatio(breed.age, other.age, t)}
-              />
-              <CompareRow
-                label={t.diversityGap}
-                value={Math.abs(breed.diversity - other.diversity).toFixed(2)}
-              />
-            </div>
-          ) : (
-            <div className="compare">
-              <h4>{genetic ? t.nearestGenetic : t.nearestPlane}</h4>
-              {genetic ? <p className="caption">{t.geneticNote}</p> : null}
-              <ul className="near-list">
-                {near.map((item) => {
-                  const neighbor = BREEDS[item.index];
-                  if (!neighbor) return null;
-                  return (
-                    <li key={neighbor.id}>
-                      <button type="button" onClick={() => showBreed(neighbor.id)}>
-                        <i className="swatch" style={{ background: CLADES[neighbor.clade].color }} />
-                        <span>{breedText(neighbor, lang).name}</span>
-                        <em>
-                          {genetic
-                            ? item.distance.toFixed(3)
-                            : `${item.distance.toFixed(1)} u · ${word(distanceWord(item.distance), lang)}`}
-                        </em>
-                      </button>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          )}
-          <div className="row-actions">
-            <button className="btn primary" type="button" onClick={() => useCanis.getState().frameSelected()}>
-              {t.frame}
-            </button>
-            <button className="btn ghost" type="button" onClick={() => useCanis.getState().select(null, false)}>
-              {t.deselect}
-            </button>
-          </div>
-          <p className="fine-print">
-            {t.heightNote(breedPosition(breed, antiquityScale)[1].toFixed(1))}
-          </p>
-      </div>
-    </aside>
-  );
-}
-
-function linkNote(item: LinkedBreed, t: Dictionary): string {
-  return t.linkStatus[item.status ?? "estimate"];
-}
-
-/** Le età usano i colori degli stati: dato certo, stima, ipotesi. */
-function ageRatio(a: number, b: number, t: Dictionary): string {
-  const ratio = Math.max(a, b) / Math.min(a, b);
-  if (ratio < 1.1) return t.ageSame;
-  return t.ageTimes(ratio.toLocaleString(t.locale, { maximumFractionDigits: ratio < 10 ? 1 : 0 }));
-}
-
-function CompareRow({ label, value }: { label: string; value: string }) {
-  return (
-    <p className="compare-row">
-      <span>{label}</span>
-      <strong>{value}</strong>
-    </p>
-  );
-}
-
 function FlyDock() {
-  const t = useT();
+  const lang = useCanis((s) => s.lang);
   return (
     <div className="fly-dock is-on">
       <Stick />
       <div className="lift">
-        <HoldButton label={t.up} onHold={(down) => { flightStick.lift = down ? 1 : 0; }} />
-        <HoldButton label={t.down} onHold={(down) => { flightStick.lift = down ? -1 : 0; }} />
-        <HoldButton label={t.fast} onHold={(down) => { flightStick.boost = down; }} />
+        <HoldButton
+          label={lang === "en" ? "Up" : "Sale"}
+          onHold={(down) => (flightStick.lift = down ? 1 : 0)}
+        />
+        <HoldButton
+          label={lang === "en" ? "Down" : "Scende"}
+          onHold={(down) => (flightStick.lift = down ? -1 : 0)}
+        />
+        <HoldButton
+          label={lang === "en" ? "Boost" : "Rapido"}
+          onHold={(down) => (flightStick.boost = down)}
+        />
       </div>
     </div>
   );
@@ -795,8 +234,8 @@ function HoldButton({ label, onHold }: { label: string; onHold: (down: boolean) 
     <button
       className="btn lift-btn"
       type="button"
-      onPointerDown={(event) => {
-        event.currentTarget.setPointerCapture(event.pointerId);
+      onPointerDown={(e) => {
+        e.currentTarget.setPointerCapture(e.pointerId);
         onHold(true);
       }}
       onPointerUp={() => onHold(false)}
@@ -808,7 +247,6 @@ function HoldButton({ label, onHold }: { label: string; onHold: (down: boolean) 
 }
 
 function Stick() {
-  const t = useT();
   const ref = useRef<HTMLDivElement>(null);
   const pointer = useRef<number | null>(null);
   const [knob, setKnob] = useState({ x: 0, y: 0 });
@@ -841,23 +279,26 @@ function Stick() {
       ref={ref}
       className="stick"
       role="slider"
-      aria-label={t.flightStick}
+      aria-label="Flight stick"
       aria-valuemin={-1}
       aria-valuemax={1}
       aria-valuenow={Number(knob.x.toFixed(2))}
-      onPointerDown={(event) => {
-        pointer.current = event.pointerId;
-        event.currentTarget.setPointerCapture(event.pointerId);
-        move(event.clientX, event.clientY);
+      onPointerDown={(e) => {
+        pointer.current = e.pointerId;
+        e.currentTarget.setPointerCapture(e.pointerId);
+        move(e.clientX, e.clientY);
       }}
-      onPointerMove={(event) => {
-        if (pointer.current !== event.pointerId) return;
-        move(event.clientX, event.clientY);
+      onPointerMove={(e) => {
+        if (pointer.current !== e.pointerId) return;
+        move(e.clientX, e.clientY);
       }}
       onPointerUp={release}
       onPointerCancel={release}
     >
-      <span className="stick-knob" style={{ transform: `translate(${knob.x * 32}px, ${knob.y * 32}px)` }} />
+      <span
+        className="stick-knob"
+        style={{ transform: `translate(${knob.x * 32}px, ${knob.y * 32}px)` }}
+      />
     </div>
   );
 }

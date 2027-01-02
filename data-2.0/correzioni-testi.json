@@ -1,0 +1,143 @@
+{
+ "nota": "Correzioni letterali ai testi italiani del Flusso 3 e del prototipo, applicate da scripts/rifiniture.mjs dopo l'ortografia. Le chiavi di traduzioni-en.json sono i testi già corretti.",
+ "it": [
+  [
+   "Frisia orientale (Paesi Bassi)",
+   "Frisia (Paesi Bassi)"
+  ],
+  [
+   "Inghilterra ( e ceppi emigrati",
+   "Inghilterra (e ceppi emigrati"
+  ],
+  [
+   "più' rustico",
+   "più rustico"
+  ],
+  [
+   "più’ rustico",
+   "più rustico"
+  ],
+  [
+   "il pool europeo e stato assorbito",
+   "i cani europei sono stati assorbiti"
+  ],
+  [
+   "Stallone fondatore Pastore Tedesco",
+   "Maschio fondatore, un Pastore tedesco:"
+  ],
+  [
+   "(stallone 'Roy')",
+   "(maschio 'Roy')"
+  ],
+  [
+   "Lo stallone fondatore giallo 'Nous'",
+   "Il maschio fondatore giallo 'Nous'"
+  ],
+  [
+   "stallone fondatore Huddersfield Ben",
+   "maschio fondatore Huddersfield Ben"
+  ],
+  [
+   "attorno allo stallone 'Hooper's Judge'",
+   "attorno al maschio 'Hooper's Judge'"
+  ],
+  [
+   "per il token ritualizzato",
+   "per i combattimenti rituali"
+  ],
+  [
+   "persiste il token ritualizzato",
+   "restano i combattimenti rituali"
+  ],
+  [
+   "Arriano parla dei cani dei Celti dell'Europa occidentale, non di quelli di questa regione. Arriano parla dei cani dei Celti, non di quelli del Sud Italia, e il DNA indica un'altra strada.",
+   "Arriano parla dei cani dei Celti, non di quelli del Sud Italia, e il DNA indica un'altra strada."
+  ],
+  [
+   "CASO STUDIO: malgrado",
+   "Malgrado"
+  ],
+  [
+   " e fortissima perdita di eterozigosi (Ho=0.1481 in Parker 2017)",
+   " e fortissima perdita di varietà genetica (Parker 2017)"
+  ],
+  [
+   "ha preservato altissima eterozigosi (Ho=0.3315 in Parker 2017)",
+   "ha conservato una varietà genetica molto alta (Parker 2017)"
+  ],
+  [
+   "Una delle eterozigosi più basse tra le razze moderne in Parker 2017 (Ho=0.1639).",
+   "È fra le razze meno varie nel DNA fra quelle studiate da Parker e colleghi (2017)."
+  ],
+  [
+   "siringomielia; Ho=0.2072 in Parker 2017)",
+   "siringomielia; Parker 2017)"
+  ],
+  [
+   "mostra Ho=0.3480 e affinità",
+   "mostra affinità"
+  ],
+  [
+   "mostra Ho=0.3603 e forte affinità",
+   "mostra forte affinità"
+  ],
+  [
+   "alta eterozigosi",
+   "alta varietà genetica"
+  ],
+  [
+   "Parentale principale",
+   "Genitore principale"
+  ],
+  [
+   "Secondo parentale",
+   "Secondo genitore"
+  ],
+  [
+   "Terzo parentale",
+   "Terzo genitore"
+  ],
+  [
+   "Parentale documentato",
+   "Genitore documentato"
+  ],
+  [
+   "Parentale originario",
+   "Razza di partenza"
+  ],
+  [
+   "principali parentali domestici",
+   "principali genitori domestici"
+  ],
+  [
+   " (Ho ~0.34-0.36 in Spatola 2022) e selezione naturale/antropica debole, non derivate dall'inselvatichimento di razze moderne bensì substrato pre-razza.",
+   " e poca selezione da parte dell'uomo. Non sono razze moderne tornate selvatiche: esistevano già prima delle razze."
+  ],
+  [
+   " fu usato per creare Bull Terrier, Fox Terrier, Jack Russell e Boston Terrier.",
+   " fu usato per creare il Bull Terrier. Si racconta lo stesso per Fox Terrier, Jack Russell e Boston Terrier, ma non abbiamo una fonte verificata."
+  ]
+ ],
+ "espressioni": [
+  [
+   "Bassa eterozigosi moderna \\(Ho=[\\d.]+ in Parker 2017\\)",
+   "Oggi è poco varia nel DNA (Parker 2017)"
+  ],
+  [
+   " \\(Ho=[\\d.]+ in Parker 2017\\)",
+   " (Parker 2017)"
+  ],
+  [
+   " \\(Ho=[\\d.]+( nel Rat Terrier)?\\)",
+   ""
+  ],
+  [
+   " \\(0\\)",
+   ""
+  ],
+  [
+   "^stirpe venatoria di corte",
+   "Stirpe venatoria di corte"
+  ]
+ ]
+}

@@ -4,70 +4,78 @@
 
 ## Without code
 
-[Open an issue](https://github.com/EnricoStrona/canidspace/issues/new/choose), in English or Italian. Say which entry is wrong, what it should say and where you read it.
+[Open an issue](https://github.com/EnricoStrona/canidspace/issues/new/choose), in English or Italian. Say which entry is wrong, what it should say and where you read it. Step by step, and the works we could not read: [Sources we are looking for](docs/SOURCES-WANTED.md).
 
 ## Rules for the content
 
-1. Every factual change needs a source: a kennel-club document, a breed club or a scientific paper.
-2. An estimate is labelled as an estimate. If something has no source, it says "not verified".
-3. Positions come from the genetic calculation. They are not moved by hand to look better.
-4. Texts are in both English and Italian.
+1. Every factual change needs a source that can be checked: a paper, a book, a document. Summaries written by an AI are not sources.
+2. Kennel club registries prove what a registry says: a standard, a recognition, a declared use. They do not prove the age, the origin or the group of a breed.
+3. The date of a source is not the birth of a breed.
+4. "Documented" needs a source that names that breed, or that cross, and is not older than the event it proves. An old author who describes a type of dog makes a link or a use "probable". The build stops if something is called documented on registries alone.
+5. No document does not mean no function.
+6. Positions come from the DNA calculation. They are never moved by hand. Entries without DNA stay marked as indicative.
+7. Nothing in the app predicts the temperament or the looks of a mutt.
+8. Texts are short, in plain words, in Italian and English. Photos need a free licence and a credit.
 
 ## Change the data
 
-`src/data/breeds.ts` and `src/data/breeds.en.ts` are generated: edits made there are lost. Edit these files instead.
+`src/data/generated/` is rebuilt every time: edits made there are lost.
 
 | To change | Edit |
 |---|---|
-| Origin or period of a breed | `analysis/origins_checked.tsv` or `analysis/first_version_checked.tsv` |
-| Age of a breed (height) | `analysis/types.tsv` (types of dog and their oldest source) and `analysis/breed_types.tsv` (which breed belongs to which type); `analysis/ages.tsv` holds DNA dates and kennel club dates |
-| Ancient types drawn as outlines, and their descendants | `src/data/ancient-types.ts` |
-| Links | `analysis/confirm_links.py` (the test) and `analysis/state.json` (hand-picked pairs); run the script, then `npm run catalogue` |
-| Name of a breed | `analysis/new_entries.txt`, or `old_it.json` and `old_en.json` |
-| Text of a profile | `analysis/profiles/*.txt` (Italian line, then English line; the format is explained in `analysis/profile_texts.py`) |
-| What the oldest source says about a type of dog | `analysis/type_texts.txt` |
-| Sentences on kinship, age and diversity | composed from the data by `analysis/profile_texts.py`, so they always match it |
-| Positions, distances, diversity | `analysis/state.json`, produced by the genetic calculation |
+| Name, description, age of an entry | `data-1.16/breeds.ts` and `breeds.en.ts` |
+| Ancient dogs, fossil canids, two entries without DNA | `data-2.0/voci-antiche.json` |
+| Breeds whose birth year is not documented | `data-2.0/date-non-nascita.json` |
+| Sources | `data-2.0/fonti.json` |
+| Timeline | `data-2.0/tappe.json` |
+| Names and groups of the functions | `data-2.0/funzioni.json` |
+| Populations of the past, documented functions | `data-2.0/storia.json` |
+| Past and present uses, dates as given by the source | `data-2.0/funzioni-e-date.json` |
+| Where the earliest evidence was found, corrected texts | `data-2.0/date-e-testi.json` |
+| Links of extinct canids and ancient dogs | `data-2.0/legami-preistorici.json` |
+| Links of wild canids, inbreeding values | `data-2.0/genetica.json` |
+| Photos added after 1.16 | `data-2.0/foto-nuove.json` |
+| Something removed on purpose | also `controllo-regressioni/rimozioni-ammesse.json`, with the reason |
+| Corrections to the historical texts | `data-2.0/correzioni-testi.json` |
+| English of the historical texts | `data-2.0/traduzioni-en.json` (the key is the exact Italian sentence) |
+| What may be called documented, parent breeds, sentences on relatives | `scripts/revisione.mjs` |
+| Positions, distances, crosses | `ricerca/spazio-3d-v2/`, explained in [docs/METHOD.md](docs/METHOD.md) |
 
-Then, with Node.js 22.12 or later and Python 3.8 or later:
+Then, with Node.js 22.12 or later:
 
 ```sh
 npm ci
-npm run catalogue   # regenerates the data
-npm run verify      # must report 0 errors
-npm run export      # updates the CSV and JSON files
+npm run build    # data, checks, types, app in dist/
+npm test
 ```
-
-`analysis/compute_distances.py` is the record of the genetic calculation. Its input paths must be adapted before it runs on another computer, and the public genotypes must be downloaded from the addresses in [docs/SOURCES.md](docs/SOURCES.md).
 
 ## Change the app
 
-```sh
-npm run dev         # local version that updates as you edit
-npm run typecheck
-npm run lint
-npm run build
-```
-
-The interface is in `src/components/canis/`, its texts in `src/lib/i18n.ts`.
-
-Every change that reaches the public page gets a version number. Add an entry on top of `src/lib/changelog.ts`, in Italian and English, and put the same number in `package.json`, `package-lock.json` and `CITATION.cff`. `npm run verify` checks that they match.
+The interface is in `src/components/canis/`; `README.md` says what each file does. Try every change in both languages, on a computer and at phone width (375 px).
 
 ## Send the change
 
-Fork the repository, work on a branch and open a pull request. The checks run by themselves. Once a change is merged into `main`, the public page updates in a few minutes.
+Fork the repository, work on a branch and open a pull request.
+
+## Licences
+
+Code: MIT ([LICENSE](LICENSE)). Data and texts: CC BY 4.0. Each photo keeps the licence of its author (`public/photos/CREDITS.md`).
 
 ---
 
 # In italiano
 
-**Senza programmare:** [apri una segnalazione](https://github.com/EnricoStrona/canidspace/issues/new/choose), in italiano o in inglese. Scrivi quale voce è sbagliata, che cosa dovrebbe dire e dove l'hai letto.
+**Senza programmare:** [apri una segnalazione](https://github.com/EnricoStrona/canidspace/issues/new/choose), in italiano o in inglese. Scrivi quale voce è sbagliata, che cosa dovrebbe dire e dove l'hai letto. Passo per passo, con le opere che non abbiamo potuto leggere: [Fonti che cerchiamo](docs/SOURCES-WANTED.md#fonti-che-cerchiamo).
 
 **Regole per i contenuti**
 
-1. Ogni modifica di fatto ha una fonte: un documento di un club cinofilo, un club di razza o un articolo scientifico.
-2. Una stima è segnata come stima. Ciò che non ha fonte riporta "non verificato".
-3. Le posizioni vengono dal calcolo genetico. Non si spostano a mano.
-4. I testi sono in inglese e in italiano.
+1. Ogni fatto ha una fonte controllabile: un articolo, un libro, un documento. Le sintesi scritte da un'IA non sono fonti.
+2. I registri cinofili provano ciò che dice un registro: uno standard, un riconoscimento, un uso dichiarato. Non provano età, origine o gruppo di una razza.
+3. La data di una fonte non è la nascita di una razza.
+4. "Documentato" richiede una fonte che nomini quella razza, o quell'incrocio, e che non sia più antica del fatto. Un autore antico che descrive un tipo di cane rende un legame o un uso "probabile". La costruzione si ferma se qualcosa è detto documentato solo sui registri.
+5. Nessun documento non vuol dire nessuna funzione.
+6. Le posizioni vengono dal calcolo sul DNA e non si spostano a mano. Le voci senza DNA restano segnate come indicative.
+7. L'app non prevede mai il carattere o l'aspetto di un meticcio.
+8. Testi brevi, in parole semplici, in italiano e in inglese. Foto solo con licenza libera e crediti.
 
-**Con il codice:** i file `src/data/breeds.ts` e `breeds.en.ts` sono generati, quindi si modificano i file in `analysis/` indicati nella tabella qui sopra. Poi si eseguono `npm run catalogue`, `npm run verify` e `npm run export`, e si apre una pull request. Quando la modifica entra in `main`, la pagina pubblica si aggiorna in pochi minuti.
+**Con il codice:** i file in `src/data/generated/` si rifanno ogni volta, quindi si modificano quelli della tabella qui sopra. Poi `npm run build`, `npm test` e una pull request.

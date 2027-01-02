@@ -19,6 +19,6 @@ body:
     id: source
     attributes:
       label: Source / Fonte
-      description: Link or reference (kennel club, breed club, scientific paper) / Link o riferimento (club cinofilo, club di razza, articolo)
+      description: A study, a book or a document: link or title, page and a short quotation. Kennel club and breed club pages do not prove the age or origin of a breed / Uno studio, un libro o un documento: link o titolo, pagina e una citazione breve. Le pagine dei registri e dei club non provano l'età o l'origine di una razza
     validations:
       required: true

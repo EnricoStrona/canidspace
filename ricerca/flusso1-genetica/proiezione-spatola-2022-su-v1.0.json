@@ -1,0 +1,2893 @@
+{
+  "schema_version": "1.0",
+  "spazio_target": "canis-space-v1.0-parker2017-canfam31",
+  "generato_il": "2027-01-01",
+  "sorgente_plink": "ricerca/dati-genomici/nhgri-2022-spatola/final_dataset.{bed,bim,fam}",
+  "genoma_riferimento": "CanFam3.1",
+  "allineamento_allelico": {
+    "nota": "final_dataset.bim codifica gli alleli come 1/2 anziche' A/C/G/T. La polarita' di ogni SNP e' stata verificata empiricamente sui 156 FID condivisi con All_Pure_150k (soglia rigorosa |r| > 0.95).",
+    "snp_spazio_v1_totali": 48608,
+    "snp_assenti_in_spatola": 5490,
+    "snp_allineati_stessa_polarita": 41963,
+    "snp_allineati_polarita_invertita_corretta": 1155,
+    "snp_esclusi_ambigui_o_monomorfi": 0,
+    "snp_usati_nella_proiezione": 43118
+  },
+  "calibrazione_su_156_fid_condivisi": {
+    "tipo_validazione": "calibrazione_in_panel_su_fid_condivisi_NHGRI (valida allineamento polarita' allelica e scaling KS/AS; non e' un test indipendente out-of-sample)",
+    "numero_fid_condivisi": 156,
+    "pearson_r_xyz": [
+      0.9999,
+      0.99982,
+      0.9999
+    ],
+    "r2_xyz": [
+      0.9998,
+      0.99964,
+      0.9998
+    ],
+    "rmse_euclideo_3d_scala_50": 0.517,
+    "errore_max_3d_scala_50": 1.695,
+    "fid_errore_max": "CHOW"
+  },
+  "nota_vicini_e_distanti": "vicini_genetici_top5 e distanti_genetici_top5 dei 24 FID Spatola sono calcolati rispetto ai 177 FID dello spazio di riferimento congelato v1.0.",
+  "numero_popolazioni_extra_proiettate": 24,
+  "popolazioni_extra": [
+    {
+      "fid": "ARM",
+      "nome_decodificato": "Free-breeding Village Dog (Armenia)",
+      "tipo_popolazione": "villaggio_macro_ca",
+      "canis_id_collegato": "cane-villaggio-centroasiatico",
+      "n_campioni": 25,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3607,
+      "he_attesa_unbiased": 0.3694,
+      "fis_stimato": 0.0237,
+      "xyz_3d": [
+        17.57,
+        2.347,
+        18.184
+      ],
+      "pca_8d": [
+        0.22508,
+        0.03007,
+        0.23295,
+        0.02864,
+        0.03166,
+        0.11132,
+        0.04997,
+        0.00515
+      ],
+      "dispersione_interna": {
+        "n_individui": 25,
+        "centroide_individuale_3d": [
+          4.935,
+          0.837,
+          5.014
+        ],
+        "sd_xyz": [
+          4.316,
+          5.921,
+          1.322
+        ],
+        "raggio_medio_3d": 4.834,
+        "raggio_max_3d": 28.353
+      },
+      "distanza_media_da_lupi_fst": 0.27129,
+      "distanza_da_sciacallo_fst": 0.43154,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3493,
+          "hudson_fst": 0.13728,
+          "distanza_nei": 0.08356
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.2153,
+          "hudson_fst": 0.02955,
+          "distanza_nei": 0.05557
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.2016,
+          "hudson_fst": 0.05115,
+          "distanza_nei": 0.05541
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.2003,
+          "hudson_fst": 0.09878,
+          "distanza_nei": 0.07129
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.1945,
+          "hudson_fst": 0.04171,
+          "distanza_nei": 0.07126
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0745,
+          "hudson_fst": 0.43154,
+          "distanza_nei": 0.26106
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0657,
+          "hudson_fst": 0.40636,
+          "distanza_nei": 0.27437
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0747,
+          "hudson_fst": 0.33243,
+          "distanza_nei": 0.25458
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0703,
+          "hudson_fst": 0.28622,
+          "distanza_nei": 0.15961
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0682,
+          "hudson_fst": 0.28246,
+          "distanza_nei": 0.24288
+        }
+      ]
+    },
+    {
+      "fid": "BUL",
+      "nome_decodificato": "Free-breeding Village Dog (Bulgaria)",
+      "tipo_popolazione": "villaggio_regionale",
+      "canis_id_collegato": "villaggio-bulgaria",
+      "n_campioni": 9,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3599,
+      "he_attesa_unbiased": 0.361,
+      "fis_stimato": 0.003,
+      "xyz_3d": [
+        6.727,
+        10.103,
+        10.617
+      ],
+      "pca_8d": [
+        0.08618,
+        0.12942,
+        0.136,
+        0.08254,
+        -0.0013,
+        0.09061,
+        0.04044,
+        -0.00247
+      ],
+      "dispersione_interna": {
+        "n_individui": 9,
+        "centroide_individuale_3d": [
+          2.623,
+          3.942,
+          4.136
+        ],
+        "sd_xyz": [
+          2.63,
+          0.86,
+          1.257
+        ],
+        "raggio_medio_3d": 2.573,
+        "raggio_max_3d": 5.232
+      },
+      "distanza_media_da_lupi_fst": 0.28141,
+      "distanza_da_sciacallo_fst": 0.44289,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3238,
+          "hudson_fst": 0.12929,
+          "distanza_nei": 0.08729
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1104,
+          "hudson_fst": 0.02007,
+          "distanza_nei": 0.08944
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.0981,
+          "hudson_fst": 0.18105,
+          "distanza_nei": 0.11877
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.0964,
+          "hudson_fst": 0.05905,
+          "distanza_nei": 0.06951
+        },
+        {
+          "fid": "INCA",
+          "nome": "Peruvian Inca Orchid",
+          "affinita_genetica_coseno": 0.0906,
+          "hudson_fst": 0.0127,
+          "distanza_nei": 0.03682
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0126,
+          "hudson_fst": 0.44289,
+          "distanza_nei": 0.27852
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0199,
+          "hudson_fst": 0.41576,
+          "distanza_nei": 0.28958
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0167,
+          "hudson_fst": 0.34315,
+          "distanza_nei": 0.27125
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0699,
+          "hudson_fst": 0.29362,
+          "distanza_nei": 0.17262
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0157,
+          "hudson_fst": 0.29233,
+          "distanza_nei": 0.25871
+        }
+      ]
+    },
+    {
+      "fid": "CASD",
+      "nome_decodificato": "Central Asian Shepherd Dog",
+      "tipo_popolazione": "razza_moderna",
+      "canis_id_collegato": "central-asian-shepherd-dog",
+      "n_campioni": 4,
+      "rappresentativita_campione": "media_n4_7",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3378,
+      "he_attesa_unbiased": 0.3534,
+      "fis_stimato": 0.0441,
+      "xyz_3d": [
+        29.462,
+        -0.436,
+        14.809
+      ],
+      "pca_8d": [
+        0.37743,
+        -0.00559,
+        0.18972,
+        -0.0604,
+        0.04194,
+        -0.00743,
+        0.00769,
+        0.01124
+      ],
+      "dispersione_interna": {
+        "n_individui": 4,
+        "centroide_individuale_3d": [
+          17.131,
+          -0.26,
+          8.624
+        ],
+        "sd_xyz": [
+          0.972,
+          0.685,
+          1.055
+        ],
+        "raggio_medio_3d": 1.195,
+        "raggio_max_3d": 2.111
+      },
+      "distanza_media_da_lupi_fst": 0.26564,
+      "distanza_da_sciacallo_fst": 0.4317,
+      "vicini_genetici_top5": [
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.2604,
+          "hudson_fst": 0.07055,
+          "distanza_nei": 0.09616
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.2491,
+          "hudson_fst": 0.0276,
+          "distanza_nei": 0.08125
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.244,
+          "hudson_fst": 0.09415,
+          "distanza_nei": 0.09425
+        },
+        {
+          "fid": "TIBM",
+          "nome": "Tibetan Mastiff",
+          "affinita_genetica_coseno": 0.2424,
+          "hudson_fst": 0.08756,
+          "distanza_nei": 0.10379
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.2397,
+          "hudson_fst": 0.03581,
+          "distanza_nei": 0.09447
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.1325,
+          "hudson_fst": 0.4317,
+          "distanza_nei": 0.27724
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.1242,
+          "hudson_fst": 0.4058,
+          "distanza_nei": 0.29072
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1351,
+          "hudson_fst": 0.32884,
+          "distanza_nei": 0.27053
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0791,
+          "hudson_fst": 0.32137,
+          "distanza_nei": 0.21178
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0377,
+          "hudson_fst": 0.30622,
+          "distanza_nei": 0.24405
+        }
+      ]
+    },
+    {
+      "fid": "CAUC",
+      "nome_decodificato": "Caucasian Ovcharka",
+      "tipo_popolazione": "razza_moderna",
+      "canis_id_collegato": "caucasian-ovcharka",
+      "n_campioni": 4,
+      "rappresentativita_campione": "media_n4_7",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3421,
+      "he_attesa_unbiased": 0.3496,
+      "fis_stimato": 0.0215,
+      "xyz_3d": [
+        20.326,
+        1.512,
+        12.104
+      ],
+      "pca_8d": [
+        0.26039,
+        0.01937,
+        0.15506,
+        -0.03019,
+        0.01942,
+        -0.00516,
+        0.01118,
+        0.01163
+      ],
+      "dispersione_interna": {
+        "n_individui": 4,
+        "centroide_individuale_3d": [
+          11.962,
+          0.894,
+          7.125
+        ],
+        "sd_xyz": [
+          2.744,
+          1.922,
+          3.451
+        ],
+        "raggio_medio_3d": 3.723,
+        "raggio_max_3d": 6.894
+      },
+      "distanza_media_da_lupi_fst": 0.27883,
+      "distanza_da_sciacallo_fst": 0.44215,
+      "vicini_genetici_top5": [
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.1883,
+          "hudson_fst": 0.06107,
+          "distanza_nei": 0.08718
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.1867,
+          "hudson_fst": 0.04042,
+          "distanza_nei": 0.0881
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.1809,
+          "hudson_fst": 0.04955,
+          "distanza_nei": 0.10187
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.1747,
+          "hudson_fst": 0.10958,
+          "distanza_nei": 0.10303
+        },
+        {
+          "fid": "AFGH",
+          "nome": "Afghan Hound",
+          "affinita_genetica_coseno": 0.1593,
+          "hudson_fst": 0.1495,
+          "distanza_nei": 0.1222
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0986,
+          "hudson_fst": 0.44215,
+          "distanza_nei": 0.28607
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0837,
+          "hudson_fst": 0.41846,
+          "distanza_nei": 0.30191
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0963,
+          "hudson_fst": 0.34134,
+          "distanza_nei": 0.28056
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0636,
+          "hudson_fst": 0.32006,
+          "distanza_nei": 0.20845
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0383,
+          "hudson_fst": 0.30814,
+          "distanza_nei": 0.2437
+        }
+      ]
+    },
+    {
+      "fid": "CHINA",
+      "nome_decodificato": "Free-breeding Village Dog (China)",
+      "tipo_popolazione": "villaggio_regionale",
+      "canis_id_collegato": "villaggio-china",
+      "n_campioni": 9,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3603,
+      "he_attesa_unbiased": 0.3606,
+      "fis_stimato": 0.001,
+      "xyz_3d": [
+        48.328,
+        -9.225,
+        -11.328
+      ],
+      "pca_8d": [
+        0.61911,
+        -0.11818,
+        -0.14512,
+        0.01308,
+        -0.04618,
+        0.04464,
+        0.02088,
+        0.00467
+      ],
+      "dispersione_interna": {
+        "n_individui": 9,
+        "centroide_individuale_3d": [
+          22.275,
+          -4.248,
+          -5.216
+        ],
+        "sd_xyz": [
+          2.582,
+          1.215,
+          1.898
+        ],
+        "raggio_medio_3d": 2.78,
+        "raggio_max_3d": 6.172
+      },
+      "distanza_media_da_lupi_fst": 0.2493,
+      "distanza_da_sciacallo_fst": 0.4154,
+      "vicini_genetici_top5": [
+        {
+          "fid": "CHOW",
+          "nome": "Chow Chow",
+          "affinita_genetica_coseno": 0.4976,
+          "hudson_fst": 0.12401,
+          "distanza_nei": 0.08519
+        },
+        {
+          "fid": "SHAR",
+          "nome": "Shar Pei",
+          "affinita_genetica_coseno": 0.493,
+          "hudson_fst": 0.07354,
+          "distanza_nei": 0.0652
+        },
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.4072,
+          "hudson_fst": 0.05229,
+          "distanza_nei": 0.06779
+        },
+        {
+          "fid": "SHIB",
+          "nome": "Shiba Inu",
+          "affinita_genetica_coseno": 0.399,
+          "hudson_fst": 0.11698,
+          "distanza_nei": 0.08792
+        },
+        {
+          "fid": "AKIT",
+          "nome": "Akita",
+          "affinita_genetica_coseno": 0.3928,
+          "hudson_fst": 0.14246,
+          "distanza_nei": 0.09716
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.2177,
+          "hudson_fst": 0.4154,
+          "distanza_nei": 0.24644
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.2012,
+          "hudson_fst": 0.39042,
+          "distanza_nei": 0.2608
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.2141,
+          "hudson_fst": 0.31305,
+          "distanza_nei": 0.24125
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0886,
+          "hudson_fst": 0.31279,
+          "distanza_nei": 0.1892
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0514,
+          "hudson_fst": 0.30086,
+          "distanza_nei": 0.22402
+        }
+      ]
+    },
+    {
+      "fid": "CNPP",
+      "nome_decodificato": "Free-breeding Dog (Chernobyl Nuclear Power Plant)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 132,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3191,
+      "he_attesa_unbiased": 0.3249,
+      "fis_stimato": 0.0178,
+      "xyz_3d": [
+        0.809,
+        6.963,
+        5.777
+      ],
+      "pca_8d": [
+        0.01037,
+        0.0892,
+        0.07401,
+        0.1542,
+        -0.04595,
+        0.11329,
+        0.05305,
+        -0.00096
+      ],
+      "dispersione_interna": {
+        "n_individui": 132,
+        "centroide_individuale_3d": [
+          0.374,
+          3.226,
+          2.681
+        ],
+        "sd_xyz": [
+          0.865,
+          0.836,
+          0.662
+        ],
+        "raggio_medio_3d": 1.227,
+        "raggio_max_3d": 4.373
+      },
+      "distanza_media_da_lupi_fst": 0.3312,
+      "distanza_da_sciacallo_fst": 0.49035,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.4294,
+          "hudson_fst": 0.14738,
+          "distanza_nei": 0.07929
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1501,
+          "hudson_fst": 0.05758,
+          "distanza_nei": 0.09496
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.1366,
+          "hudson_fst": 0.21917,
+          "distanza_nei": 0.12344
+        },
+        {
+          "fid": "BPIC",
+          "nome": "Berger Picard",
+          "affinita_genetica_coseno": 0.113,
+          "hudson_fst": 0.27883,
+          "distanza_nei": 0.15756
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1115,
+          "hudson_fst": 0.07333,
+          "distanza_nei": 0.06755
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": -0.0127,
+          "hudson_fst": 0.49035,
+          "distanza_nei": 0.29566
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0163,
+          "hudson_fst": 0.46473,
+          "distanza_nei": 0.30908
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.0099,
+          "hudson_fst": 0.39101,
+          "distanza_nei": 0.28838
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0181,
+          "hudson_fst": 0.34195,
+          "distanza_nei": 0.27726
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0479,
+          "hudson_fst": 0.33977,
+          "distanza_nei": 0.18354
+        }
+      ]
+    },
+    {
+      "fid": "CRUS",
+      "nome_decodificato": "Free-breeding Dog (Central Russia)",
+      "tipo_popolazione": "villaggio_macro_ca",
+      "canis_id_collegato": "cane-villaggio-centroasiatico",
+      "n_campioni": 16,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3474,
+      "he_attesa_unbiased": 0.3605,
+      "fis_stimato": 0.0365,
+      "xyz_3d": [
+        12.5,
+        4.11,
+        4.965
+      ],
+      "pca_8d": [
+        0.16014,
+        0.05265,
+        0.0636,
+        0.15635,
+        -0.04171,
+        0.09667,
+        0.0281,
+        -0.02038
+      ],
+      "dispersione_interna": {
+        "n_individui": 16,
+        "centroide_individuale_3d": [
+          4.213,
+          1.399,
+          1.671
+        ],
+        "sd_xyz": [
+          1.352,
+          1.226,
+          0.856
+        ],
+        "raggio_medio_3d": 1.781,
+        "raggio_max_3d": 4.307
+      },
+      "distanza_media_da_lupi_fst": 0.27965,
+      "distanza_da_sciacallo_fst": 0.44019,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3805,
+          "hudson_fst": 0.13053,
+          "distanza_nei": 0.0813
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1285,
+          "hudson_fst": 0.02315,
+          "distanza_nei": 0.08451
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.1142,
+          "hudson_fst": 0.18367,
+          "distanza_nei": 0.11383
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1051,
+          "hudson_fst": 0.03338,
+          "distanza_nei": 0.05369
+        },
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.1004,
+          "hudson_fst": 0.09284,
+          "distanza_nei": 0.08675
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0517,
+          "hudson_fst": 0.44019,
+          "distanza_nei": 0.26819
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0531,
+          "hudson_fst": 0.41374,
+          "distanza_nei": 0.28013
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0527,
+          "hudson_fst": 0.34045,
+          "distanza_nei": 0.26155
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0675,
+          "hudson_fst": 0.29486,
+          "distanza_nei": 0.16681
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0541,
+          "hudson_fst": 0.28922,
+          "distanza_nei": 0.24882
+        }
+      ]
+    },
+    {
+      "fid": "Chern_City",
+      "nome_decodificato": "Free-breeding Dog (Chernobyl City)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 154,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3397,
+      "he_attesa_unbiased": 0.3492,
+      "fis_stimato": 0.0273,
+      "xyz_3d": [
+        3.414,
+        6.182,
+        8.348
+      ],
+      "pca_8d": [
+        0.04374,
+        0.0792,
+        0.10694,
+        0.18254,
+        -0.04572,
+        0.13196,
+        0.07522,
+        -0.00309
+      ],
+      "dispersione_interna": {
+        "n_individui": 154,
+        "centroide_individuale_3d": [
+          1.132,
+          2.037,
+          2.764
+        ],
+        "sd_xyz": [
+          2.604,
+          1.443,
+          0.98
+        ],
+        "raggio_medio_3d": 2.146,
+        "raggio_max_3d": 15.606
+      },
+      "distanza_media_da_lupi_fst": 0.29955,
+      "distanza_da_sciacallo_fst": 0.4593,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.476,
+          "hudson_fst": 0.13235,
+          "distanza_nei": 0.07334
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1606,
+          "hudson_fst": 0.03241,
+          "distanza_nei": 0.08169
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.1557,
+          "hudson_fst": 0.19205,
+          "distanza_nei": 0.10968
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1335,
+          "hudson_fst": 0.04396,
+          "distanza_nei": 0.05165
+        },
+        {
+          "fid": "INCA",
+          "nome": "Peruvian Inca Orchid",
+          "affinita_genetica_coseno": 0.1272,
+          "hudson_fst": 0.02783,
+          "distanza_nei": 0.0308
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0002,
+          "hudson_fst": 0.4593,
+          "distanza_nei": 0.27558
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0007,
+          "hudson_fst": 0.4332,
+          "distanza_nei": 0.28796
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.0015,
+          "hudson_fst": 0.36068,
+          "distanza_nei": 0.26921
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0004,
+          "hudson_fst": 0.30975,
+          "distanza_nei": 0.25625
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0499,
+          "hudson_fst": 0.30594,
+          "distanza_nei": 0.16421
+        }
+      ]
+    },
+    {
+      "fid": "EESH",
+      "nome_decodificato": "East-European Shepherd",
+      "tipo_popolazione": "razza_moderna",
+      "canis_id_collegato": "east-european-shepherd",
+      "n_campioni": 3,
+      "rappresentativita_campione": "bassa_n2_3",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.2649,
+      "he_attesa_unbiased": 0.2694,
+      "fis_stimato": 0.0169,
+      "xyz_3d": [
+        -2.892,
+        4.253,
+        5.422
+      ],
+      "pca_8d": [
+        -0.03705,
+        0.05449,
+        0.06946,
+        0.22953,
+        -0.08016,
+        0.18387,
+        0.08146,
+        0.0164
+      ],
+      "dispersione_interna": {
+        "n_individui": 3,
+        "centroide_individuale_3d": [
+          -2.256,
+          3.314,
+          4.254
+        ],
+        "sd_xyz": [
+          0.167,
+          0.372,
+          0.667
+        ],
+        "raggio_medio_3d": 0.626,
+        "raggio_max_3d": 0.807
+      },
+      "distanza_media_da_lupi_fst": 0.40392,
+      "distanza_da_sciacallo_fst": 0.56406,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.6946,
+          "hudson_fst": 0.05134,
+          "distanza_nei": 0.05693
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.2377,
+          "hudson_fst": 0.0872,
+          "distanza_nei": 0.13459
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.2125,
+          "hudson_fst": 0.25522,
+          "distanza_nei": 0.16147
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1663,
+          "hudson_fst": 0.12774,
+          "distanza_nei": 0.12173
+        },
+        {
+          "fid": "BPIC",
+          "nome": "Berger Picard",
+          "affinita_genetica_coseno": 0.1659,
+          "hudson_fst": 0.32304,
+          "distanza_nei": 0.19874
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": -0.0292,
+          "hudson_fst": 0.56406,
+          "distanza_nei": 0.37332
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0258,
+          "hudson_fst": 0.53667,
+          "distanza_nei": 0.38488
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.022,
+          "hudson_fst": 0.46405,
+          "distanza_nei": 0.36385
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0305,
+          "hudson_fst": 0.41655,
+          "distanza_nei": 0.35385
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0333,
+          "hudson_fst": 0.41626,
+          "distanza_nei": 0.25399
+        }
+      ]
+    },
+    {
+      "fid": "ERUS",
+      "nome_decodificato": "Free-breeding Dog (European Russia)",
+      "tipo_popolazione": "villaggio_macro_eu",
+      "canis_id_collegato": "cane-villaggio-europeo",
+      "n_campioni": 17,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3413,
+      "he_attesa_unbiased": 0.3617,
+      "fis_stimato": 0.0564,
+      "xyz_3d": [
+        13.195,
+        4.912,
+        2.212
+      ],
+      "pca_8d": [
+        0.16904,
+        0.06293,
+        0.02834,
+        0.15371,
+        -0.06801,
+        0.16072,
+        0.05808,
+        -0.01122
+      ],
+      "dispersione_interna": {
+        "n_individui": 17,
+        "centroide_individuale_3d": [
+          4.356,
+          1.602,
+          0.689
+        ],
+        "sd_xyz": [
+          3.537,
+          1.993,
+          2.581
+        ],
+        "raggio_medio_3d": 4.124,
+        "raggio_max_3d": 9.843
+      },
+      "distanza_media_da_lupi_fst": 0.2791,
+      "distanza_da_sciacallo_fst": 0.43959,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.4657,
+          "hudson_fst": 0.11955,
+          "distanza_nei": 0.07425
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1673,
+          "hudson_fst": 0.01773,
+          "distanza_nei": 0.08091
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.1358,
+          "hudson_fst": 0.18034,
+          "distanza_nei": 0.11121
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1153,
+          "hudson_fst": 0.03179,
+          "distanza_nei": 0.05231
+        },
+        {
+          "fid": "BPIC",
+          "nome": "Berger Picard",
+          "affinita_genetica_coseno": 0.109,
+          "hudson_fst": 0.23884,
+          "distanza_nei": 0.14556
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0492,
+          "hudson_fst": 0.43959,
+          "distanza_nei": 0.26784
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0486,
+          "hudson_fst": 0.4135,
+          "distanza_nei": 0.28013
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0486,
+          "hudson_fst": 0.34027,
+          "distanza_nei": 0.26145
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0727,
+          "hudson_fst": 0.29413,
+          "distanza_nei": 0.16614
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0517,
+          "hudson_fst": 0.2888,
+          "distanza_nei": 0.24841
+        }
+      ]
+    },
+    {
+      "fid": "IRAQ",
+      "nome_decodificato": "Free-breeding Village Dog (Iraq)",
+      "tipo_popolazione": "villaggio_macro_ca",
+      "canis_id_collegato": "cane-villaggio-centroasiatico",
+      "n_campioni": 8,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3528,
+      "he_attesa_unbiased": 0.3268,
+      "fis_stimato": -0.0798,
+      "xyz_3d": [
+        23.776,
+        2.656,
+        17.188
+      ],
+      "pca_8d": [
+        0.30458,
+        0.03402,
+        0.22019,
+        -0.06153,
+        0.05241,
+        0.01187,
+        -0.01024,
+        0.01511
+      ],
+      "dispersione_interna": {
+        "n_individui": 8,
+        "centroide_individuale_3d": [
+          14.22,
+          1.595,
+          10.29
+        ],
+        "sd_xyz": [
+          4.224,
+          0.603,
+          1.15
+        ],
+        "raggio_medio_3d": 2.784,
+        "raggio_max_3d": 10.623
+      },
+      "distanza_media_da_lupi_fst": 0.30168,
+      "distanza_da_sciacallo_fst": 0.4675,
+      "vicini_genetici_top5": [
+        {
+          "fid": "BSJI",
+          "nome": "Basenji",
+          "affinita_genetica_coseno": 0.2483,
+          "hudson_fst": 0.28002,
+          "distanza_nei": 0.16157
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.2337,
+          "hudson_fst": 0.06494,
+          "distanza_nei": 0.08355
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.2274,
+          "hudson_fst": 0.13224,
+          "distanza_nei": 0.09691
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.2168,
+          "hudson_fst": 0.08925,
+          "distanza_nei": 0.08475
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.2065,
+          "hudson_fst": 0.07748,
+          "distanza_nei": 0.09931
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.1163,
+          "hudson_fst": 0.4675,
+          "distanza_nei": 0.28192
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.1181,
+          "hudson_fst": 0.43917,
+          "distanza_nei": 0.29266
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1129,
+          "hudson_fst": 0.36627,
+          "distanza_nei": 0.2766
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0685,
+          "hudson_fst": 0.35286,
+          "distanza_nei": 0.21058
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0529,
+          "hudson_fst": 0.33914,
+          "distanza_nei": 0.24807
+        }
+      ]
+    },
+    {
+      "fid": "KAZ",
+      "nome_decodificato": "Free-breeding Village Dog (Kazakhstan)",
+      "tipo_popolazione": "villaggio_macro_ca",
+      "canis_id_collegato": "cane-villaggio-centroasiatico",
+      "n_campioni": 20,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3622,
+      "he_attesa_unbiased": 0.3663,
+      "fis_stimato": 0.0113,
+      "xyz_3d": [
+        15.828,
+        8.628,
+        9.916
+      ],
+      "pca_8d": [
+        0.20276,
+        0.11053,
+        0.12703,
+        0.11219,
+        0.00818,
+        0.12562,
+        0.05821,
+        -0.0132
+      ],
+      "dispersione_interna": {
+        "n_individui": 20,
+        "centroide_individuale_3d": [
+          4.386,
+          2.398,
+          2.755
+        ],
+        "sd_xyz": [
+          2.305,
+          0.886,
+          1.924
+        ],
+        "raggio_medio_3d": 2.482,
+        "raggio_max_3d": 8.026
+      },
+      "distanza_media_da_lupi_fst": 0.27301,
+      "distanza_da_sciacallo_fst": 0.43379,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3552,
+          "hudson_fst": 0.13508,
+          "distanza_nei": 0.08318
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1412,
+          "hudson_fst": 0.01708,
+          "distanza_nei": 0.0795
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.1277,
+          "hudson_fst": 0.03481,
+          "distanza_nei": 0.06002
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.1245,
+          "hudson_fst": 0.05547,
+          "distanza_nei": 0.0593
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.1237,
+          "hudson_fst": 0.04641,
+          "distanza_nei": 0.07538
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0565,
+          "hudson_fst": 0.43379,
+          "distanza_nei": 0.26301
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0507,
+          "hudson_fst": 0.4083,
+          "distanza_nei": 0.27595
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0576,
+          "hudson_fst": 0.33427,
+          "distanza_nei": 0.25636
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0957,
+          "hudson_fst": 0.28833,
+          "distanza_nei": 0.16172
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0588,
+          "hudson_fst": 0.28312,
+          "distanza_nei": 0.24367
+        }
+      ]
+    },
+    {
+      "fid": "MON",
+      "nome_decodificato": "Free-breeding Village Dog (Mongolia)",
+      "tipo_popolazione": "villaggio_macro_ea",
+      "canis_id_collegato": "cane-villaggio-estasiatico",
+      "n_campioni": 27,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3625,
+      "he_attesa_unbiased": 0.364,
+      "fis_stimato": 0.0041,
+      "xyz_3d": [
+        43.421,
+        -2.074,
+        3.021
+      ],
+      "pca_8d": [
+        0.55625,
+        -0.02657,
+        0.0387,
+        0.0941,
+        -0.04983,
+        0.09664,
+        0.0472,
+        0.0134
+      ],
+      "dispersione_interna": {
+        "n_individui": 27,
+        "centroide_individuale_3d": [
+          14.177,
+          -0.66,
+          0.981
+        ],
+        "sd_xyz": [
+          4.438,
+          1.804,
+          0.997
+        ],
+        "raggio_medio_3d": 3.698,
+        "raggio_max_3d": 13.32
+      },
+      "distanza_media_da_lupi_fst": 0.25912,
+      "distanza_da_sciacallo_fst": 0.42205,
+      "vicini_genetici_top5": [
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.4053,
+          "hudson_fst": 0.06174,
+          "distanza_nei": 0.06354
+        },
+        {
+          "fid": "TIBM",
+          "nome": "Tibetan Mastiff",
+          "affinita_genetica_coseno": 0.3638,
+          "hudson_fst": 0.08016,
+          "distanza_nei": 0.07215
+        },
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3479,
+          "hudson_fst": 0.13962,
+          "distanza_nei": 0.08391
+        },
+        {
+          "fid": "SHAR",
+          "nome": "Shar Pei",
+          "affinita_genetica_coseno": 0.3451,
+          "hudson_fst": 0.1061,
+          "distanza_nei": 0.07585
+        },
+        {
+          "fid": "CHOW",
+          "nome": "Chow Chow",
+          "affinita_genetica_coseno": 0.3408,
+          "hudson_fst": 0.16405,
+          "distanza_nei": 0.10164
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.1984,
+          "hudson_fst": 0.42205,
+          "distanza_nei": 0.24576
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.1804,
+          "hudson_fst": 0.39709,
+          "distanza_nei": 0.25986
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1875,
+          "hudson_fst": 0.32209,
+          "distanza_nei": 0.24117
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.1143,
+          "hudson_fst": 0.30183,
+          "distanza_nei": 0.17057
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0751,
+          "hudson_fst": 0.29254,
+          "distanza_nei": 0.20652
+        }
+      ]
+    },
+    {
+      "fid": "POL",
+      "nome_decodificato": "Free-breeding Dog (Poland)",
+      "tipo_popolazione": "villaggio_macro_eu",
+      "canis_id_collegato": "cane-villaggio-europeo",
+      "n_campioni": 21,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3442,
+      "he_attesa_unbiased": 0.3593,
+      "fis_stimato": 0.0421,
+      "xyz_3d": [
+        -4.29,
+        10.746,
+        2.31
+      ],
+      "pca_8d": [
+        -0.05496,
+        0.13767,
+        0.02959,
+        0.16446,
+        0.00861,
+        0.15647,
+        0.08615,
+        -0.00778
+      ],
+      "dispersione_interna": {
+        "n_individui": 21,
+        "centroide_individuale_3d": [
+          -1.276,
+          3.229,
+          0.649
+        ],
+        "sd_xyz": [
+          0.905,
+          1.008,
+          1.897
+        ],
+        "raggio_medio_3d": 2.069,
+        "raggio_max_3d": 4.206
+      },
+      "distanza_media_da_lupi_fst": 0.29051,
+      "distanza_da_sciacallo_fst": 0.44957,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.4447,
+          "hudson_fst": 0.12631,
+          "distanza_nei": 0.07648
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1691,
+          "hudson_fst": 0.01715,
+          "distanza_nei": 0.07891
+        },
+        {
+          "fid": "INCA",
+          "nome": "Peruvian Inca Orchid",
+          "affinita_genetica_coseno": 0.146,
+          "hudson_fst": 0.01133,
+          "distanza_nei": 0.02716
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1265,
+          "hudson_fst": 0.02953,
+          "distanza_nei": 0.04926
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.1123,
+          "hudson_fst": 0.1832,
+          "distanza_nei": 0.11116
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": -0.0353,
+          "hudson_fst": 0.44957,
+          "distanza_nei": 0.27681
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0331,
+          "hudson_fst": 0.42369,
+          "distanza_nei": 0.28916
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.0333,
+          "hudson_fst": 0.35091,
+          "distanza_nei": 0.26986
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0368,
+          "hudson_fst": 0.30062,
+          "distanza_nei": 0.25737
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0606,
+          "hudson_fst": 0.29105,
+          "distanza_nei": 0.16109
+        }
+      ]
+    },
+    {
+      "fid": "RTVB",
+      "nome_decodificato": "Free-breeding Dog (RTVB, Chernobyl study)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 9,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3185,
+      "he_attesa_unbiased": 0.3288,
+      "fis_stimato": 0.0313,
+      "xyz_3d": [
+        4.246,
+        8.823,
+        -7.294
+      ],
+      "pca_8d": [
+        0.05439,
+        0.11302,
+        -0.09344,
+        -0.04919,
+        0.11601,
+        0.05469,
+        0.08104,
+        -0.01741
+      ],
+      "dispersione_interna": {
+        "n_individui": 9,
+        "centroide_individuale_3d": [
+          2.201,
+          4.657,
+          -3.828
+        ],
+        "sd_xyz": [
+          2.009,
+          1.207,
+          0.855
+        ],
+        "raggio_medio_3d": 2.094,
+        "raggio_max_3d": 4.121
+      },
+      "distanza_media_da_lupi_fst": 0.32345,
+      "distanza_da_sciacallo_fst": 0.48187,
+      "vicini_genetici_top5": [
+        {
+          "fid": "SHIH",
+          "nome": "Shih Tzu",
+          "affinita_genetica_coseno": 0.1538,
+          "hudson_fst": 0.16595,
+          "distanza_nei": 0.11004
+        },
+        {
+          "fid": "LHSA",
+          "nome": "Lhasa Apso",
+          "affinita_genetica_coseno": 0.1227,
+          "hudson_fst": 0.10829,
+          "distanza_nei": 0.08536
+        },
+        {
+          "fid": "HAVA",
+          "nome": "Havanese",
+          "affinita_genetica_coseno": 0.1151,
+          "hudson_fst": 0.11692,
+          "distanza_nei": 0.08764
+        },
+        {
+          "fid": "PEKE",
+          "nome": "Pekingese",
+          "affinita_genetica_coseno": 0.1116,
+          "hudson_fst": 0.19158,
+          "distanza_nei": 0.12257
+        },
+        {
+          "fid": "MALT",
+          "nome": "Maltese",
+          "affinita_genetica_coseno": 0.1067,
+          "hudson_fst": 0.11127,
+          "distanza_nei": 0.08512
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0081,
+          "hudson_fst": 0.48187,
+          "distanza_nei": 0.29997
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0012,
+          "hudson_fst": 0.45711,
+          "distanza_nei": 0.31472
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0058,
+          "hudson_fst": 0.38309,
+          "distanza_nei": 0.2941
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0009,
+          "hudson_fst": 0.33376,
+          "distanza_nei": 0.28279
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0423,
+          "hudson_fst": 0.33369,
+          "distanza_nei": 0.19249
+        }
+      ]
+    },
+    {
+      "fid": "RUSH",
+      "nome_decodificato": "Russian Hound",
+      "tipo_popolazione": "razza_moderna",
+      "canis_id_collegato": "russian-hound",
+      "n_campioni": 5,
+      "rappresentativita_campione": "media_n4_7",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3102,
+      "he_attesa_unbiased": 0.3115,
+      "fis_stimato": 0.0042,
+      "xyz_3d": [
+        0.426,
+        7.851,
+        2.227
+      ],
+      "pca_8d": [
+        0.00546,
+        0.10058,
+        0.02853,
+        0.01532,
+        -0.05914,
+        -0.1083,
+        0.08569,
+        0.01596
+      ],
+      "dispersione_interna": {
+        "n_individui": 5,
+        "centroide_individuale_3d": [
+          0.28,
+          5.029,
+          1.435
+        ],
+        "sd_xyz": [
+          0.42,
+          0.369,
+          0.454
+        ],
+        "raggio_medio_3d": 0.615,
+        "raggio_max_3d": 0.746
+      },
+      "distanza_media_da_lupi_fst": 0.34482,
+      "distanza_da_sciacallo_fst": 0.50335,
+      "vicini_genetici_top5": [
+        {
+          "fid": "FOXH",
+          "nome": "American Foxhound",
+          "affinita_genetica_coseno": 0.1718,
+          "hudson_fst": 0.1078,
+          "distanza_nei": 0.09115
+        },
+        {
+          "fid": "BEAG",
+          "nome": "Beagle",
+          "affinita_genetica_coseno": 0.1008,
+          "hudson_fst": 0.16407,
+          "distanza_nei": 0.11887
+        },
+        {
+          "fid": "OTTR",
+          "nome": "Otterhound",
+          "affinita_genetica_coseno": 0.0896,
+          "hudson_fst": 0.22998,
+          "distanza_nei": 0.14902
+        },
+        {
+          "fid": "BLDH",
+          "nome": "Bloodhound",
+          "affinita_genetica_coseno": 0.0669,
+          "hudson_fst": 0.2624,
+          "distanza_nei": 0.16259
+        },
+        {
+          "fid": "REDB",
+          "nome": "Redbone Coonhound",
+          "affinita_genetica_coseno": 0.0552,
+          "hudson_fst": 0.114,
+          "distanza_nei": 0.14139
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.004,
+          "hudson_fst": 0.50335,
+          "distanza_nei": 0.32168
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0072,
+          "hudson_fst": 0.47938,
+          "distanza_nei": 0.33774
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0023,
+          "hudson_fst": 0.40432,
+          "distanza_nei": 0.31567
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0502,
+          "hudson_fst": 0.36011,
+          "distanza_nei": 0.21686
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0087,
+          "hudson_fst": 0.35653,
+          "distanza_nei": 0.30603
+        }
+      ]
+    },
+    {
+      "fid": "SA_1",
+      "nome_decodificato": "Free-breeding Dog (South Asia 1)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 22,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3249,
+      "he_attesa_unbiased": 0.3361,
+      "fis_stimato": 0.0334,
+      "xyz_3d": [
+        36.76,
+        0.753,
+        25.504
+      ],
+      "pca_8d": [
+        0.47092,
+        0.00965,
+        0.32672,
+        -0.11745,
+        0.11418,
+        -0.01717,
+        -0.01297,
+        0.03377
+      ],
+      "dispersione_interna": {
+        "n_individui": 22,
+        "centroide_individuale_3d": [
+          18.373,
+          0.401,
+          12.774
+        ],
+        "sd_xyz": [
+          1.643,
+          0.593,
+          0.626
+        ],
+        "raggio_medio_3d": 1.541,
+        "raggio_max_3d": 4.336
+      },
+      "distanza_media_da_lupi_fst": 0.28147,
+      "distanza_da_sciacallo_fst": 0.4481,
+      "vicini_genetici_top5": [
+        {
+          "fid": "BSJI",
+          "nome": "Basenji",
+          "affinita_genetica_coseno": 0.4184,
+          "hudson_fst": 0.24069,
+          "distanza_nei": 0.12624
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.3753,
+          "hudson_fst": 0.0404,
+          "distanza_nei": 0.06052
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.3483,
+          "hudson_fst": 0.10947,
+          "distanza_nei": 0.07455
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.3217,
+          "hudson_fst": 0.05482,
+          "distanza_nei": 0.07727
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.3154,
+          "hudson_fst": 0.07182,
+          "distanza_nei": 0.06577
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.1871,
+          "hudson_fst": 0.4481,
+          "distanza_nei": 0.25683
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.1777,
+          "hudson_fst": 0.42165,
+          "distanza_nei": 0.26997
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0826,
+          "hudson_fst": 0.34559,
+          "distanza_nei": 0.1991
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1859,
+          "hudson_fst": 0.34525,
+          "distanza_nei": 0.25117
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0548,
+          "hudson_fst": 0.33108,
+          "distanza_nei": 0.23506
+        }
+      ]
+    },
+    {
+      "fid": "SA_2",
+      "nome_decodificato": "Free-breeding Dog (South Asia 2)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 5,
+      "rappresentativita_campione": "media_n4_7",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3132,
+      "he_attesa_unbiased": 0.3258,
+      "fis_stimato": 0.0385,
+      "xyz_3d": [
+        34.348,
+        -1.462,
+        20.201
+      ],
+      "pca_8d": [
+        0.44003,
+        -0.01874,
+        0.25879,
+        -0.12008,
+        0.10595,
+        -0.0263,
+        -0.0284,
+        0.02513
+      ],
+      "dispersione_interna": {
+        "n_individui": 5,
+        "centroide_individuale_3d": [
+          22.19,
+          -0.948,
+          13.051
+        ],
+        "sd_xyz": [
+          1.114,
+          0.375,
+          0.399
+        ],
+        "raggio_medio_3d": 1.056,
+        "raggio_max_3d": 1.581
+      },
+      "distanza_media_da_lupi_fst": 0.28057,
+      "distanza_da_sciacallo_fst": 0.44869,
+      "vicini_genetici_top5": [
+        {
+          "fid": "BSJI",
+          "nome": "Basenji",
+          "affinita_genetica_coseno": 0.4577,
+          "hudson_fst": 0.21613,
+          "distanza_nei": 0.12556
+        },
+        {
+          "fid": "TIBM",
+          "nome": "Tibetan Mastiff",
+          "affinita_genetica_coseno": 0.2954,
+          "hudson_fst": 0.11573,
+          "distanza_nei": 0.10893
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.2893,
+          "hudson_fst": 0.06266,
+          "distanza_nei": 0.09075
+        },
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.2868,
+          "hudson_fst": 0.10537,
+          "distanza_nei": 0.10562
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.2811,
+          "hudson_fst": 0.08587,
+          "distanza_nei": 0.09121
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.2055,
+          "hudson_fst": 0.44869,
+          "distanza_nei": 0.26793
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.1909,
+          "hudson_fst": 0.42343,
+          "distanza_nei": 0.28283
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0691,
+          "hudson_fst": 0.36648,
+          "distanza_nei": 0.23203
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0395,
+          "hudson_fst": 0.34797,
+          "distanza_nei": 0.26638
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1987,
+          "hudson_fst": 0.34597,
+          "distanza_nei": 0.26448
+        }
+      ]
+    },
+    {
+      "fid": "SLAV",
+      "nome_decodificato": "Free-breeding Dog (Slavutych, Ukraine)",
+      "tipo_popolazione": "villaggio_riferimento_esterno",
+      "canis_id_collegato": null,
+      "n_campioni": 16,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3122,
+      "he_attesa_unbiased": 0.3639,
+      "fis_stimato": 0.1421,
+      "xyz_3d": [
+        -2.516,
+        -1.404,
+        -3.464
+      ],
+      "pca_8d": [
+        -0.03224,
+        -0.01799,
+        -0.04438,
+        0.06998,
+        -0.03473,
+        0.11011,
+        0.0311,
+        -0.01445
+      ],
+      "dispersione_interna": {
+        "n_individui": 16,
+        "centroide_individuale_3d": [
+          -0.8,
+          -0.044,
+          -1.188
+        ],
+        "sd_xyz": [
+          7.225,
+          7.242,
+          3.856
+        ],
+        "raggio_medio_3d": 8.221,
+        "raggio_max_3d": 25.547
+      },
+      "distanza_media_da_lupi_fst": 0.28714,
+      "distanza_da_sciacallo_fst": 0.44508,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.3323,
+          "hudson_fst": 0.13632,
+          "distanza_nei": 0.0854
+        },
+        {
+          "fid": "LAB",
+          "nome": "Labrador Retriever",
+          "affinita_genetica_coseno": 0.2891,
+          "hudson_fst": 0.06655,
+          "distanza_nei": 0.05539
+        },
+        {
+          "fid": "YORK",
+          "nome": "Yorkshire Terrier",
+          "affinita_genetica_coseno": 0.2387,
+          "hudson_fst": 0.06372,
+          "distanza_nei": 0.05457
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": 0.1364,
+          "hudson_fst": 0.26342,
+          "distanza_nei": 0.18104
+        },
+        {
+          "fid": "SSNZ",
+          "nome": "Standard Schnauzer",
+          "affinita_genetica_coseno": 0.1021,
+          "hudson_fst": 0.10743,
+          "distanza_nei": 0.07751
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": -0.002,
+          "hudson_fst": 0.44508,
+          "distanza_nei": 0.27681
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0023,
+          "hudson_fst": 0.41939,
+          "distanza_nei": 0.28937
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0001,
+          "hudson_fst": 0.3466,
+          "distanza_nei": 0.26989
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0078,
+          "hudson_fst": 0.29732,
+          "distanza_nei": 0.25827
+        },
+        {
+          "fid": "BSJI",
+          "nome": "Basenji",
+          "affinita_genetica_coseno": -0.0312,
+          "hudson_fst": 0.29092,
+          "distanza_nei": 0.17775
+        }
+      ]
+    },
+    {
+      "fid": "SLOV",
+      "nome_decodificato": "Free-breeding Dog (Slovakia)",
+      "tipo_popolazione": "villaggio_macro_eu",
+      "canis_id_collegato": "cane-villaggio-europeo",
+      "n_campioni": 13,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3428,
+      "he_attesa_unbiased": 0.3616,
+      "fis_stimato": 0.052,
+      "xyz_3d": [
+        -6.111,
+        13.749,
+        -1.75
+      ],
+      "pca_8d": [
+        -0.07829,
+        0.17613,
+        -0.02241,
+        0.04971,
+        -0.03071,
+        0.09005,
+        -0.00893,
+        -0.02384
+      ],
+      "dispersione_interna": {
+        "n_individui": 13,
+        "centroide_individuale_3d": [
+          -1.884,
+          4.214,
+          -0.528
+        ],
+        "sd_xyz": [
+          1.919,
+          1.533,
+          2.069
+        ],
+        "raggio_medio_3d": 2.847,
+        "raggio_max_3d": 5.618
+      },
+      "distanza_media_da_lupi_fst": 0.28767,
+      "distanza_da_sciacallo_fst": 0.44694,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.2483,
+          "hudson_fst": 0.14317,
+          "distanza_nei": 0.09141
+        },
+        {
+          "fid": "ECKR",
+          "nome": "English Cocker Spaniel",
+          "affinita_genetica_coseno": 0.1664,
+          "hudson_fst": 0.10447,
+          "distanza_nei": 0.07511
+        },
+        {
+          "fid": "INCA",
+          "nome": "Peruvian Inca Orchid",
+          "affinita_genetica_coseno": 0.0989,
+          "hudson_fst": 0.00807,
+          "distanza_nei": 0.02945
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.0922,
+          "hudson_fst": 0.02003,
+          "distanza_nei": 0.08475
+        },
+        {
+          "fid": "LAB",
+          "nome": "Labrador Retriever",
+          "affinita_genetica_coseno": 0.0916,
+          "hudson_fst": 0.08032,
+          "distanza_nei": 0.06555
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": -0.0465,
+          "hudson_fst": 0.44694,
+          "distanza_nei": 0.27935
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0387,
+          "hudson_fst": 0.42045,
+          "distanza_nei": 0.29092
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.0458,
+          "hudson_fst": 0.34847,
+          "distanza_nei": 0.27256
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0459,
+          "hudson_fst": 0.29766,
+          "distanza_nei": 0.25954
+        },
+        {
+          "fid": "BSJI",
+          "nome": "Basenji",
+          "affinita_genetica_coseno": -0.0505,
+          "hudson_fst": 0.2877,
+          "distanza_nei": 0.17594
+        }
+      ]
+    },
+    {
+      "fid": "SROV",
+      "nome_decodificato": "South Russian Ovcharka",
+      "tipo_popolazione": "razza_moderna",
+      "canis_id_collegato": "south-russian-ovcharka",
+      "n_campioni": 3,
+      "rappresentativita_campione": "bassa_n2_3",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.311,
+      "he_attesa_unbiased": 0.3062,
+      "fis_stimato": -0.0158,
+      "xyz_3d": [
+        7.24,
+        3.032,
+        7.778
+      ],
+      "pca_8d": [
+        0.09274,
+        0.03884,
+        0.09964,
+        0.01069,
+        0.01008,
+        0.02512,
+        0.01222,
+        -0.00269
+      ],
+      "dispersione_interna": {
+        "n_individui": 3,
+        "centroide_individuale_3d": [
+          5.282,
+          2.218,
+          5.686
+        ],
+        "sd_xyz": [
+          1.949,
+          0.637,
+          0.398
+        ],
+        "raggio_medio_3d": 1.588,
+        "raggio_max_3d": 2.374
+      },
+      "distanza_media_da_lupi_fst": 0.34544,
+      "distanza_da_sciacallo_fst": 0.50573,
+      "vicini_genetici_top5": [
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.0865,
+          "hudson_fst": 0.11388,
+          "distanza_nei": 0.14016
+        },
+        {
+          "fid": "ANAT",
+          "nome": "Anatolian Shepherd Dog",
+          "affinita_genetica_coseno": 0.0851,
+          "hudson_fst": 0.12499,
+          "distanza_nei": 0.12527
+        },
+        {
+          "fid": "SALU",
+          "nome": "Saluki",
+          "affinita_genetica_coseno": 0.0839,
+          "hudson_fst": 0.17307,
+          "distanza_nei": 0.14098
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.0814,
+          "hudson_fst": 0.105,
+          "distanza_nei": 0.12662
+        },
+        {
+          "fid": "AFGH",
+          "nome": "Afghan Hound",
+          "affinita_genetica_coseno": 0.0704,
+          "hudson_fst": 0.2148,
+          "distanza_nei": 0.16169
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.0248,
+          "hudson_fst": 0.50573,
+          "distanza_nei": 0.33326
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0189,
+          "hudson_fst": 0.48022,
+          "distanza_nei": 0.34761
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.0205,
+          "hudson_fst": 0.40695,
+          "distanza_nei": 0.32829
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0445,
+          "hudson_fst": 0.36909,
+          "distanza_nei": 0.23589
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": 0.0165,
+          "hudson_fst": 0.35722,
+          "distanza_nei": 0.31702
+        }
+      ]
+    },
+    {
+      "fid": "TAJ",
+      "nome_decodificato": "Free-breeding Village Dog (Tajikistan)",
+      "tipo_popolazione": "villaggio_regionale",
+      "canis_id_collegato": "villaggio-tajikistan",
+      "n_campioni": 19,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.3488,
+      "he_attesa_unbiased": 0.3635,
+      "fis_stimato": 0.0404,
+      "xyz_3d": [
+        24.826,
+        2.982,
+        15.282
+      ],
+      "pca_8d": [
+        0.31803,
+        0.0382,
+        0.19578,
+        0.11481,
+        -0.00939,
+        0.14266,
+        0.07211,
+        0.01221
+      ],
+      "dispersione_interna": {
+        "n_individui": 19,
+        "centroide_individuale_3d": [
+          8.279,
+          0.974,
+          5.027
+        ],
+        "sd_xyz": [
+          7.195,
+          3.928,
+          3.162
+        ],
+        "raggio_medio_3d": 7.597,
+        "raggio_max_3d": 15.565
+      },
+      "distanza_media_da_lupi_fst": 0.27134,
+      "distanza_da_sciacallo_fst": 0.43311,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.5309,
+          "hudson_fst": 0.11139,
+          "distanza_nei": 0.06872
+        },
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.2105,
+          "hudson_fst": 0.0814,
+          "distanza_nei": 0.07818
+        },
+        {
+          "fid": "SALU_ArabPen",
+          "nome": "Saluki (Arabian Peninsula)",
+          "affinita_genetica_coseno": 0.2048,
+          "hudson_fst": 0.0335,
+          "distanza_nei": 0.05941
+        },
+        {
+          "fid": "TIBM",
+          "nome": "Tibetan Mastiff",
+          "affinita_genetica_coseno": 0.2016,
+          "hudson_fst": 0.09668,
+          "distanza_nei": 0.08496
+        },
+        {
+          "fid": "SALU_CentAsia",
+          "nome": "Saluki (Central Asia)",
+          "affinita_genetica_coseno": 0.201,
+          "hudson_fst": 0.04372,
+          "distanza_nei": 0.07389
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.1014,
+          "hudson_fst": 0.43311,
+          "distanza_nei": 0.26047
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.0975,
+          "hudson_fst": 0.40705,
+          "distanza_nei": 0.273
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.1028,
+          "hudson_fst": 0.33289,
+          "distanza_nei": 0.25388
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0987,
+          "hudson_fst": 0.29858,
+          "distanza_nei": 0.16975
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0291,
+          "hudson_fst": 0.28573,
+          "distanza_nei": 0.20142
+        }
+      ]
+    },
+    {
+      "fid": "THAI",
+      "nome_decodificato": "Free-breeding Village Dog (Thailand)",
+      "tipo_popolazione": "villaggio_regionale",
+      "canis_id_collegato": "villaggio-thailand",
+      "n_campioni": 21,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.348,
+      "he_attesa_unbiased": 0.3631,
+      "fis_stimato": 0.0417,
+      "xyz_3d": [
+        45.386,
+        -12.187,
+        -13.882
+      ],
+      "pca_8d": [
+        0.58142,
+        -0.15612,
+        -0.17783,
+        -0.02591,
+        -0.06085,
+        0.05055,
+        -0.00102,
+        0.00631
+      ],
+      "dispersione_interna": {
+        "n_individui": 21,
+        "centroide_individuale_3d": [
+          16.942,
+          -4.543,
+          -5.194
+        ],
+        "sd_xyz": [
+          10.412,
+          5.968,
+          2.222
+        ],
+        "raggio_medio_3d": 10.014,
+        "raggio_max_3d": 33.865
+      },
+      "distanza_media_da_lupi_fst": 0.25286,
+      "distanza_da_sciacallo_fst": 0.41732,
+      "vicini_genetici_top5": [
+        {
+          "fid": "CHOW",
+          "nome": "Chow Chow",
+          "affinita_genetica_coseno": 0.5129,
+          "hudson_fst": 0.13577,
+          "distanza_nei": 0.08412
+        },
+        {
+          "fid": "SHAR",
+          "nome": "Shar Pei",
+          "affinita_genetica_coseno": 0.5062,
+          "hudson_fst": 0.08365,
+          "distanza_nei": 0.06284
+        },
+        {
+          "fid": "SHIB",
+          "nome": "Shiba Inu",
+          "affinita_genetica_coseno": 0.4126,
+          "hudson_fst": 0.12467,
+          "distanza_nei": 0.08441
+        },
+        {
+          "fid": "AKIT",
+          "nome": "Akita",
+          "affinita_genetica_coseno": 0.4124,
+          "hudson_fst": 0.14929,
+          "distanza_nei": 0.09328
+        },
+        {
+          "fid": "TIBM_China",
+          "nome": "Tibetan Mastiff (China)",
+          "affinita_genetica_coseno": 0.3906,
+          "hudson_fst": 0.06342,
+          "distanza_nei": 0.066
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.2315,
+          "hudson_fst": 0.41732,
+          "distanza_nei": 0.24141
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": 0.2129,
+          "hudson_fst": 0.39243,
+          "distanza_nei": 0.25569
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": 0.228,
+          "hudson_fst": 0.31563,
+          "distanza_nei": 0.23602
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0625,
+          "hudson_fst": 0.30311,
+          "distanza_nei": 0.17284
+        },
+        {
+          "fid": "BOX",
+          "nome": "Boxer",
+          "affinita_genetica_coseno": -0.0274,
+          "hudson_fst": 0.29312,
+          "distanza_nei": 0.20822
+        }
+      ]
+    },
+    {
+      "fid": "UKRA",
+      "nome_decodificato": "Free-breeding Dog (Ukraine)",
+      "tipo_popolazione": "villaggio_macro_eu",
+      "canis_id_collegato": "cane-villaggio-europeo",
+      "n_campioni": 49,
+      "rappresentativita_campione": "buona_n8_plus",
+      "natura_coordinata": "calcolata",
+      "metodo_coordinata": "proiezione_ortogonale_spatola2022_su_canis-space-v1.0",
+      "ho_osservata": 0.35,
+      "he_attesa_unbiased": 0.3581,
+      "fis_stimato": 0.0225,
+      "xyz_3d": [
+        5.481,
+        11.109,
+        4.276
+      ],
+      "pca_8d": [
+        0.07022,
+        0.14231,
+        0.05477,
+        0.14781,
+        0.00474,
+        0.13908,
+        0.078,
+        -0.01315
+      ],
+      "dispersione_interna": {
+        "n_individui": 49,
+        "centroide_individuale_3d": [
+          1.324,
+          2.71,
+          1.036
+        ],
+        "sd_xyz": [
+          2.588,
+          1.329,
+          2.121
+        ],
+        "raggio_medio_3d": 2.707,
+        "raggio_max_3d": 12.959
+      },
+      "distanza_media_da_lupi_fst": 0.28542,
+      "distanza_da_sciacallo_fst": 0.44529,
+      "vicini_genetici_top5": [
+        {
+          "fid": "GSD",
+          "nome": "German Shepherd Dog",
+          "affinita_genetica_coseno": 0.4484,
+          "hudson_fst": 0.13507,
+          "distanza_nei": 0.07804
+        },
+        {
+          "fid": "CPAT_Italy",
+          "nome": "Cane Paratore (Italy)",
+          "affinita_genetica_coseno": 0.1554,
+          "hudson_fst": 0.0207,
+          "distanza_nei": 0.07727
+        },
+        {
+          "fid": "INCA",
+          "nome": "Peruvian Inca Orchid",
+          "affinita_genetica_coseno": 0.1393,
+          "hudson_fst": 0.01148,
+          "distanza_nei": 0.02352
+        },
+        {
+          "fid": "COOK",
+          "nome": "Chinook",
+          "affinita_genetica_coseno": 0.12,
+          "hudson_fst": 0.18417,
+          "distanza_nei": 0.10791
+        },
+        {
+          "fid": "XOLO",
+          "nome": "Xoloitzcuintli",
+          "affinita_genetica_coseno": 0.1138,
+          "hudson_fst": 0.03082,
+          "distanza_nei": 0.0463
+        }
+      ],
+      "distanti_genetici_top5": [
+        {
+          "fid": "GDJK",
+          "nome": "Golden Jackal",
+          "affinita_genetica_coseno": 0.004,
+          "hudson_fst": 0.44529,
+          "distanza_nei": 0.26683
+        },
+        {
+          "fid": "WOLF-Italy",
+          "nome": "Grey Wolf (Italy)",
+          "affinita_genetica_coseno": -0.0075,
+          "hudson_fst": 0.42025,
+          "distanza_nei": 0.2806
+        },
+        {
+          "fid": "WOLF-Portugal",
+          "nome": "Grey Wolf (Portugal)",
+          "affinita_genetica_coseno": -0.0033,
+          "hudson_fst": 0.3464,
+          "distanza_nei": 0.26098
+        },
+        {
+          "fid": "WOLF-China",
+          "nome": "Grey Wolf (China)",
+          "affinita_genetica_coseno": -0.0068,
+          "hudson_fst": 0.29582,
+          "distanza_nei": 0.24863
+        },
+        {
+          "fid": "BULT",
+          "nome": "Bull Terrier",
+          "affinita_genetica_coseno": -0.0837,
+          "hudson_fst": 0.29125,
+          "distanza_nei": 0.15721
+        }
+      ]
+    }
+  ]
+}

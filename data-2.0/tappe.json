@@ -1,0 +1,161 @@
+{
+ "nota": "Testi delle 26 tappe della banda del tempo, riscritti in modo semplice e tradotti. L'ordine è quello del dataset. Le date dicono a quando risale la prova, non quando è nata una razza.",
+ "testi": [
+  [
+   "Il gene del mantello giallo",
+   "Una variante del colore giallo dei cani viene da un canide antico, separato dai lupi grigi più di due milioni di anni fa.",
+   "The gene for yellow coats",
+   "One variant behind yellow coats in dogs comes from an ancient canid that split from grey wolves more than two million years ago."
+  ],
+  [
+   "Canis etruscus in Eurasia",
+   "Si diffondono in Europa e Asia i primi canidi simili ai lupi, conosciuti dai fossili.",
+   "Canis etruscus in Eurasia",
+   "The first wolf-like canids, known from fossils, spread across Europe and Asia."
+  ],
+  [
+   "Canis mosbachensis in Eurasia",
+   "Un piccolo lupo fossile, considerato da molti studiosi l'antenato del lupo grigio.",
+   "Canis mosbachensis in Eurasia",
+   "A small fossil wolf that many scholars regard as the ancestor of the grey wolf."
+  ],
+  [
+   "Il più antico lupo grigio d'Europa",
+   "Un cranio trovato a Ponte Galeria, vicino a Roma, è fra i più antichi resti europei di lupo grigio.",
+   "Europe's oldest grey wolf",
+   "A skull from Ponte Galeria, near Rome, is among the oldest grey wolf remains in Europe."
+  ],
+  [
+   "Canis variabilis in Asia",
+   "Canidi fossili dell'Asia orientale, più piccoli dei lupi di oggi. Il loro legame con i cani è discusso.",
+   "Canis variabilis in Asia",
+   "Fossil canids of East Asia, smaller than today's wolves. Their link with dogs is debated."
+  ],
+  [
+   "I cani si separano dai lupi",
+   "Gli antenati dei cani si staccano da lupi oggi estinti. Il DNA dà un intervallo largo, e il luogo non è ancora certo.",
+   "Dogs split from wolves",
+   "The ancestors of dogs split from wolves that are now extinct. DNA gives a wide range, and the place is still uncertain."
+  ],
+  [
+   "Il cane di Erralla, Paesi Baschi",
+   "Un osso attribuito a un cane anche grazie al DNA.",
+   "The Erralla dog, Basque Country",
+   "A bone attributed to a dog also thanks to DNA."
+  ],
+  [
+   "Cani dall'Anatolia all'Europa occidentale",
+   "Resti di Pınarbaşı, Bonn-Oberkassel, Kesslerloch e orme nella grotta della Bàsura mostrano che i cani erano già diffusi.",
+   "Dogs from Anatolia to western Europe",
+   "Remains from Pınarbaşı, Bonn-Oberkassel and Kesslerloch, and footprints in the Bàsura cave, show that dogs were already widespread."
+  ],
+  [
+   "Almeno cinque grandi linee di cani",
+   "Circa 11.000 anni fa il DNA distingue già almeno cinque rami, fra cui quello artico e quello americano.",
+   "At least five major dog lineages",
+   "About 11,000 years ago DNA already separates at least five branches, including the Arctic and the American ones."
+  ],
+  [
+   "Cani al guinzaglio nella roccia",
+   "Le incisioni di Shuwaymis e Jubbah, in Arabia, mostrano cani a caccia con l'uomo, alcuni legati a una corda.",
+   "Dogs on leashes in rock art",
+   "The engravings of Shuwaymis and Jubbah, in Arabia, show dogs hunting with people, some of them tied to a cord."
+  ],
+  [
+   "I cani degli agricoltori arrivano in Europa",
+   "Con i primi agricoltori arrivano cani dal Vicino Oriente, che si mescolano con quelli già presenti in Europa.",
+   "Farmers' dogs reach Europe",
+   "With the first farmers, dogs from the Near East arrive and mix with those already in Europe."
+  ],
+  [
+   "I cani dei pastori delle steppe",
+   "I popoli delle steppe portano cani che lasciano tracce nel DNA di una parte dei cani europei.",
+   "Dogs of the steppe herders",
+   "Steppe peoples bring dogs that leave traces in the DNA of some European dogs."
+  ],
+  [
+   "Gli autori greci e romani descrivono i cani per funzione",
+   "Senofonte, Columella e Arriano distinguono cani da caccia, da gregge e da guardia.",
+   "Greek and Roman authors describe dogs by function",
+   "Xenophon, Columella and Arrian distinguish hunting, flock and guard dogs."
+  ],
+  [
+   "Le leggi proteggono il cane da pastore",
+   "Le leggi dei Bavari e degli Alamanni puniscono chi uccide un cane da pastore.",
+   "Laws protect the shepherd's dog",
+   "The laws of the Bavarians and the Alemanni punish those who kill a shepherd's dog."
+  ],
+  [
+   "Le linee europee si separano",
+   "Il DNA di cani medievali mostra che le linee che portano ai levrieri e al Bassotto erano già distinte.",
+   "European lineages separate",
+   "DNA from medieval dogs shows that the lineages leading to sighthounds and to the Dachshund were already distinct."
+  ],
+  [
+   "Il Dalmata nel DNA e nei documenti",
+   "I tratti di DNA identici indicano una formazione di circa 500 anni fa. È una stima con un margine ampio.",
+   "The Dalmatian in DNA and records",
+   "Identical stretches of DNA point to a formation about 500 years ago. It is an estimate with a wide margin."
+  ],
+  [
+   "Trattati di caccia e cani da lavoro",
+   "Crescenzi descrive i cani da gregge, Gaston Phébus i cani da caccia, e un testo tedesco nomina il cane dei bovari.",
+   "Hunting treatises and working dogs",
+   "Crescenzi describes flock dogs, Gaston Phébus hunting dogs, and a German text mentions the cattle dog."
+  ],
+  [
+   "Buffon classifica i cani",
+   "Il naturalista francese ordina circa trenta tipi di cani, prima che esistano i libri genealogici.",
+   "Buffon classifies dogs",
+   "The French naturalist arranges about thirty types of dogs, before stud books exist."
+  ],
+  [
+   "Il Terranova cambia colore",
+   "Nei documenti britannici i Terranova passano da quasi tutti pezzati a quasi tutti neri in pochi decenni.",
+   "The Newfoundland changes colour",
+   "In British records, Newfoundlands go from almost all piebald to almost all black within a few decades."
+  ],
+  [
+   "La prima mostra canina e il Kennel Club",
+   "Nel 1859 si tiene la mostra di Newcastle, nel 1873 nasce il Kennel Club. Molte razze diventano gruppi chiusi.",
+   "The first dog show and the Kennel Club",
+   "The Newcastle show is held in 1859 and the Kennel Club is founded in 1873. Many breeds become closed groups."
+  ],
+  [
+   "I primi registri in Italia",
+   "Il Bracco italiano è fra le prime razze italiane iscritte in un registro.",
+   "The first registries in Italy",
+   "The Bracco Italiano is among the first Italian breeds entered in a registry."
+  ],
+  [
+   "Nascono il club del Weimaraner e il Pastore tedesco",
+   "Nel 1897 si forma il club del Weimaraner. Nel 1899 Max von Stephanitz fonda la società del Pastore tedesco.",
+   "The Weimaraner club and the German Shepherd",
+   "The Weimaraner club forms in 1897. In 1899 Max von Stephanitz founds the German Shepherd society."
+  ],
+  [
+   "Gli incroci fra cane e lupo diventano razze",
+   "Il Cane lupo di Saarloos e il Cane lupo cecoslovacco nascono da Pastori tedeschi incrociati con lupi.",
+   "Crosses between dog and wolf become breeds",
+   "The Saarloos and the Czechoslovakian Wolfdog come from German Shepherds crossed with wolves."
+  ],
+  [
+   "Il Lupo italiano fra racconto e DNA",
+   "Il racconto parla di un incrocio con una lupa. Lo studio del DNA del 2018 non trova un contributo riconoscibile del lupo appenninico.",
+   "The Lupo Italiano between story and DNA",
+   "The story tells of a cross with a female wolf. The 2018 DNA study finds no recognisable contribution from the Apennine wolf."
+  ],
+  [
+   "Il Labradoodle e gli incroci programmati",
+   "In Australia si incrociano Labrador e Barboni per ottenere cani da assistenza.",
+   "The Labradoodle and planned crosses",
+   "In Australia, Labradors and Poodles are crossed to obtain assistance dogs."
+  ],
+  [
+   "Più attenzione alla salute delle razze",
+   "Alcuni paesi europei limitano l'allevamento di cani con caratteri che causano sofferenza, come i musi troppo corti.",
+   "More attention to breed health",
+   "Some European countries restrict the breeding of dogs with traits that cause suffering, such as extremely short muzzles."
+  ]
+ ]
+}

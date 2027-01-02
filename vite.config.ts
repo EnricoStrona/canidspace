@@ -1,18 +1,33 @@
-import { fileURLToPath } from "node:url";
-import tailwindcss from "@tailwindcss/vite";
-import viteReact from "@vitejs/plugin-react";
+import { resolve } from "node:path";
 import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+import tailwindcss from "@tailwindcss/vite";
 
-/**
- * Versione solo statica del campo 3D, senza server: `npm run build`
- * scrive in dist/ i file da servire con GitHub Pages. I percorsi sono
- * relativi, quindi funziona anche in una sottocartella (utente.github.io/repo/).
- */
+// `base: "./"` garantisce path relativi funzionanti sia su qualsiasi sottocartella
+// GitHub Pages (stesso URL della v1.16) sia in preview locale.
 export default defineConfig({
-  root: fileURLToPath(new URL("./static", import.meta.url)),
   base: "./",
-  publicDir: fileURLToPath(new URL("./public", import.meta.url)),
-  resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
-  build: { outDir: fileURLToPath(new URL("./dist", import.meta.url)), emptyOutDir: true },
-  plugins: [tailwindcss(), viteReact()],
+  resolve: {
+    alias: {
+      "@": resolve(__dirname, "src"),
+    },
+  },
+  plugins: [tailwindcss(), react()],
+  build: {
+    outDir: "dist",
+    sourcemap: false,
+    chunkSizeWarningLimit: 900,
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          three: ["three", "@react-three/fiber"],
+          react: ["react", "react-dom", "zustand"],
+        },
+      },
+    },
+  },
+  server: {
+    host: "127.0.0.1",
+    port: 5173,
+  },
 });

@@ -1,120 +1,177 @@
-import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { FADED, FULL, LINKED, LINKED_WEAK, linkedTaxa } from "@/components/canis/focus";
+import { ScreenLabel } from "@/components/canis/labels";
+import { PastLayer } from "@/components/canis/PastLayer";
+import { PrehistoricLayer } from "@/components/canis/PrehistoricLayer";
+import { MuttMarker } from "@/components/canis/MuttMarker";
+import { casesOf, relatedPast, PAST_BY_ID, activePast, visiblePast } from "@/data/past";
+import { HIT_MIN_PX, HIT_RADIUS, pickNearest, type Spot } from "@/components/canis/pick";
+import { crossPosition, shareOfA } from "@/data/crosses";
+import { SelectionFocus } from "@/components/canis/SelectionFocus";
+import { useEffect, useLayoutEffect, useMemo, useRef } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
-import { LineMaterial } from "three/examples/jsm/lines/LineMaterial.js";
-import { LineSegments2 } from "three/examples/jsm/lines/LineSegments2.js";
-import { LineSegmentsGeometry } from "three/examples/jsm/lines/LineSegmentsGeometry.js";
 import {
-  ANTIQUITY_BASE,
-  ANTIQUITY_SPAN,
-  ageHeight,
-  BREEDS,
-  CLADES,
-  CLADE_ORDER,
+  CLADI_PARKER,
+  CLADI_PARKER_ORDER,
+  GRUPPI,
+  GRUPPI_ORDER,
   INITIAL_VIEW,
-  breedPosition,
+  LIGNAGGI_DUTROW,
+  LIGNAGGI_DUTROW_ORDER,
+  POPOLAZIONI_ANCESTRALI,
+  POPOLAZIONI_ANCESTRALI_ORDER,
+  TAPPE,
+  TAXA,
+  isMeasuredApart,
+  TAXON_INDEX,
   cloudRadius,
+  functionLevel,
   orbitPosition,
-  type Breed,
-} from "@/data/breeds";
-import { isHidden, isMatch, normalizeQuery } from "@/components/canis/filter";
-import { connected, reachable, visibility } from "@/components/canis/focus";
-import { Ancestors } from "@/components/canis/Ancestor";
-import { AncientTypes } from "@/components/canis/AncientTypes";
-import { DESCENT_COLOR, ancientTypeOf, descendants } from "@/data/ancient-types";
-import { MARKS, ancestorFramePoint, ancientAt, markPoint } from "@/components/canis/ancient";
+  taxonColor,
+  taxonGroupId,
+  taxonInScope,
+  taxonPosition,
+  taxonVisible,
+  type ColorScheme,
+  type FilterState,
+} from "@/data/dataset";
 import {
   FRAGMENT_SHADER,
+  SHELL_FRAGMENT_SHADER,
+  SHELL_VERTEX_SHADER,
   VERTEX_SHADER,
-  createLinkBuffers,
+  createGroupedLinkBuffers,
+  createOrganicShellGeometry,
   createParticleField,
-  type LinkBuffers,
+  type LinkLayerData,
 } from "@/components/canis/geometry";
-import { flightStick, hasKey, injectionActive, physicalKeys, setInjectedKeys } from "@/components/canis/input";
-import { LabelLayout, ScreenLabel } from "@/components/canis/labels";
-import { LINKS, isConfirmed, type Link } from "@/components/canis/links";
+import {
+  flightStick,
+  hasKey,
+  injectionActive,
+  physicalKeys,
+  setInjectedKeys,
+} from "@/components/canis/input";
 import type { ControlsProbe } from "@/components/canis/probe";
-import { useCanis } from "@/components/canis/store";
-import { breedText, cladeLabel, useLang, useT } from "@/lib/i18n";
-
-/** Tacche dell'altezza, in anni: ogni due tacche l'età si moltiplica per dieci. */
-const AXIS_TICKS = [30, 100, 300, 1000, 3000, 10000, 30000, 100000].map((years) => ({ years, antiquity: ageHeight(years) }));
-
-/** Abbastanza lontano da inquadrare due gruppi opposti anche su un telefono in verticale. */
-const MAX_RADIUS = 520;
-
-/** Mezzo lato della griglia: contiene tutte le razze, qualunque sia la disposizione. */
-const FIELD_HALF =
-  Math.ceil(
-    BREEDS.reduce((max, breed) => {
-      const [x, , z] = breedPosition(breed, 1);
-      return Math.max(max, Math.abs(x), Math.abs(z));
-    }, 0) /
-      5 +
-      1,
-  ) * 5;
-const ALL_BREEDS = BREEDS.map((_, index) => index);
+import { publishProjection, type ProjectedPoint } from "@/components/canis/projection";
+import { useCanis, type CameraPreset } from "@/components/canis/store";
+import type { DatasetScope } from "@/data/types";
+import { tr } from "@/i18n/tr";
 
 function clamp(value: number, min: number, max: number): number {
   return Math.min(max, Math.max(min, value));
 }
 
-function angleDelta(target: number, current: number): number {
-  let delta = target - current;
-  while (delta > Math.PI) delta -= Math.PI * 2;
-  while (delta < -Math.PI) delta += Math.PI * 2;
-  return delta;
+function presetQuaternion(preset: CameraPreset): THREE.Quaternion {
+  const q = new THREE.Quaternion();
+  const m = new THREE.Matrix4();
+  const origin = new THREE.Vector3(0, 0, 0);
+  if (preset === "front") {
+    m.lookAt(new THREE.Vector3(0, 0, 1), origin, new THREE.Vector3(0, 1, 0));
+  } else if (preset === "back") {
+    m.lookAt(new THREE.Vector3(0, 0, -1), origin, new THREE.Vector3(0, 1, 0));
+  } else if (preset === "right") {
+    m.lookAt(new THREE.Vector3(1, 0, 0), origin, new THREE.Vector3(0, 1, 0));
+  } else if (preset === "left") {
+    m.lookAt(new THREE.Vector3(-1, 0, 0), origin, new THREE.Vector3(0, 1, 0));
+  } else if (preset === "top") {
+    m.lookAt(new THREE.Vector3(0, 1, 0), origin, new THREE.Vector3(0, 0, -1));
+  } else if (preset === "bottom") {
+    m.lookAt(new THREE.Vector3(0, -1, 0), origin, new THREE.Vector3(0, 0, 1));
+  } else {
+    const [ix, iy, iz] = orbitPosition(0, 0, 0, 1, INITIAL_VIEW.phi, INITIAL_VIEW.theta);
+    m.lookAt(new THREE.Vector3(ix, iy, iz), origin, new THREE.Vector3(0, 1, 0));
+  }
+  q.setFromRotationMatrix(m);
+  return q;
 }
 
-function placeOrbit(
+const LOCAL_BACK = new THREE.Vector3(0, 0, 1);
+const LOCAL_UP = new THREE.Vector3(0, 1, 0);
+const LOCAL_RIGHT = new THREE.Vector3(1, 0, 0);
+const WORLD_UP = new THREE.Vector3(0, 1, 0);
+
+function applyQuaternionOrbit(
   camera: THREE.PerspectiveCamera,
   target: THREE.Vector3,
   radius: number,
-  phi: number,
-  theta: number,
+  orientation: THREE.Quaternion,
+  scratchOffset: THREE.Vector3,
+  scratchUp: THREE.Vector3,
 ): void {
-  const sinPhi = Math.sin(phi);
-  const cosPhi = Math.cos(phi);
-  camera.position.set(
-    target.x + radius * sinPhi * Math.sin(theta),
-    target.y + radius * cosPhi,
-    target.z + radius * sinPhi * Math.cos(theta),
-  );
-  camera.up.set(0, 1, 0);
+  scratchOffset.copy(LOCAL_BACK).applyQuaternion(orientation).multiplyScalar(radius);
+  scratchUp.copy(LOCAL_UP).applyQuaternion(orientation);
+  camera.position.copy(target).add(scratchOffset);
+  camera.up.copy(scratchUp);
   camera.lookAt(target);
 }
 
-function hitBreed(
-  ray: THREE.Ray,
-  antiquityScale: number,
-  diversityScale: number,
-  skip: (index: number) => boolean,
-): number | null {
-  let best = -1;
-  let bestT = Infinity;
-  const origin = ray.origin;
-  const dir = ray.direction;
-  for (let i = 0; i < BREEDS.length; i++) {
-    if (skip(i)) continue;
-    const breed = BREEDS[i]!;
-    const [cx, cy, cz] = breedPosition(breed, antiquityScale);
-    const radius = Math.max(1.35, cloudRadius(breed.diversity) * diversityScale * 1.2);
-    const ox = origin.x - cx;
-    const oy = origin.y - cy;
-    const oz = origin.z - cz;
-    const bb = 2 * (ox * dir.x + oy * dir.y + oz * dir.z);
-    const cc = ox * ox + oy * oy + oz * oz - radius * radius;
-    const disc = bb * bb - 4 * cc;
-    if (disc < 0) continue;
-    const root = Math.sqrt(disc);
-    const t0 = (-bb - root) / 2;
-    const t = t0 > 0.25 ? t0 : (-bb + root) / 2;
-    if (t > 0.25 && t < bestT) {
-      bestT = t;
-      best = i;
-    }
-  }
-  return best >= 0 ? best : null;
+function getFilterState(): FilterState {
+  const s = useCanis.getState();
+  const milestone = s.activeMilestoneId
+    ? TAPPE.find((t) => t.id === s.activeMilestoneId)
+    : undefined;
+  return {
+    scope: s.datasetScope,
+    colorScheme: s.colorScheme,
+    groupFilter: s.groupFilter,
+    query: s.query,
+    functions: s.functionFilter,
+    allFunctions: s.allFunctions,
+    functionTime: s.functionTime,
+    onlyDocumented: s.onlyDocumented,
+    categories: s.categories,
+    epochFilter: s.activeEpochFilter,
+    milestoneTaxa: milestone ? new Set(milestone.taxa_correlati) : null,
+  };
+}
+
+/** Chi resta in vista con una scelta attiva: la razza scelta, una popolazione del passato, o i genitori di un meticcio. */
+function focusMap(): Map<number, boolean> | null {
+  const s = useCanis.getState();
+  if (s.selected != null) return new Map(linkedTaxa(s.selected).map((l) => [l.index, l.sure]));
+  if (s.muttOpen) return new Map([s.muttA, s.muttB].map((id) => [TAXON_INDEX[id]!, true]));
+  const past = PAST_BY_ID.get(s.selectedGhostId ?? "");
+  return past ? new Map(past.children.map((c) => [c.index, c.sure])) : null;
+}
+
+type Hit = { index: number | null; past: string | null };
+const NOTHING: Hit = { index: null, past: null };
+const pickVec = new THREE.Vector3();
+
+/** La voce sotto il puntatore (in pixel). Con una selezione rispondono solo quelle che si vedono bene, di ogni tipo. */
+function pickEntry(px: number, py: number, camera: THREE.PerspectiveCamera, width: number, height: number): Hit {
+  const s = useCanis.getState();
+  const near = focusMap();
+  const filters = getFilterState();
+  const filtered = near == null && (filters.functions !== "" || filters.groupFilter !== "tutti" || filters.query !== "");
+  const reachable = near == null ? null : new Set([...(s.selected == null ? [] : [s.selected]), ...near.keys(), ...s.compared]);
+  const focal = height / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
+  const spots: (Spot & { hit: Hit })[] = [];
+  const add = (x: number, y: number, z: number, hit: Hit) => {
+    const depth = -pickVec.set(x, y, z).applyMatrix4(camera.matrixWorldInverse).z;
+    if (depth <= camera.near) return;
+    pickVec.applyMatrix4(camera.projectionMatrix);
+    spots.push({ x: (pickVec.x * 0.5 + 0.5) * width, y: (0.5 - pickVec.y * 0.5) * height, depth, reach: Math.max(HIT_MIN_PX, (HIT_RADIUS * focal) / depth), hit });
+  };
+  TAXA.forEach((taxon, index) => {
+    if (reachable && !reachable.has(index)) return;
+    if (filtered && !taxonVisible(taxon, filters)) return;
+    if (!taxonInScope(taxon, s.datasetScope) || !s.categories[taxon.categoria]) return;
+    add(taxon.x, taxon.y, taxon.z, { index, past: null });
+  });
+  const chosen = PAST_BY_ID.get(s.selectedGhostId ?? "")?.id;
+  const ties = chosen ? new Set([chosen, ...relatedPast(chosen).map((r) => r.entity.id)]) : null;
+  for (const entity of visiblePast(s)) if (!ties || ties.has(entity.id)) add(...entity.pos, { index: null, past: entity.id });
+  return pickNearest(spots, px, py)?.hit ?? NOTHING;
+}
+
+/** Il clic sceglie la voce indicata, di qualunque tipo; nel vuoto toglie la scelta. */
+function choose(hit: Hit, compare: boolean): void {
+  const s = useCanis.getState();
+  if (hit.past != null) s.selectGhost(hit.past);
+  else if (hit.index != null && compare) s.toggleCompare(hit.index);
+  else s.select(hit.index, false);
 }
 
 function Particles() {
@@ -125,9 +182,12 @@ function Particles() {
         uniforms: {
           uTime: { value: 0 },
           uDiversity: { value: 1 },
-          uAntiquity: { value: 1 },
+          uHover: { value: -1 },
+          uSelected: { value: -1 },
           uPixel: { value: 1 },
           uMotion: { value: 1 },
+          uScheme: { value: 3 },
+          uTexWidth: { value: field.texWidth },
           uKeep: { value: field.keepTexture },
         },
         vertexShader: VERTEX_SHADER,
@@ -139,8 +199,6 @@ function Particles() {
     [field],
   );
   const reduced = useRef(false);
-  // Valori correnti e finali di ogni razza (visibilità, risalto): si passa dagli uni agli altri con gradualità.
-  const levels = useRef({ now: new Float32Array(BREEDS.length * 2), goal: new Float32Array(BREEDS.length * 2), key: "" });
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -163,28 +221,42 @@ function Particles() {
 
   useFrame((state, delta) => {
     const snapshot = useCanis.getState();
+    const filters = getFilterState();
     const uniforms = material.uniforms;
     uniforms.uTime!.value = state.clock.elapsedTime;
     uniforms.uDiversity!.value = snapshot.diversityScale;
-    uniforms.uAntiquity!.value = snapshot.antiquityScale;
+    uniforms.uHover!.value = snapshot.hovered ?? -1;
+    uniforms.uSelected!.value = snapshot.selected ?? -1;
     uniforms.uPixel!.value = state.gl.getPixelRatio();
     uniforms.uMotion!.value = reduced.current ? 0 : 1;
-    const { now, goal } = levels.current;
-    const { selected, hovered } = snapshot;
-    const key = [selected, snapshot.ancient, hovered, snapshot.linkMode, snapshot.groups, snapshot.hideOthers, snapshot.query].join("|");
-    if (key !== levels.current.key) {
-      levels.current.key = key;
-      visibility(snapshot).forEach((level, index) => {
-        goal[index * 2] = level;
-        goal[index * 2 + 1] = index === selected ? 1 : index === hovered ? 0.4 : 0;
-      });
-    }
-    const ease = reduced.current ? 1 : 1 - Math.exp(-Math.min(delta, 0.05) * 8);
+    uniforms.uScheme!.value =
+      snapshot.colorScheme === "dutrow" ? 0 : snapshot.colorScheme === "parker" ? 1 : snapshot.colorScheme === "ancestrale" ? 2 : 3;
+
+    const comparedSet = snapshot.compared.length > 0 ? new Set(snapshot.compared) : null;
+    const sel = snapshot.selected;
+    const near = focusMap();
+    const ease = reduced.current ? 1 : 1 - Math.exp(-Math.min(delta, 0.05) * 9);
     let changed = false;
-    for (let i = 0; i < now.length; i++) {
-      now[i]! += (goal[i]! - now[i]!) * ease;
-      if (Math.abs(goal[i]! - now[i]!) < 0.003) now[i] = goal[i]!;
-      const next = Math.round(now[i]! * 255);
+    for (let i = 0; i < TAXA.length; i++) {
+      const taxon = TAXA[i]!;
+      let next = 0;
+      if (taxonInScope(taxon, snapshot.datasetScope) && snapshot.categories[taxon.categoria]) {
+        const matches = taxonVisible(taxon, filters) || Boolean(comparedSet?.has(i));
+        let level = matches ? (filters.functions && functionLevel(taxon.id, filters.functions, filters.allFunctions, filters.functionTime) === 1 ? 0.45 : FULL) : 30 / 255;
+        if (near && i !== sel && !comparedSet?.has(i)) {
+          const sure = near.get(i);
+          level = Math.min(level, sure === undefined ? FADED : sure ? LINKED : LINKED_WEAK);
+        }
+        next = i === sel && taxon.categoria === "paleogenomico" ? 0 : Math.round(level * 255); // scelto: resta la sola sagoma
+        // gruppi isolati: gli altri restano attenuati, oppure spariscono
+        if (snapshot.hideOthers && snapshot.groupFilter !== "tutti" && i !== sel && !matches) next = 0;
+      }
+      // transizione morbida; le voci nascoste spariscono subito
+      const now = field.keepData[i]!;
+      if (next > 0 && now > 0 && Math.abs(next - now) > 2) {
+        const step = Math.round((next - now) * ease) || Math.sign(next - now);
+        next = now + step;
+      }
       if (field.keepData[i] !== next) {
         field.keepData[i] = next;
         changed = true;
@@ -196,535 +268,579 @@ function Particles() {
   return <points geometry={field.geometry} material={material} frustumCulled={false} />;
 }
 
-type Tier = "discreto" | "evidente" | "attivo" | "puntato";
-
-/** Continuo = legame confermato dai nostri dati; a tratti, più sottile e tenue = non confermato. */
-type Stroke = "continuo" | "tratti";
-
-const TIER_STYLE: Record<Tier, Record<Stroke, { width: number; opacity: number }>> = {
-  discreto: { continuo: { width: 1.2, opacity: 0.35 }, tratti: { width: 1, opacity: 0.22 } },
-  evidente: { continuo: { width: 1.9, opacity: 0.7 }, tratti: { width: 1.3, opacity: 0.5 } },
-  attivo: { continuo: { width: 4, opacity: 1 }, tratti: { width: 2, opacity: 0.6 } },
-  puntato: { continuo: { width: 7, opacity: 1 }, tratti: { width: 3, opacity: 0.9 } },
-};
-const TIERS = Object.keys(TIER_STYLE) as Tier[];
-const STROKES: readonly Stroke[] = ["tratti", "continuo"];
-
-/** Distanza dalla camera a cui i tratti hanno la lunghezza indicata nel materiale. */
-const DASH_DISTANCE = 40;
-
-type FatLines = LineSegments2 & { material: LineMaterial };
-
-function fatLines(stroke: Stroke): FatLines {
-  const material = new LineMaterial({
-    vertexColors: true,
-    transparent: true,
-    depthWrite: false,
-    dashed: stroke === "tratti",
-    dashSize: 0.55,
-    gapSize: 0.38,
-  });
-  const line = new LineSegments2(new LineSegmentsGeometry(), material);
-  line.frustumCulled = false;
-  // Sopra le nubi: i legami in evidenza non devono perdersi fra le particelle.
-  line.renderOrder = 1;
-  line.visible = false;
-  return line as FatLines;
+function applyLayer(
+  line: THREE.LineSegments | null,
+  geometry: THREE.BufferGeometry,
+  data: LinkLayerData,
+): void {
+  if (!line) return;
+  if (data.segmentCount === 0) {
+    line.visible = false;
+    return;
+  }
+  geometry.setAttribute("position", new THREE.BufferAttribute(data.positions, 3));
+  geometry.setAttribute("color", new THREE.BufferAttribute(data.colors, 3));
+  geometry.setDrawRange(0, data.segmentCount * 2);
+  geometry.computeBoundingSphere();
+  line.visible = true;
 }
 
-function fillFatLines(line: FatLines, buffers: LinkBuffers, opacity: number): void {
-  line.visible = buffers.positions.length > 0;
-  if (!line.visible) return;
-  // La geometria istanziata non si ridimensiona: a ogni cambio se ne crea una nuova.
-  line.geometry.dispose();
-  line.geometry = new LineSegmentsGeometry();
-  line.geometry.setPositions(buffers.positions);
-  line.geometry.setColors(buffers.colors);
-  line.computeLineDistances();
-  line.material.opacity = opacity;
-}
-
-/** Tutti i legami, in due stili (confermati e no) e più o meno in evidenza. */
 function Links() {
-  const fat = useMemo(
+  const phyloGeo = useMemo(() => new THREE.BufferGeometry(), []);
+  const bridgeGeo = useMemo(() => new THREE.BufferGeometry(), []);
+  const hybridGeo = useMemo(() => new THREE.BufferGeometry(), []);
+  const dashedGeo = useMemo(() => new THREE.BufferGeometry(), []);
+
+  const phyloMat = useMemo(
     () =>
-      TIERS.flatMap((tier) =>
-        STROKES.map((stroke) => ({ tier, stroke, line: fatLines(stroke) })),
-      ),
-    [],
-  );
-  const signature = useRef("");
-  const spot = useRef(new THREE.Vector3());
-
-  useEffect(
-    () => () => {
-      for (const { line } of fat) {
-        line.geometry.dispose();
-        line.material.dispose();
-      }
-    },
-    [fat],
-  );
-
-  useFrame(({ camera }) => {
-    const snapshot = useCanis.getState();
-    const pivot = BREEDS[snapshot.selected ?? snapshot.hovered ?? -1];
-    if (pivot) spot.current.set(...breedPosition(pivot, snapshot.antiquityScale));
-    else spot.current.set(0, ANTIQUITY_BASE + ANTIQUITY_SPAN / 2, 0);
-    const distance = Math.max(1, spot.current.distanceTo(camera.position));
-    for (const { line, tier, stroke } of fat) {
-      // Da lontano i legami in primo piano si assottigliano, per non coprire le razze che uniscono.
-      const slim = tier === "attivo" || tier === "puntato" ? clamp(80 / distance, 0.5, 1) : 1;
-      line.material.linewidth = TIER_STYLE[tier][stroke].width * slim;
-      // I tratti restano distinguibili a ogni zoom.
-      line.material.dashScale = DASH_DISTANCE / distance;
-    }
-    const { selected, hovered, antiquityScale, linkMode } = snapshot;
-    const next = [
-      linkMode,
-      antiquityScale.toFixed(3),
-      snapshot.groups.join(","),
-      snapshot.hideOthers,
-      normalizeQuery(snapshot.query),
-      selected,
-      snapshot.ancient,
-      hovered,
-    ].join("|");
-    if (next === signature.current) return;
-    signature.current = next;
-
-    // Con una razza selezionata, il legame verso quella sotto il puntatore spicca sugli altri.
-    const active = selected ?? hovered;
-    const pointed = selected != null && hovered !== selected ? hovered : null;
-    const tiers: Record<Tier, Link[]> = { discreto: [], evidente: [], attivo: [], puntato: [] };
-    // Con un tipo antico aperto si vede solo la sua discendenza (Descent).
-    const descent = selected == null && descendants(snapshot.ancient).length > 0;
-    if (linkMode !== "nascosti" && !descent) {
-      for (const link of LINKS) {
-        if (active != null && (link.a === active || link.b === active)) {
-          if (isHidden(link.a, snapshot) || isHidden(link.b, snapshot)) continue;
-          tiers[pointed != null && (link.a === pointed || link.b === pointed) ? "puntato" : "attivo"].push(link);
-        } else if (selected == null && isMatch(link.a, snapshot) && isMatch(link.b, snapshot)) {
-          tiers[linkMode === "evidenti" ? "evidente" : "discreto"].push(link);
-        }
-      }
-    }
-
-    for (const { line: target, tier, stroke } of fat) {
-      const chosen = tiers[tier].filter((link) => isConfirmed(link) === (stroke === "continuo"));
-      const buffers = createLinkBuffers(chosen, antiquityScale, (_, index) => {
-        if (tier === "puntato") return "#ffffff";
-        return stroke === "continuo" ? "#f3ead6" : CLADES[BREEDS[index]!.clade].color;
-      });
-      fillFatLines(target, buffers, TIER_STYLE[tier][stroke].opacity);
-    }
-  });
-
-  return (
-    <group>
-      {fat.map(({ tier, stroke, line }) => (
-        <primitive key={`${tier}-${stroke}`} object={line} />
-      ))}
-    </group>
-  );
-}
-
-/** Discendenza dai tipi antichi: puntini dorati, solo per il tipo aperto o per la razza selezionata. */
-function Descent() {
-  const scale = useCanis((state) => state.antiquityScale);
-  const selected = useCanis((state) => state.selected);
-  const ancient = useCanis((state) => state.ancient);
-  const groups = useCanis((state) => state.groups);
-  const hideOthers = useCanis((state) => state.hideOthers);
-  const linkMode = useCanis((state) => state.linkMode);
-  const line = useMemo(() => {
-    const dotted = fatLines("tratti");
-    dotted.material.vertexColors = false;
-    dotted.material.color.set(DESCENT_COLOR);
-    dotted.material.linewidth = 3;
-    dotted.material.dashSize = 0.16;
-    dotted.material.gapSize = 0.26;
-    return dotted;
-  }, []);
-  useEffect(
-    () => () => {
-      line.geometry.dispose();
-      line.material.dispose();
-    },
-    [line],
-  );
-  useEffect(() => {
-    const id = selected == null ? ancient : ancientTypeOf(selected)?.id;
-    const mark = id ? MARKS.get(id) : undefined;
-    const ends = selected == null ? descendants(ancient) : [selected];
-    const positions: number[] = [];
-    if (mark && (selected == null || linkMode !== "nascosti")) {
-      for (const index of ends) {
-        if (isHidden(index, { groups, hideOthers })) continue;
-        positions.push(...markPoint(mark, mark.widest, scale).toArray(), ...breedPosition(BREEDS[index]!, scale));
-      }
-    }
-    line.visible = positions.length > 0;
-    if (!line.visible) return;
-    line.geometry.dispose();
-    line.geometry = new LineSegmentsGeometry();
-    line.geometry.setPositions(positions);
-    line.computeLineDistances();
-  }, [line, scale, selected, ancient, groups, hideOthers, linkMode]);
-  useFrame(({ camera }) => {
-    if (line.visible) line.material.dashScale = DASH_DISTANCE / Math.max(1, camera.position.distanceTo(spotOf(line)));
-  });
-  return <primitive object={line} />;
-}
-
-/** Le voci la cui altezza è la prima testimonianza del tipo: l'inizio è più indietro. Le razze create hanno invece un inizio. */
-const EARLIER = BREEDS.flatMap(({ ageKind }, index) => (ageKind === "type" ? [index] : []));
-/** Lunghezza uguale per tutte: non indica una data. */
-const EARLIER_LENGTH = 7;
-/** Sottile e tenue nell'insieme; più larga, diversa dai legami, per la razza scelta o puntata. */
-const EARLIER_STYLE = { discreto: { width: 1.3, light: 0.4 }, attivo: { width: 9, light: 0.4 } } as const;
-
-/** "Esisteva già": una luce che sale dalla prima testimonianza e sfuma, senza arrivare a una data. */
-function EarlierThanEvidence() {
-  const signature = useRef("");
-  const lines = useMemo(
-    () =>
-      (["discreto", "attivo"] as const).map((tier) => {
-        const line = fatLines("continuo");
-        // I colori si sommano allo sfondo: il nero è trasparente, e la linea sfuma davvero.
-        line.material.blending = THREE.AdditiveBlending;
-        line.material.linewidth = EARLIER_STYLE[tier].width;
-        return { tier, line };
+      new THREE.LineBasicMaterial({
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.22,
+        depthWrite: false,
       }),
     [],
   );
+  const bridgeMat = useMemo(
+    () =>
+      new THREE.LineBasicMaterial({
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.78,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      }),
+    [],
+  );
+  const hybridMat = useMemo(
+    () =>
+      new THREE.LineBasicMaterial({
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.9,
+        depthWrite: false,
+        blending: THREE.AdditiveBlending,
+      }),
+    [],
+  );
+  const dashedMat = useMemo(
+    () =>
+      new THREE.LineBasicMaterial({
+        vertexColors: true,
+        transparent: true,
+        opacity: 0.62,
+        depthWrite: false,
+      }),
+    [],
+  );
+
+  const phyloRef = useRef<THREE.LineSegments>(null);
+  const bridgeRef = useRef<THREE.LineSegments>(null);
+  const hybridRef = useRef<THREE.LineSegments>(null);
+  const dashedRef = useRef<THREE.LineSegments>(null);
+  const signature = useRef("");
+
   useEffect(
     () => () => {
-      for (const { line } of lines) {
-        line.geometry.dispose();
-        line.material.dispose();
-      }
+      phyloGeo.dispose();
+      bridgeGeo.dispose();
+      hybridGeo.dispose();
+      dashedGeo.dispose();
+      phyloMat.dispose();
+      bridgeMat.dispose();
+      hybridMat.dispose();
+      dashedMat.dispose();
     },
-    [lines],
+    [phyloGeo, bridgeGeo, hybridGeo, dashedGeo, phyloMat, bridgeMat, hybridMat, dashedMat],
   );
+
   useFrame(() => {
-    const snapshot = useCanis.getState();
-    const scale = snapshot.antiquityScale;
-    const active = snapshot.selected ?? snapshot.hovered;
-    const levels = visibility(snapshot);
-    const next = [scale, active, ...EARLIER.map((index) => levels[index])].join("|");
+    const s = useCanis.getState();
+    const catKey = `${s.categories.selvatico ? 1 : 0}${s.categories.paleogenomico ? 1 : 0}${s.categories.villaggio ? 1 : 0}${s.categories["razza-moderna"] ? 1 : 0}${s.categories["ibrido-recente"] ? 1 : 0}`;
+    const busy = s.muttOpen || s.selectedGhostId != null;
+    const next = `${busy ? 1 : 0}|${s.functionFilter}|${s.allFunctions ? 1 : 0}|${s.functionTime}|${s.onlyDocumented ? 1 : 0}|${s.linkMode}|${s.selected != null ? 1 : 0}|${s.datasetScope}|${s.showPhyloLinks ? 1 : 0}|${s.showBridgeLinks ? 1 : 0}|${s.colorScheme}|${s.groupFilter}|${catKey}|${s.activeEpochFilter ?? ""}|${s.activeMilestoneId ?? ""}|${s.query.trim().toLowerCase()}`;
     if (next === signature.current) return;
     signature.current = next;
-    for (const { tier, line } of lines) {
-      const positions: number[] = [];
-      const colors: number[] = [];
-      for (const index of EARLIER) {
-        const level = levels[index]! * EARLIER_STYLE[tier].light;
-        if (level === 0 || scale <= 0.22 || (tier === "attivo") !== (index === active)) continue;
-        const breed = BREEDS[index]!;
-        const [x, y, z] = breedPosition(breed, scale);
-        const color = new THREE.Color(CLADES[breed.clade].color);
-        positions.push(x, y, z, x, y + EARLIER_LENGTH * scale, z);
-        colors.push(...color.multiplyScalar(level).toArray(), 0, 0, 0);
-      }
-      fillFatLines(line, { positions: new Float32Array(positions), colors: new Float32Array(colors) }, 1);
-    }
+
+    const filters = getFilterState();
+    const keep = (index: number) => s.selected == null && !busy && s.linkMode !== "nascosti" && taxonVisible(TAXA[index]!, filters);
+    phyloMat.opacity = s.linkMode === "evidenti" ? 0.55 : 0.22;
+    const grouped = createGroupedLinkBuffers(s.colorScheme, s.showPhyloLinks, s.showBridgeLinks, keep);
+    applyLayer(phyloRef.current, phyloGeo, grouped.phylo);
+    applyLayer(bridgeRef.current, bridgeGeo, grouped.bridgesCertain);
+    applyLayer(hybridRef.current, hybridGeo, grouped.hybridsCertain);
+    applyLayer(dashedRef.current, dashedGeo, grouped.dashedInferred);
   });
+
   return (
     <group>
-      {lines.map(({ tier, line }) => (
-        <primitive key={tier} object={line} />
-      ))}
+      <lineSegments ref={phyloRef} geometry={phyloGeo} material={phyloMat} frustumCulled={false} />
+      <lineSegments ref={bridgeRef} geometry={bridgeGeo} material={bridgeMat} frustumCulled={false} />
+      <lineSegments ref={hybridRef} geometry={hybridGeo} material={hybridMat} frustumCulled={false} />
+      <lineSegments ref={dashedRef} geometry={dashedGeo} material={dashedMat} frustumCulled={false} />
     </group>
   );
 }
 
-const middle = new THREE.Vector3();
-/** Centro delle linee, per dare ai puntini la stessa grandezza a ogni zoom. */
-function spotOf(line: FatLines): THREE.Vector3 {
-  if (!line.geometry.boundingSphere) line.geometry.computeBoundingSphere();
-  return middle.copy(line.geometry.boundingSphere?.center ?? middle.set(0, 0, 0));
-}
+/** Fix M11: filtra CompareLinks per categorie attive e scope dataset. */
+function CompareLinks() {
+  const compared = useCanis((s) => s.compared);
+  const categories = useCanis((s) => s.categories);
+  const scope = useCanis((s) => s.datasetScope);
 
-function AntiquityAxis() {
-  const t = useT();
-  const scale = useCanis((state) => state.antiquityScale);
-  const faded = useCanis((state) => state.selected != null);
+  const visibleCompared = useMemo(
+    () =>
+      compared.filter((idx) => {
+        const t = TAXA[idx];
+        return t != null && taxonInScope(t, scope) && categories[t.categoria];
+      }),
+    [compared, categories, scope],
+  );
+
   const geometry = useMemo(() => {
-    const y0 = ANTIQUITY_BASE;
-    const y1 = ANTIQUITY_BASE + ANTIQUITY_SPAN * Math.max(scale, 0.001);
-    const pts = [0, y0, 0, 0, y1, 0];
-    if (scale > 0.22) {
-      for (const tick of AXIS_TICKS) {
-        const y = ANTIQUITY_BASE + tick.antiquity * ANTIQUITY_SPAN * scale;
-        pts.push(0, y, 0, 2.4, y, 0);
+    const pts: number[] = [];
+    for (let i = 0; i < visibleCompared.length; i++) {
+      for (let j = i + 1; j < visibleCompared.length; j++) {
+        const a = TAXA[visibleCompared[i]!];
+        const b = TAXA[visibleCompared[j]!];
+        if (!a || !b) continue;
+        const steps = 18;
+        for (let s = 0; s < steps; s += 2) {
+          const t0 = s / steps;
+          const t1 = Math.min(1, (s + 1) / steps);
+          pts.push(
+            a.x + (b.x - a.x) * t0,
+            a.y + (b.y - a.y) * t0,
+            a.z + (b.z - a.z) * t0,
+            a.x + (b.x - a.x) * t1,
+            a.y + (b.y - a.y) * t1,
+            a.z + (b.z - a.z) * t1,
+          );
+        }
       }
     }
-    const buffer = new THREE.BufferGeometry();
-    buffer.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
-    return buffer;
-  }, [scale]);
+    const buf = new THREE.BufferGeometry();
+    buf.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
+    return buf;
+  }, [visibleCompared]);
 
   useEffect(() => () => geometry.dispose(), [geometry]);
 
+  if (visibleCompared.length < 2) return null;
+
+  return (
+    <lineSegments geometry={geometry} renderOrder={4}>
+      <lineBasicMaterial color="#7ce2d4" transparent opacity={0.84} depthWrite={false} />
+    </lineSegments>
+  );
+}
+
+/** Fix Minor 5: raggio sfera riferimento aumentato a 60u per racchiudere tutti i 412 taxa e Aenocyon dirus. */
+function PhylogeneticReference() {
+  const visible = useCanis((s) => s.showReferenceAxes);
+
+  const ringGeometry = useMemo(() => {
+    const pts: number[] = [];
+    const r = 60;
+    const segs = 96;
+    for (let i = 0; i < segs; i++) {
+      const a0 = (i / segs) * Math.PI * 2;
+      const a1 = ((i + 1) / segs) * Math.PI * 2;
+      pts.push(Math.cos(a0) * r, 0, Math.sin(a0) * r, Math.cos(a1) * r, 0, Math.sin(a1) * r);
+      pts.push(Math.cos(a0) * r, Math.sin(a0) * r, 0, Math.cos(a1) * r, Math.sin(a1) * r, 0);
+      pts.push(0, Math.cos(a0) * r, Math.sin(a0) * r, 0, Math.cos(a1) * r, Math.sin(a1) * r);
+    }
+    pts.push(-r, 0, 0, r, 0, 0);
+    pts.push(0, -r, 0, 0, r, 0);
+    pts.push(0, 0, -r, 0, 0, r);
+
+    const buf = new THREE.BufferGeometry();
+    buf.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
+    return buf;
+  }, []);
+
+  useEffect(() => () => ringGeometry.dispose(), [ringGeometry]);
+
+  if (!visible) return null;
+
   return (
     <group>
-      <lineSegments geometry={geometry}>
-        <lineBasicMaterial color="#8d887e" transparent opacity={faded ? 0.3 : 0.85} />
+      <lineSegments geometry={ringGeometry}>
+        <lineBasicMaterial color="#343b4a" transparent opacity={0.22} depthWrite={false} />
       </lineSegments>
-      {scale > 0.22
-        ? AXIS_TICKS.map((tick) => {
-            const y = ANTIQUITY_BASE + tick.antiquity * ANTIQUITY_SPAN * scale;
-            return (
-              <ScreenLabel
-                key={tick.antiquity}
-                text={t.years(tick.years)}
-                color="#c8c2b6"
-                position={[2.4, y, 0]}
-                anchor="right"
-                size={12}
-                priority={3}
-                opacity={faded ? 0.45 : 0.95}
-              />
-            );
-          })
-        : null}
     </group>
   );
 }
 
-const CLADE_MEMBERS = CLADE_ORDER.map((id) => ({
+/**
+ * Fix M8 & C5:
+ * - Geometria tenuta montata (toggle via `visible`, zero ricostruzioni on hover!).
+ * - Uniform `uDiversity` espande la membrana in GPU insieme allo slider di diversità.
+ */
+function OrganicShellMesh({
   id,
-  members: BREEDS.filter((breed) => breed.clade === id),
-})).sort((a, b) => b.members.length - a.members.length);
-
-function median(values: number[]): number {
-  const sorted = values.sort((a, b) => a - b);
-  return sorted[Math.floor(sorted.length / 2)] ?? 0;
-}
-
-/** Mediana, non media: nei gruppi poco compatti la media cadrebbe nel vuoto. */
-function cladeAnchor(members: readonly Breed[], scale: number): [number, number, number] {
-  const points = members.map((breed) => breedPosition(breed, scale));
-  return [median(points.map((p) => p[0])), median(points.map((p) => p[1])) + 3, median(points.map((p) => p[2]))];
-}
-
-/** Nomi dei gruppi. Se due si coprono sullo schermo resta quello del gruppo più numeroso. */
-function CladeLabels() {
-  const lang = useLang();
-  const scale = useCanis((state) => state.antiquityScale);
-  const groups = useCanis((state) => state.groups);
-  const query = useCanis((state) => state.query);
-  // Con una razza o un tipo antico in primo piano contano i nomi delle razze collegate.
-  const idle = useCanis((state) => state.selected == null && descendants(state.ancient).length === 0);
-  const visible = new Set(
-    BREEDS.filter((_, index) => isMatch(index, { groups, query })).map((breed) => breed.clade),
+  scope,
+  visible,
+  opacity,
+  rimPower,
+  diversityScale,
+}: {
+  id: string;
+  scope: DatasetScope;
+  visible: boolean;
+  opacity: number;
+  rimPower: number;
+  diversityScale: number;
+}) {
+  const pop = POPOLAZIONI_ANCESTRALI[id]!;
+  const built = useMemo(() => createOrganicShellGeometry(pop, scope), [pop, scope]);
+  const material = useMemo(
+    () =>
+      new THREE.ShaderMaterial({
+        uniforms: {
+          uColor: { value: new THREE.Color(pop.color) },
+          uOpacity: { value: opacity },
+          uRimPower: { value: rimPower },
+          uDiversity: { value: diversityScale },
+        },
+        vertexShader: SHELL_VERTEX_SHADER,
+        fragmentShader: SHELL_FRAGMENT_SHADER,
+        transparent: true,
+        depthWrite: false,
+        side: THREE.DoubleSide,
+        blending: THREE.AdditiveBlending,
+      }),
+    [pop.color],
   );
-  return (
-    <group>
-      {CLADE_MEMBERS.map(({ id, members }) => (
-        <ScreenLabel
-          key={id}
-          text={cladeLabel(id, lang)}
-          color={CLADES[id].color}
-          position={cladeAnchor(members, scale)}
-          priority={2 + members.length / 1000}
-          opacity={idle && visible.has(id) ? 0.95 : 0}
-        />
-      ))}
-    </group>
-  );
-}
 
-/** Distanza dalla camera entro cui compaiono i nomi delle singole razze. */
-const NAME_REACH = 70;
-const NAME_LIMIT = 28;
+  useEffect(() => {
+    material.uniforms.uOpacity!.value = opacity;
+    material.uniforms.uRimPower!.value = rimPower;
+    material.uniforms.uDiversity!.value = diversityScale;
+  }, [material, opacity, rimPower, diversityScale]);
 
-/** Senza una selezione, avvicinandosi compaiono i nomi delle razze che si stanno guardando. */
-function NearbyNames() {
-  const [shown, setShown] = useState<readonly number[]>([]);
-  const wait = useRef(0);
-  const spot = useRef(new THREE.Vector3());
-  const hovered = useCanis((state) => state.hovered);
-
-  useFrame(({ camera }, delta) => {
-    wait.current -= delta;
-    if (wait.current > 0) return;
-    wait.current = 0.2;
-    const state = useCanis.getState();
-    const near: { index: number; score: number }[] = [];
-    if (state.selected == null && descendants(state.ancient).length === 0 && !state.intro) {
-      BREEDS.forEach((breed, index) => {
-        const point = spot.current.set(...breedPosition(breed, state.antiquityScale));
-        const distance = point.distanceTo(camera.position);
-        if (distance > NAME_REACH) return;
-        const { x, y, z } = point.project(camera);
-        if (z > 1 || Math.abs(x) > 1.05 || Math.abs(y) > 1.05 || !isMatch(index, state)) return;
-        near.push({ index, score: distance * (1 + Math.hypot(x, y)) });
-      });
-    }
-    const next = near
-      .sort((a, b) => a.score - b.score)
-      .slice(0, NAME_LIMIT)
-      .map(({ index }) => index)
-      .sort((a, b) => a - b);
-    setShown((current) => (current.join() === next.join() ? current : next));
-  });
-
-  return (
-    <group>
-      {shown
-        .filter((index) => index !== hovered)
-        .map((index) => (
-          <BreedLabel key={index} index={index} level="vicina" />
-        ))}
-    </group>
-  );
-}
-
-/** Raggio minimo sullo schermo, in pixel: l'anello si trova anche da lontano. */
-const RING_MIN = 13;
-
-/** Anello intorno a una razza, con lo stesso spessore sullo schermo a ogni distanza. */
-function Marker({ index, strong }: { index: number; strong: boolean }) {
-  const antiquityScale = useCanis((state) => state.antiquityScale);
-  const diversityScale = useCanis((state) => state.diversityScale);
-  const breed = BREEDS[index]!;
-  const ring = useMemo(() => {
-    const line = fatLines("continuo");
-    const points: number[] = [];
-    for (let i = 0; i < 64; i++) {
-      for (const step of [i, i + 1]) {
-        const angle = (step / 64) * Math.PI * 2;
-        points.push(Math.cos(angle), 0, Math.sin(angle));
-      }
-    }
-    line.geometry.setPositions(points);
-    line.material.vertexColors = false;
-    line.material.color.set(CLADES[breed.clade].color).lerp(new THREE.Color("#ffffff"), strong ? 0.45 : 0);
-    line.material.linewidth = strong ? 3.5 : 1.3;
-    line.material.opacity = strong ? 1 : 0.5;
-    line.visible = true;
-    return line;
-  }, [breed, strong]);
   useEffect(
     () => () => {
-      ring.geometry.dispose();
-      ring.material.dispose();
+      built.geometry.dispose();
     },
-    [ring],
+    [built],
   );
-  const radius = Math.max(0.75, cloudRadius(breed.diversity) * diversityScale * 0.95);
-  useFrame(({ camera, size }) => {
-    const pixel = (2 * Math.tan(THREE.MathUtils.degToRad((camera as THREE.PerspectiveCamera).fov / 2))) / size.height;
-    ring.scale.setScalar(Math.max(radius, RING_MIN * pixel * camera.position.distanceTo(ring.position)));
-  });
-  return <primitive object={ring} position={breedPosition(breed, antiquityScale)} />;
-}
 
-const NAME_STYLE = {
-  selezionata: { size: 20, priority: 10, pinned: true, opacity: 1, reach: null },
-  puntata: { size: 17, priority: 9, pinned: true, opacity: 1, reach: null },
-  collegata: { size: 14.5, priority: 8, pinned: true, opacity: 0.9, reach: null },
-  vicina: { size: 13, priority: 1, pinned: false, opacity: 0.85, reach: NAME_REACH },
-} as const;
+  useEffect(
+    () => () => {
+      material.dispose();
+    },
+    [material],
+  );
 
-function BreedLabel({ index, level }: { index: number; level: keyof typeof NAME_STYLE }) {
-  const lang = useLang();
-  const antiquityScale = useCanis((state) => state.antiquityScale);
-  const diversityScale = useCanis((state) => state.diversityScale);
-  const breed = BREEDS[index]!;
+  if (built.empty) return null;
+
   return (
-    <ScreenLabel
-      text={breedText(breed, lang).name}
-      color={level === "selezionata" || level === "puntata" ? "#ffffff" : "#e2ded5"}
-      position={breedPosition(breed, antiquityScale)}
-      clearance={cloudRadius(breed.diversity) * diversityScale * 0.95}
-      {...NAME_STYLE[level]}
+    <mesh
+      position={built.center}
+      geometry={built.geometry}
+      material={material}
+      visible={visible && opacity > 0.004}
+      renderOrder={0}
     />
   );
 }
 
-function Markers() {
-  const selected = useCanis((state) => state.selected);
-  const hovered = useCanis((state) => state.hovered);
-  const groups = useCanis((state) => state.groups);
-  const hideOthers = useCanis((state) => state.hideOthers);
-  const linkMode = useCanis((state) => state.linkMode);
-  const ancient = useCanis((state) => state.ancient);
-  const names = connected({ selected, ancient, groups, hideOthers, linkMode });
-  if (hovered != null && hovered !== selected && !names.includes(hovered)) names.push(hovered);
+function AncestralShells() {
+  const show = useCanis((s) => s.showAncestralShells);
+  const baseOpacity = useCanis((s) => s.ancestralOpacity);
+  const diversityScale = useCanis((s) => s.diversityScale);
+  const scope = useCanis((s) => s.datasetScope);
+  const categories = useCanis((s) => s.categories);
+  const colorScheme = useCanis((s) => s.colorScheme);
+  const groupFilter = useCanis((s) => s.groupFilter);
+  const selected = useCanis((s) => s.selected);
+  const hovered = useCanis((s) => s.hovered);
+
+  const selectedPop = selected != null ? TAXA[selected]?.popolazione_ancestrale ?? null : null;
+  const hoveredPop = hovered != null ? TAXA[hovered]?.popolazione_ancestrale ?? null : null;
+  const filteredPop = colorScheme === "ancestrale" && groupFilter !== "tutti" ? groupFilter : null;
+  const hasFocus = Boolean(selected != null || selectedPop || filteredPop);
+
+  // Calcola quali popolazioni hanno almeno 1 membro visibile nelle categorie e scope attuali (Fix M8)
+  const popHasVisibleMember = useMemo(() => {
+    const active = new Set<string>();
+    for (const id of POPOLAZIONI_ANCESTRALI_ORDER) {
+      const pop = POPOLAZIONI_ANCESTRALI[id];
+      if (!pop) continue;
+      for (const tid of pop.taxa_associati) {
+        const idx = TAXON_INDEX[tid];
+        const t = idx !== undefined ? TAXA[idx] : undefined;
+        if (t && taxonInScope(t, scope) && categories[t.categoria]) {
+          active.add(id);
+          break;
+        }
+      }
+    }
+    return active;
+  }, [scope, categories]);
+
   return (
     <group>
-      {names.map((index) => (
-        <group key={index}>
-          <Marker index={index} strong={false} />
-          <BreedLabel index={index} level={index === hovered ? "puntata" : "collegata"} />
-        </group>
+      {POPOLAZIONI_ANCESTRALI_ORDER.map((id) => {
+        const isFocused = id === selectedPop || id === filteredPop;
+        const isHovered = id === hoveredPop && !isFocused;
+        const factor = isFocused
+          ? 0.56
+          : isHovered
+            ? 0.34
+            : colorScheme === "ancestrale"
+              ? hasFocus
+                ? 0.06
+                : 0.24
+              : hasFocus
+                ? 0.04
+                : 0.16;
+        const visible = show && baseOpacity > 0.01 && popHasVisibleMember.has(id);
+        return (
+          <OrganicShellMesh
+            key={id}
+            id={id}
+            scope={scope}
+            visible={visible}
+            opacity={baseOpacity * factor}
+            rimPower={isFocused ? 1.85 : 2.35}
+            diversityScale={diversityScale}
+          />
+        );
+      })}
+    </group>
+  );
+}
+
+function groupCentroid(
+  groupId: string,
+  scheme: ColorScheme,
+  filters: FilterState,
+): [number, number, number] | null {
+  let x = 0;
+  let y = 0;
+  let z = 0;
+  let n = 0;
+  for (const t of TAXA) {
+    const id = taxonGroupId(t, scheme);
+    if (id !== groupId || t.categoria === "paleogenomico") continue; // questi hanno già il loro nome
+    if (!taxonVisible(t, filters)) continue;
+    x += t.x;
+    y += t.y;
+    z += t.z;
+    n += 1;
+  }
+  if (n === 0) return null;
+  return [x / n, y / n + 4.0, z / n];
+}
+
+function GroupLabels() {
+  const show = useCanis((s) => s.showCladeLabels);
+  const selected = useCanis((s) => s.selected);
+  const scope = useCanis((s) => s.datasetScope);
+  const colorScheme = useCanis((s) => s.colorScheme);
+  const groupFilter = useCanis((s) => s.groupFilter);
+  const query = useCanis((s) => s.query);
+  const categories = useCanis((s) => s.categories);
+  const activeEpochFilter = useCanis((s) => s.activeEpochFilter);
+  const activeMilestoneId = useCanis((s) => s.activeMilestoneId);
+  const functionFilter = useCanis((s) => s.functionFilter);
+  const allFunctions = useCanis((s) => s.allFunctions);
+  const functionTime = useCanis((s) => s.functionTime);
+  const onlyDocumented = useCanis((s) => s.onlyDocumented);
+  const lang = useCanis((s) => s.lang);
+  const busy = useCanis((s) => s.muttOpen || s.selectedGhostId != null);
+
+  const items = useMemo(() => {
+    if (!show) return [];
+    const milestone = activeMilestoneId
+      ? TAPPE.find((t) => t.id === activeMilestoneId)
+      : undefined;
+    const filters: FilterState = {
+      functions: functionFilter,
+      allFunctions,
+      functionTime,
+      onlyDocumented,
+      scope,
+      colorScheme,
+      groupFilter,
+      query,
+      categories,
+      epochFilter: activeEpochFilter,
+      milestoneTaxa: milestone ? new Set(milestone.taxa_correlati) : null,
+    };
+    const order: readonly string[] =
+      colorScheme === "gruppi"
+        ? GRUPPI_ORDER
+        : colorScheme === "dutrow"
+        ? LIGNAGGI_DUTROW_ORDER
+        : colorScheme === "parker"
+          ? CLADI_PARKER_ORDER
+          : POPOLAZIONI_ANCESTRALI_ORDER;
+    const out: { id: string; label: string; color: string; pos: [number, number, number] }[] = [];
+    for (const id of order) {
+      const pos = groupCentroid(id, colorScheme, filters);
+      if (!pos) continue;
+      const meta =
+        colorScheme === "gruppi"
+          ? { nome: lang === "en" ? GRUPPI[id]!.nome_en : GRUPPI[id]!.nome, color: GRUPPI[id]!.color }
+          : colorScheme === "dutrow"
+          ? LIGNAGGI_DUTROW[id] && { nome: tr(LIGNAGGI_DUTROW[id]!.nome, lang), color: LIGNAGGI_DUTROW[id]!.color }
+          : colorScheme === "parker"
+            ? CLADI_PARKER[id] && { nome: tr(CLADI_PARKER[id]!.nome, lang), color: CLADI_PARKER[id]!.color }
+            : POPOLAZIONI_ANCESTRALI[id] && { nome: tr(POPOLAZIONI_ANCESTRALI[id]!.nome, lang), color: POPOLAZIONI_ANCESTRALI[id]!.color };
+      if (!meta) continue;
+      const shortLabel =
+        colorScheme === "ancestrale" && meta.nome.length > 34
+          ? `${meta.nome.slice(0, 32).trim()}…`
+          : meta.nome;
+      out.push({ id, label: shortLabel, color: meta.color, pos });
+    }
+    return out;
+  }, [show, scope, colorScheme, groupFilter, query, categories, activeEpochFilter, activeMilestoneId, functionFilter, allFunctions, functionTime, onlyDocumented, lang]);
+
+  if (!show || selected != null || busy) return null;
+
+  return (
+    <group>
+      {items.map((item) => (
+<ScreenLabel key={`${colorScheme}-${item.id}`} text={item.label} color={item.color} position={item.pos} size={13} priority={0.6} opacity={0.92} />
       ))}
-      {selected != null ? (
-        <group key={`selected-${selected}`}>
-          <Marker index={selected} strong />
-          <BreedLabel index={selected} level="selezionata" />
-        </group>
+    </group>
+  );
+}
+
+function Marker({
+  index,
+  kind,
+}: {
+  index: number;
+  kind: "selected" | "compared" | "hovered";
+}) {
+  const diversityScale = useCanis((s) => s.diversityScale);
+  const scheme = useCanis((s) => s.colorScheme);
+  const categories = useCanis((s) => s.categories);
+  const scope = useCanis((s) => s.datasetScope);
+  const taxon = TAXA[index];
+  if (!taxon || !taxonInScope(taxon, scope) || !categories[taxon.categoria]) return null;
+  const isPaleo = taxon.categoria === "paleogenomico";
+  const [x, y, z] = taxonPosition(taxon);
+  const radius = Math.max(0.9, cloudRadius(taxon.diversity, isPaleo) * diversityScale * 0.98);
+  const color = kind === "compared" ? "#7ce2d4" : taxonColor(taxon, scheme);
+
+  return (
+    <group position={[x, y, z]}>
+      <mesh rotation={[Math.PI / 2, 0, 0]}>
+        <torusGeometry
+          args={[radius, kind === "selected" ? 0.06 : kind === "compared" ? 0.045 : 0.025, 10, 64]}
+        />
+        <meshBasicMaterial
+          color={color}
+          transparent
+          opacity={kind === "selected" ? 0.96 : kind === "compared" ? 0.85 : 0.48}
+        />
+      </mesh>
+      {kind !== "hovered" ? (
+        <mesh>
+          <torusGeometry args={[radius * 1.06, 0.032, 8, 64]} />
+          <meshBasicMaterial
+            color={kind === "compared" ? "#7ce2d4" : "#f3f1ec"}
+            transparent
+            opacity={kind === "selected" ? 0.48 : 0.36}
+          />
+        </mesh>
       ) : null}
     </group>
   );
 }
 
-function Grid() {
-  const ref = useRef<THREE.GridHelper>(null);
-  useLayoutEffect(() => {
-    const material = ref.current?.material;
-    const list = Array.isArray(material) ? material : material ? [material] : [];
-    for (const entry of list) {
-      entry.transparent = true;
-      entry.opacity = 0.28;
-      entry.depthWrite = false;
-    }
-  }, []);
-  useFrame((_, delta) => {
-    const goal = useCanis.getState().selected == null ? 0.28 : 0.1;
-    const material = ref.current?.material as THREE.Material | undefined;
-    if (material) material.opacity += (goal - material.opacity) * (1 - Math.exp(-Math.min(delta, 0.05) * 8));
-  });
-  return <gridHelper ref={ref} args={[FIELD_HALF * 2, (FIELD_HALF * 2) / 5, "#3c4352", "#242833"]} position={[0, 1.35, 0]} />;
+function Markers() {
+  const selected = useCanis((s) => s.selected);
+  const compared = useCanis((s) => s.compared);
+  const hovered = useCanis((s) => s.hovered);
+  return (
+    <group>
+      {selected != null ? <Marker index={selected} kind="selected" /> : null}
+      {compared
+        .filter((idx) => idx !== selected)
+        .map((idx) => (
+          <Marker key={`cmp-${idx}`} index={idx} kind="compared" />
+        ))}
+      {hovered != null && hovered !== selected && !compared.includes(hovered) ? (
+        <Marker index={hovered} kind="hovered" />
+      ) : null}
+    </group>
+  );
+}
+
+function projectTaxonToScreen(
+  index: number,
+  camera: THREE.PerspectiveCamera,
+  width: number,
+  height: number,
+  scratchVec: THREE.Vector3,
+): ProjectedPoint | null {
+  const taxon = TAXA[index];
+  return taxon ? projectPoint([taxon.x, taxon.y, taxon.z], index, camera, width, height, scratchVec) : null;
+}
+
+function projectPoint(pos: readonly [number, number, number], index: number, camera: THREE.PerspectiveCamera, width: number, height: number, scratchVec: THREE.Vector3): ProjectedPoint {
+  scratchVec.set(...pos).project(camera);
+  const inFront = scratchVec.z >= -1 && scratchVec.z <= 1;
+  const sx = (scratchVec.x * 0.5 + 0.5) * width;
+  const sy = (-scratchVec.y * 0.5 + 0.5) * height;
+  const insideViewport = inFront && sx >= 0 && sx <= width && sy >= 0 && sy <= height;
+  return { index, x: sx, y: sy, inFront, insideViewport };
 }
 
 function CameraRig() {
-  const { camera, gl } = useThree();
+  const { camera, gl, size } = useThree();
   const perspective = camera as THREE.PerspectiveCamera;
   const scratch = useRef({
     forward: new THREE.Vector3(),
     right: new THREE.Vector3(),
+    up: new THREE.Vector3(),
+    offset: new THREE.Vector3(),
     desired: new THREE.Vector3(),
     velocity: new THREE.Vector3(),
     target: new THREE.Vector3(INITIAL_VIEW.tx, INITIAL_VIEW.ty, INITIAL_VIEW.tz),
     desiredTarget: new THREE.Vector3(INITIAL_VIEW.tx, INITIAL_VIEW.ty, INITIAL_VIEW.tz),
     flyPos: new THREE.Vector3(),
-    raycaster: new THREE.Raycaster(),
+    qYaw: new THREE.Quaternion(),
+    qPitch: new THREE.Quaternion(),
+    qRoll: new THREE.Quaternion(),
     ndc: new THREE.Vector2(),
+    projVec: new THREE.Vector3(),
   });
-  const theta = useRef(INITIAL_VIEW.theta);
-  const phi = useRef(INITIAL_VIEW.phi);
+
+  const orientation = useRef(presetQuaternion("iso"));
+  const desiredOrientation = useRef(presetQuaternion("iso"));
   const radius = useRef(INITIAL_VIEW.radius);
-  const desiredTheta = useRef(INITIAL_VIEW.theta);
-  const desiredPhi = useRef(INITIAL_VIEW.phi);
   const desiredRadius = useRef(INITIAL_VIEW.radius);
-  const yaw = useRef(0);
-  const pitch = useRef(0);
-  const prevMode = useRef(useCanis.getState().mode);
+  const flyQuat = useRef(new THREE.Quaternion());
+  const prevMode = useRef(useCanis.getState().navMode);
   const seenFocus = useRef(useCanis.getState().focusToken);
-  // null: la prima inquadratura è immediata, senza animazione.
-  const seenHome = useRef<number | null>(null);
-  const seenFrame = useRef(useCanis.getState().frameToken);
-  const skipSync = useRef(false);
+  const seenFrame = useRef(useCanis.getState().frameLinksToken);
+  const seenPast = useRef(useCanis.getState().pastToken);
+  const seenFound = useRef(useCanis.getState().foundToken);
+  const seenMutt = useRef(useCanis.getState().muttToken);
+  const seenHome = useRef(useCanis.getState().homeToken);
+  const seenPreset = useRef(useCanis.getState().presetToken);
   const reduced = useRef(false);
   const pointerInside = useRef(false);
   const dragging = useRef(false);
 
+  // Fix Minor 3: useLayoutEffect per posizionamento iniziale senza snap al primo frame
   useLayoutEffect(() => {
-    placeOrbit(perspective, scratch.current.target, radius.current, phi.current, theta.current);
+    applyQuaternionOrbit(
+      perspective,
+      scratch.current.target,
+      radius.current,
+      orientation.current,
+      scratch.current.offset,
+      scratch.current.up,
+    );
   }, [perspective]);
 
   useEffect(() => {
@@ -766,14 +882,14 @@ function CameraRig() {
         dragging.current = true;
         return;
       }
-      if (useCanis.getState().mode !== "orbit") {
+      if (useCanis.getState().navMode !== "orbit") {
         dragKind = "none";
         moved = false;
         startX = event.clientX;
         startY = event.clientY;
         return;
       }
-      dragKind = event.button === 2 || event.shiftKey ? "pan" : "rotate";
+      dragKind = event.button === 2 || event.altKey ? "pan" : "rotate";
       lastX = event.clientX;
       lastY = event.clientY;
       startX = event.clientX;
@@ -788,11 +904,11 @@ function CameraRig() {
       }
       pointerInside.current = true;
       ndcFrom(event);
-      if (useCanis.getState().mode !== "orbit") return;
+      if (useCanis.getState().navMode !== "orbit") return;
       if (pointers.size >= 2) {
         const pts = [...pointers.values()];
         const dist = Math.hypot(pts[0]!.x - pts[1]!.x, pts[0]!.y - pts[1]!.y);
-        if (pinch > 0) desiredRadius.current = clamp(desiredRadius.current * (pinch / dist), 3, MAX_RADIUS);
+        if (pinch > 0) desiredRadius.current = clamp(desiredRadius.current * (pinch / dist), 5, 240);
         pinch = dist;
         dragging.current = true;
         return;
@@ -800,9 +916,15 @@ function CameraRig() {
       if (dragKind === "rotate") {
         const dx = event.clientX - lastX;
         const dy = event.clientY - lastY;
-        if (Math.hypot(event.clientX - startX, event.clientY - startY) > 5) moved = true;
-        desiredTheta.current -= dx * 0.005;
-        desiredPhi.current = clamp(desiredPhi.current - dy * 0.0045, 0.14, Math.PI - 0.14);
+        if (Math.hypot(event.clientX - startX, event.clientY - startY) > 5) {
+          moved = true;
+          // Fix Minor 1: rimuovi evidenziazione del piano canonico quando si ruota a mano
+          useCanis.getState().clearCameraPreset();
+        }
+        const bag = scratch.current;
+        bag.qYaw.setFromAxisAngle(LOCAL_UP, -dx * 0.0052);
+        bag.qPitch.setFromAxisAngle(LOCAL_RIGHT, -dy * 0.0052);
+        desiredOrientation.current.multiply(bag.qYaw).multiply(bag.qPitch).normalize();
         lastX = event.clientX;
         lastY = event.clientY;
       } else if (dragKind === "pan") {
@@ -811,7 +933,7 @@ function CameraRig() {
         if (Math.hypot(event.clientX - startX, event.clientY - startY) > 5) moved = true;
         perspective.updateMatrixWorld();
         const right = scratch.current.right.setFromMatrixColumn(perspective.matrixWorld, 0);
-        const up = scratch.current.forward.setFromMatrixColumn(perspective.matrixWorld, 1);
+        const up = scratch.current.up.setFromMatrixColumn(perspective.matrixWorld, 1);
         const scale = radius.current * 0.0015;
         scratch.current.desiredTarget.addScaledVector(right, -dx * scale);
         scratch.current.desiredTarget.addScaledVector(up, dy * scale);
@@ -830,21 +952,21 @@ function CameraRig() {
         moved = false;
         if (!wasMoved && Math.hypot(event.clientX - startX, event.clientY - startY) < 6) {
           const snapshot = useCanis.getState();
-          if (snapshot.mode === "fly") {
+          if (snapshot.navMode === "fly") {
             if (document.pointerLockElement !== element) {
               void element.requestPointerLock();
-            } else {
-              snapshot.select(snapshot.hovered, false);
+            } else if (snapshot.hovered != null || snapshot.hoveredPast != null) {
+              choose({ index: snapshot.hovered, past: snapshot.hoveredPast }, event.shiftKey);
             }
           } else {
-            const rect = element.getBoundingClientRect();
-            const ancient = ancientAt(event.clientX - rect.left, event.clientY - rect.top, rect.width, rect.height, perspective, snapshot.antiquityScale, snapshot.selected);
-            const hit = ancient ? null : snapshot.hovered;
-            snapshot.select(hit, false);
-            if (ancient) snapshot.setAncient(ancient);
-            if (hit != null) {
-              const position = breedPosition(BREEDS[hit]!, snapshot.antiquityScale);
-              scratch.current.desiredTarget.set(position[0], position[1], position[2]);
+            // il bersaglio si calcola al momento del clic: un tocco rapido può arrivare prima dell'aggiornamento della scena
+            const box = element.getBoundingClientRect();
+            perspective.updateMatrixWorld();
+            const hit = pickEntry(event.clientX - box.left, event.clientY - box.top, perspective, box.width, box.height);
+            choose(hit, event.shiftKey);
+            if (hit.index != null && !event.shiftKey) {
+              const t = TAXA[hit.index]!;
+              scratch.current.desiredTarget.set(t.x, t.y, t.z);
             }
           }
         }
@@ -853,9 +975,11 @@ function CameraRig() {
 
     const onLook = (event: MouseEvent) => {
       if (document.pointerLockElement !== element) return;
-      if (useCanis.getState().mode !== "fly") return;
-      yaw.current -= event.movementX * 0.0022;
-      pitch.current = clamp(pitch.current - event.movementY * 0.0022, -1.15, 1.15);
+      if (useCanis.getState().navMode !== "fly") return;
+      const bag = scratch.current;
+      bag.qYaw.setFromAxisAngle(LOCAL_UP, -event.movementX * 0.0022);
+      bag.qPitch.setFromAxisAngle(LOCAL_RIGHT, -event.movementY * 0.0022);
+      flyQuat.current.multiply(bag.qYaw).multiply(bag.qPitch).normalize();
     };
 
     const onLeave = () => {
@@ -865,46 +989,55 @@ function CameraRig() {
 
     const onKeyDown = (event: KeyboardEvent) => {
       const typing =
-        (event.target instanceof HTMLInputElement && event.target.type !== "checkbox") ||
+        event.target instanceof HTMLInputElement ||
         event.target instanceof HTMLTextAreaElement ||
         event.target instanceof HTMLSelectElement;
-      // In orbita Spazio aziona il comando a fuoco; in volo serve a salire.
-      const pressing =
-        event.code === "Space" &&
-        useCanis.getState().mode === "orbit" &&
-        event.target instanceof Element &&
-        event.target.closest("button, input") != null;
-      if (!typing && !pressing && (event.code === "Space" || event.code.startsWith("Arrow"))) event.preventDefault();
+      if (!typing && (event.code === "Space" || event.code.startsWith("Arrow"))) event.preventDefault();
       if (typing) return;
       physicalKeys.add(event.code);
       const state = useCanis.getState();
       if (event.code === "Escape") {
         if (state.intro) state.dismissIntro();
         if (document.pointerLockElement) document.exitPointerLock();
-        state.select(null, false);
-        state.setSheet("none");
+        if (state.selected != null || state.selectedGhostId != null || state.muttOpen) {
+          state.select(null, false);
+        } else if (state.compared.length > 0) {
+          // Fix M11: Esc chiude anche il pannello Confronto se aperto
+          state.clearCompare();
+        }
+        state.setMobileSheet("none");
         return;
       }
       if (event.code === "Slash" && !event.repeat) {
         event.preventDefault();
-        document.getElementById("breed-search")?.focus();
+        document.getElementById("taxon-search")?.focus();
       }
       if (event.code === "KeyF" && !event.repeat) state.frameSelected();
+      if (!event.repeat) {
+        if (event.code === "Digit1") state.setCameraPreset("front");
+        else if (event.code === "Digit2") state.setCameraPreset("back");
+        else if (event.code === "Digit3") state.setCameraPreset("right");
+        else if (event.code === "Digit4") state.setCameraPreset("left");
+        else if (event.code === "Digit5") state.setCameraPreset("top");
+        else if (event.code === "Digit6") state.setCameraPreset("bottom");
+        else if (event.code === "Digit0") state.home();
+      }
     };
 
-    const onKeyUp = (event: KeyboardEvent) => {
-      physicalKeys.delete(event.code);
-    };
-
+    const onKeyUp = (event: KeyboardEvent) => physicalKeys.delete(event.code);
     const onBlur = () => physicalKeys.clear();
     const onHide = () => {
       if (document.hidden) physicalKeys.clear();
     };
     const onWheel = (event: WheelEvent) => {
-      if (useCanis.getState().mode !== "orbit") return;
+      if (useCanis.getState().navMode !== "orbit") return;
       event.preventDefault();
       const unit = event.deltaMode === 1 ? 16 : event.deltaMode === 2 ? 120 : 1;
-      desiredRadius.current = clamp(desiredRadius.current * Math.exp(event.deltaY * unit * 0.00105), 3, MAX_RADIUS);
+      desiredRadius.current = clamp(
+        desiredRadius.current * Math.exp(event.deltaY * unit * 0.00105),
+        5,
+        240,
+      );
     };
     const onContext = (event: Event) => event.preventDefault();
 
@@ -921,29 +1054,20 @@ function CameraRig() {
     window.addEventListener("blur", onBlur);
     document.addEventListener("visibilitychange", onHide);
 
+    // Fix M5: ripristina QA probe per test automatici (?qa=1 o DEV)
     const qa =
       import.meta.env.DEV || new URLSearchParams(window.location.search).get("qa") === "1";
     if (qa) {
       const probe: ControlsProbe = {
-        getYaw: () => yaw.current,
-        getPitch: () => pitch.current,
         getSpeed: () => scratch.current.velocity.length(),
         getPos: () => ({
-          x: scratch.current.flyPos.x,
-          y: scratch.current.flyPos.y,
-          z: scratch.current.flyPos.z,
+          x: perspective.position.x,
+          y: perspective.position.y,
+          z: perspective.position.z,
         }),
         setKeys: (codes) => setInjectedKeys(codes),
-        setMode: (mode) => useCanis.getState().setMode(mode),
-        getMode: () => useCanis.getState().mode,
-        setPose: (nextYaw, nextPitch, x, y, z) => {
-          yaw.current = nextYaw;
-          pitch.current = nextPitch;
-          scratch.current.flyPos.set(x, y, z);
-          scratch.current.velocity.set(0, 0, 0);
-          skipSync.current = true;
-          useCanis.getState().setMode("fly");
-        },
+        setMode: (mode) => useCanis.getState().setNavMode(mode),
+        getMode: () => useCanis.getState().navMode,
       };
       window.__controlsTest = probe;
     }
@@ -967,90 +1091,153 @@ function CameraRig() {
     };
   }, [gl, perspective]);
 
+  // Il centro della scena sta al centro dello spazio libero fra i pannelli, non sotto di loro.
+  const free = useRef({ tick: 0, x: 0, y: 0, goalX: 0, goalY: 0, zoom: 1, narrow: 1, fit: 0, home: INITIAL_VIEW.radius });
+  const fitted = () => clamp(free.current.fit * free.current.narrow, 14, 240);
+  /** Inquadra da questa distanza, più lontano se lo spazio libero fra i pannelli è più stretto che alto. */
+  const fit = (distance: number) => { free.current.fit = distance; desiredRadius.current = fitted(); };
+  const centre = () => {
+    const f = free.current;
+    if (f.tick++ % 15 === 0) {
+      const edge = (selector: string) => {
+        const r = document.querySelector(selector)?.getBoundingClientRect();
+        return r && r.width > 0 && r.height > 0 ? r : null;
+      };
+      if (window.innerWidth >= 900) {
+        const left = edge(".panel-atlas")?.right ?? 0;
+        const right = edge(".timeline-rail")?.left ?? size.width;
+        f.goalX = size.width / 2 - (left + right) / 2;
+        // la vista generale deve stare fra i pannelli
+        f.zoom = clamp((size.height * INITIAL_VIEW.aspect) / Math.max(right - left, 200), 1, 1.7);
+        // la scheda che si apre stringe lo spazio: l'inquadratura si allarga, se nessuno l'ha toccata
+        const held = f.fit > 0 && desiredRadius.current === fitted();
+        f.narrow = clamp(size.height / Math.max(right - left, 200), 1, 2.5);
+        if (held) desiredRadius.current = fitted();
+        f.goalY = 0;
+      } else {
+        f.narrow = 1;
+        f.goalX = 0;
+        f.zoom = clamp((size.height * INITIAL_VIEW.aspect) / Math.max(size.width, 200), 1, 2.5);
+        const sheet = edge(".panel-dossier.is-open");
+        f.goalY = sheet ? size.height / 2 - (sheet.top + 60) / 2 : 0;
+      }
+    }
+    f.x += (f.goalX - f.x) * 0.12;
+    f.y += (f.goalY - f.y) * 0.12;
+    // nella vista generale, finché nessuno la tocca, lo spazio resta intero fra i pannelli anche quando questi compaiono o cambiano
+    if (desiredRadius.current === f.home && f.home !== INITIAL_VIEW.radius * f.zoom) desiredRadius.current = f.home = INITIAL_VIEW.radius * f.zoom;
+    if (f.tick === 1) radius.current = desiredRadius.current = f.home = INITIAL_VIEW.radius * f.zoom;
+    perspective.setViewOffset(size.width, size.height, f.x, f.y, size.width, size.height);
+  };
+
   useFrame((_, delta) => {
+    centre();
     const dt = Math.min(delta, 0.05);
     const state = useCanis.getState();
     const bag = scratch.current;
 
-    if (state.mode !== prevMode.current) {
-      if (state.mode === "fly") {
-        if (skipSync.current) skipSync.current = false;
-        else {
-          bag.flyPos.copy(perspective.position);
-          perspective.getWorldDirection(bag.forward);
-          pitch.current = Math.asin(clamp(bag.forward.y, -1, 1));
-          const cp = Math.cos(pitch.current) || 1e-4;
-          yaw.current = Math.atan2(-bag.forward.x / cp, -bag.forward.z / cp);
-          bag.velocity.set(0, 0, 0);
-        }
+    if (state.navMode !== prevMode.current) {
+      if (state.navMode === "fly") {
+        bag.flyPos.copy(perspective.position);
+        flyQuat.current.copy(perspective.quaternion);
+        bag.velocity.set(0, 0, 0);
         if (document.pointerLockElement && document.pointerLockElement !== gl.domElement) {
           document.exitPointerLock();
         }
       } else {
         perspective.getWorldDirection(bag.forward);
-        bag.desiredTarget.copy(perspective.position).addScaledVector(bag.forward, 18);
+        bag.desiredTarget.copy(perspective.position).addScaledVector(bag.forward, 24);
         bag.target.copy(bag.desiredTarget);
-        const distance = Math.max(3, perspective.position.distanceTo(bag.target));
+        const distance = Math.max(5, perspective.position.distanceTo(bag.target));
         radius.current = distance;
         desiredRadius.current = distance;
-        phi.current = Math.acos(clamp((perspective.position.y - bag.target.y) / distance, -1, 1));
-        desiredPhi.current = phi.current;
-        theta.current = Math.atan2(perspective.position.x - bag.target.x, perspective.position.z - bag.target.z);
-        desiredTheta.current = theta.current;
+        orientation.current.copy(perspective.quaternion);
+        desiredOrientation.current.copy(perspective.quaternion);
         if (document.pointerLockElement === gl.domElement) document.exitPointerLock();
       }
-      prevMode.current = state.mode;
+      prevMode.current = state.navMode;
     }
 
-    const frameBreeds = (indices: readonly number[]) => {
-      if (indices.length === 0) return;
-      const points = indices.map((index) => new THREE.Vector3(...breedPosition(BREEDS[index]!, state.antiquityScale)));
-      const ancestor = ancestorFramePoint(indices, state.antiquityScale);
-      if (ancestor) points.push(new THREE.Vector3(...ancestor));
-      const open = state.ancient ? MARKS.get(state.ancient) : undefined;
-      if (open) points.push(markPoint(open, open.high, state.antiquityScale));
-      const view = frameView(points, desiredPhi.current, desiredTheta.current, perspective, freeSpan(gl.domElement));
-      bag.desiredTarget.copy(view.target);
-      desiredRadius.current = clamp(view.radius, 12, MAX_RADIUS);
-    };
-
     if (state.homeToken !== seenHome.current) {
-      const first = seenHome.current === null;
       seenHome.current = state.homeToken;
-      desiredPhi.current = INITIAL_VIEW.phi;
-      desiredTheta.current = INITIAL_VIEW.theta;
-      frameBreeds(ALL_BREEDS);
-      if (first) {
-        bag.target.copy(bag.desiredTarget);
-        radius.current = desiredRadius.current;
+      bag.desiredTarget.set(INITIAL_VIEW.tx, INITIAL_VIEW.ty, INITIAL_VIEW.tz);
+      desiredRadius.current = free.current.home = INITIAL_VIEW.radius * free.current.zoom;
+      desiredOrientation.current.copy(presetQuaternion("iso"));
+    }
+
+    if (state.presetToken !== seenPreset.current) {
+      seenPreset.current = state.presetToken;
+      bag.desiredTarget.set(0, 0, 0);
+      desiredRadius.current = 114;
+      desiredOrientation.current.copy(presetQuaternion(state.cameraPreset ?? "iso"));
+    }
+
+    if (state.frameLinksToken !== seenFrame.current) {
+      seenFrame.current = state.frameLinksToken;
+      if (state.selected != null) {
+        const group = [state.selected, ...linkedTaxa(state.selected).map((l) => l.index)].map((i) => TAXA[i]!);
+        const mean = (k: "x" | "y" | "z") => group.reduce((s, t) => s + t[k], 0) / group.length;
+        const c = { x: mean("x"), y: mean("y"), z: mean("z") };
+        const far = Math.max(...group.map((t) => Math.hypot(t.x - c.x, t.y - c.y, t.z - c.z)));
+        bag.desiredTarget.set(c.x, c.y, c.z);
+        fit(far * 2.8 + 10);
+      }
+    }
+
+    // una popolazione del passato o un meticcio: si inquadrano insieme alle razze a cui sono legati
+    const frame = (points: (readonly [number, number, number])[], wider = 1) => {
+      const c = [0, 1, 2].map((d) => points.reduce((s, p) => s + p[d]!, 0) / points.length);
+      const far = Math.max(...points.map((p) => Math.hypot(p[0] - c[0]!, p[1] - c[1]!, p[2] - c[2]!)));
+      bag.desiredTarget.set(c[0]!, c[1]!, c[2]!);
+      // sul telefono la scheda copre metà schermo: si guarda da più lontano
+      fit(Math.max((far * 2.6 + 16) * wider * (window.innerWidth < 900 ? 1.7 : 1), 26));
+    };
+    // scelta per funzione: si inquadrano i cani trovati, lasciando fuori i pochi più lontani
+    if (state.foundToken !== seenFound.current) {
+      seenFound.current = state.foundToken;
+      const filters = getFilterState();
+      const found = state.functionFilter ? TAXA.filter((t) => taxonVisible(t, filters)) : [];
+      if (found.length) {
+        const middle = (k: "x" | "y" | "z") => found.map((t) => t[k]).sort((a, b) => a - b)[Math.floor(found.length / 2)]!;
+        const c = [middle("x"), middle("y"), middle("z")] as const;
+        const far = found.map((t) => Math.hypot(t.x - c[0], t.y - c[1], t.z - c[2])).sort((a, b) => a - b)[Math.floor((found.length - 1) * 0.9)]!;
+        bag.desiredTarget.set(...c);
+        desiredRadius.current = clamp((far * 2.2 + 14) * (window.innerWidth < 900 ? 1.5 : 1), 30, 170);
+      }
+    }
+    if (state.pastToken !== seenPast.current) {
+      seenPast.current = state.pastToken;
+      const past = activePast(state)[0]?.entity;
+      if (past) frame([past.pos, ...relatedPast(past.id).map((r) => r.entity.pos), ...[...past.children.map((c) => c.index), ...casesOf(past.id)].map((i): [number, number, number] => [TAXA[i]!.x, TAXA[i]!.y, TAXA[i]!.z])]);
+    }
+    if (state.muttOpen && state.muttToken !== seenMutt.current) {
+      const at = crossPosition(state.muttA, state.muttB, shareOfA(state.muttSteps));
+      if (at) {
+        seenMutt.current = state.muttToken;
+        frame([at, ...[state.muttA, state.muttB].map((id): [number, number, number] => { const t = TAXA[TAXON_INDEX[id]!]!; return [t.x, t.y, t.z]; })]);
       }
     }
 
     if (state.focusToken !== seenFocus.current) {
       seenFocus.current = state.focusToken;
       if (state.selected != null) {
-        const breed = BREEDS[state.selected];
-        if (breed) {
-          const position = breedPosition(breed, state.antiquityScale);
-          bag.desiredTarget.set(position[0], position[1], position[2]);
-          desiredRadius.current = clamp(7.5 + cloudRadius(breed.diversity) * state.diversityScale * 3.5, 6, 34);
+        const taxon = TAXA[state.selected];
+        const ties = taxon && taxon.scientific_coords.kind !== "calculated" ? linkedTaxa(state.selected).map((l) => TAXA[l.index]!) : [];
+        // una voce fuori dalla mappa comune si inquadra insieme alle voci a cui è legato, così si vede dove arrivano le linee
+        if (taxon && ties.length) frame([taxon, ...ties].map((t): [number, number, number] => [t.x, t.y, t.z]), 1.45);
+        else if (taxon) {
+          bag.desiredTarget.set(taxon.x, taxon.y, taxon.z);
+          const r = cloudRadius(taxon.diversity, taxon.categoria === "paleogenomico");
+          desiredRadius.current = clamp(12 + r * state.diversityScale * 4.5, 9, 44);
         }
       }
     }
 
-    if (state.frameToken !== seenFrame.current) {
-      seenFrame.current = state.frameToken;
-      frameBreeds(state.frameSet);
-    }
+    if (state.navMode === "fly") {
+      bag.forward.set(0, 0, -1).applyQuaternion(flyQuat.current);
+      bag.right.set(1, 0, 0).applyQuaternion(flyQuat.current);
+      bag.up.set(0, 1, 0).applyQuaternion(flyQuat.current);
 
-    if (state.mode === "fly") {
-      const cp = Math.cos(pitch.current);
-      const sp = Math.sin(pitch.current);
-      const sy = Math.sin(yaw.current);
-      const cy = Math.cos(yaw.current);
-      // yaw 0 looks down -Z; +yaw turns the nose toward -X (left on screen).
-      bag.forward.set(-sy * cp, sp, -cy * cp);
-      bag.right.set(cy, 0, -sy);
       let forwardAmt = 0;
       let strafeAmt = 0;
       let liftAmt = 0;
@@ -1070,135 +1257,179 @@ function CameraRig() {
       forwardAmt = clamp(forwardAmt, -1, 1);
       strafeAmt = clamp(strafeAmt, -1, 1);
       liftAmt = clamp(liftAmt, -1, 1);
-      const cruise = boost ? 42 : 16;
+      const cruise = boost ? 48 : 20;
       bag.desired.set(0, 0, 0);
       bag.desired.addScaledVector(bag.forward, forwardAmt * cruise);
       bag.desired.addScaledVector(bag.right, strafeAmt * cruise);
-      bag.desired.y += liftAmt * cruise;
+      bag.desired.addScaledVector(bag.up, liftAmt * cruise);
       const blend = 1 - Math.exp(-dt * 5);
       bag.velocity.lerp(bag.desired, blend);
       bag.flyPos.addScaledVector(bag.velocity, dt);
-      bag.flyPos.x = clamp(bag.flyPos.x, -170, 170);
-      bag.flyPos.y = clamp(bag.flyPos.y, 0.4, ANTIQUITY_BASE + ANTIQUITY_SPAN + 46);
-      bag.flyPos.z = clamp(bag.flyPos.z, -170, 170);
+      bag.flyPos.x = clamp(bag.flyPos.x, -180, 180);
+      bag.flyPos.y = clamp(bag.flyPos.y, -180, 180);
+      bag.flyPos.z = clamp(bag.flyPos.z, -180, 180);
       perspective.position.copy(bag.flyPos);
-      bag.target.copy(bag.flyPos).add(bag.forward);
-      perspective.up.set(0, 1, 0);
-      perspective.lookAt(bag.target);
+      perspective.quaternion.copy(flyQuat.current);
       elementCursor(gl.domElement, "crosshair");
     } else {
       perspective.updateMatrixWorld();
-      const right = bag.right.setFromMatrixColumn(perspective.matrixWorld, 0);
-      right.y = 0;
-      if (right.lengthSq() > 1e-6) right.normalize();
-      perspective.getWorldDirection(bag.forward);
-      bag.forward.y = 0;
-      if (bag.forward.lengthSq() > 1e-6) bag.forward.normalize();
+      const right = bag.right.setFromMatrixColumn(perspective.matrixWorld, 0).normalize();
+      const up = bag.up.setFromMatrixColumn(perspective.matrixWorld, 1).normalize();
+      const forward = bag.forward.setFromMatrixColumn(perspective.matrixWorld, 2).negate().normalize();
+
       let panX = 0;
       let panZ = 0;
+      let panY = 0;
       if (hasKey("KeyD")) panX += 1;
       if (hasKey("KeyA")) panX -= 1;
       if (hasKey("KeyW")) panZ += 1;
       if (hasKey("KeyS")) panZ -= 1;
-      const pan = radius.current * 0.32 * dt;
+      if (hasKey("Space")) panY += 1;
+      if (hasKey("KeyC")) panY -= 1;
+      const pan = radius.current * 0.34 * dt;
       bag.desiredTarget.addScaledVector(right, panX * pan);
-      bag.desiredTarget.addScaledVector(bag.forward, panZ * pan);
-      if (hasKey("ArrowLeft")) desiredTheta.current += 0.75 * dt;
-      if (hasKey("ArrowRight")) desiredTheta.current -= 0.75 * dt;
-      if (hasKey("ArrowUp")) desiredPhi.current = clamp(desiredPhi.current - 0.55 * dt, 0.14, Math.PI - 0.14);
-      if (hasKey("ArrowDown")) desiredPhi.current = clamp(desiredPhi.current + 0.55 * dt, 0.14, Math.PI - 0.14);
-      if (hasKey("KeyQ")) desiredRadius.current = clamp(desiredRadius.current * Math.exp(-dt * 0.85), 3, MAX_RADIUS);
-      if (hasKey("KeyE")) desiredRadius.current = clamp(desiredRadius.current * Math.exp(dt * 0.85), 3, MAX_RADIUS);
+      bag.desiredTarget.addScaledVector(forward, panZ * pan);
+      bag.desiredTarget.addScaledVector(up, panY * pan);
+
+      let yawStep = 0;
+      let pitchStep = 0;
+      let rollStep = 0;
+      if (hasKey("ArrowLeft")) yawStep += 0.9 * dt;
+      if (hasKey("ArrowRight")) yawStep -= 0.9 * dt;
+      if (hasKey("ArrowUp")) pitchStep += 0.85 * dt;
+      if (hasKey("ArrowDown")) pitchStep -= 0.85 * dt;
+      if (hasKey("KeyZ")) rollStep += 0.9 * dt;
+      if (hasKey("KeyX")) rollStep -= 0.9 * dt;
+
+      // Fix Minor 2: turntable intro attorno all'asse Y mondiale (niente precessione)
       if (state.intro && !dragging.current && !reduced.current && panX === 0 && panZ === 0) {
-        desiredTheta.current += dt * 0.045;
+        bag.qYaw.setFromAxisAngle(WORLD_UP, dt * 0.045);
+        desiredOrientation.current.premultiply(bag.qYaw).normalize();
       }
+      if (yawStep !== 0 || pitchStep !== 0 || rollStep !== 0) {
+        state.clearCameraPreset();
+        if (yawStep !== 0) {
+          bag.qYaw.setFromAxisAngle(LOCAL_UP, yawStep);
+          desiredOrientation.current.multiply(bag.qYaw);
+        }
+        if (pitchStep !== 0) {
+          bag.qPitch.setFromAxisAngle(LOCAL_RIGHT, pitchStep);
+          desiredOrientation.current.multiply(bag.qPitch);
+        }
+        if (rollStep !== 0) {
+          bag.qRoll.setFromAxisAngle(LOCAL_BACK, rollStep);
+          desiredOrientation.current.multiply(bag.qRoll);
+        }
+        desiredOrientation.current.normalize();
+      }
+
+      if (hasKey("KeyQ")) desiredRadius.current = clamp(desiredRadius.current * Math.exp(-dt * 0.85), 5, 240);
+      if (hasKey("KeyE")) desiredRadius.current = clamp(desiredRadius.current * Math.exp(dt * 0.85), 5, 240);
+
       bag.desiredTarget.x = clamp(bag.desiredTarget.x, -140, 140);
-      bag.desiredTarget.y = clamp(bag.desiredTarget.y, 0, ANTIQUITY_BASE + ANTIQUITY_SPAN + 24);
+      bag.desiredTarget.y = clamp(bag.desiredTarget.y, -140, 140);
       bag.desiredTarget.z = clamp(bag.desiredTarget.z, -140, 140);
-      const damp = 1 - Math.exp(-dt * (reduced.current ? 14 : 5.5));
-      theta.current += angleDelta(desiredTheta.current, theta.current) * damp;
-      phi.current += (desiredPhi.current - phi.current) * damp;
+
+      const damp = 1 - Math.exp(-dt * (reduced.current ? 16 : 6.2));
+      orientation.current.slerp(desiredOrientation.current, damp);
       radius.current += (desiredRadius.current - radius.current) * damp;
       bag.target.lerp(bag.desiredTarget, damp);
-      placeOrbit(perspective, bag.target, radius.current, phi.current, theta.current);
-      elementCursor(gl.domElement, state.hovered != null ? "pointer" : dragging.current ? "grabbing" : "grab");
+
+      applyQuaternionOrbit(
+        perspective,
+        bag.target,
+        radius.current,
+        orientation.current,
+        bag.offset,
+        bag.up,
+      );
+      elementCursor(
+        gl.domElement,
+        state.hovered != null || state.hoveredPast != null ? "pointer" : dragging.current ? "grabbing" : "grab",
+      );
     }
 
     const locked = document.pointerLockElement === gl.domElement;
     if (locked) bag.ndc.set(0, 0);
     if (locked || pointerInside.current) {
-      bag.raycaster.setFromCamera(bag.ndc, perspective);
-      const targets = reachable(state);
-      const hit = hitBreed(bag.raycaster.ray, state.antiquityScale, state.diversityScale, (index) =>
-        !targets.has(index),
-      );
-      if (hit !== state.hovered) state.setHovered(hit);
+      perspective.updateMatrixWorld();
+      const hit = pickEntry((bag.ndc.x * 0.5 + 0.5) * size.width, (0.5 - bag.ndc.y * 0.5) * size.height, perspective, size.width, size.height);
+      if (hit.index !== state.hovered || hit.past !== state.hoveredPast) state.setHovered(hit.index, hit.past);
     }
+
+    perspective.updateMatrixWorld();
+    const selProj =
+      state.selected != null
+        ? projectTaxonToScreen(state.selected, perspective, size.width, size.height, bag.projVec)
+        : null;
+    const hovProj =
+      state.hovered != null && state.hovered !== state.selected
+        ? projectTaxonToScreen(state.hovered, perspective, size.width, size.height, bag.projVec)
+        : null;
+    publishProjection({
+      width: size.width,
+      height: size.height,
+      selected: selProj,
+      hovered: hovProj,
+      past: Object.fromEntries(activePast(state).map(({ entity }) => [entity.id, projectPoint(entity.pos, -1, perspective, size.width, size.height, bag.projVec)])),
+    });
   });
 
   return null;
 }
 
-/** Fascia orizzontale non coperta dai pannelli laterali: centro (−1…1) e larghezza (0…1) sul canvas. */
-function freeSpan(canvas: HTMLElement): { center: number; width: number } {
-  const stage = canvas.getBoundingClientRect();
-  let left = stage.left;
-  let right = stage.right;
-  for (const panel of document.querySelectorAll(".panel-atlas, .panel-dossier, .ancient-card")) {
-    const rect = panel.getBoundingClientRect();
-    // Assente o a tutta larghezza (foglio sul telefono): non è una colonna laterale.
-    if (rect.width === 0 || rect.width > stage.width * 0.6) continue;
-    if (rect.left + rect.width / 2 < stage.left + stage.width / 2) left = Math.max(left, rect.right);
-    else right = Math.min(right, rect.left);
-  }
-  if (right - left < stage.width * 0.2) return { center: 0, width: 1 };
-  // Mezza etichetta per lato, senza togliere più di un terzo dello spazio.
-  const inset = Math.min(56, (right - left) / 6);
-  left += inset;
-  right -= inset;
-  return {
-    center: (left + right - stage.left - stage.right) / stage.width,
-    width: (right - left) / stage.width,
-  };
-}
-
-/** Bersaglio e distanza con cui tutti i punti cadono nella fascia libera, senza cambiare angolo di vista. */
-function frameView(
-  points: THREE.Vector3[],
-  phi: number,
-  theta: number,
-  camera: THREE.PerspectiveCamera,
-  free: { center: number; width: number },
-): { target: THREE.Vector3; radius: number } {
-  // Margine per le nubi e le etichette, in unità del campo.
-  const pad = 6;
-  const back = new THREE.Vector3(
-    Math.sin(phi) * Math.sin(theta),
-    Math.cos(phi),
-    Math.sin(phi) * Math.cos(theta),
-  );
-  const right = new THREE.Vector3(Math.cos(theta), 0, -Math.sin(theta));
-  const up = new THREE.Vector3().crossVectors(back, right);
-  const box = new THREE.Box3().setFromPoints(
-    points.map((point) => new THREE.Vector3(point.dot(right), point.dot(up), point.dot(back))),
-  );
-  const middle = box.getCenter(new THREE.Vector3());
-  const half = box.getSize(new THREE.Vector3()).multiplyScalar(0.5);
-  const tanY = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-  const tanX = tanY * camera.aspect;
-  // half.z: i punti più vicini alla camera sono quelli che occupano più schermo.
-  const radius = half.z + Math.max((half.x + pad) / (tanX * free.width), (half.y + pad) / (tanY * 0.8));
-  // Il centro va spostato di lato quanto basta per cadere fra i pannelli.
-  const shift = free.center * tanX * radius;
-  const target = new THREE.Vector3()
-    .addScaledVector(right, middle.x - shift)
-    .addScaledVector(up, middle.y)
-    .addScaledVector(back, middle.z);
-  return { target, radius };
-}
-
 function elementCursor(element: HTMLElement, cursor: string): void {
   if (element.style.cursor !== cursor) element.style.cursor = cursor;
+}
+
+/**
+ * Indicatore visivo per distinguere coordinate calcolate da coordinate interpolate / grafiche (Flusso 2 §4).
+ * Disegna un contorno tratteggiato attorno ai taxa non calcolati quando sono visibili nello scope esteso.
+ */
+function NonCalculatedMarkers() {
+  const scope = useCanis((s) => s.datasetScope);
+  const categories = useCanis((s) => s.categories);
+  const busy = useCanis((s) => s.selected != null || s.selectedGhostId != null || s.muttOpen);
+
+  const ringGeometry = useMemo(() => {
+    const pts: number[] = [], rings: number[][] = [[], []];
+    const segs = 12;
+    for (const t of TAXA) {
+      if (t.scientific_coords.kind === "calculated" || t.categoria === "paleogenomico" || isMeasuredApart(t)) continue;
+      if (!taxonInScope(t, scope) || !categories[t.categoria]) continue;
+      const r = t.scientific_coords.kind === "interpolated" ? 1.55 : 1.25;
+      // tre anelli incrociati: il tratteggio si vede da ogni lato, non solo dall'alto
+      // estremi dei trattini: metà cerchio se stimato, un quarto (puntini) se solo grafico
+      const dots = t.graphical_coords.posto === "grafica", n = dots ? 48 : segs * 2;
+      for (let i = 0; i < n; i++) {
+        if (dots && i % 4 > 1) continue;
+        const a = (i / n) * Math.PI * 2, c = Math.cos(a) * r, d = Math.sin(a) * r;
+        pts.push(t.x + c, t.y, t.z + d);
+        rings[0]!.push(t.x + c, t.y + d, t.z);
+        rings[1]!.push(t.x, t.y + c, t.z + d);
+      }
+    }
+    for (const ring of rings) pts.push(...ring);
+    const buf = new THREE.BufferGeometry();
+    buf.setAttribute("position", new THREE.Float32BufferAttribute(pts, 3));
+    return buf;
+  }, [scope, categories]);
+
+  useEffect(() => () => ringGeometry.dispose(), [ringGeometry]);
+
+  if (scope === "plink-170") return null;
+
+  return (
+    <lineSegments geometry={ringGeometry} renderOrder={3}>
+      <lineBasicMaterial color="#e0b870" transparent opacity={busy ? 0.12 : 0.72} depthWrite={false} />
+    </lineSegments>
+  );
+}
+
+function SelectionLayer() {
+  const categories = useCanis((s) => s.categories);
+  const scope = useCanis((s) => s.datasetScope);
+  return <SelectionFocus shown={(i) => taxonInScope(TAXA[i]!, scope) && categories[TAXA[i]!.categoria]} />;
 }
 
 function Scene() {
@@ -1206,18 +1437,18 @@ function Scene() {
     <>
       <color attach="background" args={["#090a0c"]} />
       <CameraRig />
-      <Grid />
+      <PhylogeneticReference />
+      <AncestralShells />
+      <PastLayer />
+      <PrehistoricLayer />
+      <MuttMarker />
+      <NonCalculatedMarkers />
       <Links />
+      <CompareLinks />
       <Particles />
-      <AntiquityAxis />
-      <Ancestors />
-      <AncientTypes />
-      <Descent />
-      <EarlierThanEvidence />
-      <CladeLabels />
-      <NearbyNames />
+      <GroupLabels />
       <Markers />
-      <LabelLayout />
+      <SelectionLayer />
     </>
   );
 }
@@ -1233,14 +1464,9 @@ export function Field() {
   );
   return (
     <Canvas
-      camera={{ position: [x, y, z], fov: 48, near: 0.08, far: 1200 }}
-      dpr={[1, 1.6]}
-      gl={{ antialias: true, alpha: false, powerPreference: "high-performance" }}
-      style={{ width: "100%", height: "100%", touchAction: "none" }}
-      onCreated={({ gl: renderer }) => {
-        renderer.toneMapping = THREE.NoToneMapping;
-        renderer.setClearColor("#090a0c", 1);
-      }}
+      dpr={[1, 2]}
+      camera={{ fov: 46, near: 0.25, far: 620, position: [x, y, z] }}
+      gl={{ antialias: true, powerPreference: "high-performance" }}
     >
       <Scene />
     </Canvas>

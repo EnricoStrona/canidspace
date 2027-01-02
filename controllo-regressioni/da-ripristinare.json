@@ -1,0 +1,16 @@
+[
+ {"cosa":"collegata:lupo-arabo","nota":"Nel prototipo aveva una linea tratteggiata con i cani di villaggio africani e una con il cane di Pınarbaşı. Da valutare sugli studi.","filone":"genetica"},
+ {"cosa":"collegata:lupo-tibetano","nota":"Nel prototipo aveva una linea tratteggiata con il Mastino tibetano. Da valutare sugli studi.","filone":"genetica"},
+ {"cosa":"collegata:lupo-indiano","nota":"Nel prototipo aveva solo linee del vecchio spazio, calcolate male. Servono legami nuovi retti da uno studio.","filone":"genetica"},
+ {"cosa":"collegata:lupo-artico","nota":"Come il lupo indiano.","filone":"genetica"},
+ {"cosa":"collegata:lupo-messicano","nota":"Come il lupo indiano.","filone":"genetica"},
+ {"cosa":"collegata:lupo-orientale","nota":"Come il lupo indiano.","filone":"genetica"},
+ {"cosa":"collegata:sciacallo-dorato","nota":"Come il lupo indiano.","filone":"genetica"},
+ {"cosa":"comando:scheda: elenco dei legami con il loro stato","nota":"Nella 1.16 la scheda elencava tutti i legami con scritto confermato, da uno studio o non confermato. Quando torna, aggiungerlo a comandi.json.","filone":"software"},
+ {"cosa":"comando:spiegazione delle linee piene e tratteggiate nello spazio","nota":"Nella 1.16 stava sotto i comandi dei legami. Quando torna, aggiungerla a comandi.json.","filone":"software"},
+ {"cosa":"inizio:ngsd","nota":"Era fra i punti di partenza della 1.16.","filone":"software"},
+ {"cosa":"inizio:basenji","nota":"Era fra i punti di partenza della 1.16.","filone":"software"},
+ {"cosa":"inizio:lundehund","nota":"Era fra i punti di partenza della 1.16.","filone":"software"},
+ {"cosa":"inizio:pastore-oropa","nota":"Era fra i punti di partenza della 1.16.","filone":"software"},
+ {"cosa":"inizio:cirneco","nota":"Era fra i punti di partenza della 1.16.","filone":"software"}
+]

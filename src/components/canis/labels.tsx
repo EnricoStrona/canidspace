@@ -27,6 +27,10 @@ type Label = {
   rows: number;
   slot: number;
   shift: number | null;
+  /** Se non c'è posto accanto, il nome si allontana e una linea sottile lo tiene unito al suo punto. */
+  leader: boolean;
+  color: string;
+  side: number;
 };
 
 const labels = new Set<Label>();
@@ -76,6 +80,7 @@ export function ScreenLabel({
   anchor = "below",
   clearance = 0,
   reach = null,
+  leader = false,
 }: {
   text: string | readonly string[];
   color: string;
@@ -87,6 +92,7 @@ export function ScreenLabel({
   anchor?: Anchor;
   clearance?: number;
   reach?: number | null;
+  leader?: boolean;
 }) {
   const key = typeof text === "string" ? text : text.join("\n");
   const map = useMemo(() => drawText(key.split("\n"), color), [key, color]);
@@ -97,7 +103,7 @@ export function ScreenLabel({
   useEffect(() => {
     if (!sprite.current) return;
     const { width, height } = map.image as HTMLCanvasElement;
-    entry.current = Object.assign(entry.current ?? { slot: 0, shift: null }, {
+    entry.current = Object.assign(entry.current ?? { slot: 0, shift: null, side: 0 }, {
       sprite: sprite.current,
       anchor,
       size,
@@ -106,11 +112,13 @@ export function ScreenLabel({
       opacity,
       clearance,
       reach,
+      leader,
+      color,
       aspect: width / height,
       rows: height / FONT,
     });
     labels.add(entry.current);
-  }, [map, anchor, size, priority, pinned, opacity, clearance, reach]);
+  }, [map, anchor, size, priority, pinned, opacity, clearance, reach, leader, color]);
 
   useEffect(
     () => () => {
@@ -134,12 +142,27 @@ function overlaps(a: Box, b: Box): boolean {
 
 /** Posti da provare, in righe: il proprio, poi via via più lontani. */
 const SLOTS = [0, 1, -1, 2, -2, 3];
+/** Posti per i nomi con la linea: [di lato in larghezze del nome, in righe], dal più vicino al più lontano. */
+const AROUND: readonly (readonly [number, number])[] = [-1.3, -0.65, 0, 0.65, 1.3]
+  .flatMap((x) => [-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 7].map((y) => [x, y] as const))
+  .sort((a, b) => Math.hypot(a[0] * 4, a[1]) - Math.hypot(b[0] * 4, b[1]));
+const MAX_LEADERS = 24;
 
 /** Da montare dopo la camera e tutte le scritte: ogni quadro assegna a ciascuna un posto libero. */
 export function LabelLayout() {
   const camera = useThree((state) => state.camera) as THREE.PerspectiveCamera;
-  const bag = useRef({ world: new THREE.Vector3(), view: new THREE.Vector3() });
+  const bag = useRef({ world: new THREE.Vector3(), view: new THREE.Vector3(), tint: new THREE.Color() });
   const calm = useRef(false);
+  const dates = useRef<{ tick: number; boxes: Box[] }>({ tick: 0, boxes: [] });
+  const lines = useMemo(() => {
+    const geometry = new THREE.BufferGeometry();
+    for (const name of ["position", "color"]) geometry.setAttribute(name, new THREE.BufferAttribute(new Float32Array(MAX_LEADERS * 6), 3).setUsage(THREE.DynamicDrawUsage));
+    const object = new THREE.LineSegments(geometry, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, opacity: 0.6, depthWrite: false, depthTest: false }));
+    object.frustumCulled = false;
+    object.renderOrder = 4;
+    return object;
+  }, []);
+  useEffect(() => () => { lines.geometry.dispose(); (lines.material as THREE.Material).dispose(); }, [lines]);
 
   useEffect(() => {
     const media = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -151,13 +174,23 @@ export function LabelLayout() {
     return () => media.removeEventListener("change", apply);
   }, []);
 
-  useFrame(({ size }, delta) => {
+  useFrame(({ size, gl }, delta) => {
     const ease = calm.current ? 1 : 1 - Math.exp(-Math.min(delta, 0.05) * 10);
-    const { world, view } = bag.current;
+    const { world, view, tint } = bag.current;
     camera.updateMatrixWorld();
     // Pixel occupati da un'unità del campo a distanza 1.
     const focal = size.height / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
-    const taken: Box[] = [];
+    // le date accanto alla banda del tempo occupano già il loro posto: i nomi le evitano
+    if (dates.current.tick++ % 15 === 0) {
+      const area = gl.domElement.getBoundingClientRect();
+      dates.current.boxes = [...document.querySelectorAll(".annotation-svg rect")].map((e) => e.getBoundingClientRect()).filter((r) => r.width > 0)
+        .map((r) => ({ x: r.left - area.left + r.width / 2, y: r.top - area.top + r.height / 2, halfX: r.width / 2 + 2, halfY: r.height / 2 + 2 }));
+    }
+    const shiftX = camera.view?.offsetX ?? 0, shiftY = camera.view?.offsetY ?? 0;
+    const taken: Box[] = dates.current.boxes.map((b) => ({ ...b, x: b.x + shiftX, y: b.y + shiftY }));
+    const narrow = size.width < 600;
+    const ends = lines.geometry.getAttribute("position") as THREE.BufferAttribute, tints = lines.geometry.getAttribute("color") as THREE.BufferAttribute;
+    let drawn = 0;
 
     for (const label of [...labels].sort((a, b) => b.priority - a.priority)) {
       const { sprite } = label;
@@ -170,14 +203,16 @@ export function LabelLayout() {
 
       // Da 1,2 volte (molto vicino) a 0,95 (tutto il campo), senza scatti.
       const near = 1 - THREE.MathUtils.smoothstep(Math.log(Math.max(depth, 1)), Math.log(10), Math.log(220));
-      const font = label.size * (0.95 + 0.25 * near);
+      const font = label.size * (0.95 + 0.25 * near) * (narrow ? 0.76 : 1);
       const height = font * label.rows;
       const width = height * label.aspect;
       // Accanto alla nube, ma senza uscire dallo schermo quando la nube lo riempie.
       const gap = Math.min((label.clearance / Math.max(depth, 0.1)) * focal, size.height * 0.3) + height / 2 + 2;
 
+      // sul telefono un nome vicino al bordo rientra, invece di restare tagliato
+      const inset = narrow && label.anchor !== "right" && x > 0 && x < size.width ? THREE.MathUtils.clamp(x, width / 2 + 4, Math.max(size.width - width / 2 - 4, width / 2 + 4)) - x : 0;
       const box: Box = {
-        x: label.anchor === "right" ? x + width / 2 + 6 : x,
+        x: label.anchor === "right" ? x + width / 2 + 6 : x + inset,
         y,
         halfX: width / 2 + 3,
         halfY: height / 2 - 2,
@@ -187,8 +222,22 @@ export function LabelLayout() {
         box.y = y + rest + slot * (height - 2);
         return !taken.some((other) => overlaps(box, other));
       };
-      let shown = inView;
-      if (inView) {
+      // con la linea il nome può andare anche di lato
+      const around = (slot: number, room = 0) => {
+        const [sx, sy] = AROUND[slot]!;
+        const probe = { ...box, x: box.x + sx * width, y: y + rest + sy * (height - 2), halfX: box.halfX + room, halfY: box.halfY + room };
+        return taken.some((other) => overlaps(probe, other)) ? null : probe;
+      };
+      let shown = inView, side = 0, line = false;
+      if (inView && label.leader) {
+        // resta dov'è finché può; torna accanto al suo punto appena c'è spazio in abbondanza
+        const slot = around(0, 6) ? 0 : around(label.slot) ? label.slot : AROUND.findIndex((_, k) => around(k));
+        label.slot = Math.max(slot, 0); // se è tutto pieno il nome si vede lo stesso
+        side = AROUND[label.slot]![0] * width;
+        line = label.slot !== 0;
+        const spot = around(label.slot);
+        if (spot) taken.push(spot);
+      } else if (inView) {
         // Solo i nomi in primo piano cambiano riga; prima si riprova quella attuale.
         const choices = label.pinned ? [label.slot, ...SLOTS] : [0];
         const slot = choices.find(place);
@@ -208,12 +257,26 @@ export function LabelLayout() {
       material.opacity += (goal - material.opacity) * ease;
       if (Math.abs(goal - material.opacity) < 0.004) material.opacity = goal;
       sprite.visible = depth > camera.near && material.opacity > 0.01;
-      const shift = rest + label.slot * (height - 2);
+      const shift = rest + (label.leader ? AROUND[label.slot]![1] : label.slot) * (height - 2);
+      label.side = label.shift === null ? side : label.side + (side - label.side) * ease;
       label.shift = label.shift === null ? shift : label.shift + (shift - label.shift) * ease;
       sprite.scale.set(width / focal, height / focal, 1);
-      sprite.center.set(label.anchor === "right" ? -6 / width : 0.5, 0.5 + label.shift / height);
+      sprite.center.set(label.anchor === "right" ? -6 / width : 0.5 - (inset + label.side) / width, 0.5 + label.shift / height);
+      if (line && sprite.visible && drawn < MAX_LEADERS) {
+        // dal punto al bordo più vicino della scritta
+        const px = inset + label.side, py = label.shift;
+        const ex = THREE.MathUtils.clamp(0, px - width / 2, px + width / 2), ey = py > 0 ? Math.max(py - height / 2 + 3, 0) : Math.min(py + height / 2 - 3, 0);
+        tint.set(label.color).multiplyScalar(material.opacity);
+        ends.setXYZ(drawn * 2, world.x, world.y, world.z);
+        view.set(view.x + (ex * depth) / focal, view.y - (ey * depth) / focal, view.z).applyMatrix4(camera.matrixWorld);
+        ends.setXYZ(drawn * 2 + 1, view.x, view.y, view.z);
+        for (const k of [0, 1]) tints.setXYZ(drawn * 2 + k, tint.r, tint.g, tint.b);
+        drawn++;
+      }
     }
+    lines.geometry.setDrawRange(0, drawn * 2);
+    ends.needsUpdate = tints.needsUpdate = true;
   });
 
-  return null;
+  return <primitive object={lines} />;
 }

@@ -1,0 +1,208 @@
+{
+ "nota": "Nomi brevi delle funzioni e gruppi usati nell'interfaccia. Le definizioni complete sono in ricerca/flusso3-storia/06-vocabolario-funzioni-canine.json.",
+ "funzioni": {
+  "caccia-pista-olfattiva": {
+   "it": "Seguire la pista (segugi)",
+   "en": "Trailing game by scent"
+  },
+  "caccia-traccia-sangue": {
+   "it": "Trovare la selvaggina ferita",
+   "en": "Tracking wounded game"
+  },
+  "caccia-vista-coursing": {
+   "it": "Inseguire a vista (levrieri)",
+   "en": "Chasing by sight"
+  },
+  "caccia-ferma": {
+   "it": "Ferma",
+   "en": "Pointing and setting"
+  },
+  "caccia-cerca-scovo": {
+   "it": "Cerca e scovo",
+   "en": "Flushing game"
+  },
+  "caccia-riporto-acquatico": {
+   "it": "Riporto dall'acqua",
+   "en": "Retrieving from water"
+  },
+  "caccia-riporto-terrestre": {
+   "it": "Riporto a terra",
+   "en": "Retrieving on land"
+  },
+  "caccia-tana": {
+   "it": "Caccia in tana",
+   "en": "Working underground"
+  },
+  "caccia-albero-latrato": {
+   "it": "Segnalare la preda abbaiando",
+   "en": "Treeing and baying"
+  },
+  "caccia-presa-grossa": {
+   "it": "Presa della grossa selvaggina",
+   "en": "Catching big game"
+  },
+  "cond-ovini-caprini": {
+   "it": "Conduzione di pecore e capre",
+   "en": "Herding sheep and goats"
+  },
+  "cond-bovini-droving": {
+   "it": "Conduzione di bovini",
+   "en": "Driving cattle"
+  },
+  "cond-renne": {
+   "it": "Conduzione di renne",
+   "en": "Herding reindeer"
+  },
+  "guard-gregge-antipredatore": {
+   "it": "Guardiania del bestiame",
+   "en": "Guarding livestock"
+  },
+  "guardia-proprieta-insediamenti": {
+   "it": "Guardia di case e cascine",
+   "en": "Guarding homes and farms"
+  },
+  "scorta-carrozze-carovane": {
+   "it": "Scorta di carrozze e barche",
+   "en": "Escorting carriages and barges"
+  },
+  "allarme-deterrenza-acustica": {
+   "it": "Dare l'allarme",
+   "en": "Raising the alarm"
+  },
+  "difesa-personale-polizia-militare": {
+   "it": "Polizia, esercito, difesa",
+   "en": "Police, army, protection"
+  },
+  "trazione-slitta": {
+   "it": "Traino della slitta",
+   "en": "Pulling sleds"
+  },
+  "trazione-carretto-soma": {
+   "it": "Traino di carretti",
+   "en": "Pulling carts"
+  },
+  "soccorso-alpino-valanghe": {
+   "it": "Soccorso in montagna",
+   "en": "Mountain rescue"
+  },
+  "soccorso-acquatico": {
+   "it": "Soccorso in acqua",
+   "en": "Water rescue"
+  },
+  "assistenza-guida-terapia": {
+   "it": "Guida e assistenza",
+   "en": "Guide and assistance"
+  },
+  "controllo-nocivi-ratting": {
+   "it": "Caccia ai topi",
+   "en": "Killing rats and mice"
+  },
+  "rilevamento-tartufi": {
+   "it": "Ricerca del tartufo",
+   "en": "Truffle hunting"
+  },
+  "rilevamento-sostanze-forense": {
+   "it": "Ricerca di sostanze",
+   "en": "Scent detection"
+  },
+  "pesca-assistenza-reti": {
+   "it": "Aiuto ai pescatori",
+   "en": "Helping fishermen"
+  },
+  "compagnia-cortigiana-storica": {
+   "it": "Compagnia a corte",
+   "en": "Court companion"
+  },
+  "compagnia-familiare-moderna": {
+   "it": "Cane di famiglia",
+   "en": "Family dog"
+  },
+  "esposizione-conformazione": {
+   "it": "Mostre di bellezza",
+   "en": "Dog shows"
+  },
+  "combattimento-arena-baiting": {
+   "it": "Combattimenti del passato",
+   "en": "Past fighting and baiting"
+  },
+  "corse-cinodromo-sport": {
+   "it": "Corse e sport",
+   "en": "Racing and sports"
+  },
+  "spettacolo-circo": {
+   "it": "Circo e spettacolo",
+   "en": "Circus and shows"
+  },
+  "rituale-funerario-alimentare": {
+   "it": "Riti e usi alimentari antichi",
+   "en": "Ancient rites and food use"
+  },
+  "commensale-villaggio-libero": {
+   "it": "Vita libera nei villaggi",
+   "en": "Free life in villages"
+  },
+  "predatore-selvatico-naturale": {
+   "it": "Predatore selvatico",
+   "en": "Wild predator"
+  }
+ },
+ "gruppi": [
+  {
+   "id": "caccia",
+   "it": "Caccia",
+   "en": "Hunting",
+   "macro": [
+    "caccia"
+   ]
+  },
+  {
+   "id": "bestiame",
+   "it": "Bestiame",
+   "en": "Livestock",
+   "macro": [
+    "conduzione-bestiame",
+    "guardiania-bestiame"
+   ]
+  },
+  {
+   "id": "guardia",
+   "it": "Guardia e difesa",
+   "en": "Guarding and protection",
+   "macro": [
+    "guardia-proprieta",
+    "deterrenza",
+    "difesa-militare-polizia"
+   ]
+  },
+  {
+   "id": "aiuto",
+   "it": "Lavoro e aiuto",
+   "en": "Work and help",
+   "macro": [
+    "trazione-trasporto",
+    "ricerca-recupero-soccorso",
+    "controllo-nocivi",
+    "rilevamento-olfattivo",
+    "acqua-pesca"
+   ]
+  },
+  {
+   "id": "compagnia",
+   "it": "Compagnia e mostre",
+   "en": "Company and shows",
+   "macro": [
+    "compagnia-esposizione"
+   ]
+  },
+  {
+   "id": "altro",
+   "it": "Altri usi",
+   "en": "Other uses",
+   "macro": [
+    "combattimento-spettacolo",
+    "rituale-cerimoniale",
+    "ecologia-libera"
+   ]
+  }
+ ]
+}

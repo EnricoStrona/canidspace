@@ -1,0 +1,1810 @@
+{
+  "schema_version": "1.0",
+  "aggiornato_il": "2027-01-01",
+  "descrizione": "Registro unificato delle fonti scientifiche, storiche e archivistiche del progetto CANIS. Pensato per consentire a chi lavora al progetto di risalire con precisione alle fonti primarie (locali e remote) e ai dati estratti.",
+  "convenzioni_stato": {
+    "locale": "PDF e/o testo gia presenti nel workspace (vedi percorso_locale).",
+    "remoto": "Fonte scientifica non scaricata in locale; recuperabile via DOI / Open Access / repository.",
+    "fonte-storica-remota": "Trattato storico, corpus giuridico o fonte iconografica non salvata in locale; recuperabile via edizione digitale o testo critico.",
+    "da-integrare": "Riferimento parziale o privo di URL primario (es. rimandi di una sintesi scritta con un'IA); va confermato su fonte primaria prima di entrare nel dataset definitivo."
+  },
+  "fonti": [
+    {
+      "id": "talenti-2018",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "locale",
+      "percorso_locale": [
+        "consegna/studi/01-Talenti-2018-Ecology_and_Evolution.pdf",
+        "consegna/studi/01-Talenti-2018-TESTO.txt",
+        "consegna/studi/02-Sommario-italiano-Talenti-2018.pdf",
+        "consegna/studi/02-Sommario-italiano-Talenti-2018-TESTO.txt"
+      ],
+      "titolo": "Studies of modern Italian dog populations reveal multiple patterns for domestic breed evolution",
+      "autori": "Andrea Talenti, Dayna L. Dreger, Stefano Frattini, Michele Polli, Stefano Marelli, Alexander C. Harris, Luigi Liotta, Riccardo Cocco, Andrew N. Hogan, Daniele Bigi, Romolo Caniglia, Heidi G. Parker, Giulio Pagnacco, Elaine A. Ostrander, Paola Crepaldi",
+      "anno": 2018,
+      "sede": "Ecology and Evolution, 8(5):2911-2925",
+      "doi": "10.1002/ece3.3842",
+      "url_doi": "https://doi.org/10.1002/ece3.3842",
+      "url_diretto": "https://onlinelibrary.wiley.com/doi/10.1002/ece3.3842",
+      "provenienza_workspace": [
+        "consegna/studi/",
+        "consegna/studi/FONTI-ESTERNE.md",
+        "versione-1.16/src/data/breeds.ts"
+      ],
+      "dati_chiave": [
+        "142.840 SNP su 23 popolazioni canine italiane + lupi appenninici (n=7) e cani canori della Nuova Guinea (n=5).",
+        "Tabella 2: valori di consanguineita F e classificazione Breed / Variety / Not / Insuff. per 22+ popolazioni italiane.",
+        "Pastore d'Oropa: F=0.043 ma classificato 'Breed' (LnH, aplotipi, clustering monofiletico).",
+        "Lupo Italiano: F=0.478 (massimo dello studio), affiancato al Pastore Tedesco, nessuna condivisione aplotipica significativa con i 7 lupi appenninici.",
+        "Guardiani peninsulari lungo i tratturi (Maremmano nodo centrale -> Mannara, Sila); Cane Fonnese sardo isolato dai tratturi con legame verso Pastore Tedesco.",
+        "Cirneco dell'Etna con Faraone/Ibicenco (stacco ~1950); Levriero Meridionale con Sloughi/Azawakh.",
+        "Segugio Italiano Pelo Forte e Pelo Raso geneticamente una sola razza; stock agrario continentale condiviso tra Pastore Tedesco e pastori italiani (1859-1867)."
+      ],
+      "istruzioni_recupero": "Gia presente integralmente in locale (PDF + TXT inglese e sommario italiano)."
+    },
+    {
+      "id": "crepaldi-lupo-italiano-2018",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "locale",
+      "percorso_locale": [
+        "consegna/studi/03-Gestione-genetica-Lupo-Italiano-2018.pdf",
+        "consegna/studi/03-Gestione-genetica-Lupo-Italiano-2018-TESTO.txt",
+        "consegna/studi/04-Lupo-Italiano-Ecology-and-Evolution-Crepaldi.pdf",
+        "consegna/studi/04-Lupo-Italiano-Ecology-and-Evolution-Crepaldi-TESTO.txt"
+      ],
+      "titolo": "Gestione genetica del Lupo Italiano e sintesi Crepaldi / Ecology and Evolution (2018)",
+      "autori": "Paola Crepaldi et al.",
+      "anno": 2018,
+      "sede": "Documenti tecnici/divulgativi su Talenti et al. 2018",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "consegna/studi/"
+      ],
+      "dati_chiave": [
+        "Approfondimento sulla gestione genetica del Lupo Italiano e sull'alta consanguineita della popolazione."
+      ],
+      "istruzioni_recupero": "Gia presente integralmente in locale (PDF + TXT)."
+    },
+    {
+      "id": "parker-2017",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genomic Analyses Reveal the Influence of Geographic Origin, Migration, and Hybridization on Modern Dog Breed Development",
+      "autori": "Heidi G. Parker, Dayna L. Dreger, Maud Rimbault, Brian W. Davis, Alexandra B. Mullen, Gretchen Carpintero-Ramirez, Elaine A. Ostrander",
+      "anno": 2017,
+      "sede": "Cell Reports, 19(4):697-708",
+      "doi": "10.1016/j.celrep.2017.03.079",
+      "url_doi": "https://doi.org/10.1016/j.celrep.2017.03.079",
+      "url_diretto": "https://www.cell.com/cell-reports/fulltext/S2211-1247(17)30456-4",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md",
+        "versione-1.16/src/data/breeds.ts"
+      ],
+      "dati_chiave": [
+        "1.346 cani di 161 razze analizzati su pannello SNP: identifica 23 cladi filogenetici principali e rete di condivisione aplotipica.",
+        "Base attuale (ma finora tradotta manualmente in 2D) dei cladi delle razze moderne in CANIS."
+      ],
+      "istruzioni_recupero": "Open access su Cell Reports e PMC (PMC5492993). PRIORITARIO scaricare il paper e le tabelle supplementari (albero Newick / matrice IBS o aplotipi per 161 razze) per la futura disposizione 3D."
+    },
+    {
+      "id": "dutrow-2022",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Domestic dog lineages reveal genetic drivers of behavioral diversification",
+      "autori": "Emily V. Dutrow, James A. Serpell, Elaine A. Ostrander",
+      "anno": 2022,
+      "sede": "Cell, 185(25):4737-4755.e18",
+      "doi": "10.1016/j.cell.2022.11.003",
+      "url_doi": "https://doi.org/10.1016/j.cell.2022.11.003",
+      "url_diretto": "https://www.cell.com/cell/fulltext/S0092-8674(22)01379-4",
+      "provenienza_workspace": [
+        "ricerca/ (integrazione suggerita per asse filogenetico 3D)"
+      ],
+      "dati_chiave": [
+        "Analisi genomica di >4.000 canidi domestici, semi-ferali e selvatici: individua 10 grandi lignaggi genetici funzionali e driver regolatori comportamentali.",
+        "Complementare a Parker 2017 per strutturare i macro-rami della filogenesi 3D."
+      ],
+      "istruzioni_recupero": "Disponibile via DOI su Cell / PMC. Utile scaricare tabelle supplementari dei 10 lignaggi per validare i macro-cladi."
+    },
+    {
+      "id": "larson-2026",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genomic history of early dogs in Europe",
+      "autori": "Anders Bergstrom, Verena J. Schuenemann, Johannes Krause, Pontus Skoglund, Greger Larson et al.",
+      "anno": 2026,
+      "sede": "Nature, 651(8107):986-994 (online 25-26 marzo 2026)",
+      "doi": "10.1038/s41586-026-10112-7",
+      "url_doi": "https://doi.org/10.1038/s41586-026-10112-7",
+      "url_diretto": "https://www.nature.com/articles/s41586-026-10112-7",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "216 resti di canidi preistorici europei analizzati tramite targeted capture genomica.",
+        "Smentisce i presunti 'cani paleolitici' europei di Predmosti, Goyet e Gnirshohle: intrusioni tarde o lupi selvatici (esemplare di Goyet 13.700 BP e genoma interamente da lupo, taming != domesticazione genetica).",
+        "Cane di Kesslerloch (Svizzera, 14.200 BP): gia perdita di ~1/3 di diversita genetica tipica della domesticazione, affinita con cani europei mesolitici/neolitici/moderni ma legame basale con Boncuklu (Anatolia, 11.400 BP).",
+        "I cani pre-neolitici europei condividono il nucleo orientale degli altri cani mondiali (nessuna domesticazione europea indipendente dai lupi locali); i cani mesolitici contribuiscono per ~50% ai cani neolitici ed europei moderni.",
+        "Coincidenza Bonn-Oberkassel con prima attestazione a nord delle Alpi dei cacciatori-raccoglitori di Villabruna (~14 ka).",
+        "Conferma cane mesolitico di Francoforte/Senckenberg (~11.100 BP) e serie europee (Tagerup, Bokeberg, Pitted Ware, Herxheim, Skoteini, Syltholm)."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/s41586-026-10112-7; ResearchGate diretto: https://www.researchgate.net/publication/403135907_Genomic_history_of_early_dogs_in_Europe ; copie Open Access / repository indicate nel notebook: White Rose Research Online e LJMU Research Online."
+    },
+    {
+      "id": "desario-2026",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The dog domestication: new ichnological evidence from the Upper Palaeolithic of the Basura cave (Toirano, NW Italy)",
+      "autori": "Federico De Sario, Marco Avanzini, Isabella Salvador, Marta Zunino, Elisabetta Starnini, Daniele Arobba, Paolo Citton, Fabio Negrino, Ivano Rellini, Marco Romano",
+      "anno": 2026,
+      "sede": "Quaternary Science Reviews (online fine 2025 / fascicolo 2026)",
+      "doi": "10.1016/j.quascirev.2025.109697",
+      "url_doi": "https://doi.org/10.1016/j.quascirev.2025.109697",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S0277379125005013",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Grotta della Basura (Toirano, Liguria), ~14.400 anni fa: 5 esseri umani (2 adulti, 1 adolescente, 2 bambini di ~3 e 6 anni) + 1 cane domestico di ~39 kg e ~69 cm al garrese.",
+        "25 impronte canine analizzate con fotogrammetria e confrontate con ~1.000 orme moderne; sovrapposizione bidirezionale con le impronte umane.",
+        "Piu antica prova diretta di un'attivita complessa svolta insieme da umani e cani (non data l'inizio della domesticazione, gia avvenuta millenni prima)."
+      ],
+      "istruzioni_recupero": "DOI verificato 10.1016/j.quascirev.2025.109697 (ScienceDirect / ResearchGate / repository IRIS-CINECA)."
+    },
+    {
+      "id": "bergstrom-2022",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Grey wolf genomic history reveals a dual ancestry of dogs",
+      "autori": "Anders Bergstrom, David W. G. Stanton, Ulrike H. Taron, Laurent Frantz, Mikkel-Holger S. Sinding, Erik Ersmark, Sabhrina Gita Aninta et al., Pontus Skoglund",
+      "anno": 2022,
+      "sede": "Nature, 607(7918):313-320",
+      "doi": "10.1038/s41586-022-04824-9",
+      "url_doi": "https://doi.org/10.1038/s41586-022-04824-9",
+      "url_diretto": "https://www.nature.com/articles/s41586-022-04824-9",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md",
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "72 genomi di lupi antichi lungo 100.000 anni.",
+        "Modello Dual Ancestry: ceppo primario orientale (condiviso da tutti i cani mondiali) + seconda componente sud-ovest eurasiatica (20-60% in Vicino Oriente/Africa, 5-25% in Europa neolitica e moderna).",
+        "Nessun lupo antico campionato corrisponde esattamente ai progenitori (popolazioni sorgente estinte dopo LGM).",
+        "Turnover demografico dei lupi tra 28 ka e 23 ka; selezione positiva rapida su IFT88 (sviluppo cranio-facciale) tra 40 ka e 30 ka.",
+        "Lupi nordamericani attuali: 80-90% da ondata siberiana post-LGM + 10-20% introgressione da coyote.",
+        "Campioni chiave citati: Tel Hreiz (7.2 ka), Ashkelon (2.3 ka)."
+      ],
+      "istruzioni_recupero": "Open access integrale su PMC (https://pmc.ncbi.nlm.nih.gov/articles/PMC9279150/) e Nature (DOI 10.1038/s41586-022-04824-9), piu repository BORIS / Apollo."
+    },
+    {
+      "id": "bergstrom-2020",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Origins and genetic legacy of prehistoric dogs",
+      "autori": "Anders Bergstrom, Laurent Frantz, Ryan Schmidt, Erik Ersmark, Ophelie Lebrasseur, Linas Girdland-Flink, Audrey T. Lin et al., Pontus Skoglund",
+      "anno": 2020,
+      "sede": "Science, 370(6516):557-564",
+      "doi": "10.1126/science.aba9572",
+      "url_doi": "https://doi.org/10.1126/science.aba9572",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.aba9572",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md",
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "27 genomi di cani antichi: gia a 11.000 anni fa esistevano almeno 5 grandi lignaggi continentali (Levante neolitico, Carelia mesolitica, Baikal mesolitico, America antica A2b, Dingo/NGSD).",
+        "Flusso genico dalle steppe (cultura Srubnaya ~3.8 ka): 51% in cane Ceramica Cordata Germania (~4.7 ka) e 45% in Svezia Bronzo (~3.1 ka); assente in cane italiano di 4.0 ka.",
+        "Veretye (Carelia ~10.9 ka): 2/3 ascendenza europea occidentale + 1/3 siberiana/artica."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.aba9572; disponibile su PMC (PMC7116352) e Science."
+    },
+    {
+      "id": "frantz-2016",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genomic and archaeological evidence suggest a dual origin of domestic dogs",
+      "autori": "Laurent A. F. Frantz, Victoria E. Mullin, Maud Pionnier-Capitan, Ophelie Lebrasseur, Morgane Ollivier, Angela Perri et al., Greger Larson",
+      "anno": 2016,
+      "sede": "Science, 352(6290):1228-1231",
+      "doi": "10.1126/science.aaf3161",
+      "url_doi": "https://doi.org/10.1126/science.aaf3161",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.aaf3161",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Genoma ad alta copertura (28x) del cane neolitico irlandese di Newgrange (~4.800 BP) + 59 mtDNA antichi.",
+        "Scissione Est-Ovest stimata tra 14.000 e 6.400 BP (ipotesi storica poi riformulata dal modello Dual Ancestry di Bergstrom 2022 e Larson 2026).",
+        "Numero di copie AMY2B (digestione amido) in Newgrange gia superiore ai lupi ma inferiore ai cani moderni."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.aaf3161 (HAL / PMC / Science)."
+    },
+    {
+      "id": "feuerborn-2021",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Modern Siberian dog ancestry was shaped by several thousand years of Eurasian-wide trade and human dispersal",
+      "autori": "Tatiana R. Feuerborn, Alberto Carmagnini, Robert J. Losey, Tatiana Nomokonova et al.",
+      "anno": 2021,
+      "sede": "PNAS, 118(39):e2100338118",
+      "doi": "10.1073/pnas.2100338118",
+      "url_doi": "https://doi.org/10.1073/pnas.2100338118",
+      "url_diretto": "https://www.pnas.org/doi/10.1073/pnas.2100338118",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Cane di Zhokhov (~9.500-8.700 BP) e cani del Lago Baikal (~7.400-6.900 BP).",
+        "Reti commerciali eurasiatiche portano ascendenza occidentale nell'Artico siberiano (penisola di Iamal, cani dei Nenets) tra 2.000 e 1.000 anni fa.",
+        "Cane medievale di Bolgar 1 (Tatarstan, ~700 BP / ~1300 d.C.): persistenza ascendenza Vicino Oriente + crescente componente europea."
+      ],
+      "istruzioni_recupero": "Open access su PNAS / PMC tramite DOI 10.1073/pnas.2100338118."
+    },
+    {
+      "id": "hervella-2022",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The domestic dog that lived ~17,000 years ago in the Lower Magdalenian of Erralla site (Basque Country): A radiometric and genetic analysis",
+      "autori": "Montserrat Hervella, Asier San-Juan-No, Alona Aldasoro-Zabala, Koro Mariezkurrena, Jesus Altuna, Conchi de-la-Rua",
+      "anno": 2022,
+      "sede": "Journal of Archaeological Science: Reports, 46:103706",
+      "doi": "10.1016/j.jasrep.2022.103706",
+      "url_doi": "https://doi.org/10.1016/j.jasrep.2022.103706",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S2352409X22003698",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Omero del livello Magdaleniano inferiore della grotta di Erralla (Paesi Baschi), datato direttamente AMS 14C a 17.410-17.096 cal. BP.",
+        "Confermato geneticamente come Canis lupus familiaris (citocromo b e mtDNA): tra i piu antichi cani domestici confermati in Europa occidentale."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.jasrep.2022.103706 (anche ResearchGate pubblicazione 365302499)."
+    },
+    {
+      "id": "janssens-2018",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "A new look at an old dog: Bonn-Oberkassel reconsidered",
+      "autori": "Luc Janssens, Liane Giemsch, Ralf Schmitz, Martin Street, Stefan Van Dongen, Philippe Crombe",
+      "anno": 2018,
+      "sede": "Journal of Archaeological Science, 92:126-138",
+      "doi": "10.1016/j.jas.2018.01.004",
+      "url_doi": "https://doi.org/10.1016/j.jas.2018.01.004",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S0305440318300049",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Analisi osteopatologica del cucciolo di Bonn-Oberkassel (~14.700-14.200 BP): morto a ~27-28 settimane dopo aver superato una grave fase acuta di cimurro a ~19 settimane.",
+        "Sopravvivenza spiegabile solo con cure intensive, nutrimento e protezione termica da parte del gruppo umano: prova di legame emotivo/sociale precoce."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.jas.2018.01.004 (disponibile anche su CORE)."
+    },
+    {
+      "id": "perri-2021-pnas",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Dog domestication and the dual dispersal of people and dogs into the Americas",
+      "autori": "Angela R. Perri, Tatiana R. Feuerborn, Laurent A. F. Frantz, Greger Larson, Ripan S. Malhi, David J. Meltzer, Kelsey E. Witt",
+      "anno": 2021,
+      "sede": "PNAS, 118(6):e2010083118",
+      "doi": "10.1073/pnas.2010083118",
+      "url_doi": "https://doi.org/10.1073/pnas.2010083118",
+      "url_diretto": "https://www.pnas.org/doi/10.1073/pnas.2010083118",
+      "provenienza_workspace": [
+        "Appunti del progetto",
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Colloca il nucleo iniziale della domesticazione nei rifugi glaciali siberiani/eurasiatici orientali attorno a ~23.000 anni fa (LGM).",
+        "Doppia dispersione di umani e cani verso le Americhe (aplogruppo A2b)."
+      ],
+      "istruzioni_recupero": "Open access su PNAS / PMC tramite DOI 10.1073/pnas.2010083118."
+    },
+    {
+      "id": "perri-2021-nature",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Dire wolves were the last of an ancient New World canid lineage",
+      "autori": "Angela R. Perri, Kieren J. Mitchell, Alice Mouton, Sandra Alvarez-Carretero, Ardern Hulme-Beaman, James Haile et al., Laurent A. F. Frantz",
+      "anno": 2021,
+      "sede": "Nature, 591:87-91",
+      "doi": "10.1038/s41586-020-03082-x",
+      "url_doi": "https://doi.org/10.1038/s41586-020-03082-x",
+      "url_diretto": "https://www.nature.com/articles/s41586-020-03082-x",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Aenocyon dirus (lupo terribile, Americhe 125-9.5 ka) si separa dai veri Canina ~5,7 Ma (affinato a ~4,5 Ma con reticolazione 40% Cerdocyonina / 60% Canina in studi successivi).",
+        "Escluso dalle cladi A-D di Canis lupus: caso di convergenza ecomorfologica con C. l. spelaeus, outgroup evolutivo distinto."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/s41586-020-03082-x (Nature / PMC). Sintesi divulgativa del gruppo Laurent Frantz (LMU Monaco): https://www.lmu.de/en/newsroom/news-overview/news/paleogenomics-tracing-tangled-threads-through-time-e8d825bd.html"
+    },
+    {
+      "id": "perri-2016",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "A wolf in dog's clothing: Initial dog domestication and Pleistocene wolf variation",
+      "autori": "Angela R. Perri",
+      "anno": 2016,
+      "sede": "Journal of Archaeological Science, 68:1-4",
+      "doi": "10.1016/j.jas.2016.02.003",
+      "url_doi": "https://doi.org/10.1016/j.jas.2016.02.003",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S0305440316000273",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Critica morfologica dei presunti 'cani paleolitici' (Predmosti, Goyet, Dolni Vestonice): l'accorciamento del muso e l'affollamento dentario rientrano nella variabilita del lupo pleistocenico C. l. spelaeus."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.jas.2016.02.003."
+    },
+    {
+      "id": "marciszak-2023",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "History of Polish Canidae (Carnivora, Mammalia) and Their Biochronological Implications on the Eurasian Background",
+      "autori": "Adrian Marciszak, Wiktoria Gornig, Krzysztof Stefaniak et al.",
+      "anno": 2023,
+      "sede": "Genes (MDPI), 14(3):539",
+      "doi": "10.3390/genes14030539",
+      "url_doi": "https://doi.org/10.3390/genes14030539",
+      "url_diretto": "https://www.mdpi.com/2073-4425/14/3/539",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Sintesi biocronologica eurasiatica: Canis etruscus (2.9-1.5 Ma, 10-15 kg), 'Wolf Event' (~1.8 Ma), Canis arnensis, Lycaon falconeri (2.6-2.5 Ma).",
+        "Canis mosbachensis (1.4-0.4 Ma, 17-18 kg) -> transizione a Canis lupus.",
+        "Canis lupus spelaeus (320-12 ka, 45-65 kg, osteofagia su megafauna e orsi delle caverne)."
+      ],
+      "istruzioni_recupero": "Open access integrale su MDPI e PMC tramite DOI 10.3390/genes14030539."
+    },
+    {
+      "id": "iurino-2022",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "A Middle Pleistocene wolf from central Italy provides insights on the first occurrence of Canis lupus in Europe",
+      "autori": "Dawid A. Iurino, Beniamino Mecozzi, Alessio Iannucci, Angelo Moscarella, Flavia Strani, Fabio Bona, Mario Gaeta, Raffaele Sardella",
+      "anno": 2022,
+      "sede": "Scientific Reports, 12:2882",
+      "doi": "10.1038/s41598-022-06812-5",
+      "url_doi": "https://doi.org/10.1038/s41598-022-06812-5",
+      "url_diretto": "https://www.nature.com/articles/s41598-022-06812-5",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Cranio di Ponte Galeria (Roma, ~406.5 ka): prima attestazione affidabile di Canis lupus in Europa nella transizione da C. mosbachensis (MIS 12-MIS 11)."
+      ],
+      "istruzioni_recupero": "Open access su Scientific Reports / PMC tramite DOI 10.1038/s41598-022-06812-5."
+    },
+    {
+      "id": "lee-2015",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Ancient DNA Analysis of the Oldest Canid Species from the Siberian Arctic and Genetic Contribution to the Domestic Dog",
+      "autori": "Eun Jin Lee, D. Andrew Merriwether, Alexei K. Kasparov, Pavel A. Nikolskiy, Marina V. Sotnikova, Elena Y. Pavlova, Vladimir V. Pitulko",
+      "anno": 2015,
+      "sede": "PLOS ONE, 10(5):e0125759",
+      "doi": "10.1371/journal.pone.0125759",
+      "url_doi": "https://doi.org/10.1371/journal.pone.0125759",
+      "url_diretto": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0125759",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Canis cf. variabilis (360-300 ka) alla radice dell'aplotipo mtDNA siberiano S805 (fiume Yana, 28 ka), a 1 sola mutazione da S902 (Clade A cani domestici e lupi moderni).",
+        "Collega morfologia pre-canina asiatica a Zhokhov, lupo tibetano (C. l. chanco) e lupo giapponese (C. l. hodophilax)."
+      ],
+      "istruzioni_recupero": "Open access su PLOS ONE / PMC tramite DOI 10.1371/journal.pone.0125759."
+    },
+    {
+      "id": "niemann-2021",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Extended survival of Pleistocene Siberian wolves into the early 20th century on the island of Honshu",
+      "autori": "Jonas Niemann, Shyam Gopalakrishnan, Nobuyuki Yamaguchi, Jazmin Ramos-Madrigal, Nathan Wales, M. Thomas P. Gilbert, Mikkel-Holger S. Sinding",
+      "anno": 2021,
+      "sede": "iScience, 24(1):101904",
+      "doi": "10.1016/j.isci.2020.101904",
+      "url_doi": "https://doi.org/10.1016/j.isci.2020.101904",
+      "url_diretto": "https://www.cell.com/iscience/fulltext/S2589-0042(20)31101-9",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Il lupo di Honshu (Canis lupus hodophilax, estinto inizio XX sec.) deriva da antichi lupi pleistocenici siberiani con esteso flusso genico reciproco con i cani giapponesi."
+      ],
+      "istruzioni_recupero": "Open access su iScience / PMC tramite DOI 10.1016/j.isci.2020.101904."
+    },
+    {
+      "id": "thalmann-2013",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Complete mitochondrial genomes of ancient canids suggest a European origin of domestic dogs",
+      "autori": "Olaf Thalmann, Beth Shapiro, Pin Cui, Verena J. Schuenemann, Susanna K. Sawyer et al., Robert K. Wayne",
+      "anno": 2013,
+      "sede": "Science, 342(6160):871-874",
+      "doi": "10.1126/science.1243650",
+      "url_doi": "https://doi.org/10.1126/science.1243650",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.1243650",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Definizione delle cladi mtDNA A (~64%), B (~10-15%), C (~12%, Bonn-Oberkassel & Kartstein ~12.5 ka, MRCA 24-16 ka) e D (~3-5%, scandinave come Jamthund/Elkhound, MRCA ~18.3 ka).",
+        "Nota critica: la conclusione sull'origine europea (basata solo su mtDNA) e stata superata dai genomi nucleari di Bergstrom 2022 e Larson 2026."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.1243650."
+    },
+    {
+      "id": "smeds-2019",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The evolutionary history of grey wolf Y chromosomes",
+      "autori": "Linnéa Smeds, Ilpo Kojola, Hans Ellegren",
+      "anno": 2019,
+      "sede": "Molecular Ecology, 28(9):2173-2191",
+      "doi": "10.1111/mec.15054",
+      "url_doi": "https://doi.org/10.1111/mec.15054",
+      "url_diretto": "https://onlinelibrary.wiley.com/doi/10.1111/mec.15054",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Analisi di 4,7 Mb del cromosoma Y: scissione piu profonda tra aplogruppi paterni dei lupi a ~125.000 anni fa; origini multiple o introgressioni paterne nei cani da ~29.000 anni fa."
+      ],
+      "istruzioni_recupero": "DOI 10.1111/mec.15054 (disponibile anche su LJMU Research Online / CORE / PMC)."
+    },
+    {
+      "id": "skoglund-2015",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Ancient wolf genome reveals an early divergence of domestic dog ancestors and admixture into high-latitude breeds",
+      "autori": "Pontus Skoglund, Erik Ersmark, Eleftheria Palkopoulou, Love Dalen",
+      "anno": 2015,
+      "sede": "Current Biology, 25(11):1515-1519",
+      "doi": "10.1016/j.cub.2015.04.019",
+      "url_doi": "https://doi.org/10.1016/j.cub.2015.04.019",
+      "url_diretto": "https://www.cell.com/current-biology/fulltext/S0960-9822(15)00432-7",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Genoma del lupo del Taimyr (~35.000 BP): stima divergenza cani-lupi tra 40.000 e 27.000 anni fa e dimostra introgressione nelle razze artiche (Husky, Groenlandia)."
+      ],
+      "istruzioni_recupero": "Open access su Current Biology / PMC tramite DOI 10.1016/j.cub.2015.04.019."
+    },
+    {
+      "id": "botigue-2017",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Ancient European dog genomes reveal continuity since the Early Neolithic",
+      "autori": "Laura R. Botigue, Shiya Song, Amelie Scheu, Shyam Gopalakrishnan, Amanda L. Pendleton et al., Krishna R. Veeramah",
+      "anno": 2017,
+      "sede": "Nature Communications, 8:16082",
+      "doi": "10.1038/ncomms16082",
+      "url_doi": "https://doi.org/10.1038/ncomms16082",
+      "url_diretto": "https://www.nature.com/articles/ncomms16082",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Genomi neolitici europei (es. Herxheim ~7.000 BP, Cherry Tree Cave ~4.700 BP): continuita genetica in Europa dal Neolitico antico e finestra di divergenza cani-lupi 40-20 ka."
+      ],
+      "istruzioni_recupero": "Open access su Nature Communications / PMC tramite DOI 10.1038/ncomms16082."
+    },
+    {
+      "id": "sinding-2018-2020",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Population genomics of grey wolves and wolf-like canids in North America (2018) / Arctic-adapted dogs emerged at the Pleistocene-Holocene transition (2020)",
+      "autori": "Mikkel-Holger S. Sinding, Shyam Gopalakrishnan, Filipe G. Vieira et al.",
+      "anno": 2018,
+      "sede": "PLOS Genetics 2018 (14(11):e1007745) & Science 2020 (368:1495-1499)",
+      "doi": "10.1371/journal.pgen.1007745",
+      "url_doi": "https://doi.org/10.1371/journal.pgen.1007745",
+      "url_diretto": "https://doi.org/10.1126/science.aaz8599",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "2018: struttura genomica dei lupi nordamericani e 10-20% introgressione con il coyote.",
+        "2020: adattamento dei cani da slitta artici (Zhokhov ~9.5 ka -> Cane della Groenlandia) alla transizione Pleistocene-Olocene."
+      ],
+      "istruzioni_recupero": "PLOS Genetics 2018 e Open Access; Science 2020 via DOI 10.1126/science.aaz8599."
+    },
+    {
+      "id": "flower-schreve-2014",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "An investigation of palaeodietary variability in European Pleistocene canids",
+      "autori": "Lucy O. H. Flower, Danielle C. Schreve",
+      "anno": 2014,
+      "sede": "Quaternary Science Reviews, 96:188-203",
+      "doi": "10.1016/j.quascirev.2014.04.015",
+      "url_doi": "https://doi.org/10.1016/j.quascirev.2014.04.015",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S0277379114001437",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Morfologia cranio-dentale e paleodieta osteofaga dei lupi del Pleistocene europeo (C. l. spelaeus)."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.quascirev.2014.04.015."
+    },
+    {
+      "id": "tedford-2009",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Phylogenetic systematics of the North American fossil Caninae (Carnivora: Canidae)",
+      "autori": "Richard H. Tedford, Xiaoming Wang, Beryl E. Taylor",
+      "anno": 2009,
+      "sede": "Bulletin of the American Museum of Natural History, 325:1-218",
+      "doi": "10.1206/574.1",
+      "url_doi": "https://doi.org/10.1206/574.1",
+      "url_diretto": "https://digitallibrary.amnh.org/handle/2246/5999",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Sistematica filogenetica dei Caninae fossili (transizione da Eucyon a Canis; inquadramento di C. variabilis come sottospecie orientale di C. mosbachensis)."
+      ],
+      "istruzioni_recupero": "Open access sulla Digital Library dell'AMNH (handle 2246/5999) e Internet Archive."
+    },
+    {
+      "id": "wang-2016",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Out of southern East Asia: the natural history of domestic dogs across the world",
+      "autori": "Guo-Dong Wang, Weiwei Zhai, He-Chuan Yang, Lu Wang, Li Zhong et al., Ya-Ping Zhang",
+      "anno": 2016,
+      "sede": "Cell Research, 26:21-33",
+      "doi": "10.1038/cr.2015.147",
+      "url_doi": "https://doi.org/10.1038/cr.2015.147",
+      "url_diretto": "https://www.nature.com/articles/cr2015147",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md"
+      ],
+      "dati_chiave": [
+        "Modello dell'origine nell'Asia orientale meridionale e irradiazione verso Dingo/NGSD e resto del mondo."
+      ],
+      "istruzioni_recupero": "Open access su Nature / Cell Research tramite DOI 10.1038/cr.2015.147."
+    },
+    {
+      "id": "shannon-2015",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genetic structure in village dogs reveals a Central Asian domestication origin",
+      "autori": "Laura M. Shannon, Ryan H. Boyko, Marta Castelhano, Elizabeth Corey, Jessica J. Hayward et al., Adam R. Boyko",
+      "anno": 2015,
+      "sede": "PNAS, 112(44):13639-13644",
+      "doi": "10.1073/pnas.1516215112",
+      "url_doi": "https://doi.org/10.1073/pnas.1516215112",
+      "url_diretto": "https://www.pnas.org/doi/10.1073/pnas.1516215112",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md"
+      ],
+      "dati_chiave": [
+        "Base del clade 'villaggio' (popolazioni libere pre-razza e diversita genetica massima in Asia centrale)."
+      ],
+      "istruzioni_recupero": "Open access su PNAS / PMC tramite DOI 10.1073/pnas.1516215112."
+    },
+    {
+      "id": "boyko-2009",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Complex population structure in African village dogs and its implications for inferring dog domestication history",
+      "autori": "Adam R. Boyko, Ryan H. Boyko, Corin M. Boyko, Heidi G. Parker, Marta Castelhano et al., Carlos D. Bustamante",
+      "anno": 2009,
+      "sede": "PNAS, 106(33):13903-13908",
+      "doi": "10.1073/pnas.0902129106",
+      "url_doi": "https://doi.org/10.1073/pnas.0902129106",
+      "url_diretto": "https://www.pnas.org/doi/10.1073/pnas.0902129106",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md"
+      ],
+      "dati_chiave": [
+        "Struttura e alta diversita dei cani di villaggio africani."
+      ],
+      "istruzioni_recupero": "Open access su PNAS / PMC tramite DOI 10.1073/pnas.0902129106."
+    },
+    {
+      "id": "vonholdt-2010",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genome-wide SNP and haplotype analyses reveal a rich history underlying dog domestication",
+      "autori": "Bridgett M. vonHoldt, John P. Pollinger, Kirk E. Lohmueller, Eunjung Han, Heidi G. Parker et al., Robert K. Wayne",
+      "anno": 2010,
+      "sede": "Nature, 464:898-902",
+      "doi": "10.1038/nature08837",
+      "url_doi": "https://doi.org/10.1038/nature08837",
+      "url_diretto": "https://www.nature.com/articles/nature08837",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md"
+      ],
+      "dati_chiave": [
+        "Analisi SNP/aplotipi genome-wide su razze e lupi grigi."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/nature08837 (Nature / PMC)."
+    },
+    {
+      "id": "freedman-2014",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genome Sequencing Highlights the Dynamic Early History of Dogs",
+      "autori": "Adam H. Freedman, Ilan Gronau, Rena M. Schweizer, Diego Ortega-Del Vecchyo, Eunjung Han et al., John Novembre",
+      "anno": 2014,
+      "sede": "PLOS Genetics, 10(1):e1004016",
+      "doi": "10.1371/journal.pgen.1004016",
+      "url_doi": "https://doi.org/10.1371/journal.pgen.1004016",
+      "url_diretto": "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1004016",
+      "provenienza_workspace": [
+        "consegna/studi/FONTI-ESTERNE.md"
+      ],
+      "dati_chiave": [
+        "Genomi di razze basali (Basenji, Dingo) e lupi: stima del collo di bottiglia di domesticazione e divergenza basale."
+      ],
+      "istruzioni_recupero": "Open access su PLOS Genetics / PMC tramite DOI 10.1371/journal.pgen.1004016."
+    },
+    {
+      "id": "vila-1997",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Multiple and ancient origins of the domestic dog",
+      "autori": "Carles Vila, Peter Savolainen, Jesus E. Maldonado, Isabel R. Amorim, John E. Rice et al., Robert K. Wayne",
+      "anno": 1997,
+      "sede": "Science, 276(5319):1687-1689",
+      "doi": "10.1126/science.276.5319.1687",
+      "url_doi": "https://doi.org/10.1126/science.276.5319.1687",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.276.5319.1687",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Prima individuazione dei quattro grandi cladi mitocondriali materni (I-IV / A-D) nei cani domestici."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.276.5319.1687."
+    },
+    {
+      "id": "savolainen-2002",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genetic evidence for an East Asian origin of domestic dogs",
+      "autori": "Peter Savolainen, Ya-ping Zhang, Jing Luo, Joakim Lundeberg, Thomas Leitner",
+      "anno": 2002,
+      "sede": "Science, 298(5598):1610-1613",
+      "doi": "10.1126/science.1073906",
+      "url_doi": "https://doi.org/10.1126/science.1073906",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.1073906",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Mappatura estesa delle cladi mtDNA A-D nei cani domestici mondiali."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.1073906."
+    },
+    {
+      "id": "bannasch-2021",
+      "categoria": "genetica-mantello",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Dog colour patterns explained by modular promoters of ancient canid origin",
+      "autori": "Danika L. Bannasch, Christopher B. Kaelin, Anna Letko, Robert Loechel, Petra Hug et al.",
+      "anno": 2021,
+      "sede": "Nature Ecology & Evolution, 5:1415-1423",
+      "doi": "10.1038/s41559-021-01524-x",
+      "url_doi": "https://doi.org/10.1038/s41559-021-01524-x",
+      "url_diretto": "https://www.eurekalert.org/news-releases/925313",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Variante strutturale Dominant Yellow (DY) sul locus A (ASIP): risale a >2 milioni di anni fa in un canide artico estinto, precedente al lupo grigio moderno e al cane domestico."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/s41559-021-01524-x (anche PMC)."
+    },
+    {
+      "id": "ollivier-2013",
+      "categoria": "genetica-mantello",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Evidence of Coat Color Variation Sheds New Light on Ancient Canids",
+      "autori": "Morgane Ollivier, Anne Tresset, Christophe Hitte, Coraline Petit, Sandrine Hughes et al., Catherine Hanni",
+      "anno": 2013,
+      "sede": "PLOS ONE, 8(10):e75110 (PMC3788791)",
+      "doi": "10.1371/journal.pone.0075110",
+      "url_doi": "https://doi.org/10.1371/journal.pone.0075110",
+      "url_diretto": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3788791/",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Documenta nel DNA antico (>10.000 BP) la comparsa di varianti di colore (melanismo dominante K^B su CBD103 e varianti MC1R) nei primi cani domestici eurasiatici."
+      ],
+      "istruzioni_recupero": "Open access integrale su PMC (PMC3788791)."
+    },
+    {
+      "id": "anderson-2020",
+      "categoria": "genetica-mantello",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Comprehensive genetic testing combined with citizen science reveals a recently characterized ancient MC1R mutation associated with partial recessive red phenotypes in dog",
+      "autori": "Heidi Anderson, Leena Honkanen, Paivi Ruotanen, Julia Mathlin, Jonas Donner",
+      "anno": 2020,
+      "sede": "Canine Medicine and Genetics, 7:16 (PMC7643265)",
+      "doi": "10.1186/s40575-020-00095-7",
+      "url_doi": "https://doi.org/10.1186/s40575-020-00095-7",
+      "url_diretto": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7643265/",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Mutazione Ancient Red (R301C) sul gene MC1R (locus E), presente in cani antichi >10.000 BP e conservata in diverse razze/popolazioni moderne."
+      ],
+      "istruzioni_recupero": "Open access integrale su PMC (PMC7643265)."
+    },
+    {
+      "id": "weich-2020",
+      "categoria": "genetica-mantello",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Pigment Intensity in Dogs is Associated with a Copy Number Variant Upstream of KITLG",
+      "autori": "Kalie Weich, Valerie Affolter, Danika Bannasch, Robert Rebhun, Rebecca Grahn, Amy Kallenberg et al.",
+      "anno": 2020,
+      "sede": "Genes (MDPI), 11(1):75",
+      "doi": "10.3390/genes11010075",
+      "url_doi": "https://doi.org/10.3390/genes11010075",
+      "url_diretto": "https://www.mdpi.com/2073-4425/11/1/75",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "CNV a monte di KITLG (cromosoma 15) regola la saturazione della feomelanina (rosso, dorato, rame); assente nel lupo selvatico, selezionata nei cani domestici."
+      ],
+      "istruzioni_recupero": "Open access su MDPI / PMC tramite DOI 10.3390/genes11010075."
+    },
+    {
+      "id": "guagnin-perri-2017",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Pre-Neolithic evidence for dog-assisted hunting strategies in Arabia",
+      "autori": "Maria Guagnin, Angela R. Perri, Michael D. Petraglia",
+      "anno": 2017,
+      "sede": "Journal of Anthropological Archaeology, 49:225-236",
+      "doi": "10.1016/j.jaa.2017.10.003",
+      "url_doi": "https://doi.org/10.1016/j.jaa.2017.10.003",
+      "url_diretto": "https://www.mpg.de/11802436/oldest-ever-images-of-dogs-on-leashes",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Incisioni rupestri di Shuwaymis (156 cani) e Jubbah (193 cani), Ha'il, Arabia Saudita (8.000-9.000 BP): piu antiche raffigurazioni di cani al guinzaglio e caccia assistita.",
+        "Attestazione visiva precoce di mantelli pezzati/piebald (MITF s^p) e morfologia affine al Cane di Canaan / pariah del Vicino Oriente."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.jaa.2017.10.003; sintesi divulgative su Max Planck Gesellschaft e Smithsonian."
+    },
+    {
+      "id": "akhand-2021",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The Roman Dogma of Animal Breeding: 'Bark'aeological Findings Reveal the Effects of Selective Pressures on Roman Dogs",
+      "autori": "Akhand",
+      "anno": 2021,
+      "sede": "Philomathes, 5(1)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.apsu.edu/philomathes/AkhandPhilomathes5.12021Online.pdf",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Analisi archeozoologica della selezione cromatica e funzionale nell'antichita romana (Columella: bianco solido per Canis pastoralis, nero solido per Canis villaticus; mosaici Cave Canem di Pompei II sec. a.C.-I sec. d.C.)."
+      ],
+      "istruzioni_recupero": "PDF Open Access diretto su apsu.edu (e ResearchGate id 341882836)."
+    },
+    {
+      "id": "bondeson-2015",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Historical analysis of Newfoundland dog fur colour genetics",
+      "autori": "Jan Bondeson",
+      "anno": 2015,
+      "sede": "Open Veterinary Journal, 5(1):85-89 (PMC4629574)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4629574/",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Studio archivistico su Times Digital Archive (1785-1890) e British Library Newspapers (1760-1839).",
+        "Inversione genotipica rapida del Terranova nel XIX secolo: 1785-1839 100% pezzato (80-85% bianco/nero Landseer, 15-20% bianco/marrone, allele recessivo MITF s^p) -> 1860-1890 80% nero solido e 5% marrone solido (allele dominante S), portando poi alla separazione FCI del Landseer ECT."
+      ],
+      "istruzioni_recupero": "Open access integrale su PMC (PMC4629574)."
+    },
+    {
+      "id": "senofonte-iv-ac",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Cynegeticus (Cinegetico)",
+      "autori": "Senofonte",
+      "anno": -370,
+      "sede": "Trattato classico (IV secolo a.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://topostext.org/work/796",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Raccomanda mantelli pezzati bicolori (nero o fulvo con bianco) per i cani da caccia (canes venatici), sconsigliando mantelli interamente uniformi."
+      ],
+      "istruzioni_recupero": "Testo online su ToposText (https://topostext.org/work/796)."
+    },
+    {
+      "id": "columella-i-dc",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "De Re Rustica (Libro VII, cap. 12)",
+      "autori": "Lucio Giunio Moderato Columella",
+      "anno": 60,
+      "sede": "Trattato agronomico romano (I secolo d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Columella/de_Re_Rustica/7*.html",
+      "provenienza_workspace": [
+        "Appunti del progetto",
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Classificazione funzionale romana: Canis pastoralis (bianco solido per distinguerlo dal lupo nella penombra), Canis villaticus (nero solido da guardia della fattoria), Canes venatici (sagaces, celeres, pugnaces)."
+      ],
+      "istruzioni_recupero": "Testo latino/inglese su LacusCurtius (penelope.uchicago.edu)."
+    },
+    {
+      "id": "arriano-ii-dc",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Cynegeticus",
+      "autori": "Flavio Arriano",
+      "anno": 140,
+      "sede": "Trattato classico (II secolo d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "http://penelope.uchicago.edu/encyclopaedia_romana/miscellanea/canes/canes.html",
+      "provenienza_workspace": [
+        "Appunti del progetto",
+        "versione-1.16/src/data/breeds.ts"
+      ],
+      "dati_chiave": [
+        "Descrive il levriero celtico (Vertragus) dichiarando il colore irrilevante per la velocita; descrive anche segugi irsuti (citato in breeds.ts per il Segugio italiano a pelo forte)."
+      ],
+      "istruzioni_recupero": "Estratti su Encyclopaedia Romana (penelope.uchicago.edu)."
+    },
+    {
+      "id": "leggi-germaniche-vii",
+      "categoria": "storia-primaria",
+      "stato_locale": "da-integrare",
+      "percorso_locale": null,
+      "titolo": "Lex Baiuvariorum & Lex Alamannorum (norme sul Canis pastoralis)",
+      "autori": "Codificazioni altomedievali germaniche",
+      "anno": 650,
+      "sede": "VII-VIII secolo d.C.",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Ammenda per l'uccisione del cane del pastore (Canis pastoralis), riconosciuto giuridicamente ed economicamente indispensabile per la difesa del gregge."
+      ],
+      "istruzioni_recupero": "Verificare titolo/articolo esatto su Monumenta Germaniae Historica (dMGH, Leges nationum Germanicarum: Lex Baiuvariorum tit. XX De canibus; Lex Alamannorum tit. LXXVIII)."
+    },
+    {
+      "id": "crescenzi-1300",
+      "categoria": "storia-primaria",
+      "stato_locale": "da-integrare",
+      "percorso_locale": null,
+      "titolo": "Ruralia commoda (Liber ruralium commodorum)",
+      "autori": "Pietro de' Crescenzi",
+      "anno": 1305,
+      "sede": "Trattato agrario medievale (~1300-1309)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Raccomanda collari chiodati contro gli attacchi dei lupi ai cani da guardia delle greggi nel contesto della transumanza medievale."
+      ],
+      "istruzioni_recupero": "Verificare libro/capitolo esatto su edizione digitale (es. Gallica / Archive.org / BEIC)."
+    },
+    {
+      "id": "gaston-phebus-1387",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Le Livre de la chasse",
+      "autori": "Gaston III, Conte di Foix (Gaston Phebus)",
+      "anno": 1387,
+      "sede": "Trattato venatorio medievale (1387-1389)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.gutenberg.org/cache/epub/43452/pg43452-images.html",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Documenta tipologie funzionali e mantelli tardomedievali: Alaunt (bianco/maculato), Levrier/Greyhound (prima chiara attestazione del grigio nei cani da corsa europei), Rache/segugio (pezzato bicolore), Espainel (pelo lungo bianco-castano o fulvo)."
+      ],
+      "istruzioni_recupero": "Edizione testuale/illustrata su Project Gutenberg (ebook 43452) e facsimili BnF Gallica (MS fr. 616)."
+    },
+    {
+      "id": "nassauisches-weisthum-1465",
+      "categoria": "storia-primaria",
+      "stato_locale": "da-integrare",
+      "percorso_locale": null,
+      "titolo": "Nassauisches Weisthum (menzione del Westerwalder Kuhhund)",
+      "autori": "Fonte consuetudinaria tedesca",
+      "anno": 1465,
+      "sede": "Westerwald / Siegerland (1465)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Una delle piu antiche attestazioni scritte di un cane da conduzione tedesco specializzato sui bovini (Westerwalder Kuhhund)."
+      ],
+      "istruzioni_recupero": "Verificare la citazione archivistica primaria (Grimm, Weisthumer / archivi regionali GEH / AAH Altdeutsche Hutehunde)."
+    },
+    {
+      "id": "buffon-1755",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Histoire naturelle, generale et particuliere — Tome V (Le Chien; Table de l'ordre des chiens) & De la degeneration des animaux",
+      "autori": "Georges-Louis Leclerc, conte di Buffon",
+      "anno": 1755,
+      "sede": "Imprimerie Royale, Parigi (1755)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://gallica.bnf.fr/",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Classificazione cinofila piu autorevole del XVIII sec.: 3 grandi gruppi per portamento delle orecchie (erette, semierette, pendenti) e ~30 razze (17 principali + 13 derivate).",
+        "Identifica il Chien de berger come ceppo originario (souche) meno 'degenerato'; Chien-loup e Chiens du Nord tra i soli 2-3 tipi a orecchie erette; Matin e Bichon/Maltese.",
+        "Visione biologica plastica basata sull'interfertilita di Canis familiaris, prima della rigidita burocratica dei pedigree ottocenteschi."
+      ],
+      "istruzioni_recupero": "Recuperare l'elenco completo delle 17 razze principali dalla Table de l'ordre des chiens (Histoire naturelle, Tome V, 1755) su BnF Gallica o Buffon.cnrs.fr (lacuna dichiarata nel notebook)."
+    },
+    {
+      "id": "storia-razze-moderne-sintesi",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "da-integrare",
+      "percorso_locale": "Appunti del progetto",
+      "titolo": "Cronologia razze moderne, Altdeutsche Hutehunde, ibridi lupo (Saarloos, CLC, Lupo Italiano, American Wolfdog) e Labradoodle",
+      "autori": "Sintesi scritta con un'IA",
+      "anno": 2026,
+      "sede": "Appunti del progetto",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Terranova: 1766 (Joseph Banks), 1775 (George Cartwright), registri 1879, Newfoundland Club 1886.",
+        "Weimaraner: corte di Weimar primo terzo XIX sec. (limiere/Leithund -> incrocio Huhnerhund meta '800), allevamento 1890, club 1897.",
+        "Pastore Tedesco: ceppi regionali pre-1850, fondazione SV Max von Stephanitz 1899; sopravvivenza Altdeutsche Hutehunde (~3.000 capi, Harzer Fuchs endangered 2024).",
+        "Ibridi lupo e soglie F1-F4: Saarloos (1935, club NL 1975, FCI 1981), Cane Lupo Cecoslovacco (1955, 1a cucciolata 26/05/1958, piano 1965, naz. 1982, FCI provv. 1989, ENCI 1993, FCI def. 1999), Lupo Italiano (1966, registro ASOLI 1988, non FCI/ENCI), American Wolfdog (anni '50, non FCI).",
+        "Labradoodle: 1988-1989 Australia (Wally Conron, esemplare Sultan), registri privati ALA 1998, LAA 2000, IALA/ALAA 2004, non FCI/AKC/KC."
+      ],
+      "istruzioni_recupero": "Nel file originale i link [web:N] sono stati rimossi in copia: prima di consolidare le date esatte nella timeline definitiva, confermarle sugli standard ufficiali FCI (fci.be), ENCI (enci.it), GEH Lista Rossa 2024 e testi primari (es. von Stephanitz, Der deutsche Schaferhund in Wort und Bild)."
+    },
+    {
+      "id": "storia-concetto-razza-ottocento-xxi",
+      "categoria": "normativa-cinofila",
+      "stato_locale": "da-integrare",
+      "percorso_locale": "Appunti del progetto",
+      "titolo": "Nascita del concetto moderno di razza, tassonomie XIX sec., extreme breeding e normativa europea XXI sec.",
+      "autori": "Sintesi scritta con un'IA",
+      "anno": 2026,
+      "sede": "Appunti del progetto",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Tassonomie XIX sec.: Georges Cuvier (1817), Charles Hamilton Smith (1839), Pierre Megnin (1896: lupoidi, braccoidi, molossoidi, graioidi).",
+        "Nascita della razza burocratica: prima mostra canina a Newcastle-upon-Tyne (1859), fondazione The Kennel Club (1873) e primo Stud Book (1874), divieto taglio orecchie KC (1895), fondazione SV Pastore Tedesco (1899).",
+        "XX sec.: chiusura genetica, extreme breeding e brachicefalia/BOAS (scomparsa Carlini a muso lungo anni '80, ipertipi marcati anni 2000).",
+        "XXI sec.: art. 13 TFUE (animali esseri senzienti), Legge italiana 201/2010 (divieto taglio orecchie/coda), restrizioni anti-extreme breeding (Germania 2022 Tierschutz-Hundeverordnung, Austria 2025, Svizzera)."
+      ],
+      "istruzioni_recupero": "Per citare in modo primario le leggi e gli archivi, recuperare: testo ufficiale art. 13 TFUE, Legge 4 novembre 2010 n. 201 (Normattiva), Tierschutz-Hundeverordnung 2022 (gesetze-im-internet.de), archivi storici The Kennel Club (1873) e Pierre Megnin 1896 (Gallica)."
+    },
+    {
+      "id": "botigue-2026",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Lineages leading to European dog breeds diverged by the high Middle Ages",
+      "autori": "Laura R. Botigue, L. Winkelbach, T. Bertino, P. Z. Schall, A. Iob et al., Krishna R. Veeramah, Jeffrey M. Kidd",
+      "anno": 2026,
+      "sede": "Nature (2026)",
+      "doi": "10.1038/s41586-026-11383-w",
+      "url_doi": "https://doi.org/10.1038/s41586-026-11383-w",
+      "url_diretto": "https://www.nature.com/articles/s41586-026-11383-w",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Colma il divario medievale: identifica differenziazioni genetiche ~1.000 anni fa (Alto/Pieno Medioevo) in linee europee precursori di Galgo, levrieri tipo Greyhound e Bassotto (Dachshund).",
+        "Primo collegamento genomico relativamente forte tra popolazioni storiche e gruppi di razze europee moderne: e medievale (~1.000 BP), non preistorico ne faraonico."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/s41586-026-11383-w (Nature). PRIORITARIO per calibrare la barra temporale medievale e la continuita delle razze europee."
+    },
+    {
+      "id": "marsh-2026",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Dogs were widely distributed across western Eurasia during the Palaeolithic",
+      "autori": "W. A. Marsh, L. Scarsbrook, E. Yuncu, L. Hodgson, A. T. Lin, A. Bergstrom et al., Laurent A. F. Frantz",
+      "anno": 2026,
+      "sede": "Nature, 651:995-1003",
+      "doi": "10.1038/s41586-026-10170-x",
+      "url_doi": "https://doi.org/10.1038/s41586-026-10170-x",
+      "url_diretto": "https://www.nature.com/articles/s41586-026-10170-x",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Companion paper di larson-2026: cani di Pinarbasi (Anatolia, ~15.800 BP) e Gough's Cave (UK, ~14.300 BP) confermati con DNA nucleare e mtDNA.",
+        "Dimostra che una popolazione canina domestica era gia ampiamente diffusa dall'Anatolia all'Europa occidentale nel Paleolitico superiore."
+      ],
+      "istruzioni_recupero": "DOI 10.1038/s41586-026-10170-x (Nature)."
+    },
+    {
+      "id": "evin-2025",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The emergence and diversification of dog morphology",
+      "autori": "Allowen Evin, Carly Ameen, Camille Brassard, S. Dennis et al., Greger Larson",
+      "anno": 2025,
+      "sede": "Science, 390:741-744",
+      "doi": "10.1126/science.adt0995",
+      "url_doi": "https://doi.org/10.1126/science.adt0995",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.adt0995",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Morfometria 3D su larga scala: la diversificazione morfologica propriamente canina emerge nell'Olocene iniziale (~11 ka), ma molte forme moderne sono convergenze o esasperazioni recenti."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.adt0995 (Science)."
+    },
+    {
+      "id": "feuerborn-2025",
+      "categoria": "paleogenomica",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Origins and diversity of Greenland's Qimmit revealed with genomes of ancient and modern sled dogs",
+      "autori": "Tatiana R. Feuerborn, M. Appelt, K. Bougiouri et al., Anders Johannes Hansen",
+      "anno": 2025,
+      "sede": "Science, 389:163-168",
+      "doi": "10.1126/science.adu1990",
+      "url_doi": "https://doi.org/10.1126/science.adu1990",
+      "url_diretto": "https://www.science.org/doi/10.1126/science.adu1990",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Con Sinding 2020, Ameen 2019 (DOI 10.1098/rspb.2019.1929) e Smith 2024 (DOI 10.1093/gbe/evae190): il Greenland sled dog / Qimmeq rappresenta il caso piu solido di continuita genetica (~9.500 anni dalla linea di Zhokhov), pur non essendo un pedigree FCI immutato."
+      ],
+      "istruzioni_recupero": "DOI 10.1126/science.adu1990 (Science)."
+    },
+    {
+      "id": "perini-2023",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Phylogeographic and population genetic structure of hound-like native dogs of the Mediterranean Basin",
+      "autori": "F. Perini, I. Cardinali, S. Ceccobelli, A. Gruppetta, C. S. Jose, L. Liotta, H. Lancioni, G. Attard, E. Lasagna et al.",
+      "anno": 2023,
+      "sede": "Research in Veterinary Science, 155:103-114",
+      "doi": "10.1016/j.rvsc.2023.01.010",
+      "url_doi": "https://doi.org/10.1016/j.rvsc.2023.01.010",
+      "url_diretto": "https://www.sciencedirect.com/science/article/pii/S0034528823000103",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Analisi filogeografica dei cani mediterranei tipo hound (Kelb tal-Fenek / Pharaoh Hound, Podenco Ibicenco, Cirneco dell'Etna): condividono affinita, ma la loro separazione come razze distinte e avvenuta negli ultimi ~200 anni, smentendo la continuita faraonica diretta."
+      ],
+      "istruzioni_recupero": "DOI 10.1016/j.rvsc.2023.01.010."
+    },
+    {
+      "id": "boschin-2020",
+      "categoria": "paleontologia",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "The first evidence for Late Pleistocene dogs in Italy",
+      "autori": "Francesco Boschin, Federico Bernardini, Elena Pilli, Stefania Vai et al., David Caramelli, Annamaria Ronchitelli",
+      "anno": 2020,
+      "sede": "Scientific Reports, 10:13313",
+      "doi": "10.1038/s41598-020-69940-w",
+      "url_doi": "https://doi.org/10.1038/s41598-020-69940-w",
+      "url_diretto": "https://www.nature.com/articles/s41598-020-69940-w",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Resti di Grotta Paglicci e Grotta Romanelli (Puglia): attestano cani domestici in Italia almeno a 14.000 anni fa con analisi morfologiche e molecolari combinate (complementare a De Sario 2026 in Liguria)."
+      ],
+      "istruzioni_recupero": "Open access su Scientific Reports / PMC tramite DOI 10.1038/s41598-020-69940-w."
+    },
+    {
+      "id": "larson-2012",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Rethinking dog domestication by integrating genetics, archeology, and biogeography",
+      "autori": "Greger Larson, Elinor K. Karlsson, Angela R. Perri, Matthew T. Webster et al., Kerstin Lindblad-Toh",
+      "anno": 2012,
+      "sede": "PNAS, 109(23):8878-8883",
+      "doi": "10.1073/pnas.1203005109",
+      "url_doi": "https://doi.org/10.1073/pnas.1203005109",
+      "url_diretto": "https://www.pnas.org/doi/10.1073/pnas.1203005109",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Studio metodologico fondamentale: separa l'antichita genetica basale dall'antichita storica di razza; mostra che i riferimenti figurativi antichi (es. Pharaoh/Ibizan Hound) non implicano continuita genetica con i siti archeologici piu antichi."
+      ],
+      "istruzioni_recupero": "Open access su PNAS / PMC tramite DOI 10.1073/pnas.1203005109."
+    },
+    {
+      "id": "vasiliadis-2020",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Demographic assessment of the Dalmatian dog - effective population size, linkage disequilibrium and inbreeding coefficients",
+      "autori": "Danae Vasiliadis, Julia Metzger, Ottmar Distl",
+      "anno": 2020,
+      "sede": "Canine Medicine and Genetics, 7:3",
+      "doi": "10.1186/s40575-020-00082-y",
+      "url_doi": "https://doi.org/10.1186/s40575-020-00082-y",
+      "url_diretto": "https://cgejournal.biomedcentral.com/articles/10.1186/s40575-020-00082-y",
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Dalmata (assente in v1.16): formazione stimata da ROH condivisi (169-420 kb, 119-337 generazioni) a ~500 anni fa (~515-1459 anni), coerente con prime documentazioni del XIV secolo.",
+        "Diversita sorprendentemente moderata: Ne=69 (SNP) / 116 (pedigree), F pedigree=0,026, F ROH=0,08-0,28.",
+        "Selezione delle macchie fissa l'iperuricosuria; 4 geni legati a sordita (GRHL2, BCL2L11, ELMOD3, USH2A) in brevi ROH condivisi da tutta la razza."
+      ],
+      "istruzioni_recupero": "Open access su BMC / PMC tramite DOI 10.1186/s40575-020-00082-y."
+    },
+    {
+      "id": "archeozoologia-classica-sintesi",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "locale",
+      "percorso_locale": "Appunti del progetto",
+      "titolo": "Sintesi della letteratura su tipi antichi e continuita ENCI/FCI (Bennett & Timm 2021, Schoenebeck 2020, Brassard 2022/2023, Bartnik 2024, Kitchell 2020, Hilzheimer 1932)",
+      "autori": "AA.VV. (tutti i DOI completi elencati nelle pp. 8-10 del PDF locale)",
+      "anno": 2026,
+      "sede": "Report Consensus locale (10 pp., 29 riferimenti con DOI)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Matrice epistemologica dei 3 livelli: esistenza cane antico (alta), esistenza tipo funzionale antico (moderata), continuita genetica con razza ENCI/FCI moderna (bassa/molto bassa, salvo sled dogs artici e precursori medievali ~1.000 BP).",
+        "Vindolanda / Warmington (Bennett & Timm 2021, DOI 10.15366/archaeofauna2021.30.010; Schoenebeck 2020, DOI 10.1002/ar.24412): levrieri e molossi romani simili morfologicamente ma senza prova di discendenza diretta verso razze moderne.",
+        "Egitto antico (Brassard 2023, DOI 10.1007/s12520-023-01760-1): nessun DNA faraonico collega i cani tesem/saluki-like a Saluki, Pharaoh o Cirneco moderni.",
+        "Maltese / Melitaeus (Bartnik 2024, DOI 10.25951/13167; Kitchell 2020, DOI 10.3390/arts9010014; Hilzheimer 1932): unico caso di 'razza' con etichetta esplicita nell'antichita, ma ponte verso la razza moderna solo storico-iconografico, non genomico."
+      ],
+      "istruzioni_recupero": "Report completo con tutti i 29 DOI gia presente in locale in Appunti del progetto"
+    },
+    {
+      "id": "cognizione-coevoluzione-sintesi",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "locale",
+      "percorso_locale": "Appunti del progetto",
+      "titolo": "Nodi teorici su cognizione canina, coevoluzione e cooperazione cane-uomo (30 paper canonici + aggiornamenti 2020-2024)",
+      "autori": "AA.VV.: Hare 2002 (10.1126/science.1072702), Miklosi 1998/2003/2013, Topal 1998/2009, Range & Viranyi 2015, Range et al. 2019, Range & Marshall-Pescini 2022, Nagasawa 2015, vonHoldt 2017 (10.1126/sciadv.1700398), Junttila 2022 (10.1038/s41598-022-26991-5), Dobos & Pongracz 2023/2024, Bognar 2021, Bhattacharjee 2017/2020",
+      "anno": 2026,
+      "sede": "Report Consensus locale (9 pp., 41 riferimenti con DOI)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Quadro teorico della coevoluzione: Domestication Hypothesis (Hare/Duke), Scuola Ungherese (Miklosi/Topal: gaze, attachment, ostensione), Canine Cooperation & Deferential Behaviour Hypothesis (Wolf Science Center: lupi guidano, cani seguono).",
+        "Basi genetiche/neuroendocrine della domesticazione sociale: loop sguardo-ossitocina (Nagasawa 2015), varianti strutturali Williams-Beuren per ipersocialita (vonHoldt 2017), Tonoike 2022.",
+        "Differenze cognitive tra razze legate alla selezione funzionale (Junttila 2022, Bognar 2021, Dobos & Pongracz 2023/2024) e plasticita nei cani free-ranging/villaggio (Bhattacharjee 2017/2020)."
+      ],
+      "istruzioni_recupero": "Report completo con tutti i 41 DOI gia presente in locale in Appunti del progetto"
+    },
+    {
+      "id": "randagismo-dispersione-sintesi",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "locale",
+      "percorso_locale": "Appunti del progetto",
+      "titolo": "Verifica della letteratura su tassi di recupero/dispersione dei cani randagi e smarriti (7 studi con DOI)",
+      "autori": "AA.VV.: Vucinic 2015, Fatjo 2015, Kremer 2021, Dingman 2014, Morgan 2019, Makenov 2016, Weiss 2012",
+      "anno": 2026,
+      "sede": "Report Consensus locale (3 pp., 8 riferimenti con DOI)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": null,
+      "provenienza_workspace": [
+        "Appunti del progetto"
+      ],
+      "dati_chiave": [
+        "Fact-check sull'affermazione '33% dei cani randagi si disperde': non e una regola universale (tassi di recupero 7-93% a seconda di microchip/paese; il 33% si riferisce al tasso di recupero a Belgrado e Nagpur).",
+        "Nota di pertinenza: tema ancillare rispetto alla filogenesi/storia delle razze, utile solo come nota demografica su cani free-ranging/abbandono moderno."
+      ],
+      "istruzioni_recupero": "Report completo con DOI gia presente in locale in Appunti del progetto"
+    },
+    {
+      "id": "archivi-fci-kc-akc-enci",
+      "categoria": "normativa-cinofila",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Archivi ufficiali e standard di razza FCI, The Kennel Club (UK), AKC ed ENCI (inclusa ridenominazione FCI dic. 2025 del Pastore Abruzzese Maremmano e RSA ENCI 2013/2016/2020)",
+      "autori": "Federation Cynologique Internationale (FCI), The Royal Kennel Club (KC), American Kennel Club (AKC), Ente Nazionale della Cinofilia Italiana (ENCI)",
+      "anno": 2025,
+      "sede": "Nomenclatura ufficiale FCI (fci.be), KC (thekennelclub.org.uk), AKC (akc.org), ENCI (enci.it)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.fci.be/en/Nomenclature/",
+      "provenienza_workspace": [
+        "ricerca/schede-storiche-razze.json"
+      ],
+      "dati_chiave": [
+        "Date ufficiali di riconoscimento definitivo FCI, KC, AKC ed ENCI verificate per tutte le 102 razze riconosciute (es. FCI 1954-2007, RSA ENCI Fonnese 2013, Oropa 2016, Lessinia e Lagorai 24/06/2020, cambio nome FCI Pastore Abruzzese Maremmano dicembre 2025).",
+        "Sintesi dell'indagine storica di partenza per ciascuna razza (ceppo lavorativo regionale, incroci fondativi documentati, club fondatore)."
+      ],
+      "istruzioni_recupero": "Consultare le singole schede standard su https://www.fci.be/en/Nomenclature/ e https://www.enci.it/libro-genealogico/razze."
+    },
+    {
+      "id": "meadows-2023",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Genome sequencing of 2000 canids by the Dog10K consortium advances the understanding of demography, genome function and architecture",
+      "autori": "Jennifer R. S. Meadows, Jeffrey M. Kidd, Guo-Dong Wang, Heidi G. Parker, Peter Savolainen, Elaine A. Ostrander et al. (Dog10K Consortium)",
+      "anno": 2023,
+      "sede": "Genome Biology, 24:187",
+      "doi": "10.1186/s13059-023-03023-7",
+      "url_doi": "https://doi.org/10.1186/s13059-023-03023-7",
+      "url_diretto": "https://zenodo.org/records/8084059",
+      "provenienza_workspace": [
+        "ricerca/catalogo-dataset-genomici.json"
+      ],
+      "dati_chiave": [
+        "1.987 canidi (1.611 cani di razza su 321 razze, 309 cani di villaggio, 63 lupi, 4 coyote) allineati su CanFam4 (UU_Cfam_GSD_1.0).",
+        "Archivio varianti BCF e metadati su Zenodo 10.5281/zenodo.8084059."
+      ],
+      "istruzioni_recupero": "Open Access su Genome Biology / PMC + dataset su Zenodo 8084059 e https://dog10k.kiz.ac.cn/."
+    },
+    {
+      "id": "dog10k-nar-2025",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Dog10K database: multi-omics database of domestic dogs and wild canids",
+      "autori": "Dog10K Database Consortium (Kunming Institute of Zoology, CAS et al.)",
+      "anno": 2025,
+      "sede": "Nucleic Acids Research (2025, gkae928)",
+      "doi": "10.1093/nar/gkae928",
+      "url_doi": "https://doi.org/10.1093/nar/gkae928",
+      "url_diretto": "https://dog10k.kiz.ac.cn/",
+      "provenienza_workspace": [
+        "ricerca/catalogo-dataset-genomici.json"
+      ],
+      "dati_chiave": [
+        "Portale interattivo per consultare varianti, razze, cani di villaggio e lupi del consorzio Dog10K."
+      ],
+      "istruzioni_recupero": "Open Access su NAR (DOI 10.1093/nar/gkae928) e portale https://dog10k.kiz.ac.cn/."
+    },
+    {
+      "id": "plassais-2019",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Whole genome sequencing of canids reveals genomic regions under selection and variants influencing morphology",
+      "autori": "Jocelyn Plassais, Jungwoo Kim, Brian W. Davis, Danielle M. Karyadi, Alexander N. Hogan, Heidi G. Parker, Elaine A. Ostrander et al.",
+      "anno": 2019,
+      "sede": "Nature Communications, 10:1489",
+      "doi": "10.1038/s41467-019-09373-w",
+      "url_doi": "https://doi.org/10.1038/s41467-019-09373-w",
+      "url_diretto": "https://research.nhgri.nih.gov/dog_genome/data_release/",
+      "provenienza_workspace": [
+        "ricerca/catalogo-dataset-genomici.json"
+      ],
+      "dati_chiave": [
+        "722 canidi WGS su CanFam3.1 (>91M varianti, 54 razze con almeno 3 soggetti); dataset NHGRI parzialmente confluito in Dog10K."
+      ],
+      "istruzioni_recupero": "Open Access su Nature Communications / PMC + download NHGRI."
+    },
+    {
+      "id": "morrill-2022",
+      "categoria": "filogenesi-razze",
+      "stato_locale": "remoto",
+      "percorso_locale": null,
+      "titolo": "Ancestry-inclusive dog genomics challenges popular breed stereotypes",
+      "autori": "Kathleen Morrill, Jessica Hekman, Xue Li, Jesse McClure, Brittney Logan, Linda Goodman, Elinor K. Karlsson et al.",
+      "anno": 2022,
+      "sede": "Science, 376(6592):eabk0639",
+      "doi": "10.1126/science.abk0639",
+      "url_doi": "https://doi.org/10.1126/science.abk0639",
+      "url_diretto": "https://datadryad.org/dataset/doi:10.5061/dryad.g4f4qrfr0",
+      "provenienza_workspace": [
+        "ricerca/catalogo-dataset-genomici.json"
+      ],
+      "dati_chiave": [
+        "Darwin's Ark: 2.155 cani genotipizzati (~8,5M SNP su CanFam3.1, low-pass + imputazione) + 18.371 questionari comportamento/morfologia; licenza CC0 su Dryad."
+      ],
+      "istruzioni_recupero": "Dataset CC0 su Dryad (DOI 10.5061/dryad.g4f4qrfr0); paper su Science / PMC."
+    },
+    {
+      "id": "grattio-i-ac",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Cynegetica",
+      "autori": "Grattio Falisco (Grattius)",
+      "anno": -10,
+      "sede": "Poema didascalico latino (fine I sec. a.C. — inizio I sec. d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Grattius/Cynegeticon*.html",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Cataloga tipi funzionali di cani da caccia e da presa dell'antichita mediterranea e britannica (Molossi, Britanni, Umbri, Metagontes, Petronii)."
+      ],
+      "istruzioni_recupero": "Testo latino e traduzione su LacusCurtius (University of Chicago)."
+    },
+    {
+      "id": "marziale-i-dc",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Epigrammata (I.109 'Issa'; III.47; XIV.198 'Catella Gallicana'; XIV.200 'Vertragus')",
+      "autori": "Marco Valerio Marziale",
+      "anno": 86,
+      "sede": "Raccolta poetica romana (I sec. d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.thelatinlibrary.com/martial.html",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Celebre epigramma sulla cagnolina da grembo Issa (tipo Melitaeus) e distico sul levriero celtico Vertragus che riporta intatta la lepre."
+      ],
+      "istruzioni_recupero": "Testo latino su The Latin Library / Perseus Digital Library."
+    },
+    {
+      "id": "oppiano-iii-dc",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Cynegetica (Libro I)",
+      "autori": "Oppiano di Apamea (Pseudo-Oppiano)",
+      "anno": 215,
+      "sede": "Poema venatorio greco (inizio III sec. d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Oppian/Cynegetica/1*.html",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Descrive gli Agassaei britannici (piccoli cani da pista a pelo ispido e grande olfatto), levrieri, cani cretesi e molossi da caccia grossa."
+      ],
+      "istruzioni_recupero": "Testo su LacusCurtius (trad. A. W. Mair, Loeb Classical Library)."
+    },
+    {
+      "id": "lex-salica-vi",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Pactus Legis Salicae (Tit. VI: De furtis canum)",
+      "autori": "Codificazione franca (Clodoveo I)",
+      "anno": 510,
+      "sede": "Codice giuridico altomedievale (VI secolo, MGH)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.dmgh.de/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Fissa indennizzi distinti per segugi da traccia (canis segusius / magister), levrieri (veltris leporarius), cani da corte e cani da pastore; attesta la specializzazione funzionale altomedievale."
+      ],
+      "istruzioni_recupero": "Monumenta Germaniae Historica (dMGH, Leges nationum Germanicarum IV.1)."
+    },
+    {
+      "id": "alberto-magno-1260",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "De Animalibus (Libro XXII, Tractatus II: De Cane)",
+      "autori": "Alberto Magno",
+      "anno": 1260,
+      "sede": "Trattato zoologico medievale (ca. 1260)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://archive.org/details/deanimalibuslibr00albe",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Distingue cinque grandi categorie funzionali medievali: cani da guardia/molossi, cani da pastore, levrieri, segugi/bracheti da pista e cani d'acqua/uccellagione."
+      ],
+      "istruzioni_recupero": "Edizione Stadler (Münster 1916-1920) consultabile su Internet Archive."
+    },
+    {
+      "id": "edward-norwich-1406",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "The Master of Game",
+      "autori": "Edoardo di Norwich, II Duca di York",
+      "anno": 1410,
+      "sede": "Trattato venatorio inglese (1406-1413)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://archive.org/details/masterofgameolde00edwa",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Piu antico trattato di caccia in lingua inglese; adatta Gaston Phebus integrando capitoli originali su running hounds, greyhounds, alaunts, spaniels e mastiffs britannici."
+      ],
+      "istruzioni_recupero": "Edizione Baillie-Grohman (1904/1909) su Internet Archive."
+    },
+    {
+      "id": "van-eyck-arnolfini-1434",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Ritratto dei coniugi Arnolfini (olio su tavola)",
+      "autori": "Jan van Eyck",
+      "anno": 1434,
+      "sede": "National Gallery, Londra (NG186)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.nationalgallery.org.uk/paintings/jan-van-eyck-the-arnolfini-portrait",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Raffigura un piccolo cane fiammingo a pelo ruvido fulvo-grigio: testimonianza iconografica celebre per i piccoli cani da compagnia/griffoni/terrier delle Fiandre del XV sec."
+      ],
+      "istruzioni_recupero": "Scheda ad alta risoluzione sul catalogo online della National Gallery."
+    },
+    {
+      "id": "mantegna-camera-sposi-1474",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Camera degli Sposi (ciclo di affreschi)",
+      "autori": "Andrea Mantegna",
+      "anno": 1474,
+      "sede": "Palazzo Ducale, Mantova (1465-1474)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://mantovaducale.beniculturali.it/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Raffigura il grande cane da presa/molosso Rubino sotto la sedia di Ludovico Gonzaga, levrieri di corte e un cane a pelo riccio (indizio iconografico spesso discusso per i cani d'acqua nord-italiani)."
+      ],
+      "istruzioni_recupero": "Catalogo digitale Palazzo Ducale di Mantova / Wikimedia Commons."
+    },
+    {
+      "id": "du-fouilloux-1561",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "La Venerie",
+      "autori": "Jacques du Fouilloux",
+      "anno": 1561,
+      "sede": "Trattato venatorio francese (Poitiers, 1561)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://gallica.bnf.fr/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Classifica le grandi stirpi di segugi francesi (chiens courants: Saint-Hubert neri, Chiens blancs du Roi, Fauves de Bretagne, Gris de Saint-Louis) e i bassets a zampe corte."
+      ],
+      "istruzioni_recupero": "Edizioni storiche digitalizzate su Gallica (BnF)."
+    },
+    {
+      "id": "caius-1570",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "De Canibus Britannicis (trad. A. Fleming 1576: Of Englishe Dogges)",
+      "autori": "Johannes Caius",
+      "anno": 1570,
+      "sede": "Trattato cinologico rinascimentale (Londra, 1570)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.gutenberg.org/ebooks/27050",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Prima classificazione sistematica dei cani britannici: Terrarius (terrier da tana), Sagax/Harrier, Sanguinarius (Bloodhound), Index (Setter), Aquaticus (Water-spaniel), Pastoralis (Shepherd's dog), Villaticus/Mastive, Delicatus (Comforter)."
+      ],
+      "istruzioni_recupero": "Testo integrale in pubblico dominio su Project Gutenberg (ebook 27050)."
+    },
+    {
+      "id": "stradano-1578",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Venationes Ferarum, Avium, Piscium (serie di incisioni)",
+      "autori": "Giovanni Stradano (Jan van der Straet)",
+      "anno": 1578,
+      "sede": "Anversa (Philippe Galle, 1578)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.metmuseum.org/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Repertorio iconografico rinascimentale di bracchi da ferma/rete, cani d'acqua, molossi da caccia grossa, levrieri e segugi in azione."
+      ],
+      "istruzioni_recupero": "Tavole digitalizzate presso The Met / Rijksmuseum / Gallica."
+    },
+    {
+      "id": "valvasone-1591",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "La Caccia (poema in cinque canti)",
+      "autori": "Erasmo di Valvasone",
+      "anno": 1591,
+      "sede": "Bergamo (Comin Ventura, 1591)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://archive.org/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Poema venatorio rinascimentale italiano: descrive dettagliatamente bracchi da uccellagione e ferma, segugi, levrieri, mastini e cani d'acqua nell'Italia del Cinquecento."
+      ],
+      "istruzioni_recupero": "Edizioni storiche su Google Books / Internet Archive."
+    },
+    {
+      "id": "aldrovandi-1637",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "De Quadrupedibus Digitatis Viviparis (Libro III: De Cane)",
+      "autori": "Ulisse Aldrovandi",
+      "anno": 1637,
+      "sede": "Bologna (Nicolò Tebaldini, postumo 1637)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://amshistorica.unibo.it/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Enciclopedia naturalistica bolognese: include descrizioni e xilografie di Canis aquaticus, Canis avicularius (bracchi), Canis melitaeus, Canis sagax, Canis pastoralis e Molossus."
+      ],
+      "istruzioni_recupero": "Digitalizzazione integrale su AMS Historica (Università di Bologna)."
+    },
+    {
+      "id": "velazquez-las-meninas-1656",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Las Meninas (olio su tela)",
+      "autori": "Diego Velázquez",
+      "anno": 1656,
+      "sede": "Museo del Prado, Madrid (P001174)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.museodelprado.es/en/the-collection/art-work/las-meninas/9fdc7800-9ade-48b0-ab8b-edee94ea877f",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Ritrae in primo piano un grande Mastin Espanol fulvo della corte di Filippo IV: documento iconografico cardine per i molossi iberici ed europei del XVII sec."
+      ],
+      "istruzioni_recupero": "Catalogo online Museo del Prado."
+    },
+    {
+      "id": "linneo-1758",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Systema Naturae (Editio Decima, Tomus I: Canis familiaris)",
+      "autori": "Carl Linnaeus",
+      "anno": 1758,
+      "sede": "Stoccolma (Laurentii Salvii, 1758)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.biodiversitylibrary.org/item/10277",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Formalizza Canis familiaris elencando varieta funzionali settecentesche (domesticus, sagax, graius, molossus, aquaticus, melitaeus, fricator, vertagus, avicularius, aegyptius)."
+      ],
+      "istruzioni_recupero": "Open Access su Biodiversity Heritage Library."
+    },
+    {
+      "id": "bewick-1790",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "A General History of Quadrupeds",
+      "autori": "Thomas Bewick",
+      "anno": 1790,
+      "sede": "Newcastle-upon-Tyne (1790)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://archive.org/details/generalhistoryof00bewi",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Documenta con xilografie accurate i tipi funzionali britannici pre-standard (Shepherd's Dog, Cur Dog, Terrier, Water Spaniel, Newfoundland, Dalmatian/Coach Dog, Old English Hound)."
+      ],
+      "istruzioni_recupero": "Edizioni storiche su Internet Archive / Biodiversity Heritage Library."
+    },
+    {
+      "id": "stonehenge-1859",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "The Dog in Health and Disease",
+      "autori": "John Henry Walsh ('Stonehenge')",
+      "anno": 1859,
+      "sede": "Londra (Longman, 1859 — anno della prima mostra canina di Newcastle)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://archive.org/details/doginhealthdisea00wals",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Fotografia cinologica delle popolazioni britanniche ed europee sul confine esatto tra tipo funzionale aperto e nascita dei pedigree da esposizione (1859)."
+      ],
+      "istruzioni_recupero": "Pubblico dominio su Internet Archive."
+    },
+    {
+      "id": "megnin-1896",
+      "categoria": "storia-razze-archivio",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Les Races de Chiens (Histoire, Origine, Description)",
+      "autori": "Pierre Mégnin",
+      "anno": 1896,
+      "sede": "Parigi (L'Éleveur, 1896-1897)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://gallica.bnf.fr/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Celebre classificazione morfologica in 4 gruppi craniometrici (Lupoidi, Braccoidi, Molossoidi, Graioidi), punto di riferimento della cinologia continentale di fine Ottocento."
+      ],
+      "istruzioni_recupero": "Edizione originale digitalizzata su Gallica (BnF)."
+    },
+    {
+      "id": "iconografia-est-asia-classica",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Repertorio iconografico e cronachistico dell'Asia Orientale (rilievi Han, rotoli giapponesi medievali, pittura corte Qing di Castiglione/Lang Shining, archivi Nippo 1928)",
+      "autori": "Fonti artistiche e archivistiche est-asiatiche (dinastie Han, Tang, Qing; periodo Heian/Edo; Nihon Ken Hozonkai)",
+      "anno": 1750,
+      "sede": "Archivi museali Cina, Giappone, Corea, Tibet (II sec. a.C. - XX sec.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://theme.npm.gov.tw/",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Terrecotte e bassorilievi Han (cani spitz/molossoidi cinesi), ciclo 'Dieci Cani Pregiati' (Shi Junquan Tu) di Giuseppe Castiglione alla corte Qianlong (XVIII sec., levrieri Xigou e molossi), rotoli giapponesi medievali e censimento Nihon Ken Hozonkai (1928)."
+      ],
+      "istruzioni_recupero": "Collezioni digitali National Palace Museum (Taipei), Tokyo National Museum e archivi Nippo."
+    },
+    {
+      "id": "iconografia-mediterraneo-vicino-oriente",
+      "categoria": "storia-primaria",
+      "stato_locale": "fonte-storica-remota",
+      "percorso_locale": null,
+      "titolo": "Repertorio iconografico archeologico del Vicino Oriente, Egitto e Mondo Classico (Ninive, pitture tombali egizie, ceramica attica, mosaici romani)",
+      "autori": "Collezioni archeologiche (British Museum, Museo Archeologico Nazionale di Napoli, Louvre)",
+      "anno": -645,
+      "sede": "Vicino Oriente antico, Egitto, Grecia, Roma (III millennio a.C. - IV sec. d.C.)",
+      "doi": null,
+      "url_doi": null,
+      "url_diretto": "https://www.britishmuseum.org/collection",
+      "provenienza_workspace": [
+        "ricerca/predecessori-storici.json"
+      ],
+      "dati_chiave": [
+        "Rilievi assiri della caccia al leone di Assurbanipal (Ninive, ca. 645 a.C.: grandi cani da presa molossoidi); pitture egizie di cani tipo tesem; ceramiche greche con cani da caccia e piccoli cani Melitaeus; mosaici romani di caccia e Cave Canem.",
+        "Avvertenza epistemologica: documentano morfotipi funzionali antichi, NON continuita genetica diretta con razze moderne."
+      ],
+      "istruzioni_recupero": "Cataloghi digitali British Museum, MANN Napoli e Louvre; sintesi critica in archeozoologia-classica-sintesi."
+    }
+  ]
+}

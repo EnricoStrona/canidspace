@@ -1,0 +1,28 @@
+[
+ {
+  "id": "bearded-collie",
+  "name": "Bearded Collie",
+  "en": "Bearded Collie",
+  "clade": "pastore",
+  "origin": "Gran Bretagna",
+  "origin_en": "Great Britain",
+  "samples": 3,
+  "about": "Cane da pastore britannico a pelo lungo.",
+  "about_en": "Long-coated British herding dog.",
+  "note": "I parenti più vicini nel DNA sono: Border Collie, Kelpie, English Shepherd. Animali analizzati: 3, pochi: da leggere con cautela.",
+  "note_en": "Closest relatives in DNA: Border Collie, Kelpie, English Shepherd. Animals analysed: 3, few: read with caution."
+ },
+ {
+  "id": "komondor",
+  "name": "Komondor",
+  "en": "Komondor",
+  "clade": "guardiano",
+  "origin": "Ungheria",
+  "origin_en": "Hungary",
+  "samples": 2,
+  "about": "Grande cane ungherese da guardia del gregge, dal pelo bianco a cordoni.",
+  "about_en": "Large Hungarian livestock guardian with a white corded coat.",
+  "note": "I parenti più vicini nel DNA sono: deboli, con punteggi quasi uguali per Maremmano, Segugio della Posavina e Zagar. Animali analizzati: 2, pochi: da leggere con cautela.",
+  "note_en": "Closest relatives in DNA: weak, with near-equal scores for Maremma, Posavac hound and Zagar. Animals analysed: 2, few: read with caution."
+ }
+]

@@ -1,0 +1,235 @@
+{
+  "schema_version": "1.0",
+  "fonte_id": "parker-2017",
+  "titolo": "Genomic Analyses Reveal the Influence of Geographic Origin, Migration, and Hybridization on Modern Dog Breed Development",
+  "autori": "Parker HG, Dreger DL, Rimbault M, Davis BW, Mullen AB, Carpintero-Ramirez G, Ostrander EA (2017)",
+  "rivista": "Cell Reports 19(4):697-708",
+  "doi": "10.1016/j.celrep.2017.03.079",
+  "pmc": "PMC5492993",
+  "campione": {
+    "cani": 1346,
+    "razze": 161,
+    "razze_in_cladi_multi_razza": 150,
+    "soglia_bootstrap_cladi": ">50%"
+  },
+  "dati_supplementari_e_download": {
+    "pmc_articolo": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5492993/",
+    "cell_reports_supplementari": "https://www.cell.com/cell-reports/fulltext/S2211-1247(17)30456-4",
+    "file_chiave_da_scaricare": [
+      "Table S1: elenco 161 razze e fonti genotipiche",
+      "Table S2: totali condivisione aplotipica (IBD) tra coppie di razze",
+      "Data File S1: profili aplotipici per singola razza",
+      "Albero neighbor-joining / matrice distanze IBS derivabile dai genotipi SNP su NCBI GEO"
+    ],
+    "ncbi_geo_accessions": ["GSE90441", "GSE83160", "GSE70454", "GSE96736"]
+  },
+  "riassetti_talenti_2018": {
+    "fonte_id": "talenti-2018",
+    "note": "Aggiungendo le 23 popolazioni italiane (1.609 cani, 16 canidi selvatici), Talenti et al. 2018 riorganizzano 3 cladi di Parker 2017:",
+    "modifiche": [
+      "New World: accoglie tutti e 6 i pastori italiani (Bergamasco, Pastore d'Oropa, Lupino del Gigante, Lessinia e Lagorai, Cane Paratore, Lupo Italiano) attorno al nodo centrale Pastore Tedesco.",
+      "Mediterranean: si biforca in due rami (>50% bootstrap) — Ramo 1 (Cirneco dell'Etna, Cane dei Faraoni, Podenco Ibicenco + Pirenei parafiletico) e Ramo 2 (Pastore Maremmano nodo centrale, Sila, Mannara, Mastino Abruzzese, Fonnese, Levriero Meridionale + guardiani e levrieri mediorientali/nordafricani).",
+      "Hungarian: Komondor e Kuvasz escono dal clade Mediterranean e si uniscono a Puli e Pumi (>90% bootstrap)."
+    ]
+  },
+  "cladi_ufficiali_23": [
+    {
+      "numero": 1,
+      "id": "asian-spitz",
+      "nome": "Asian Spitz",
+      "macro_area": "Asia orientale / Artico",
+      "esempi_chiave": ["Akita", "Shiba Inu", "Chow Chow", "Shar Pei", "Siberian Husky", "Alaskan Malamute", "Greenland Dog", "Tibetan Mastiff"],
+      "nota_filogenetica": "Ramo basale asiatico-siberiano: include il Mastino Tibetano (che NON sta coi molossi europei) e i cani da slitta artici (vicini al lignaggio Zhokhov ~9,5 ka)."
+    },
+    {
+      "numero": 2,
+      "id": "asian-toy",
+      "nome": "Asian Toy",
+      "macro_area": "Asia orientale / Tibet",
+      "esempi_chiave": ["Pekingese", "Shih Tzu", "Pug", "Lhasa Apso", "Tibetan Spaniel", "Japanese Chin"],
+      "nota_filogenetica": "Piccoli cani da corte sino-tibetani, distinti dai basali grandi e dai toy europei."
+    },
+    {
+      "numero": 3,
+      "id": "nordic-spitz",
+      "nome": "Nordic Spitz",
+      "macro_area": "Scandinavia / Nord Europa",
+      "esempi_chiave": ["Norwegian Elkhound", "Finnish Spitz", "Norwegian Lundehund", "Icelandic Sheepdog", "Samoyed", "Keeshond"],
+      "nota_filogenetica": "Spitz scandinavi e nord-europei da caccia, pastore e guardia; include il Lundehund (collo di bottiglia estremo)."
+    },
+    {
+      "numero": 4,
+      "id": "schnauzer",
+      "nome": "Schnauzer",
+      "macro_area": "Europa centrale",
+      "esempi_chiave": ["Standard Schnauzer", "Miniature Schnauzer", "Giant Schnauzer"],
+      "nota_filogenetica": "Clade autonomo tedesco, distinto dai terrier britannici."
+    },
+    {
+      "numero": 5,
+      "id": "small-spitz",
+      "nome": "Small Spitz",
+      "macro_area": "Europa centrale / Italia",
+      "esempi_chiave": ["Pomeranian", "Volpino Italiano", "American Eskimo Dog", "Schipperke"],
+      "nota_filogenetica": "Spitz di piccola taglia; Volpino Italiano e Pomerania condividono storia fino al ~1876 (Talenti 2018)."
+    },
+    {
+      "numero": 6,
+      "id": "toy-spitz",
+      "nome": "Toy Spitz",
+      "macro_area": "Europa occidentale / Mediterraneo",
+      "esempi_chiave": ["Papillon", "Maltese", "Bolognese", "Brussels Griffon", "Cavalier King Charles Spaniel"],
+      "nota_filogenetica": "Piccoli cani da compagnia europei/mediterranei (con condivisione aplotipica verso spaniel e toy spitz)."
+    },
+    {
+      "numero": 7,
+      "id": "hungarian",
+      "nome": "Hungarian",
+      "macro_area": "Bacino carpatico",
+      "esempi_chiave": ["Puli", "Pumi", "Komondor", "Kuvasz"],
+      "nota_filogenetica": "Ampliato da Talenti 2018 con Komondor e Kuvasz (separati dai guardiani italiani)."
+    },
+    {
+      "numero": 8,
+      "id": "poodle",
+      "nome": "Poodle",
+      "macro_area": "Europa centrale / Occidentale",
+      "esempi_chiave": ["Standard Poodle", "Miniature Poodle", "Toy Poodle", "Lagotto Romagnolo", "Portuguese Water Dog", "Irish Water Spaniel"],
+      "nota_filogenetica": "Cani d'acqua e barboni; il Barbone e un cane d'acqua, non un toy; include il Lagotto Romagnolo (Talenti 2018)."
+    },
+    {
+      "numero": 9,
+      "id": "american-toy",
+      "nome": "American Toy",
+      "macro_area": "Americhe",
+      "esempi_chiave": ["Chihuahua", "Chinese Crested"],
+      "nota_filogenetica": "Conserva tracce residue del lignaggio Americano Antico (A2b) mescolate con cani europei."
+    },
+    {
+      "numero": 10,
+      "id": "american-terrier",
+      "nome": "American Terrier",
+      "macro_area": "Nord America",
+      "esempi_chiave": ["Rat Terrier", "American Hairless Terrier", "Toy Fox Terrier"],
+      "nota_filogenetica": "Terrier sviluppati negli Stati Uniti da ceppi britannici."
+    },
+    {
+      "numero": 11,
+      "id": "pinscher",
+      "nome": "Pinscher",
+      "macro_area": "Germania / Europa centrale",
+      "esempi_chiave": ["Doberman Pinscher", "Miniature Pinscher", "German Pinscher"],
+      "nota_filogenetica": "Clade distinto da terrier e molossoidi."
+    },
+    {
+      "numero": 12,
+      "id": "terrier",
+      "nome": "Terrier",
+      "macro_area": "Isole Britanniche",
+      "esempi_chiave": ["Airedale Terrier", "Fox Terrier", "Jack Russell Terrier", "Cairn Terrier", "Scottish Terrier", "West Highland White Terrier", "Yorkshire Terrier", "Irish Terrier"],
+      "nota_filogenetica": "Nucleo dei terrier britannici da tana e da compagnia (lo Yorkshire nasce da questo ceppo; Staffordshire e Bull Terrier fanno ponte verso European Mastiff)."
+    },
+    {
+      "numero": 13,
+      "id": "new-world",
+      "nome": "New World",
+      "macro_area": "Europa continentale + Americhe",
+      "esempi_chiave": ["German Shepherd Dog", "Xoloitzcuintli", "Peruvian Inca Orchid", "Bergamasco", "Pastore d'Oropa", "Lupino del Gigante", "Pastore della Lessinia", "Cane Paratore", "Lupo Italiano"],
+      "nota_filogenetica": "Nodo centrato sul Pastore Tedesco e sullo stock agrario continentale (1859-1867); include i 6 pastori italiani (Talenti 2018) e linee nude americane con introgressione europea."
+    },
+    {
+      "numero": 14,
+      "id": "mediterranean",
+      "nome": "Mediterranean",
+      "macro_area": "Mediterraneo / Vicino Oriente / Nord Africa",
+      "esempi_chiave": ["Saluki", "Afghan Hound", "Azawakh", "Sloughi", "Pharaoh Hound", "Ibizan Hound", "Cirneco dell'Etna", "Levriero Meridionale", "Pastore Maremmano", "Cane di Mannara", "Pastore della Sila", "Mastino Abruzzese", "Cane Fonnese"],
+      "nota_filogenetica": "Contiene levrieri desertici/mediterranei E guardiani da gregge mediterranei (NON i levrieri britannici/russi, che stanno in UK Rural!)."
+    },
+    {
+      "numero": 15,
+      "id": "scent-hound",
+      "nome": "Scent Hound",
+      "macro_area": "Europa occidentale / Nord America",
+      "esempi_chiave": ["Bloodhound", "Otterhound", "Basset Hound", "Beagle", "Dachshund", "Black and Tan Coonhound", "Segugio Italiano Pelo Forte", "Segugio Italiano Pelo Raso", "Rhodesian Ridgeback"],
+      "nota_filogenetica": "Segugi da traccia; include il Bassotto (NON un terrier) e i due Segugi Italiani come unica razza. Rhodesian Ridgeback ha mosaico scent-hound + mastiff + introgressione africana (Basenji)."
+    },
+    {
+      "numero": 16,
+      "id": "spaniel",
+      "nome": "Spaniel",
+      "macro_area": "Isole Britanniche / Europa",
+      "esempi_chiave": ["English Springer Spaniel", "English Cocker Spaniel", "American Cocker Spaniel", "Field Spaniel"],
+      "nota_filogenetica": "Spaniel da cerca e selvaggina minuta; strettamente connessi a Retriever e Pointer-Setter."
+    },
+    {
+      "numero": 17,
+      "id": "retriever",
+      "nome": "Retriever",
+      "macro_area": "Gran Bretagna / Nord America",
+      "esempi_chiave": ["Labrador Retriever", "Golden Retriever", "Flat-Coated Retriever", "Chesapeake Bay Retriever", "Nova Scotia Duck Tolling Retriever"],
+      "nota_filogenetica": "Cani da riporto ottocenteschi/novecenteschi; connessi a Spaniel, Poodle e Alpine (Newfoundland)."
+    },
+    {
+      "numero": 18,
+      "id": "pointer-setter",
+      "nome": "Pointer Setter",
+      "macro_area": "Europa (Italia, Germania, UK)",
+      "esempi_chiave": ["Bracco Italiano", "Spinone Italiano", "Weimaraner", "German Shorthaired Pointer", "English Setter", "Dalmatian"],
+      "nota_filogenetica": "Cani da ferma continentali e britannici (Bracco, Spinone, Weimaraner); Dalmata prossimo a questo ramo/gundog-scent."
+    },
+    {
+      "numero": 19,
+      "id": "continental-herder",
+      "nome": "Continental Herder",
+      "macro_area": "Francia / Belgio",
+      "esempi_chiave": ["Belgian Malinois", "Briard", "Beauceron", "Bouvier des Flandres"],
+      "nota_filogenetica": "Pastori continentali franco-belgi, distinti sia da UK Rural sia da New World (pur con ponte Briard-Bergamasco in Talenti 2018)."
+    },
+    {
+      "numero": 20,
+      "id": "uk-rural",
+      "nome": "UK Rural",
+      "macro_area": "Isole Britanniche / Australia / Russia",
+      "esempi_chiave": ["Border Collie", "Rough Collie", "Shetland Sheepdog", "Australian Shepherd", "Australian Cattle Dog", "Greyhound", "Whippet", "Borzoi", "Scottish Deerhound", "Irish Wolfhound"],
+      "nota_filogenetica": "SCOPERTA CHIAVE DI PARKER 2017: raggruppa pastori britannici/australiani E levrieri europei (Greyhound, Whippet, Borzoi, Deerhound, Wolfhound), dimostrando l'evoluzione indipendente dei levrieri rispetto al clade Mediterranean."
+    },
+    {
+      "numero": 21,
+      "id": "drover",
+      "nome": "Drover",
+      "macro_area": "Germania / Alpi",
+      "esempi_chiave": ["Rottweiler", "Greater Swiss Mountain Dog"],
+      "nota_filogenetica": "Cani da conduzione bovini e traino centro-europei; connessi ad Alpine e European Mastiff (ponti con Cane Corso USA e Pastore della Sila)."
+    },
+    {
+      "numero": 22,
+      "id": "alpine",
+      "nome": "Alpine",
+      "macro_area": "Alpi / Nord Atlantico",
+      "esempi_chiave": ["Saint Bernard", "Bernese Mountain Dog", "Newfoundland", "Landseer"],
+      "nota_filogenetica": "Grandi cani alpini e da acqua pesanti (Terranova/Landseer condividono radice/aplotipi col San Bernardo e Bovaro del Bernese)."
+    },
+    {
+      "numero": 23,
+      "id": "european-mastiff",
+      "nome": "European Mastiff",
+      "macro_area": "Europa occidentale e meridionale",
+      "esempi_chiave": ["Mastiff", "Bullmastiff", "Bulldog", "French Bulldog", "Boxer", "Great Dane", "Dogue de Bordeaux", "Neapolitan Mastiff", "Cane Corso", "Staffordshire Bull Terrier", "Bull Terrier"],
+      "nota_filogenetica": "Molossoidi da presa europei e bull-and-terrier; Cane Corso parafiletico al Mastino Napoletano (Talenti 2018); completamente separati dal Mastino Tibetano (Asian Spitz)."
+    }
+  ],
+  "razze_basali_o_indipendenti_fuori_23_cladi": [
+    {
+      "razza": "Basenji",
+      "nota": "Ramo basale africano/levantino indipendente; condivide firme aplotipiche col Rhodesian Ridgeback (Parker 2017)."
+    },
+    {
+      "razza": "Canaan Dog",
+      "nota": "Pariah del Vicino Oriente vicino ai cani di villaggio / ramo levantino-mediterraneo basale."
+    },
+    {
+      "razza": "Italian Greyhound",
+      "nota": "Toy levriero italiano con separazione genetica USA/Italia (90% confidenza) e affinita verso Toy/UK Rural (Talenti 2018)."
+    }
+  ]
+}

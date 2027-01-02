@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0",
+  "flusso": "Flusso 3 — Vocabolario controllato delle funzioni canine",
+  "aggiornato_il": "2027-01-01",
+  "regole_semantiche_obbligatorie": [
+    "Valori ammessi nella matrice: 1 (funzione documentata nel contesto), 0 (assenza/cessazione/divieto o incompatibilita' positivamente documentata), ND (non sufficientemente documentata o non determinabile), N/A (non pertinente, es. canidi selvatici rispetto a impieghi domestici umani).",
+    "DIVIETO ASSOLUTO di trasformare il silenzio delle fonti in 0: in assenza di prova positiva di assenza/cessazione si usa ND.",
+    "Distinzione rigorosa tra CONDUZIONE del bestiame (spostamento, raduno e guida attiva su comando o autonomia) e GUARDIANIA del bestiame (protezione stanziale/transumante contro grandi predatori e ladri): non attribuire guardiania anti-lupo ai cani da conduzione salvo specifica prova storica.",
+    "Distinzione tra modalita' di impiego: selezione_intenzionale, uso_documentato, utilizzo_occasionale (la mera capacita' potenziale non produce valore 1)."
+  ],
+  "macro_categorie": [
+    {
+      "id": "caccia",
+      "nome_it": "Caccia e attivita' venatorie"
+    },
+    {
+      "id": "conduzione-bestiame",
+      "nome_it": "Conduzione e gestione attiva del bestiame"
+    },
+    {
+      "id": "guardiania-bestiame",
+      "nome_it": "Guardiania e protezione anti-predatore del bestiame"
+    },
+    {
+      "id": "guardia-proprieta",
+      "nome_it": "Guardia di proprieta', cascine, carri e insediamenti"
+    },
+    {
+      "id": "difesa-militare-polizia",
+      "nome_it": "Difesa personale, impiego militare e di polizia"
+    },
+    {
+      "id": "deterrenza",
+      "nome_it": "Deterrenza visiva/acustica e allarme"
+    },
+    {
+      "id": "trazione-trasporto",
+      "nome_it": "Trazione, slitta, carretto e trasporto a soma"
+    },
+    {
+      "id": "ricerca-recupero-soccorso",
+      "nome_it": "Soccorso, ricerca persone e salvataggio"
+    },
+    {
+      "id": "controllo-nocivi",
+      "nome_it": "Controllo dei nocivi (ratting e derattizzazione rurale/urbana)"
+    },
+    {
+      "id": "rilevamento-olfattivo",
+      "nome_it": "Rilevamento olfattivo non venatorio (tartufi, sostanze, diagnostica)"
+    },
+    {
+      "id": "acqua-pesca",
+      "nome_it": "Attivita' acquatiche e assistenza alla pesca"
+    },
+    {
+      "id": "compagnia-esposizione",
+      "nome_it": "Compagnia domestica, cortigiana ed esposizione cinofila"
+    },
+    {
+      "id": "rituale-cerimoniale",
+      "nome_it": "Attivita' rituali, funerarie, cerimoniali o alimentari storiche"
+    },
+    {
+      "id": "combattimento-spettacolo",
+      "nome_it": "Combattimento in arena/fossa, corse organizzate e spettacolo"
+    },
+    {
+      "id": "ecologia-libera",
+      "nome_it": "Vita commensale libera o predazione selvatica non antropica"
+    }
+  ],
+  "funzioni": [
+    {
+      "id": "caccia-pista-olfattiva",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia su pista olfattiva (seguita / scenthound)",
+      "nome_en": "Scent-trail hunting (pack or single scenthound)",
+      "definizione_operativa": "Localizzazione e inseguimento prolungato di selvaggina da pelo (lepre, volpe, cervo, cinghiale, procione) seguendo l'usta a terra e segnalando con la voce.",
+      "confini_semantici": "Esclude l'inseguimento puramente visivo (caccia-vista-coursing) e il semplice recupero su traccia di sangue di ungulato ferito al guinzaglio (caccia-traccia-sangue)."
+    },
+    {
+      "id": "caccia-traccia-sangue",
+      "macro_categoria": "caccia",
+      "nome_it": "Pista su traccia di sangue (recupero ungulati feriti / Schweisshund)",
+      "nome_en": "Cold blood-tracking of wounded game",
+      "definizione_operativa": "Ricerca metodica, spesso a lunga lassa, di selvaggina ungulata ferita su pista fredda di sangue.",
+      "confini_semantici": "Specializzazione distinta dalla seguita in muta su selvaggina sana."
+    },
+    {
+      "id": "caccia-vista-coursing",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia a vista e inseguimento veloce (coursing / sighthound)",
+      "nome_en": "Sight-hunting and open-field coursing",
+      "definizione_operativa": "Individuazione visiva, sprint e cattura in campo aperto di prede veloci (lepre, gazzella, volpe, lupo, cervo).",
+      "confini_semantici": "Include anche i podenci mediterranei quando operano in cattura rapida a vista/udito, registrando a parte la componente di scovo nel fitto."
+    },
+    {
+      "id": "caccia-ferma",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia da ferma (pointing / setting)",
+      "nome_en": "Pointing and setting feathered/small game",
+      "definizione_operativa": "Cerca olfattiva al vento e immobilizzazione riflessa ('ferma' eretta o accovacciata) davanti alla selvaggina da piuma (per rete, falcone o fucile).",
+      "confini_semantici": "Non include gli spaniel da scovo che forzano l'involo senza fermare (caccia-cerca-scovo)."
+    },
+    {
+      "id": "caccia-cerca-scovo",
+      "macro_categoria": "caccia",
+      "nome_it": "Cerca ravvicinata e scovo nel fitto (flushing)",
+      "nome_en": "Close-range flushing of game from cover",
+      "definizione_operativa": "Lavoro entro tiro di fucile o rete in macchia/roveto per forzare all'involo o alla fuga uccelli e conigli senza ferma.",
+      "confini_semantici": "Tipica di Spaniel/Épagneul da cerca e Podenci/Terrier da macchia."
+    },
+    {
+      "id": "caccia-riporto-acquatico",
+      "macro_categoria": "caccia",
+      "nome_it": "Riporto venatorio in acqua e palude",
+      "nome_en": "Waterfowl retrieval in marshes, rivers and coasts",
+      "definizione_operativa": "Recupero in acqua fredda o acquitrino di anatidi e uccelli acquatici abbattuti (o frecce/bolzoni in epoca pre-armi da fuoco).",
+      "confini_semantici": "Distinto dall'assistenza alle reti e barche dei pescatori (pesca-assistenza-reti), con cui può coesistere."
+    },
+    {
+      "id": "caccia-riporto-terrestre",
+      "macro_categoria": "caccia",
+      "nome_it": "Riporto venatorio terrestre specializzato",
+      "nome_en": "Specialized upland game retrieval",
+      "definizione_operativa": "Recupero a bocca morbida su terreno asciutto di selvaggina abbattuta dopo lo sparo.",
+      "confini_semantici": "Tipico dei Retriever e dei cani da ferma continentali polivalenti."
+    },
+    {
+      "id": "caccia-tana",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia sotterranea in tana (earthwork)",
+      "nome_en": "Underground den hunting (fox, badger, nutria)",
+      "definizione_operativa": "Ingresso in gallerie ipogee naturali per stanare, bloccare a latrato o afferrare volpi, tassi e altri mammiferi fossori.",
+      "confini_semantici": "Distinta dallo sterminio superficiale di ratti in stalle/granai (controllo-nocivi-ratting)."
+    },
+    {
+      "id": "caccia-albero-latrato",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia con blocco su albero o a fermo a latrato (treeing / baying)",
+      "nome_en": "Treeing and baying game (squirrel, raccoon, capercaillie, elk, bear)",
+      "definizione_operativa": "Inseguimento silenzioso o vocale concluso trattenendo la preda su un albero (uccelli di foresta, procioni, scoiattoli) o a fermo (alce, orso) segnalandola col latrato fino all'arrivo del cacciatore.",
+      "confini_semantici": "Tipica degli Spitz nordici (Laika, Finnish Spitz, Elkhound) e dei Coonhound/Feist nordamericani."
+    },
+    {
+      "id": "caccia-presa-grossa",
+      "macro_categoria": "caccia",
+      "nome_it": "Caccia grossa da presa e blocco (catch-dog su cinghiale/orso/felini)",
+      "nome_en": "Big-game catch and hold hunting",
+      "definizione_operativa": "Afferrare e immobilizzare fisicamente grandi prede pericolose (cinghiale, cervo, puma, orso) a conclusione della battuta.",
+      "confini_semantici": "Tipica degli Alaunt/molossi da caccia, Dogo Argentino, Catahoula, American Bulldog rurale."
+    },
+    {
+      "id": "cond-ovini-caprini",
+      "macro_categoria": "conduzione-bestiame",
+      "nome_it": "Conduzione e raduno attivo di ovini e caprini",
+      "nome_en": "Active sheep and goat herding",
+      "definizione_operativa": "Governo dinamico del movimento del gregge (raduno, contenimento dei confini dei campi/furlong, spostamento su comando del pastore).",
+      "confini_semantici": "NON include la guardiania anti-lupo autonoma (guard-gregge-antipredatore)."
+    },
+    {
+      "id": "cond-bovini-droving",
+      "macro_categoria": "conduzione-bestiame",
+      "nome_it": "Conduzione di bovini/suini e spinta ai mercati (droving / heeling)",
+      "nome_en": "Cattle droving and heeling",
+      "definizione_operativa": "Spostamento di mandrie bovine o suine recalcitranti, spesso tramite morso basso al garretto (heeling) nei bassi conduttori o presa/spinta nei bovari.",
+      "confini_semantici": "Tipica di Corgi, Vallhund, Cattle Dog, Lancashire Heeler, Kuhhund, Bouvier, Sennenhund e Metzgerhund."
+    },
+    {
+      "id": "cond-renne",
+      "macro_categoria": "conduzione-bestiame",
+      "nome_it": "Conduzione di branchi di renne",
+      "nome_en": "Reindeer herding",
+      "definizione_operativa": "Raduno e movimentazione vocale/attiva delle mandrie semi-domestiche di renne nella tundra e taiga subartica.",
+      "confini_semantici": "Documentata specificamente presso Sami, Nenets e popoli siberiani (Lapphund, Samoiedo/Laika dei Nenets)."
+    },
+    {
+      "id": "guard-gregge-antipredatore",
+      "macro_categoria": "guardiania-bestiame",
+      "nome_it": "Guardiania del bestiame contro grandi predatori",
+      "nome_en": "Livestock guardian against large predators (wolves, bears)",
+      "definizione_operativa": "Convivenza stanziale o transumante col gregge per dissuadere e respingere autonomamente lupi, orsi, felini e abigeatari senza radunare o spingere le pecore.",
+      "confini_semantici": "Funzione nettamente separata dalla conduzione: non va attribuita a Collie, Corgi o pastori conduttori salvo casi documentati di doppio ruolo."
+    },
+    {
+      "id": "guardia-proprieta-insediamenti",
+      "macro_categoria": "guardia-proprieta",
+      "nome_it": "Guardia attiva di masserie, cortili, tenute, templi e magazzini",
+      "nome_en": "Property, farmstead and compound guarding",
+      "definizione_operativa": "Presidio territoriale con difesa fisica o blocco attivo di intrusi umani in abitazioni, cascine, stalle o monasteri.",
+      "confini_semantici": "Distinta dal solo preavviso vocale di piccoli cani d'allarme (allarme-deterrenza-acustica)."
+    },
+    {
+      "id": "scorta-carrozze-carovane",
+      "macro_categoria": "guardia-proprieta",
+      "nome_it": "Scorta di carrozze, cavalli, chiatte fluviali e carovane",
+      "nome_en": "Carriage, barge and caravan escort/guarding",
+      "definizione_operativa": "Accompagnamento su lunghe percorrenze di vetture a cavalli, carri merci o imbarcazioni interne per custodia dalle rapine e convivenza in scuderia.",
+      "confini_semantici": "Documentata storicamente in Dalmata (coaching dog), Schipperke/Keeshond (chiatte), Pinscher/Schnauzer (carri) e guardiani carovanieri."
+    },
+    {
+      "id": "allarme-deterrenza-acustica",
+      "macro_categoria": "deterrenza",
+      "nome_it": "Sentinella d'allarme acustico (watch-dog)",
+      "nome_en": "Acoustic watch and alert barking",
+      "definizione_operativa": "Segnalazione vocale precoce di estranei o pericoli senza ingaggio fisico diretto.",
+      "confini_semantici": "Documentata per spitz piccoli/medi di fattoria, cani da monastero tibetani (Lhasa Apso, Tibetan Spaniel) e cani di villaggio."
+    },
+    {
+      "id": "difesa-personale-polizia-militare",
+      "macro_categoria": "difesa-militare-polizia",
+      "nome_it": "Servizio di polizia, militare, dogana e difesa personale",
+      "nome_en": "Police, military, border patrol and personal protection",
+      "definizione_operativa": "Addestramento strutturato per pattugliamento, arresto, guardia di frontiera, guerra o difesa ravvicinata del conduttore.",
+      "confini_semantici": "Funzione in gran parte formalizzata tra fine XIX e XX secolo (GSD, Malinois, Rottweiler, Dobermann, Giant Schnauzer, Black Russian Terrier, CLC)."
+    },
+    {
+      "id": "trazione-slitta",
+      "macro_categoria": "trazione-trasporto",
+      "nome_it": "Traino di slitte su neve e ghiaccio",
+      "nome_en": "Sled pulling on snow and ice",
+      "definizione_operativa": "Trazione in muta o singolo di slitte per trasporto, caccia, esplorazione polare o competizioni sleddog.",
+      "confini_semantici": "Documentata archeologicamente da ~9.500 BP (Zhokhov) nei lignaggi artici e nel XX sec. in incroci da corsa (Chinook)."
+    },
+    {
+      "id": "trazione-carretto-soma",
+      "macro_categoria": "trazione-trasporto",
+      "nome_it": "Traino di carretti (latte/merci), girarrosto o trasporto a soma",
+      "nome_en": "Cart-pulling (draft), pack-carrying and turnspit wheel",
+      "definizione_operativa": "Trazione terrestre su ruota di piccoli carri commerciali (latte, pane, pesce, macelleria) o azionamento di ruote da cucina (Turnspit).",
+      "confini_semantici": "Storicamente diffusa in Svizzera, Belgio, Germania e Terranova fino ai divieti urbani otto-novecenteschi."
+    },
+    {
+      "id": "soccorso-alpino-valanghe",
+      "macro_categoria": "ricerca-recupero-soccorso",
+      "nome_it": "Soccorso alpino, pista nella neve e ricerca travolti da valanga",
+      "nome_en": "Alpine trail-finding and avalanche rescue",
+      "definizione_operativa": "Orientamento su sentieri innevati e localizzazione di dispersi in ambiente montano.",
+      "confini_semantici": "Storicamente documentata presso l'Ospizio del Gran San Bernardo (dal XVIII sec.) e nei moderni nuclei cinofili da soccorso."
+    },
+    {
+      "id": "soccorso-acquatico",
+      "macro_categoria": "ricerca-recupero-soccorso",
+      "nome_it": "Salvataggio nautico e soccorso in acqua",
+      "nome_en": "Water rescue and lifesaving",
+      "definizione_operativa": "Recupero di naufraghi o persone in difficoltà in mare/fiume e traino di cime di salvataggio.",
+      "confini_semantici": "Documentata dal tardo XVIII-XIX sec. per Terranova e Landseer e nei brevetti moderni di salvataggio."
+    },
+    {
+      "id": "assistenza-guida-terapia",
+      "macro_categoria": "ricerca-recupero-soccorso",
+      "nome_it": "Cane guida per non vedenti e assistenza sanitaria/disabilita'",
+      "nome_en": "Guide dog for the blind and disability assistance",
+      "definizione_operativa": "Addestramento certificato per guida di persone cieche (dal post-WWI) o assistenza motoria/medica.",
+      "confini_semantici": "Ruolo chiave del XX-XXI secolo per Labrador, Golden, Pastore Tedesco e motivo fondativo dichiarato del Labradoodle (1988)."
+    },
+    {
+      "id": "controllo-nocivi-ratting",
+      "macro_categoria": "controllo-nocivi",
+      "nome_it": "Derattizzazione e controllo roditori/nocivi in stalle, miniere e navi",
+      "nome_en": "Vermin control and ratting",
+      "definizione_operativa": "Cattura e uccisione rapida di ratti e topi in granai, scuderie, opifici, miniere e imbarcazioni.",
+      "confini_semantici": "Funzione primaria originaria di Terrier britannici, Pinscher/Schnauzer, Prague Ratter, Ratonero Bodeguero e Schipperke."
+    },
+    {
+      "id": "rilevamento-tartufi",
+      "macro_categoria": "rilevamento-olfattivo",
+      "nome_it": "Ricerca olfattiva di tartufi ipogei",
+      "nome_en": "Truffle hunting",
+      "definizione_operativa": "Localizzazione olfattiva e scavo controllato di funghi ipogei (Tuber spp.) senza interesse per la selvaggina.",
+      "confini_semantici": "Specializzazione esclusiva moderna del Lagotto Romagnolo (e impiego storico di barboni/meticci da tartufo in Italia e Francia)."
+    },
+    {
+      "id": "rilevamento-sostanze-forense",
+      "macro_categoria": "rilevamento-olfattivo",
+      "nome_it": "Rilevamento olfattivo tecnico (esplosivi, stupefacenti, resti, dogana)",
+      "nome_en": "Scent detection (explosives, narcotics, quarantine, forensics)",
+      "definizione_operativa": "Impiego istituzionale per segnalazione olfattiva di sostanze specifiche in aeroporti, dogane, bonifiche e indagini forensi.",
+      "confini_semantici": "Tipico di Labrador, Springer/Cocker da lavoro, Malinois, GSD e Bloodhound (mantrailing)."
+    },
+    {
+      "id": "pesca-assistenza-reti",
+      "macro_categoria": "acqua-pesca",
+      "nome_it": "Assistenza ai pescatori (recupero reti, cime, galleggianti e pesce)",
+      "nome_en": "Fishermen's boat assistant (nets, lines and escaped fish)",
+      "definizione_operativa": "Lavoro a bordo di pescherecci per tuffarsi a recuperare reti sfuggite, portare cime tra barche o a riva e radunare pesce.",
+      "confini_semantici": "Documentato storicamente nel Cane d'Acqua Portoghese, nello St. John's Water Dog / Terranova e in cani costieri."
+    },
+    {
+      "id": "compagnia-cortigiana-storica",
+      "macro_categoria": "compagnia-esposizione",
+      "nome_it": "Cane da grembo, corte, status nobiliare o scaldino vivente storico",
+      "nome_en": "Historical court lapdog, status companion and comforter",
+      "definizione_operativa": "Allevamento pre-ottocentesco specificamente destinato alla vita domestica d'élite, dono diplomatico e contatto corporeo.",
+      "confini_semantici": "Documentato per Bichon/Maltese/Bolognese, Spaniel nani europei, Levriero Italiano e cani da palazzo imperiali est-asiatici."
+    },
+    {
+      "id": "compagnia-familiare-moderna",
+      "macro_categoria": "compagnia-esposizione",
+      "nome_it": "Cane da compagnia e famiglia contemporaneo",
+      "nome_en": "Modern household pet and companion",
+      "definizione_operativa": "Mantenimento primario come animale d'affezione familiare urbano/suburbano nel XX-XXI secolo.",
+      "confini_semantici": "Non implica che la razza sia nata per compagnia, ma registra l'effettiva destinazione contemporanea documentata."
+    },
+    {
+      "id": "esposizione-conformazione",
+      "macro_categoria": "compagnia-esposizione",
+      "nome_it": "Selezione ed esibizione morfologica da esposizione (conformation show)",
+      "nome_en": "Conformation dog shows (post-1859)",
+      "definizione_operativa": "Allevamento e competizione basati sulla rispondenza estetica allo standard scritto nei ring cinofili (dal 1859 in poi).",
+      "confini_semantici": "Permette di tracciare la biforcazione storica tra linee da show e linee da lavoro."
+    },
+    {
+      "id": "combattimento-arena-baiting",
+      "macro_categoria": "combattimento-spettacolo",
+      "nome_it": "Combattimento con tori/orsi (baiting) o tra cani in fossa (pit-fighting)",
+      "nome_en": "Bull/bear-baiting and organized dog-fighting",
+      "definizione_operativa": "Impiego storico in spettacoli cruenti contro grandi mammiferi legati o contro altri cani (o rat-pit a tempo).",
+      "confini_semantici": "Consente di registrare il passaggio storico a valore 0 dopo i divieti legali (es. UK 1835) e la riconversione delle razze."
+    },
+    {
+      "id": "corse-cinodromo-sport",
+      "macro_categoria": "combattimento-spettacolo",
+      "nome_it": "Corse organizzate su pista/cinodromo, lure coursing, agility e sport cinofili",
+      "nome_en": "Track racing, working trials and modern canine sports",
+      "definizione_operativa": "Competizione sportiva codificata non venatoria (corse dietro lepre meccanica per Greyhound/Whippet, prove IGP, agility, sleddog sportivo).",
+      "confini_semantici": "Distinta dalla caccia reale."
+    },
+    {
+      "id": "spettacolo-circo",
+      "macro_categoria": "combattimento-spettacolo",
+      "nome_it": "Esibizione circense e spettacolo itinerante",
+      "nome_en": "Circus and theatrical performance",
+      "definizione_operativa": "Addestramento ad acrobazie e numeri teatrali/circensi.",
+      "confini_semantici": "Storicamente rilevante per Barbone, American Eskimo Dog, Löwchen/Bichon."
+    },
+    {
+      "id": "rituale-funerario-alimentare",
+      "macro_categoria": "rituale-cerimoniale",
+      "nome_it": "Funzione rituale, psicopompa/funeraria, medicinale popolare o alimentare storica",
+      "nome_en": "Ritual, funerary, folk-medicinal or historical food use",
+      "definizione_operativa": "Impiego storicamente attestato in riti religiosi/funerari, credenze terapeutiche (calore corporeo nei cani nudi) o consumo alimentare tradizionale.",
+      "confini_semantici": "Documentato in fonti etnografiche/archeologiche mesoamericane, andine, polinesiane ed est-asiatiche."
+    },
+    {
+      "id": "commensale-villaggio-libero",
+      "macro_categoria": "ecologia-libera",
+      "nome_it": "Commensalismo libero di villaggio e spazzino peri-umano (scavenging)",
+      "nome_en": "Free-ranging village commensalism and scavenging",
+      "definizione_operativa": "Vita semi-indipendente attorno agli insediamenti umani con smaltimento rifiuti organici, riproduzione non controllata e allarme spontaneo.",
+      "confini_semantici": "Condizione ecologica primaria dei cani di villaggio."
+    },
+    {
+      "id": "predatore-selvatico-naturale",
+      "macro_categoria": "ecologia-libera",
+      "nome_it": "Predatore selvatico o ferale autonomo in ecosistema naturale",
+      "nome_en": "Wild or feral apex/meso-predator",
+      "definizione_operativa": "Ruolo ecologico trofico autonomo fuori dal controllo umano diretto.",
+      "confini_semantici": "Proprio dei canidi selvatici (Canis lupus, Canis aureus) e delle popolazioni feralizzate stabilizzate (Dingo, NGSD selvatico)."
+    }
+  ]
+}

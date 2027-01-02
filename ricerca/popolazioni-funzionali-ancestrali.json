@@ -1,0 +1,181 @@
+{
+  "schema_version": "1.0",
+  "aggiornato_il": "2027-01-01",
+  "principio_scientifico_e_visivo": "Prima dei libri genealogici chiusi ottocenteschi (1859-1899), i cani esistevano come popolazioni funzionali/regionali ampie e plastiche (landrace, stock agrari, continuum da lavoro) con alta eterozigosi e ampia tolleranza morfologica (mantelli, orecchie, taglie variabili purche il cane lavorasse bene). La nascita della 'razza moderna' basata su specifici fenotipi ha ritagliato da ciascuna popolazione ampia uno o piu sottoinsiemi molto piu ristretti, omogenei e spesso soggetti a colli di bottiglia genetici.",
+  "indicazione_visualizzazione_3d": {
+    "concetto": "Ogni popolazione funzionale ancestrale puo essere resa nello spazio 3D come un involucro/alone ampio e diffuso (o macro-nube di sfondo attivabile/visibile) dentro cui — o da cui — gemmano le nubi piu piccole, dense e ristrette delle singole razze moderne selezionate su fenotipi specifici.",
+    "scala_ampiezza_relativa": {
+      "ampia-ancestrale": "Popolazione selvatica, landrace libera o continuum funzionale pre-chiusura (ampiezza 0.80-1.00).",
+      "media-lavoro-aperto": "Razza/popolazione selezionata ancora prevalentemente sul lavoro o con registri rimasti aperti a lungo (ampiezza 0.55-0.79).",
+      "ristretta-standard-fenotipico": "Razza moderna a libro chiuso selezionata su standard morfologico/cromatico specifico (ampiezza 0.28-0.54).",
+      "strettissima-bottleneck-ipertipo": "Razza soggetta a collo di bottiglia estremo, pochissimi fondatori o ipertipo estetico/brachicefalo (ampiezza 0.08-0.27)."
+    }
+  },
+  "popolazioni_funzionali": [
+    {
+      "id": "pop-lupo-selvatico",
+      "nome": "Complesso selvatico Canis lupus",
+      "tipo": "radice-selvatica",
+      "epoca_attiva": "406 ka - oggi",
+      "ampiezza_indice": 1.0,
+      "fenotipi_tollerati_in_origine": "Alta plasticita geografica ed ecologica (da 15-20 kg desertico/indiano a 60+ kg artico/boreale), mantello prevalentemente agouti mimetico, nessuna selezione estetica umana.",
+      "meccanismo_restrizione": "Non e una razza: e il bacino selvatico originario. Solo singole sottospecie minacciate (es. lupo messicano) mostrano colli di bottiglia antropogenici.",
+      "taxa_associati": ["lupo-euroasiatico", "lupo-appenninico", "lupo-iberico", "lupo-arabo", "lupo-indiano", "lupo-tibetano", "lupo-artico", "lupo-nordoccidentale", "lupo-messicano", "lupo-orientale"],
+      "fonti": ["bergstrom-2022", "sinding-2018-2020", "iurino-2022"]
+    },
+    {
+      "id": "pop-villaggio-pre-razza",
+      "nome": "Popolazioni libere di cani di villaggio (Free-Breeding / Pariah)",
+      "tipo": "primitiva-pre-razza",
+      "epoca_attiva": "17 ka - oggi",
+      "ampiezza_indice": 0.95,
+      "fenotipi_tollerati_in_origine": "Taglia media agile, orecchie erette o semierette, mantelli variabili (giallo DY, rosso antico R301C, nero K^B, pezzato MITF s^p); riproduzione libera senza pedigree.",
+      "meccanismo_restrizione": "Alcuni rami isolati geograficamente (Dingo, NGSD) o prelevati nel XX sec. (Cane di Canaan 1934, Basenji) sono stati fissati come entita definite; il pool europeo e stato assorbito dalle razze moderne.",
+      "taxa_associati": ["cane-villaggio-centroasiatico", "cane-villaggio-estasiatico", "cane-villaggio-africano", "cane-villaggio-europeo", "dingo", "ngsd", "basenji", "canaan"],
+      "fonti": ["shannon-2015", "boyko-2009", "bergstrom-2020", "wang-2016", "guagnin-perri-2017"]
+    },
+    {
+      "id": "pop-artico-slitta",
+      "nome": "Continuum artico da slitta e spitz nordici da caccia",
+      "tipo": "funzionale-primitiva",
+      "epoca_attiva": "9,5 ka (Zhokhov) - XIX sec.",
+      "ampiezza_indice": 0.88,
+      "fenotipi_tollerati_in_origine": "Cani polivalenti da traino, caccia grossa e renne attraverso Siberia, Artico nordamericano e Scandinavia (variabilita di taglia, colore e pelo folto resistente al gelo).",
+      "meccanismo_restrizione": "Divisione in standard nazionali rigidi (Husky vs Malamute vs Groenlandia), selezione del bianco puro (Samoiedo), miniaturizzazione in toy da salotto (Pomerania/Volpino), isolamento estremo su isole (Lundehund).",
+      "taxa_associati": ["greenland", "husky", "malamute", "samoyed", "elkhound", "finnish-spitz", "lundehund", "keeshond", "pomeranian", "volpino"],
+      "fonti": ["sinding-2018-2020", "feuerborn-2021", "feuerborn-2025", "thalmann-2013", "talenti-2018"]
+    },
+    {
+      "id": "pop-est-asia-tibet",
+      "nome": "Pool basale est-asiatico e himalayano",
+      "tipo": "funzionale-primitiva",
+      "epoca_attiva": "Olocene - XIX sec.",
+      "ampiezza_indice": 0.82,
+      "fenotipi_tollerati_in_origine": "Cani rurali cinesi da guardia/caccia, cani montani giapponesi (Matagi-inu) e grandi guardiani nomadi tibetani (Do-Khyi), con scambi storici anche con lupi locali (Honshu, Tibet).",
+      "meccanismo_restrizione": "Colli di bottiglia bellici e salvataggi da pochi riproduttori (Shar Pei anni '70, Akita/Shiba anni '20-'40), selezione di tratti estremi (rughe Shar Pei, manto Chow Chow) e segregazione in corti imperiali (Pechinese, Carlino, Shih Tzu).",
+      "taxa_associati": ["sharpei", "chow", "akita", "shiba", "tibetan-mastiff", "pekingese", "pug", "shih-tzu"],
+      "fonti": ["parker-2017", "niemann-2021", "bergstrom-2020"]
+    },
+    {
+      "id": "pop-precolombiana-introgredita",
+      "nome": "Lignaggio americano antico (A2b) poi mescolato con ceppi europei",
+      "tipo": "primitiva-introgredita",
+      "epoca_attiva": "11 ka - XVI sec. (poi introgressione)",
+      "ampiezza_indice": 0.78,
+      "fenotipi_tollerati_in_origine": "Popolazioni indigene americane diversificate per compagnia, guardia e caccia, oggi quasi estinte come linea pura dopo il contatto europeo.",
+      "meccanismo_restrizione": "Sostituzione post-coloniale e fissazione moderna in due nicchie fenotipiche strette: cane nudo (Xoloitzcuintle) e miniatura estrema (Chihuahua).",
+      "taxa_associati": ["xolo", "chihuahua"],
+      "fonti": ["bergstrom-2020", "perri-2021-pnas", "parker-2017"]
+    },
+    {
+      "id": "pop-levrieri-mediterranei-afrolevantini",
+      "nome": "Levrieri nomadi afro-levantini e podenci mediterranei",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "Antichita - XIX sec.",
+      "ampiezza_indice": 0.84,
+      "fenotipi_tollerati_in_origine": "Cani longilinei da caccia a vista e piccola selvaggina su terreni aridi e rocciosi (Mezzaluna fertile, Sahel, Maghreb, isole mediterranee), con grande varieta di mantelli e taglie regionali.",
+      "meccanismo_restrizione": "Separazione negli ultimi ~200 anni in standard nazionali/insulari distinti (Pharaoh, Ibicenco, Cirneco — Perini 2023) o selezione sul mantello lungo da esposizione (Levriero Afgano).",
+      "taxa_associati": ["saluki", "afghan", "azawakh", "sloughi", "pharaoh", "ibizan", "cirneco", "levriero-meridionale"],
+      "fonti": ["parker-2017", "talenti-2018", "perini-2023", "archeozoologia-classica-sintesi"]
+    },
+    {
+      "id": "pop-guardiani-transumanza-mediterranea",
+      "nome": "Guardiani da gregge della transumanza mediterranea",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "I sec. d.C. (Columella) - XX sec.",
+      "ampiezza_indice": 0.85,
+      "fenotipi_tollerati_in_origine": "Grandi cani rustici da difesa anti-lupo lungo i tratturi appenninici, siciliani e sardi; selezione funzionale sul bianco (Columella) o su mantelli rustici locali senza libri chiusi.",
+      "meccanismo_restrizione": "Fusione burocratica (Maremmano + Abruzzese nel 1958) e standardizzazione ENCI/FCI, mentre le popolazioni rurali non chiuse (Sila, Mannara) conservano variabilita piu larga e confini sfumati.",
+      "taxa_associati": ["maremma", "mastino-abruzzese", "pastore-sila", "mannara", "fonnese"],
+      "fonti": ["talenti-2018", "columella-i-dc", "crescenzi-1300"]
+    },
+    {
+      "id": "pop-stock-agrario-pastori-continentali",
+      "nome": "Stock agrario continentale dei cani da conduzione (Europa centrale e Italia)",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "VII sec. (Canis pastoralis) - 1899",
+      "ampiezza_indice": 0.9,
+      "fenotipi_tollerati_in_origine": "Ampio continuum di cani da conduzione di Turingia, Svevia, Baviera, Alpi e Appennini (orecchie erette o pendenti, pelo corto, ruvido o lungo, tutti i colori dal nero al bianco) mescolati lungo le rotte di transumanza.",
+      "meccanismo_restrizione": "Nel 1899 il Pastore Tedesco (SV) chiude il registro su un fenotipo unificato (lasciando fuori gli Altdeutsche Hutehunde); in Italia i pastori regionali mantengono piu varianza (Oropa F=0,043) tranne il Lupo Italiano (collo di bottiglia F=0,478); nel '900 nascono ibridi lupo controllati (Saarloos, CLC).",
+      "taxa_associati": ["gsd", "altdeutsche-hutehunde", "bergamasco", "pastore-oropa", "lupino-gigante", "pastore-lessinia", "cane-paratore", "lupo-italiano", "beauceron", "briard", "malinois", "saarloos", "cane-lupo-cecoslovacco", "american-wolfdog"],
+      "fonti": ["talenti-2018", "storia-razze-moderne-sintesi", "leggi-germaniche-vii", "nassauisches-weisthum-1465", "buffon-1755"]
+    },
+    {
+      "id": "pop-rurale-britannico-pastori-levrieri",
+      "nome": "Pool rurale britannico-europeo (conduzione e corsa a vista)",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "~1000 d.C. (precursori medievali) - XIX sec.",
+      "ampiezza_indice": 0.86,
+      "fenotipi_tollerati_in_origine": "Cani rurali britannici da conduzione greggi e da inseguimento rapido (clade UK Rural in Parker 2017): alta variabilita lavorativa prima delle mostre vittoriane.",
+      "meccanismo_restrizione": "Spaccatura tra linee da lavoro ancora aperte (Border Collie) e sottogruppi da show (Collie, Sheltie) o ricostruzioni ottocentesche da pochi fondatori (Irish Wolfhound, Deerhound) e incroci industriali/coloniali (Whippet, Cattle Dog, Aussie).",
+      "taxa_associati": ["border-collie", "rough-collie", "sheltie", "aussie", "cattle-dog", "greyhound", "whippet", "borzoi", "deerhound", "wolfhound"],
+      "fonti": ["parker-2017", "botigue-2026", "gaston-phebus-1387"]
+    },
+    {
+      "id": "pop-segugi-pista-europei",
+      "nome": "Pool dei segugi da pista e da muta europei",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "~1000 d.C. (precursori Bassotto) - XIX sec.",
+      "ampiezza_indice": 0.84,
+      "fenotipi_tollerati_in_origine": "Segugi da traccia a sangue freddo e caldo (Rache medievali, segugi alpini/italiani, cani da tana e da muta) selezionati per olfatto e voce, con pelo sia raso sia forte nello stesso pool.",
+      "meccanismo_restrizione": "Divisione artificiale in registri separati persino per la sola tessitura del pelo (Segugio Italiano Pelo Forte vs Raso dal 1989, pur essendo geneticamente una razza sola), o crollo demografico (Otterhound).",
+      "taxa_associati": ["bloodhound", "otterhound", "rhodesian", "basset", "beagle", "dachshund", "coonhound", "segugio-forte", "segugio-raso"],
+      "fonti": ["parker-2017", "botigue-2026", "talenti-2018", "gaston-phebus-1387"]
+    },
+    {
+      "id": "pop-terrier-tana-britannici",
+      "nome": "Terrier da tana delle Isole Britanniche (Highlands e Inghilterra)",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "XVI sec. - XIX sec.",
+      "ampiezza_indice": 0.8,
+      "fenotipi_tollerati_in_origine": "Piccoli cani rustici da tana contro volpi, tassi e ratti, con colori e mantelli misti nella stessa cucciolata (es. lo stesso ceppo scozzese generava cuccioli chiari e scuri).",
+      "meccanismo_restrizione": "Separazione rigida per solo colore del mantello (Westie bianco isolato dal Cairn), per sagoma da show (Scottish, Fox Terrier), per miniaturizzazione (Yorkshire) o incrocio col Bulldog (Staffordshire, Bull Terrier). Solo i registri da lavoro (JRT) conservano piu varianza.",
+      "taxa_associati": ["cairn", "scottish", "westie", "fox-terrier", "jrt", "airedale", "yorkshire", "staffordshire", "bull-terrier"],
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pop-acqua-riporto-nordatlantico",
+      "nome": "Cani d'acqua europei (Barbet/Pudel) e cani dei pescatori di Terranova (St. John's)",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "XVII sec. - XIX sec.",
+      "ampiezza_indice": 0.84,
+      "fenotipi_tollerati_in_origine": "Cani rustici da acqua europei a pelo riccio (da Germania a Portogallo e Romagna) e cani da pesca nord-atlantici di Terranova (in origine 100% pezzati bianco-neri/marroni, taglie miste).",
+      "meccanismo_restrizione": "Inversione genotipica rapidissima del Terranova verso il nero solido (1840-1890, Bondeson 2015) che genera la separazione del Landseer; gemmazione in 5 razze distinte di Retriever (Labrador, Golden, Flatcoat, Chesapeake, Toller) e chiusura di nicchia (Lagotto, Cane d'Acqua Portoghese); incrocio recente Labradoodle (1988-89).",
+      "taxa_associati": ["poodle", "portuguese-water", "irish-water", "lagotto", "terranova", "landseer", "labrador", "flatcoat", "golden", "chesapeake", "toller", "labradoodle"],
+      "fonti": ["bondeson-2015", "parker-2017", "talenti-2018", "buffon-1755"]
+    },
+    {
+      "id": "pop-ferma-cerca-europei",
+      "nome": "Cani da ferma (Bracchi/Griffoni/Leithund) e Spaniel da cerca europei",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "XIV sec. (Gaston Phebus) - XIX sec.",
+      "ampiezza_indice": 0.82,
+      "fenotipi_tollerati_in_origine": "Cani venatori continentali e britannici da ferma e cerca (Espainel, Braques, cani da carrozza dalmati), con ampia variabilita di taglia e pelo.",
+      "meccanismo_restrizione": "Prima mostra canina 1859 (Setter/Pointer), separazione per taglia tra Springer e Cocker (1892-1902), chiusura precoce dei pedigree (Bracco ENCI 1882 con 664 Mb di omozigosi condivisa), fissazione di geni cromatici recessivi (Weimaraner dd; Dalmata macchie con iperuricosuria e geni sordita).",
+      "taxa_associati": ["bracco", "spinone", "weimaraner", "dalmata", "springer", "cocker"],
+      "fonti": ["talenti-2018", "vasiliadis-2020", "gaston-phebus-1387", "storia-concetto-razza-ottocento-xxi", "storia-razze-moderne-sintesi"]
+    },
+    {
+      "id": "pop-molossi-bovari-europei",
+      "nome": "Molossi da presa, cani da caccia grossa e bovari alpino-tedeschi",
+      "tipo": "funzionale-regionale",
+      "epoca_attiva": "Medioevo - XIX sec.",
+      "ampiezza_indice": 0.82,
+      "fenotipi_tollerati_in_origine": "Grandi cani rustici da difesa, bovini, traino e caccia grossa (Alaunt, Matin, Bullenbeisser, Metzgerhund, bovari svizzeri, cani da masseria italiani) con musi mesaticefali-subbrachicefali funzionali.",
+      "meccanismo_restrizione": "Chiusura ottocentesca/novecentesca in razze a taglia estrema o brachicefalia severa (Bulldog, Bouledogue Francese, Dogue de Bordeaux, Mastino Napoletano F=0,318, Bovaro del Bernese) con drastica caduta di eterozigosi e insorgenza di BOAS.",
+      "taxa_associati": ["mastiff", "neapolitan", "cane-corso", "rottweiler", "dogue", "great-dane", "saint-bernard", "bernese", "boxer", "bullmastiff", "bulldog", "french-bulldog"],
+      "fonti": ["parker-2017", "talenti-2018", "storia-concetto-razza-ottocento-xxi", "buffon-1755"]
+    },
+    {
+      "id": "pop-compagnia-corti-europee",
+      "nome": "Piccoli cani da grembo e spaniel nani delle corti europee/mediterranee",
+      "tipo": "funzionale-cortigiana",
+      "epoca_attiva": "Antichita (Melitaeus) / Rinascimento - XIX sec.",
+      "ampiezza_indice": 0.65,
+      "fenotipi_tollerati_in_origine": "Piccoli cani da compagnia (bichon, spaniel nani, piccoli levrieri) scambiati tra corti europee senza separazione rigida per orecchie o colore.",
+      "meccanismo_restrizione": "Standardizzazione estetica spinta e ricostruzioni novecentesche da pochissimi individui (Cavalier King Charles Spaniel 1926-28, forte consanguineita).",
+      "taxa_associati": ["maltese", "bolognese", "papillon", "italian-greyhound", "cavalier"],
+      "fonti": ["archeozoologia-classica-sintesi", "parker-2017", "talenti-2018", "buffon-1755"]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+ "cane-villaggio-africano": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-congo",
+   "villaggio-kenya",
+   "villaggio-liberia"
+  ]
+ },
+ "cane-villaggio-americano": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-belize",
+   "villaggio-costa-rica",
+   "villaggio-cuba",
+   "villaggio-mexico",
+   "villaggio-peru",
+   "villaggio-turks-and-caicos-islands"
+  ]
+ },
+ "cane-villaggio-artico": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-alaska"
+  ]
+ },
+ "cane-villaggio-centroasiatico": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-afghanistan",
+   "villaggio-tajikistan",
+   "villaggio-uzbekistan"
+  ]
+ },
+ "cane-villaggio-estasiatico": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-cambodia",
+   "villaggio-china",
+   "villaggio-mongolian-bankhar-dog",
+   "villaggio-myanmar",
+   "villaggio-philippines",
+   "villaggio-thailand"
+  ]
+ },
+ "cane-villaggio-europeo": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-bulgaria"
+  ]
+ },
+ "cane-villaggio-mediorientale": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-azerbaijan",
+   "villaggio-iran"
+  ]
+ },
+ "cane-villaggio-pacifico": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-fiji",
+   "villaggio-french-polynesia"
+  ]
+ },
+ "cane-villaggio-sudasiatico": {
+  "motivo": "stessi animali delle voci per Paese",
+  "voci": [
+   "villaggio-nepal",
+   "villaggio-sri-lanka"
+  ]
+ }
+}

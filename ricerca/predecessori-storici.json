@@ -1,0 +1,941 @@
+{
+  "schema_version": "1.0",
+  "aggiornato_il": "2027-01-01",
+  "descrizione": "Registro master dei 36 grandi gruppi/ceppi predecessori storico-funzionali condivisi da cui emergono le razze canine moderne e le landrace. Integra dipinti, affreschi, miniature, trattati venatori e agricoli, leggi medievali, poesie e cronache. REGOLA EPISTEMOLOGICA: queste evidenze storiche e iconografiche ARRICCHISCONO lo strato genetico certo e non lo sostituiscono mai; ogni predecessore esplicita il limite tra morfotipo storico documentato e continuita genetica provata.",
+  "gradi_legame_ammessi": {
+    "certo": "Continuita genetica + storica direttamente confermata da aDNA/genomica e archivi (es. cani artici Zhokhov->Qimmeq, o razze derivate da fondatori documentati nel XIX-XX sec.).",
+    "documentato-storicamente": "Discendenza da un bacino regionale/funzionale ben attestato in archivi, cronache, trattati o registri pre-standard e coerente con la genetica moderna, pur senza aDNA diretto.",
+    "apparente-probabile": "Forte convergenza morfologica, geografica e funzionale con un ceppo antico attestato in arte e letteratura, ma con possibilita di ricombinazioni/incroci storici intermedi.",
+    "tradizione-non-provata": "Legame tramandato da leggende, etimologie popolari o retorica cinofila non confermato (o smentito) dalla genetica moderna."
+  },
+  "predecessori": [
+    {
+      "id": "pred-lupo-selvatico",
+      "nome": "Complesso selvatico Canis lupus (e canidi affini)",
+      "nome_en": "Wild Canis lupus complex (and allied canids)",
+      "epoca_prima_attestazione_ce": -404500,
+      "etichetta_prima_attestazione": "Pleistocene medio (~406,5 ka Ponte Galeria)",
+      "area_geografica": "Eurasia e Nord America",
+      "funzione_originaria": "Predatore selvatico non domesticato (radice filogenetica del cane domestico)",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Transizione C. mosbachensis -> C. lupus (Ponte Galeria)",
+          "autore": "Evidenza paleontologica",
+          "data_approx": "~406,5 ka",
+          "luogo": "Lazio, Italia / Eurasia",
+          "nota_critica": "Evidenza osteologica e paleogenomica diretta della specie selvatica."
+        }
+      ],
+      "nota_epistemologica": "Popolazioni selvatiche: la categoria 'predecessore di razza' non si applica come selezione umana; eventuali colli di bottiglia sono demografici/antropogenici.",
+      "fonti": ["iurino-2022", "marciszak-2023", "bergstrom-2022"]
+    },
+    {
+      "id": "pred-villaggio-pariah",
+      "nome": "Cani di villaggio liberi e tipo Pariah eurasiatico-africano",
+      "nome_en": "Free-breeding Village / Pariah Dogs",
+      "epoca_prima_attestazione_ce": -7000,
+      "etichetta_prima_attestazione": "Neolitico antico (~9.000-8.000 BP Shuwaymis/Jubbah)",
+      "area_geografica": "Vicino Oriente, Africa, Asia, Europa rurale pre-moderna",
+      "funzione_originaria": "Commensali di villaggio, allarme, caccia opportunistica in riproduzione libera",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Incisioni rupestri di Shuwaymis e Jubbah",
+          "autore": "Arte rupestre neolitica",
+          "data_approx": "9.000-8.000 BP",
+          "luogo": "Ha'il, Arabia Saudita",
+          "nota_critica": "Piu antiche raffigurazioni di cani al guinzaglio (349 cani incisi), morfologia media pariah/Canaan con pezzature."
+        }
+      ],
+      "nota_epistemologica": "I cani di villaggio rappresentano il bacino riproduttivo libero originario; le razze moderne 'primitive' (Basenji, Canaan) ne sono ritagli recenti del XX sec.",
+      "fonti": ["guagnin-perri-2017", "shannon-2015", "boyko-2009"]
+    },
+    {
+      "id": "pred-dingo-australasia",
+      "nome": "Cani liberi australasiatici (Dingo e Cane canoro della Nuova Guinea)",
+      "nome_en": "Australasian Free-Ranging Lineage (Dingo / NGSD)",
+      "epoca_prima_attestazione_ce": -3500,
+      "etichetta_prima_attestazione": "Olocene medio (~5.500-3.500 BP)",
+      "area_geografica": "Australia e Nuova Guinea",
+      "funzione_originaria": "Cani commensali e inselvatichiti trasportati via mare dal Sud-Est asiatico",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Arte rupestre aborigena (Arnhem Land / Kimberley) e siti Madura Cave",
+          "autore": "Tradizione aborigena / archeologia",
+          "data_approx": "~3.500 BP",
+          "luogo": "Australia",
+          "nota_critica": "Uno dei 5 grandi lignaggi olocenici confermati dalla genomica (Bergstrom 2020)."
+        }
+      ],
+      "nota_epistemologica": "Isolamento geografico millenario senza selezione estetica occidentale; minaccia moderna data dall'ibridazione con cani ferali europei.",
+      "fonti": ["wang-2016", "bergstrom-2020"]
+    },
+    {
+      "id": "pred-cani-precolombiani",
+      "nome": "Cani indigeni precolombiani mesoamericani e andini (Itzcuintli / Viringo / Techichi)",
+      "nome_en": "Pre-Columbian Indigenous Dogs of the Americas",
+      "epoca_prima_attestazione_ce": -1500,
+      "etichetta_prima_attestazione": "Preclassico mesoamericano e culture andine (~1500 a.C. - XV sec.)",
+      "area_geografica": "Mesoamerica (Colima, Messico) e costa andina (Perù: Moche, Vicus, Chimu)",
+      "funzione_originaria": "Compagnia, ritualita funeraria, riscaldamento corporeo, guardia di villaggio",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Ceramiche funerarie di Colima e vasi-ritratto Moche/Chimu",
+          "autore": "Artigiani mesoamericani e andini",
+          "data_approx": "300 a.C. - 1400 d.C.",
+          "luogo": "Messico occidentale e Perù settentrionale",
+          "nota_critica": "Attestano chiaramente il morfotipo nudo e piccolo; tuttavia la genomica mostra forte sostituzione europea post-1492 con solo frazioni residue di lignaggio pre-contatto A2b."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Historia general de las cosas de Nueva España (Codice Fiorentino)",
+          "autore": "Bernardino de Sahagún",
+          "data_approx": "1540-1585",
+          "luogo": "Messico",
+          "nota_critica": "Descrive Xoloitzcuintli e piccoli cani locali prima della scomparsa delle popolazioni indigene pure."
+        }
+      ],
+      "nota_epistemologica": "Il morfotipo (mutazione FOXI3) ha radici americane, ma il genoma moderno di Xolo, Peruviano e Chihuahua e in larga misura mescolato con cani europei post-coloniali.",
+      "fonti": ["bergstrom-2020", "perri-2021-pnas", "parker-2017"]
+    },
+    {
+      "id": "pred-spitz-artici-slitta",
+      "nome": "Continuum artico da slitta e traino (Zhokhov / Qimmeq / cani dei popoli artici)",
+      "nome_en": "Arctic Sled Dog Continuum (Zhokhov / Inuit / Siberian)",
+      "epoca_prima_attestazione_ce": -7500,
+      "etichetta_prima_attestazione": "Mesolitico artico (~9.500 BP Isola di Zhokhov)",
+      "area_geografica": "Siberia artica, Alaska, Artico canadese, Groenlandia",
+      "funzione_originaria": "Traino di slitte, caccia su ghiaccio (orso, foca), difesa e supporto nomade",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Sito dell'Isola di Zhokhov (slitte e resti canini)",
+          "autore": "Archeologia artica",
+          "data_approx": "~9.500-8.700 BP",
+          "luogo": "Mare della Siberia Orientale",
+          "nota_critica": "Unico caso finora confermato di continuita genetica profonda (~9.500 anni) fino a un gruppo moderno (Greenland Dog / Qimmeq)."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Diari delle spedizioni polari (Nansen, Peary, Amundsen)",
+          "autore": "Esploratori artici",
+          "data_approx": "1880-1915",
+          "luogo": "Groenlandia, Siberia, Alaska",
+          "nota_critica": "Documentano la plasticita dei cani da slitta indigeni prima della fissazione in standard AKC/FCI separati."
+        }
+      ],
+      "nota_epistemologica": "Continuita genetica reale eccezionale nel Qimmeq; per Husky, Malamute e Samoiedo i ceppi indigeni furono poi filtrati da forti selezioni/chiusure nel XX secolo.",
+      "fonti": ["sinding-2018-2020", "feuerborn-2021", "feuerborn-2025"]
+    },
+    {
+      "id": "pred-spitz-nordici-caccia",
+      "nome": "Spitz nordici da caccia, alce e renne (Laika / Elkhound / cani scandinavi)",
+      "nome_en": "Nordic Hunting & Reindeer Spitz (Laika / Scandinavian)",
+      "epoca_prima_attestazione_ce": 800,
+      "etichetta_prima_attestazione": "Eta vichinga (IX-XI sec.) e tradizioni sami/finno-ugriche",
+      "area_geografica": "Scandinavia, Islanda, Finlandia, Russia settentrionale",
+      "funzione_originaria": "Caccia ad alce, orso e uccelli su albero, conduzione renne, guardia rurale",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Sepolture navali vichinghe (es. Oseberg, Gokstad)",
+          "autore": "Archeologia scandinava",
+          "data_approx": "800-950 d.C.",
+          "luogo": "Norvegia",
+          "nota_critica": "Resti di cani tipo spitz nordico di taglia media sepolti con i proprietari."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Saghe islandesi (Njals saga, Landnamabok) e Historia de Gentibus Septentrionalibus",
+          "autore": "Tradizione islandese / Olao Magno",
+          "data_approx": "XIII sec. / 1555",
+          "luogo": "Islanda e Svezia",
+          "nota_critica": "Attestano cani da pastore e da caccia nordici; Buffon (1755) cita Chien d'Islande e Chien de Laponie."
+        }
+      ],
+      "nota_epistemologica": "Popolazioni regionali rustiche rimaste aperte fino a fine Ottocento, poi suddivise in razze nazionali spesso con colli di bottiglia insulari (Lundehund, Islandese).",
+      "fonti": ["buffon-1755", "parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-spitz-europei-fattoria",
+      "nome": "Spitz europei da fattoria, chiatta e guardia (Chien-Loup / Spitz tedeschi / Volpini)",
+      "nome_en": "European Farm & Barge Spitz",
+      "epoca_prima_attestazione_ce": 1450,
+      "etichetta_prima_attestazione": "Tardo Medioevo / Rinascimento (XV-XVI sec.)",
+      "area_geografica": "Europa centrale, Paesi Bassi, Italia centro-settentrionale",
+      "funzione_originaria": "Guardia di cortili, carri, chiatte fluviali e compagnia nobiliare (taglie piccole)",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "dipinto",
+          "opera": "S. Agostino nello studio",
+          "autore": "Vittore Carpaccio",
+          "data_approx": "1502",
+          "luogo": "Scuola di San Giorgio degli Schiavoni, Venezia",
+          "nota_critica": "Celebre piccolo cane bianco a orecchie erette e pelo folto, tradizionalmente accostato al tipo Volpino/Spitz italiano."
+        },
+        {
+          "tipo": "trattato",
+          "opera": "Histoire naturelle, Tome V (Le Chien-Loup)",
+          "autore": "Georges-Louis Leclerc de Buffon",
+          "data_approx": "1755",
+          "luogo": "Parigi",
+          "nota_critica": "Descrive lo spitz europeo come una delle 17 razze principali prima della miniaturizzazione vittoriana del Pomerania."
+        }
+      ],
+      "nota_epistemologica": "La genomica (Talenti 2018) data al ~1876 la separazione moderna fra Volpino Italiano e Pomerania da un comune ceppo di spitz europei.",
+      "fonti": ["buffon-1755", "talenti-2018", "parker-2017"]
+    },
+    {
+      "id": "pred-spitz-giapponesi-matagi",
+      "nome": "Cani montani giapponesi da caccia (Matagi-inu / Nihon-ken)",
+      "nome_en": "Japanese Mountain Hunting Dogs (Matagi-inu / Nihon-ken)",
+      "epoca_prima_attestazione_ce": 1150,
+      "etichetta_prima_attestazione": "Periodo Heian/Kamakura (XII-XIII sec.) — continuita locale Jomon discussa",
+      "area_geografica": "Arcipelago giapponese (Honshu, Shikoku, Hokkaido)",
+      "funzione_originaria": "Caccia a cinghiale, cervo e orso nelle montagne; guardia di villaggio",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Statuine Haniwa e cani dei siti Jomon",
+          "autore": "Archeologia giapponese",
+          "data_approx": "Jomon / Kofun (III-VI sec. d.C.)",
+          "luogo": "Giappone",
+          "nota_critica": "Mostrano morfologia spitz arcaica; la genetica moderna conferma anche antica introgressione col lupo di Honshu (Niemann 2021)."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Rotoli illustrati medievali, stampe Edo e censimento Nippo (Nihon Ken Hozonkai)",
+          "autore": "Tradizione artistica giapponese / Hirokichi Saito",
+          "data_approx": "XII-XIX sec. / 1928",
+          "luogo": "Giappone",
+          "nota_critica": "Il censimento Nippo del 1928 codifica le 6 razze autoctone superstiti dopo l'ondata di meticciamento Meiji e prima del crollo della WWII."
+        }
+      ],
+      "nota_epistemologica": "Le 6 razze Nihon-ken condividono il ceppo rurale giapponese ma hanno subito severi colli di bottiglia bellici (WWII) e selezioni di taglia (Akita da combattimento).",
+      "fonti": ["iconografia-est-asia-classica", "niemann-2021", "parker-2017"]
+    },
+    {
+      "id": "pred-cani-rurali-cinesi-asiatici",
+      "nome": "Cani rurali, da guardia e da caccia dell'Asia orientale e sudorientale",
+      "nome_en": "East & Southeast Asian Rural Guard and Hunting Dogs",
+      "epoca_prima_attestazione_ce": -200,
+      "etichetta_prima_attestazione": "Dinastia Han (206 a.C. - 220 d.C.)",
+      "area_geografica": "Cina meridionale/settentrionale, Corea, Thailandia, Indonesia (Bali)",
+      "funzione_originaria": "Guardia rurale, caccia, traino e uso polivalente nei villaggi",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Statuette funebri in terracotta della dinastia Han",
+          "autore": "Artigianato funerario Han",
+          "data_approx": "206 a.C. - 220 d.C.",
+          "luogo": "Cina",
+          "nota_critica": "Raffigurano cani robusti a coda arrotolata e muso squadrato (spesso accostati a Chow Chow e Shar-Pei come morfotipo antico, non pedigree diretto)."
+        }
+      ],
+      "nota_epistemologica": "Ramo genetico basale est-asiatico; tuttavia razze come lo Shar-Pei moderno derivano da un collo di bottiglia estremo anni '70 a Hong Kong.",
+      "fonti": ["iconografia-est-asia-classica", "parker-2017", "bergstrom-2020"]
+    },
+    {
+      "id": "pred-cani-corte-imperiale-estasia",
+      "nome": "Cani da palazzo e monastero di Cina, Tibet e Giappone (Lion Dog / Sleeve Dog)",
+      "nome_en": "East Asian Palace & Monastery Companion Dogs",
+      "epoca_prima_attestazione_ce": 700,
+      "etichetta_prima_attestazione": "Dinastia Tang (VII-IX sec.) e corti tibetane/giapponesi",
+      "area_geografica": "Cina imperiale, Tibet, Giappone",
+      "funzione_originaria": "Compagnia di corte, cani 'da manica', guardia d'allarme nei monasteri",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "dipinto",
+          "opera": "Dipinti di corte Tang/Song/Qing e porcellane imperiali",
+          "autore": "Pittori di corte cinesi e giapponesi",
+          "data_approx": "VIII - XIX sec.",
+          "luogo": "Cina e Giappone",
+          "nota_critica": "Documentano piccoli cani brachicefali a pelo lungo o raso scambiati come doni diplomatici fra Tibet, Cina e Giappone."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Saccheggio del Palazzo d'Estate di Pechino (5 Pechinesi portati in UK)",
+          "autore": "Cronache britanniche",
+          "data_approx": "1860",
+          "luogo": "Pechino / Londra",
+          "nota_critica": "Esempio emblematico di effetto fondatore estremo nell'importazione occidentale."
+        }
+      ],
+      "nota_epistemologica": "La selezione estetica occidentale del XIX-XX sec. ha spinto la brachicefalia ben oltre i cani ritratti nei dipinti storici cinesi e olandesi.",
+      "fonti": ["iconografia-est-asia-classica", "storia-concetto-razza-ottocento-xxi", "parker-2017"]
+    },
+    {
+      "id": "pred-guardiani-himalaya-steppa",
+      "nome": "Grandi guardiani nomadi dell'Himalaya, Tibet e steppe euroasiatiche (Do-Khyi / Alabai)",
+      "nome_en": "Himalayan, Tibetan & Central Asian Nomadic Livestock Guardians",
+      "epoca_prima_attestazione_ce": 1275,
+      "etichetta_prima_attestazione": "Tradizione nomade antica; cronache occidentali dal XIII sec. (Marco Polo)",
+      "area_geografica": "Altopiano tibetano, Asia Centrale, Caucaso, steppe",
+      "funzione_originaria": "Difesa di greggi, yak, carovane e accampamenti da lupi e grandi predatori",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Il Milione (descrizione dei grandi cani tibetani 'grandi come asini')",
+          "autore": "Marco Polo",
+          "data_approx": "ca. 1298",
+          "luogo": "Tibet / Cina occidentale",
+          "nota_critica": "Prima celebre testimonianza europea dei molossi da guardia tibetani (con iperbole narrativa tipica medievale)."
+        }
+      ],
+      "nota_epistemologica": "I Mastini Tibetani portano alleli di adattamento all'alta quota (EPAS1) introgrediti dal lupo himalayano; le linee da esposizione cinesi/occidentali moderne sono pero molto piu ristrette delle landrace pastorali.",
+      "fonti": ["parker-2017", "bergstrom-2022", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-guardiani-transumanza-mediterranea",
+      "nome": "Guardiani da gregge della transumanza mediterranea e balcanico-anatolica (Canis pastoralis)",
+      "nome_en": "Mediterranean, Balkan & Anatolian Transhumance Flock Guardians",
+      "epoca_prima_attestazione_ce": 60,
+      "etichetta_prima_attestazione": "I sec. d.C. (Columella, De Re Rustica)",
+      "area_geografica": "Penisola italiana, Pirenei, Balcani, Carpazi, Anatolia",
+      "funzione_originaria": "Difesa autonoma delle greggi transumanti da lupi e orsi (spesso bianchi per distinguerli dal lupo)",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "De Re Rustica (Libro VII, cap. 12)",
+          "autore": "Columella",
+          "data_approx": "ca. 60 d.C.",
+          "luogo": "Italia romana",
+          "nota_critica": "Prescrive il Canis pastoralis bianco affinche il pastore non lo confonda col lupo al crepuscolo."
+        },
+        {
+          "tipo": "trattato",
+          "opera": "Ruralia commoda (collari chiodati contro i lupi)",
+          "autore": "Pietro de' Crescenzi",
+          "data_approx": "1305",
+          "luogo": "Bologna / Italia",
+          "nota_critica": "Documenta la continuita funzionale del cane da difesa anti-lupo nella transumanza medievale."
+        }
+      ],
+      "nota_epistemologica": "Il tipo funzionale bianco da transumanza ha oltre 2.000 anni di continuità culturale; la genetica moderna raggruppa queste razze nel clade mediterraneo/guardiani, ma i libri chiusi (es. fusione Maremmano-Abruzzese 1958) sono novecenteschi.",
+      "fonti": ["columella-i-dc", "crescenzi-1300", "talenti-2018", "parker-2017"]
+    },
+    {
+      "id": "pred-levrieri-afro-asiatici",
+      "nome": "Levrieri nomadi del Vicino Oriente, Nord Africa, Sahel e steppe centroasiatiche (Saluki / Tazi)",
+      "nome_en": "Afro-Levantine & Steppe Nomadic Sighthounds",
+      "epoca_prima_attestazione_ce": -2000,
+      "etichetta_prima_attestazione": "Iconografia mesopotamica/egizia (III-II millennio a.C.) e poesia araba preislamica (VI sec. d.C.)",
+      "area_geografica": "Mezzaluna Fertile, Penisola Arabica, Maghreb, Sahel, Asia Centrale",
+      "funzione_originaria": "Caccia a vista a gazzelle, lepri e volpi su deserti e steppe aride",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Sigilli e ceramiche di Tepe Gawra / Susa e pitture egizie (tesem)",
+          "autore": "Arte mesopotamica ed egizia",
+          "data_approx": "3500-1500 a.C.",
+          "luogo": "Mesopotamia ed Egitto",
+          "nota_critica": "Attestano il morfotipo longilineo da corsa; nessun aDNA prova discendenza diretta dai cani faraonici ai levrieri moderni (Brassard 2023)."
+        },
+        {
+          "tipo": "poesia",
+          "opera": "Poesia araba classica (Imru' al-Qays, Abu Nuwas) e miniature persiane",
+          "autore": "Poeti arabi e miniatori islamici",
+          "data_approx": "VI - XVI sec. d.C.",
+          "luogo": "Arabia, Iraq, Persia",
+          "nota_critica": "Documenta esplicitamente i cani 'saluqi' allevati dai beduini come dono puro ('el hor') per la caccia a vista."
+        }
+      ],
+      "nota_epistemologica": "Il Saluki tradizionale conserva alta eterozigosi (Ho=0.321 in Arabia); tuttavia l'origine 'faraonica diretta' e un mito non dimostrato dalla paleogenomica.",
+      "fonti": ["iconografia-mediterraneo-vicino-oriente", "archeozoologia-classica-sintesi", "parker-2017"]
+    },
+    {
+      "id": "pred-podenci-mediterranei",
+      "nome": "Podenci e cani da caccia a coniglio del bacino mediterraneo (Isole, Iberia, Sicilia, Malta)",
+      "nome_en": "Mediterranean Rabbit-Hunting Hounds (Podencos / Cirnechi)",
+      "epoca_prima_attestazione_ce": -400,
+      "etichetta_prima_attestazione": "Monete siceliote/puniche (V-IV sec. a.C.) — separazione razze moderne ultimi ~200 anni",
+      "area_geografica": "Sicilia, Malta, Baleari, Penisola Iberica, Creta",
+      "funzione_originaria": "Caccia al coniglio selvatico su terreni rocciosi e macchia mediterranea (vista, udito e olfatto)",
+      "grado_certezza_tipico": "tradizione-non-provata",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Monete di Segesta, Erice e Panormo",
+          "autore": "Zecche siceliote",
+          "data_approx": "V-IV sec. a.C.",
+          "luogo": "Sicilia",
+          "nota_critica": "Raffigurano cani snelli a orecchie erette; usate tradizionalmente per il Cirneco, ma Perini 2023 smentisce la continuita diretta faraonica/fenicia."
+        }
+      ],
+      "nota_epistemologica": "Caso paradigmatico di separazione tra mito e genetica: Perini (2023) e Talenti (2018) dimostrano che Pharaoh Hound, Ibicenco e Cirneco si sono separati come razze distinte solo negli ultimi ~200 anni (stacco Cirneco/Pharaoh ~1950).",
+      "fonti": ["perini-2023", "talenti-2018", "archeozoologia-classica-sintesi"]
+    },
+    {
+      "id": "pred-levrieri-europei-corsa",
+      "nome": "Levrieri europei da corsa a vista (Vertragus celtico / Lévrier medievale / Galgo / Borzoi)",
+      "nome_en": "European Coursing Sighthounds (Vertragus / Medieval Lévrier)",
+      "epoca_prima_attestazione_ce": 140,
+      "etichetta_prima_attestazione": "I-II sec. d.C. (Marziale, Arriano); divergenza genomica provata ~1000 d.C.",
+      "area_geografica": "Gallia, Isole Britanniche, Penisola Iberica, Europa centrale e orientale",
+      "funzione_originaria": "Inseguimento a vista di lepri, cervi e lupi; simbolo nobiliare medievale",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "Cynegeticus (descrizione del Vertragus celtico) ed Epigrammata XIV.200",
+          "autore": "Arriano / Marziale",
+          "data_approx": "86 - 140 d.C.",
+          "luogo": "Impero Romano / Gallia",
+          "nota_critica": "Prima descrizione dettagliata del levriero europeo veloce da corsa."
+        },
+        {
+          "tipo": "miniatura",
+          "opera": "Le Livre de la chasse (cap. sul Lévrier) e Très Riches Heures du Duc de Berry",
+          "autore": "Gaston Phébus / Fratelli Limbourg",
+          "data_approx": "1387-1416",
+          "luogo": "Francia",
+          "nota_critica": "Documenta la distinzione tra levrieri leggeri da lepre e grandi levrieri da cervo/lupo; coincide con la divergenza genomica ~1.000 BP di Galgo/Greyhound provata da Botigue 2026!"
+        }
+      ],
+      "nota_epistemologica": "Uno dei rarissimi casi europei con ponte genomico medievale solido (~1.000 anni fa, Botigue 2026) verso Galgo e levrieri moderni; le ricostruzioni ottocentesche (Irish Wolfhound, Deerhound) hanno pero introdotto forti incroci e colli di bottiglia.",
+      "fonti": ["arriano-ii-dc", "marziale-i-dc", "gaston-phebus-1387", "botigue-2026"]
+    },
+    {
+      "id": "pred-pastori-conduttori-continentali",
+      "nome": "Stock agrario continentale dei cani da conduzione (Canis pastoralis altomedievale / Kuhhund / Berger)",
+      "nome_en": "Continental European Herding & Farm Stock",
+      "epoca_prima_attestazione_ce": 650,
+      "etichetta_prima_attestazione": "VII sec. (Leggi Bavaresi e Alemanniche) — 1465 (Kuhhund)",
+      "area_geografica": "Germania, Francia, Belgio, Olanda, Alpi e Appennini italiani, Europa centrale",
+      "funzione_originaria": "Conduzione attiva di greggi ovine e mandrie bovine lungo tratturi e campagne; guardia rurale",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "legge",
+          "opera": "Lex Salica, Lex Baiuvariorum e Lex Alamannorum",
+          "autore": "Codici altomedievali",
+          "data_approx": "VI - VII sec.",
+          "luogo": "Europa centrale",
+          "nota_critica": "Tutelano giuridicamente il cane da pastore capace di difendere e radunare il bestiame."
+        },
+        {
+          "tipo": "cronaca",
+          "opera": "Nassauisches Weisthum (Westerwälder Kuhhund) e Buffon (Le Chien de Berger)",
+          "autore": "Archivi tedeschi / Buffon",
+          "data_approx": "1465 / 1755",
+          "luogo": "Germania / Francia",
+          "nota_critica": "Buffon considerava il Chien de Berger il ceppo originario ('souche') di tutti i cani; Talenti 2018 data al 1859-1867 lo stock agrario ancora condiviso fra Pastore Tedesco e pastori italiani."
+        }
+      ],
+      "nota_epistemologica": "Bacino vastissimo e plastico fino al 1899 (fondazione SV Pastore Tedesco); le landrace superstiti (Altdeutsche Hutehunde, Pastore d'Oropa, Lessinia) mostrano ancora bassa consanguineita rispetto agli standard chiusi.",
+      "fonti": ["leggi-germaniche-vii", "lex-salica-vi", "nassauisches-weisthum-1465", "buffon-1755", "talenti-2018"]
+    },
+    {
+      "id": "pred-pastori-ungheresi-steppa",
+      "nome": "Cani da pastore e guardia del bacino carpatico-pannonico",
+      "nome_en": "Carpathian-Pannonian Herding & Flock Guard Stock",
+      "epoca_prima_attestazione_ce": 1544,
+      "etichetta_prima_attestazione": "XVI sec. (cronache ungheresi: Kuvasz, Komondor, Puli)",
+      "area_geografica": "Pianura Pannonica (Ungheria e area carpatica)",
+      "funzione_originaria": "Conduzione greggi nella puszta (Puli, Pumi, Mudi) e difesa anti-lupo (Komondor, Kuvasz)",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Testi e cronache ungheresi (Péter Kakonyi 1544; Istvan Szamoskozy; censimenti pastorali XVIII sec.)",
+          "autore": "Cronisti ungheresi",
+          "data_approx": "1544-1750",
+          "luogo": "Ungheria",
+          "nota_critica": "Attestano i termini 'komondor', 'kuvasz' e piccoli cani da pastore della puszta; la tradizione dell'arrivo coi Magiari (IX sec.) e plausibile sul piano culturale ma non provata da aDNA."
+        }
+      ],
+      "nota_epistemologica": "Il clade ungherese in Parker 2017 e ben distinto; tuttavia tutte e 5 le razze subirono drammatici crolli demografici nella Seconda Guerra Mondiale.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-pastori-britannici-collie",
+      "nome": "Cani rurali britannici da conduzione ovini e bovini (Shepherd's Dog / Collie / Cur / Drover)",
+      "nome_en": "British Rural Herding & Droving Stock (Collie / Cur)",
+      "epoca_prima_attestazione_ce": 1570,
+      "etichetta_prima_attestazione": "XVI sec. (Johannes Caius 1570: Canis pastoralis britannico)",
+      "area_geografica": "Scozia, Galles, Inghilterra settentrionale, poi colonie (Australia, USA)",
+      "funzione_originaria": "Conduzione a sguardo/voce di pecore sulle brughiere e spinta di bovini verso i mercati (droving)",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "De Canibus Britannicis (cap. sul Shepherd's Dog) e Bewick (1790)",
+          "autore": "Johannes Caius / Thomas Bewick",
+          "data_approx": "1570 / 1790",
+          "luogo": "Inghilterra e Scozia",
+          "nota_critica": "Documenta la distinzione tra Shepherd's Dog scozzese-inglese e Cur Dog da bovini prima della biforcazione vittoriana tra Collie da show e Border Collie da lavoro."
+        },
+        {
+          "tipo": "poesia",
+          "opera": "The Twa Dogs (Luath, il cane da pastore scozzese)",
+          "autore": "Robert Burns",
+          "data_approx": "1786",
+          "luogo": "Scozia",
+          "nota_critica": "Ritratto letterario celebre del collie rurale scozzese prima della nascita degli standard da esposizione."
+        }
+      ],
+      "nota_epistemologica": "Clade UK Rural di Parker 2017: mostra la spaccatura netta tra linee rimaste selezionate sul lavoro (Border Collie, Kelpie) e rami ristretti per estetica da show (Rough Collie, Sheltie).",
+      "fonti": ["caius-1570", "bewick-1790", "parker-2017"]
+    },
+    {
+      "id": "pred-bovari-alpini-metzgerhund",
+      "nome": "Bovari alpini e cani da macellaio / traino centroeuropei (Metzgerhund / Sennenhund)",
+      "nome_en": "Alpine Drovers & Central European Butcher's Dogs (Metzgerhund)",
+      "epoca_prima_attestazione_ce": 1500,
+      "etichetta_prima_attestazione": "XVI-XVII sec. (Alpi svizzere e Germania meridionale)",
+      "area_geografica": "Svizzera, Germania meridionale (Rottweil, Svevia), Alpi",
+      "funzione_originaria": "Conduzione bovini ai mercati, traino di carretti del latte, guardia di cascine e ospizi alpini",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "dipinto",
+          "opera": "Scene pastorali alpine svizzere (pittori di genere del XVIII-XIX sec.) e cronache dell'Ospizio del Gran San Bernardo",
+          "autore": "Artisti svizzeri / Canonici del Gran San Bernardo",
+          "data_approx": "1695-1830",
+          "luogo": "Svizzera",
+          "nota_critica": "Attestano i grandi cani da ospizio e i bovari tricolori alpini prima della codificazione sistematica di Albert Heim (1899-1907)."
+        }
+      ],
+      "nota_epistemologica": "Le leggende sulla discendenza diretta dai molossi delle legioni romane non hanno prova genetica; la codificazione in 4 razze di Sennenhund (e nel Rottweiler) e opera di fine Ottocento / inizio Novecento, con gravi colli di bottiglia (es. Bovaro del Bernese).",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci", "storia-concetto-razza-ottocento-xxi"]
+    },
+    {
+      "id": "pred-molossi-presa-europei",
+      "nome": "Molossi da presa, caccia grossa e guardia di corte europei (Alaunt / Mâtin / Bullenbeisser / Mastiff)",
+      "nome_en": "European Catch-Dogs, Boar-Hounds & Mastiffs (Alaunt / Bullenbeisser)",
+      "epoca_prima_attestazione_ce": -645,
+      "etichetta_prima_attestazione": "Morfotipo antico (Ninive 645 a.C.; Pompei I sec.); ceppo europeo documentato dal XIV sec. (Alaunt)",
+      "area_geografica": "Europa occidentale, meridionale e centrale (Francia, Inghilterra, Italia, Spagna, Germania)",
+      "funzione_originaria": "Presa su cinghiali, orsi e bovini, guardia di tenute/masserie, guerra e combattimenti in arena",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "miniatura",
+          "opera": "Le Livre de la chasse (cap. sull'Alaunt: gentil, veautre, de boucherie)",
+          "autore": "Gaston Phébus",
+          "data_approx": "1387-1389",
+          "luogo": "Francia",
+          "nota_critica": "Descrive con precisione i grandi cani da presa medievali (Alaunt) a testa potente ma muso ancora funzionale."
+        },
+        {
+          "tipo": "dipinto",
+          "opera": "Camera degli Sposi (Mantegna 1474), Las Meninas (Velázquez 1656), dipinti di Frans Snyders",
+          "autore": "Mantegna / Velázquez / Snyders",
+          "data_approx": "1474-1656",
+          "luogo": "Italia, Spagna, Fiandre",
+          "nota_critica": "Mostrano molossi possenti ma atletici e mesaticefali-subbrachicefali, molto lontani dagli ipertipi brachicefali moderni."
+        }
+      ],
+      "nota_epistemologica": "Nessuna prova genetica collega i molossi moderni ai cani assiri o romani; la drastica brachicefalia e i colli di bottiglia (Bulldog, Mastino Napoletano, Dogue) sono fenomeni ottocenteschi-novecenteschi.",
+      "fonti": ["iconografia-mediterraneo-vicino-oriente", "gaston-phebus-1387", "mantegna-camera-sposi-1474", "velazquez-las-meninas-1656", "storia-concetto-razza-ottocento-xxi"]
+    },
+    {
+      "id": "pred-bull-and-terrier-arena",
+      "nome": "Ceppo britannico Bull-and-Terrier (fine XVIII - XIX sec.)",
+      "nome_en": "British Bull-and-Terrier Stock (late 18th - 19th c.)",
+      "epoca_prima_attestazione_ce": 1800,
+      "etichetta_prima_attestazione": "Inizio XIX sec. (Inghilterra e Irlanda industriale)",
+      "area_geografica": "Inghilterra (Staffordshire, Birmingham, Londra), Irlanda, poi USA",
+      "funzione_originaria": "Combattimenti in fossa (ratting, dog-fighting dopo il divieto del bull-baiting 1835) e guardia operaia",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "Sporting Magazine, Pierce Egan (1821) e Stonehenge (1859)",
+          "autore": "Cronisti sportivi britannici / J. H. Walsh",
+          "data_approx": "1810-1859",
+          "luogo": "Inghilterra",
+          "nota_critica": "Documenta direttamente gli incroci tra Old English Bulldog e terrier bianchi/nero-focati da cui nascono Bull Terrier, Staffordshire, Amstaff e Boston Terrier."
+        }
+      ],
+      "nota_epistemologica": "Origine storica recente e documentata con alta certezza; il divieto legale dei combattimenti (1835) e la selezione da esposizione (James Hinks anni 1860 per il Bull Terrier bianco) generarono forti colli di bottiglia (Ho=0.148 nel Bull Terrier!).",
+      "fonti": ["stonehenge-1859", "parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-segugi-pista-europei",
+      "nome": "Segugi europei da pista e da muta (Canis segusius / Chien courant / Rache / Brachet)",
+      "nome_en": "European Scenthounds & Pack Hounds (Segusius / Chien courant)",
+      "epoca_prima_attestazione_ce": -370,
+      "etichetta_prima_attestazione": "IV sec. a.C. (Senofonte) / VI sec. (Lex Salica: Canis segusius) / 1387 (Rache)",
+      "area_geografica": "Francia, Belgio (Ardenne/Saint-Hubert), Italia, Germania, Isole Britanniche, Scandinavia, Balcani",
+      "funzione_originaria": "Inseguimento su pista olfattiva (a sangue caldo o freddo) di cervo, cinghiale, lepre e volpe, singolo o in muta",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "legge",
+          "opera": "Pactus Legis Salicae (canis segusius) e Arriano (Segusii gallici)",
+          "autore": "Arriano / Codice Salico",
+          "data_approx": "140 - 510 d.C.",
+          "luogo": "Gallia / Europa occidentale",
+          "nota_critica": "Prima attestazione documentaria del nome 'segugio' per cani specializzati nell'inseguimento olfattivo."
+        },
+        {
+          "tipo": "trattato",
+          "opera": "Le Livre de la chasse (Gaston Phébus 1387) e La Vénerie (Jacques du Fouilloux 1561)",
+          "autore": "Gaston Phébus / Jacques du Fouilloux",
+          "data_approx": "1387 / 1561",
+          "luogo": "Francia",
+          "nota_critica": "Descrivono le grandi stirpi di segugi (Saint-Hubert, Chiens blancs, Fauves de Bretagne, Gris) da cui derivano gran parte dei segugi francesi, britannici e alpini."
+        }
+      ],
+      "nota_epistemologica": "Popolazione funzionale ricchissima e aperta per secoli; la Rivoluzione Francese (1789) e le due guerre mondiali causarono drastici colli di bottiglia in molte mute aristocratiche, seguiti da ricostruzioni ottocentesche con incroci Foxhound/Saint-Hubert.",
+      "fonti": ["senofonte-iv-ac", "arriano-ii-dc", "lex-salica-vi", "gaston-phebus-1387", "du-fouilloux-1561"]
+    },
+    {
+      "id": "pred-segugi-gamba-corta-tana",
+      "nome": "Bassetti e cani da tana/traccia a zampe corte europei (Bassets / Teckel / Dachsbracke)",
+      "nome_en": "European Short-Legged Scenthounds & Badger Dogs (Bassets / Teckel)",
+      "epoca_prima_attestazione_ce": 1000,
+      "etichetta_prima_attestazione": "Divergenza genomica ~1000 d.C. (precursori Bassotto); attestati dal XVI sec. (Du Fouilloux 1561)",
+      "area_geografica": "Germania, Austria, Francia, Scandinavia",
+      "funzione_originaria": "Seguita lenta a piedi in terreno boscoso/montano e lavoro in tana contro tasso e volpe (condrodisplasia selezionata)",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "La Vénerie (cap. sui Bassets a jambes torses e droites) e Buffon (Les Bassets)",
+          "autore": "Jacques du Fouilloux / Buffon",
+          "data_approx": "1561 / 1755",
+          "luogo": "Francia / Germania",
+          "nota_critica": "Prima descrizione sistematica dei segugi condrodisplasici da tana e da seguita lenta."
+        }
+      ],
+      "nota_epistemologica": "Botigue (2026) identifica nei genomi antichi europei una precoce differenziazione medievale (~1.000 BP) dei precursori del Bassotto; i singoli standard (Teckel 1888, Basset Hound 1884, Drever) sono comunque moderni.",
+      "fonti": ["botigue-2026", "du-fouilloux-1561", "buffon-1755", "parker-2017"]
+    },
+    {
+      "id": "pred-segugi-americani-coloniali",
+      "nome": "Segugi da pista, Coonhound e Cur del Nord America coloniale",
+      "nome_en": "Colonial North American Foxhounds, Coonhounds & Treeing Curs",
+      "epoca_prima_attestazione_ce": 1650,
+      "etichetta_prima_attestazione": "XVII-XVIII sec. (colonie nordamericane: Virginia, Maryland, Appalachi)",
+      "area_geografica": "Stati Uniti orientali e meridionali",
+      "funzione_originaria": "Caccia a volpe, procione, orso e cinghiale nelle foreste americane (spesso 'treeing')",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Diari di Robert Brooke (1650) e George Washington (importazione segugi francesi da Lafayette, 1785)",
+          "autore": "Archivi coloniali USA",
+          "data_approx": "1650-1785",
+          "luogo": "Maryland e Virginia, USA",
+          "nota_critica": "Documentano l'innesto di segugi inglesi, irlandesi e francesi (Grand Bleu de Gascogne) su ceppi locali americani."
+        }
+      ],
+      "nota_epistemologica": "Origine storica ben documentata tra XVII e XIX sec. da segugi europei; molti registri da lavoro (UKC) restano piu aperti rispetto ai libri chiusi da esposizione.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-braccoidi-ferma-continentali",
+      "nome": "Braccoidi e cani da rete / ferma dell'Europa continentale (Braccus / Canis avicularius / Braques / Perdiguero)",
+      "nome_en": "Continental European Pointing & Birding Dogs (Braccoidi / Braques)",
+      "epoca_prima_attestazione_ce": 1305,
+      "etichetta_prima_attestazione": "XIV-XVI sec. (cani da rete/uccellagione; termine 'braccus' dal VI sec. per segugi)",
+      "area_geografica": "Italia settentrionale, Francia, Penisola Iberica, Germania, Ungheria, Paesi Bassi",
+      "funzione_originaria": "Individuazione e ferma della selvaggina da piuma (prima per la caccia con rete/falcone, poi con armi da fuoco)",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "Ruralia commoda (~1305), Venationes (Stradano 1578), La Caccia (Valvasone 1591), Aldrovandi (1637), Buffon (Les Braques 1755)",
+          "autore": "Crescenzi / Stradano / Valvasone / Aldrovandi / Buffon",
+          "data_approx": "1305-1755",
+          "luogo": "Italia, Francia, Fiandre, Spagna",
+          "nota_critica": "Nota filologica cruciale: nelle leggi altomedievali (VI-VIII sec.) 'braccus' designa spesso un segugio da traccia; la vera specializzazione da ferma a uccellagione/rete e pienamente attestata tra Tardo Medioevo e Rinascimento."
+        }
+      ],
+      "nota_epistemologica": "Il passaggio dalla caccia con rete/falcone al fucile a canna liscia (XVII-XVIII sec.) e poi i primi pedigree (Bracco ENCI 1882, Kurzhaar 1879) segnarono la trasformazione dai braccoidi regionali alle razze da ferma moderne.",
+      "fonti": ["crescenzi-1300", "stradano-1578", "valvasone-1591", "aldrovandi-1637", "buffon-1755"]
+    },
+    {
+      "id": "pred-setter-pointer-britannici",
+      "nome": "Cani da ferma britannici (Setting Spaniel / Index / English Pointer)",
+      "nome_en": "British Setting & Pointing Dogs",
+      "epoca_prima_attestazione_ce": 1570,
+      "etichetta_prima_attestazione": "XVI sec. (Caius 1570: Index / Setter); XVII-XVIII sec. (Pointer da Perdiguero spagnolo)",
+      "area_geografica": "Inghilterra, Scozia, Irlanda (con apporto iberico per il Pointer)",
+      "funzione_originaria": "Ferma accovacciata per il lancio della rete (Setter) e ferma eretta veloce per caccia col fucile (Pointer)",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "De Canibus Britannicis (cap. Index / Setter) e The Dog (Stonehenge 1859)",
+          "autore": "Johannes Caius / Stonehenge",
+          "data_approx": "1570 / 1859",
+          "luogo": "Inghilterra",
+          "nota_critica": "Proprio Setter e Pointer furono le uniche due razze ammesse alla primissima mostra canina moderna di Newcastle-upon-Tyne (28 giugno 1859)!"
+        }
+      ],
+      "nota_epistemologica": "Culla simbolica della cinofilia moderna da esposizione (1859), con successiva spaccatura tra linee da grande cerca/field trial e linee da bellezza.",
+      "fonti": ["caius-1570", "stonehenge-1859", "storia-concetto-razza-ottocento-xxi"]
+    },
+    {
+      "id": "pred-spaniel-cerca-europei",
+      "nome": "Spaniel ed Épagneul da cerca terrestri (Espainel)",
+      "nome_en": "European Flushing Spaniels (Espainel)",
+      "epoca_prima_attestazione_ce": 1387,
+      "etichetta_prima_attestazione": "XIV sec. (Gaston Phébus 1387: Espainel; Chaucer)",
+      "area_geografica": "Francia, Penisola Iberica, Isole Britanniche",
+      "funzione_originaria": "Cerca ravvicinata e scovo della selvaggina da piuma nel fitto per falcone, rete o fucile",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "Le Livre de la chasse (Gaston Phébus 1387), The Master of Game (1410), Caius (1570), Buffon (Les Épagneuls 1755)",
+          "autore": "Gaston Phébus / Edoardo di York / Caius / Buffon",
+          "data_approx": "1387-1755",
+          "luogo": "Francia e Inghilterra",
+          "nota_critica": "Fino a fine Ottocento Springer e Cocker nascevano spesso nelle stesse cucciolate, separati solo dal peso (sotto/sopra 25 libbre)!"
+        }
+      ],
+      "nota_epistemologica": "Separazione moderna per pura taglia/mantello (Cocker 1892, Springer 1902, Cocker americano 1946) con marcata divergenza tra linee da lavoro e linee da show iper-pelose.",
+      "fonti": ["gaston-phebus-1387", "edward-norwich-1406", "caius-1570", "buffon-1755"]
+    },
+    {
+      "id": "pred-cani-acqua-europei",
+      "nome": "Cani d'acqua europei a pelo riccio (Canis aquaticus / Barbet / Pudel / Perro de agua)",
+      "nome_en": "European Curly-Coated Water Dogs (Canis aquaticus / Barbet)",
+      "epoca_prima_attestazione_ce": 1465,
+      "etichetta_prima_attestazione": "XV-XVI sec. (iconografia rinascimentale; Caius 1570; Aldrovandi 1637; Buffon 1755)",
+      "area_geografica": "Francia, Italia (Romagna), Spagna, Portogallo, Germania, Olanda, Irlanda",
+      "funzione_originaria": "Riporto di uccelli acquatici in paludi e fiumi, aiuto ai pescatori su barche, tosatura estiva 'a leone' per nuotare",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "affresco",
+          "opera": "Camera degli Sposi (Mantegna 1465-74); incisioni di Dürer e Stradano (1578); dipinti di Pinturicchio e Goya",
+          "autore": "Mantegna / Dürer / Stradano / Goya",
+          "data_approx": "1465-1795",
+          "luogo": "Italia, Germania, Spagna",
+          "nota_critica": "Mostrano cani a pelo riccio e persino la tosatura funzionale a leone (gia attestata in opere seicentesche/settecentesche) per proteggere torace e articolazioni in acqua fredda."
+        },
+        {
+          "tipo": "trattato",
+          "opera": "De Canibus Britannicis (Caius 1570: Aquaticus), Aldrovandi (1637: Canis aquaticus), Buffon (1755: Le Barbet)",
+          "autore": "Caius / Aldrovandi / Buffon",
+          "data_approx": "1570-1755",
+          "luogo": "Inghilterra, Italia, Francia",
+          "nota_critica": "Documentano un grande continuum europeo di cani d'acqua ricciuti, poi frammentato dalle bonifiche e dalla chiusura degli standard nazionali."
+        }
+      ],
+      "nota_epistemologica": "Il clade Poodle in Parker 2017 conferma l'affinita di Barbone, Lagotto, Cane d'Acqua Portoghese, Irlandese e Barbet; i colli di bottiglia derivano da cambi di funzione (bonifiche -> tartufo nel Lagotto; acqua -> salotto nel Barbone; meccanizzazione pesca nel Portoghese).",
+      "fonti": ["mantegna-camera-sposi-1474", "caius-1570", "aldrovandi-1637", "buffon-1755", "parker-2017"]
+    },
+    {
+      "id": "pred-cani-pesca-terranova",
+      "nome": "Cani dei pescatori di Terranova (St. John's Water Dog & Greater Newfoundland)",
+      "nome_en": "Newfoundland Fishermen's Dogs (St. John's & Greater Newfoundland)",
+      "epoca_prima_attestazione_ce": 1766,
+      "etichetta_prima_attestazione": "XVIII sec. (Joseph Banks 1766; George Cartwright 1775)",
+      "area_geografica": "Isola di Terranova (Canada) e porti britannici (Poole, Dorset)",
+      "funzione_originaria": "Recupero di reti, cime e merluzzi nelle acque gelide del Nord Atlantico; traino legname",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Diari di Joseph Banks (1766) e George Cartwright (1775); stampa britannica 1760-1890 (Bondeson 2015)",
+          "autore": "J. Banks / G. Cartwright / J. Bondeson",
+          "data_approx": "1766-1890",
+          "luogo": "Terranova / Gran Bretagna",
+          "nota_critica": "Storia quantificata: lo St. John's Dog (poi estinto a Terranova per tasse sui cani e quarantena UK 1885) e il predecessore diretto di Labrador, Flat-Coated, Chesapeake e parte del Golden Retriever."
+        },
+        {
+          "tipo": "dipinto",
+          "opera": "A Distinguished Member of the Humane Society",
+          "autore": "Edwin Landseer",
+          "data_approx": "1838",
+          "luogo": "Tate Britain, Londra",
+          "nota_critica": "Celebre Terranova bianco e nero, poco prima che la moda vittoriana invertisse la genetica del Terranova verso il nero solido (1840-1890)."
+        }
+      ],
+      "nota_epistemologica": "Uno dei casi storici meglio documentati al mondo: da un singolo bacino di cani da pesca nordatlantici sono gemmati sia il Terranova/Landseer sia tutti i moderni Retriever.",
+      "fonti": ["bondeson-2015", "bewick-1790", "parker-2017"]
+    },
+    {
+      "id": "pred-terrier-tana-britannici",
+      "nome": "Terrier da tana delle Isole Britanniche (Terrarius / Earthdog)",
+      "nome_en": "British & Irish Earthdogs / Working Terriers",
+      "epoca_prima_attestazione_ce": 1570,
+      "etichetta_prima_attestazione": "XVI sec. (Johannes Caius 1570: Terrarius); possibili echi in Oppiano (III sec., Agassaei)",
+      "area_geografica": "Scozia (Highlands, Borders), Inghilterra, Galles, Irlanda",
+      "funzione_originaria": "Caccia in tana a volpi, tassi e lontre; sterminio roditori in fattorie, miniere e filande",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "trattato",
+          "opera": "De Canibus Britannicis (Terrarius) e Bewick (1790)",
+          "autore": "Johannes Caius / Thomas Bewick",
+          "data_approx": "1570 / 1790",
+          "luogo": "Inghilterra e Scozia",
+          "nota_critica": "Descrive cani rustici a pelo ispido o raso definiti esclusivamente dalla capacita di entrare sottoterra ('terra'), non dal colore."
+        },
+        {
+          "tipo": "dipinto",
+          "opera": "Ritratti di caccia scozzesi e inglesi (Edwin Landseer, Henry Alken)",
+          "autore": "E. Landseer / H. Alken",
+          "data_approx": "1820-1860",
+          "luogo": "Gran Bretagna",
+          "nota_critica": "Mostrano cucciolate scozzesi miste (chiari e scuri insieme) prima che gli standard vittoriani separassero Cairn, Westie, Scottish e Skye."
+        }
+      ],
+      "nota_epistemologica": "Esempio da manuale di frammentazione vittoriana: da pochi ceppi regionali aperti si ritagliarono decine di razze chiuse spesso per un solo gene cromatico (es. Westie bianco separato dal Cairn).",
+      "fonti": ["caius-1570", "bewick-1790", "stonehenge-1859", "parker-2017"]
+    },
+    {
+      "id": "pred-terrier-fattoria-americani",
+      "nome": "Terrier americani da fattoria e rattieri (Feist / Rat Terrier)",
+      "nome_en": "American Farm Terriers & Feists",
+      "epoca_prima_attestazione_ce": 1820,
+      "etichetta_prima_attestazione": "Inizio XIX sec. (Stati Uniti rurali)",
+      "area_geografica": "Stati Uniti",
+      "funzione_originaria": "Controllo roditori nelle fattorie americane e caccia a scoiattoli/piccola selvaggina",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Cronache rurali USA e aneddoti presidenziali (Theodore Roosevelt)",
+          "autore": "Stampa americana",
+          "data_approx": "1890-1920",
+          "luogo": "Stati Uniti",
+          "nota_critica": "Incrocio documentato di Smooth Fox Terrier, Manchester Terrier, Whippet e Beagle importati in America."
+        }
+      ],
+      "nota_epistemologica": "Clade american-terrier ben documentato in Parker 2017; la comparsa nel 1972 dell'American Hairless Terrier da una singola mutazione recessiva (SGK3) illustra la nascita istantanea di una razza su singolo tratto fenotipico.",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-pinscher-schnauzer-stalla",
+      "nome": "Cani da stalla, carrozza e rattieri mitteleuropei (Stallpinscher / Rattenfänger / Schnauzer)",
+      "nome_en": "Central European Stable Dogs & Ratters (Pinscher / Schnauzer)",
+      "epoca_prima_attestazione_ce": 1492,
+      "etichetta_prima_attestazione": "Fine XV - XVI sec. (area germanica e fiandre; pittura rinascimentale)",
+      "area_geografica": "Germania meridionale (Württemberg, Baviera), Austria, Boemia, Scandinavia meridionale",
+      "funzione_originaria": "Guardia di stalle e carrozze, sterminio ratti; pelo raso (Pinscher) e pelo duro (Schnauzer) coesistevano nello stesso ceppo",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "dipinto",
+          "opera": "Opere di Albrecht Dürer, Lucas Cranach e Rembrandt (cani da stalla a pelo duro e raso)",
+          "autore": "Dürer / Cranach / Rembrandt",
+          "data_approx": "1492-1642",
+          "luogo": "Germania e Paesi Bassi",
+          "nota_critica": "Documentano il tipo rattiere/stalla centroeuropeo; fino a fine Ottocento lo Schnauzer era chiamato semplicemente 'Pinscher a pelo duro' (Rauhhaariger Pinscher)."
+        }
+      ],
+      "nota_epistemologica": "La separazione tra Pinscher (pelo raso) e Schnauzer (pelo duro) e la suddivisione in tre taglie sono standardizzazioni tedesche di fine XIX sec. (Pinscher-Schnauzer-Klub 1895).",
+      "fonti": ["parker-2017", "archivi-fci-kc-akc-enci"]
+    },
+    {
+      "id": "pred-cani-carrozza-dalmata",
+      "nome": "Cani maculati da scorta, carrozza e caccia dell'area adriatico-europea (Canis dalmaticus)",
+      "nome_en": "Spotted Coaching & Hunting Dogs (Canis dalmaticus)",
+      "epoca_prima_attestazione_ce": 1360,
+      "etichetta_prima_attestazione": "XIV-XVI sec. (cronache croate/dalmate, iconografia rinascimentale, ROH ~500 anni)",
+      "area_geografica": "Costa dalmata/adriatica, Italia, Francia, Gran Bretagna",
+      "funzione_originaria": "Scorta di carrozze, guardia di scuderie e impiego venatorio versatile",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "affresco",
+          "opera": "Cappellone degli Spagnoli (Santa Maria Novella, ca. 1365) e Madonna col Bambino e angeli (Zaostrog, ca. 1600)",
+          "autore": "Andrea di Bonaiuto / pittore dalmata",
+          "data_approx": "1365 - 1600",
+          "luogo": "Firenze / Dalmazia",
+          "nota_critica": "Iconografia di cani bianchi a macchie nere coerente con le stime ROH (~515 anni fa, Vasiliadis 2020); poi Thomas Bewick (1790, 'Dalmatian or Coach Dog')."
+        }
+      ],
+      "nota_epistemologica": "Raro caso di convergenza forte tra fonti tre-seicentesche e datazione genomica ROH (~500 anni, Vasiliadis 2020); la selezione estrema sul mantello maculato ha pero fissato iperuricosuria (SLC2A9) e predisposizione alla sordita (Ne=69).",
+      "fonti": ["vasiliadis-2020", "bewick-1790", "buffon-1755"]
+    },
+    {
+      "id": "pred-cani-grembo-bichon-melitaeus",
+      "nome": "Piccoli cani da grembo bianchi mediterranei ed europei (Canis melitaeus / Bichon / Barbichon)",
+      "nome_en": "Mediterranean & European White Lapdogs (Melitaeus / Bichon)",
+      "epoca_prima_attestazione_ce": -500,
+      "etichetta_prima_attestazione": "V sec. a.C. (anfora attica 'Melitaie'; Aristotele; Marziale I sec. d.C.) -> Bichon rinascimentale",
+      "area_geografica": "Bacino mediterraneo (Grecia, Italia, Malta, Spagna), Francia, isole caraibiche/oceano Indiano (rotte coloniali)",
+      "funzione_originaria": "Compagnia domestica e nobiliare; dono diplomatico fra corti europee",
+      "grado_certezza_tipico": "apparente-probabile",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "reperto",
+          "opera": "Anfora attica di Vulci con iscrizione 'MELITAIE' e epigramma di Marziale su Issa (I.109)",
+          "autore": "Ceramista attico / Marziale",
+          "data_approx": "ca. 500 a.C. / 86 d.C.",
+          "luogo": "Grecia / Roma",
+          "nota_critica": "Unico caso dell'antichita classica con un'etichetta di 'razza' esplicita (Melitaeus), ma il ponte genetico diretto verso Maltese/Bolognese moderni non e provato da aDNA (Bartnik 2024)."
+        },
+        {
+          "tipo": "dipinto",
+          "opera": "Ritratti rinascimentali di Tiziano, Veronese, Bronzino e Goya",
+          "autore": "Tiziano / Veronese / Goya",
+          "data_approx": "1530-1795",
+          "luogo": "Italia e Spagna",
+          "nota_critica": "Documentano i piccoli bichon bianchi (Bolognese, Maltese, Havanese) scambiati fra corti medicee, estensi, gonzaghesche e spagnole."
+        }
+      ],
+      "nota_epistemologica": "Fortissima continuita culturale-iconografica del tipo Bichon dal Rinascimento (e nome Melitaeus dall'Antichita), ma il pool moderno deriva da standardizzazioni otto-novecentesche.",
+      "fonti": ["marziale-i-dc", "archeozoologia-classica-sintesi", "aldrovandi-1637", "buffon-1755"]
+    },
+    {
+      "id": "pred-spaniel-nani-corti-europee",
+      "nome": "Spaniel nani, griffoni nani e piccoli levrieri delle corti europee",
+      "nome_en": "European Court Toy Spaniels, Griffons & Toy Sighthounds",
+      "epoca_prima_attestazione_ce": 1434,
+      "etichetta_prima_attestazione": "XV-XVII sec. (Van Eyck 1434, Tiziano, Van Dyck, corte Stuart)",
+      "area_geografica": "Italia, Francia, Fiandre, Inghilterra",
+      "funzione_originaria": "Compagnia di corte, riscaldamento in carrozze e salotti ('Comforters' di Caius 1570)",
+      "grado_certezza_tipico": "documentato-storicamente",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "dipinto",
+          "opera": "Ritratto dei coniugi Arnolfini (Van Eyck 1434), Venere di Urbino (Tiziano 1538), ritratti di Carlo I e II Stuart (Van Dyck 1635)",
+          "autore": "Van Eyck / Tiziano / Van Dyck",
+          "data_approx": "1434-1640",
+          "luogo": "Fiandre, Venezia, Londra",
+          "nota_critica": "Mostrano spaniel nani a muso ancora allungato (poi accorciato nell'Ottocento per incrocio con cani orientali) e griffoni/levrierini di corte."
+        }
+      ],
+      "nota_epistemologica": "Esempio lampante di selezione estetica ciclica: lo spaniel di Van Dyck (muso lungo) fu trasformato nel King Charles brachicefalo nell'800, e poi nel 1926 Roswell Eldridge istituì un premio per 'ricreare' il vecchio tipo (Cavalier King Charles Spaniel) da pochissimi fondatori.",
+      "fonti": ["van-eyck-arnolfini-1434", "caius-1570", "storia-concetto-razza-ottocento-xxi"]
+    },
+    {
+      "id": "pred-ibridi-moderni-sperimentali",
+      "nome": "Programmi di ibridazione sperimentale e designer dogs del XX secolo",
+      "nome_en": "20th-Century Experimental Hybrids & Designer Crosses",
+      "epoca_prima_attestazione_ce": 1935,
+      "etichetta_prima_attestazione": "XX sec. (Saarloos 1935; CLC 1955; Lupo Italiano 1966; Labradoodle 1988)",
+      "area_geografica": "Paesi Bassi, Cecoslovacchia, Italia, Stati Uniti, Australia",
+      "funzione_originaria": "Esperimenti cinotecnici di vigore/pattugliamento (ibridi lupo-cane) o cane guida ipoallergenico (Labradoodle)",
+      "grado_certezza_tipico": "certo",
+      "testimonianze_artistiche_letterarie": [
+        {
+          "tipo": "cronaca",
+          "opera": "Protocolli di allevamento di Leendert Saarloos (1935), Karel Hartl (1955), Mario Messi (1966) e Wally Conron (1988)",
+          "autore": "Archivi cinotecnici XX sec.",
+          "data_approx": "1935-1989",
+          "luogo": "Europa / Australia",
+          "nota_critica": "Origini completamente documentate; nel caso del Lupo Italiano (1966), pero, la genomica (Talenti 2018) smentisce una significativa condivisione aplotipica col lupo appenninico e rivela F=0,478."
+        }
+      ],
+      "nota_epistemologica": "Casi ideali per il confronto diretto tra narrazione storica dichiarata e verifica genomica.",
+      "fonti": ["storia-razze-moderne-sintesi", "talenti-2018", "frantz-2016"]
+    }
+  ]
+}

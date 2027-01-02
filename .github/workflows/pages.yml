@@ -1,3 +1,4 @@
+# Uguale a quello della 1.16, che pubblica gia su questo indirizzo; cambiano solo i comandi di controllo.
 name: Verify and publish
 
 on:
@@ -19,9 +20,8 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run verify
-      - run: npm run typecheck
       - run: npm run build
+      - run: npm test
       - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request'
         with:

@@ -1,0 +1,491 @@
+{
+  "schema_version": "1.0",
+  "flusso": "Flusso 3 — Registro selettivo delle popolazioni fantasma e valutazioni di esclusione",
+  "aggiornato_il": "2027-01-01",
+  "vincolo_flusso1_flusso2": "Nessuna entita' fantasma riceve coordinate genetiche (xyz_3d: null). La simbologia e la collocazione non-genetica sono di competenza esclusiva del Flusso 2.",
+  "ammesse_livello_B_count": 18,
+  "mantenute_in_archivio_livello_C_count": 8,
+  "entita_fantasma_ammesse": [
+    {
+      "entita_id": "ghost-st-johns-water-dog",
+      "denominazione": "St. John's Water Dog (Lesser Newfoundland)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XVIII sec. - anni 1980 (estinzione degli ultimi due maschi a Terranova)",
+      "area_geografica": "Penisola di Avalon / St. John's (Terranova, Canada) e porto di Poole (Dorset, UK)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da lavoro a pelo corto denso, spesso nero con macchie bianche al petto e zampe ('tuxedo'), usato dai pescatori di merluzzo di Terranova per recuperare reti e cime. Decimato dallo Sheep Protection Act di Terranova (tassa sui cani) e dal Quarantine Act britannico (1895).",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Estinto come popolazione viva a fine Novecento; nessun genoma in spazio v1.0, ma predecessore fondativo documentato con certezza archivistica di Labrador, Flat-Coated, Curly-Coated, Chesapeake e Golden Retriever."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "bondeson-2015",
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-greater-newfoundland-pezzato",
+      "denominazione": "Terranova storico pezzato pre-vittoriano (1766-1839)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "1766 - ~1850 (assorbito/diviso fra Terranova nero solido e Landseer ECT)",
+      "area_geografica": "Terranova e Gran Bretagna",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Popolazione originaria importata da Terranova in Gran Bretagna: l'analisi archivistica quantitativa di Bondeson (2015) dimostra che tra 1785 e 1839 era quasi al 100% pezzata (80-85% bianco-nera, 15-20% bianco-marrone) prima della rapidissima selezione vittoriana dell'allele nero solido (80% entro il 1860-1890).",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Popolazione storica pre-biforcazione ricostruita su dati d'archivio coevi (Times Digital Archive 1785-1890)."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "bondeson-2015",
+        "bewick-1790",
+        "burns-1786"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-old-english-bulldog",
+      "denominazione": "Old English Bulldog da bull-baiting (pre-1835)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XVII sec. - ~1840/1860 (estinto dopo il Cruelty to Animals Act 1835)",
+      "area_geografica": "Inghilterra ( e ceppi emigrati nelle colonie americane)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da presa atletico, arti più lunghi, torace profondo ma non ipertrofico e muso prognato ma capace di respirazione sotto sforzo prolungato nell'arena contro i tori.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Non va confuso con la moderna ricostruzione americana del 1971 ('Olde English Bulldogge' di David Leavitt, che è invece un incrocio moderno nel catalogo CANIS!)."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "uk-cruelty-act-1835",
+        "bewick-1790",
+        "stonehenge-1859",
+        "storia-concetto-razza-ottocento-xxi"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-bull-and-terrier",
+      "denominazione": "Bull-and-Terrier britannico dell'Ottocento",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "~1800 - ~1880",
+      "area_geografica": "Midlands inglesi (Birmingham, Staffordshire), Londra, Irlanda, Nord-Est USA",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Popolazione ibrida funzionale creata incrociando Old English Bulldog e working terrier britannici per unire forza di presa e agilità nelle fosse di ratting e dog-fighting.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Predecessore storico comune e documentato di Bull Terrier, Miniature Bull Terrier, Staffordshire Bull Terrier, Amstaff e Boston Terrier."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "stonehenge-1859",
+        "rawdon-lee-1893",
+        "parker-2017"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-bullenbeisser",
+      "denominazione": "Bullenbeisser (Brabanter e Danziger Bullenbeisser)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XVI sec. - ~1900 (assorbito nel Boxer e nell'Alano)",
+      "area_geografica": "Germania, Brabante/Fiandre, Prussia orientale",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da presa centroeuropeo impiegato nella caccia al cinghiale/cervo e dai macellai per immobilizzare i bovini; la varietà minore del Brabante, incrociata con l'English Bulldog a Monaco (anni 1880-1895), è il predecessore diretto documentato del Boxer.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Estinto come popolazione autonoma per assorbimento cinotecnico a fine Ottocento."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "strebel-1904",
+        "parker-2017"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-alaunt-medievale",
+      "denominazione": "Alaunt medievale europeo (Alaunt gentil, veautre, de boucherie)",
+      "classificazione_sezione5": "tipo_storico_documentato",
+      "periodo": "XIV-XVI sec. (Gaston Phébus 1387; Edward of Norwich 1410)",
+      "area_geografica": "Francia, Spagna, Inghilterra, Italia",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Grande cane da presa e corsa descritto nei trattati venatori bassomedievali in tre sottotipi: 'gentil' (simile a un potente levriero), 'veautre' (da caccia a cinghiale e orso) e 'de boucherie' (conduttore/guardiano di bovini per i macellai).",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Documenta un morfotipo funzionale bassomedievale cruciale per capire la storia di molossi e alani europei, ma l'ipotesi etimologica della discendenza diretta dai nomadi Alani del V sec. non è provata geneticamente."
+      },
+      "livello_attendibilita": "moderato",
+      "fonti": [
+        "gaston-phebus-1387",
+        "edward-norwich-1406"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-cane-palude-romagnolo",
+      "denominazione": "Cane da palude / da acqua delle Valli di Comacchio e Romagna (can da paltàn / lagòt antico)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XVII sec. - fine XIX / inizio XX sec. (estinto nella funzione acquatica dopo le bonifiche)",
+      "area_geografica": "Valli di Comacchio, Ravenna, Lugo e pianura romagnola",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Piccolo cane rustico a pelo fitto ricciuto e impermeabile che accompagnava sui 'battana' (barchini a fondo piatto) i vallaroli romagnoli per il riporto continuo di folaghe e anatre; la bonifica progressiva delle valli (1870-1960) ne estinse la funzione acquatica spingendone la riconversione integrale alla cerca del tartufo.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Predecessore regionale diretto del Lagotto Romagnolo; durante la riconversione otto-novecentesca non si possono escludere sporadici incroci rurali con spinoni/barboni/bracchi prima della chiusura del recupero anni '70."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "morsiani-lagotto-1996",
+        "aldrovandi-1637",
+        "talenti-2018"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-cane-ospizio-san-bernardo-antico",
+      "denominazione": "Cane dell'Ospizio del Gran San Bernardo pre-1830 (pelo corto / Alpine Mastiff)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "~1695 - 1830/1855",
+      "area_geografica": "Colle del Gran San Bernardo (Valais, Svizzera / Valle d'Aosta)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da pista nella neve e guardia d'ospizio molto più agile, asciutto e a pelo raso rispetto al San Bernardo moderno (come mostra il celebre Barry I, 1800-1814, conservato tassidermizzato a Berna). Dopo le valanghe e l'elevata consanguineità del 1816-1830 fu incrociato nel 1855 con il Terranova, introducendo il pelo lungo e la mole gigante.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Esemplare tassidermizzato di Barry I (Naturhistorisches Museum Bern, modificato nel 1923 ma studiato anche su cranio originale) conferma la profonda trasformazione morfologica post-1855."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "heim-1914",
+        "stonehenge-1859"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-talbot-chien-blanc",
+      "denominazione": "Talbot e Chiens Blancs du Roi (grandi segugi bianchi franco-britannici)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XV-XVIII sec. (Du Fouilloux 1561; Caius 1570)",
+      "area_geografica": "Francia (mute reali Valois/Borbone) e Inghilterra",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Grandi segugi bianchi a orecchie lunghe e grande olfatto derivati da un soggetto bianco di ceppo Saint-Hubert; scomparsi come stirpe pura tra fine Settecento e Rivoluzione Francese, contribuirono storicamente a Porcelaine, Billy, Grand Blanc/Anglo-Français e Foxhound/Bloodhound.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": " stirpe venatoria di corte ben descritta nei trattati, ma il contributo genetico preciso alle singole razze moderne è mediato dalle ricostruzioni ottocentesche."
+      },
+      "livello_attendibilita": "moderato",
+      "fonti": [
+        "du-fouilloux-1561",
+        "caius-1570",
+        "le-couteulx-1890"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-chien-gris-saint-louis",
+      "denominazione": "Chien Gris de Saint-Louis (segugio grigio-lepre a pelo ruvido)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XIII-XVII sec. (descritto da Carlo IX e Du Fouilloux 1561)",
+      "area_geografica": "Francia",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Antica stirpe di segugi francesi a mantello grigio-fulvo ruvido usata nelle mute reali prima dell'ascesa dei Chiens Blancs; citata nei trattati venatori come contributo storico ai Griffon Vendéen e Nivernais.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "La tradizione che Luigi IX li avesse portati dalla Tartaria durante la Crociata è un racconto eziologico rinascimentale non verificabile."
+      },
+      "livello_attendibilita": "moderato",
+      "fonti": [
+        "du-fouilloux-1561",
+        "le-couteulx-1890"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-leithund-tedesco",
+      "denominazione": "Leithund (segugio tedesco da pista a lassa)",
+      "classificazione_sezione5": "tipo_storico_documentato",
+      "periodo": "Medioevo - inizio XIX sec.",
+      "area_geografica": "Corti principesche tedesche e austriache (Turingia/Weimar, Hannover, Baviera)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Segugio pesante da traccia silenziosa condotto a lunga cinghia dal cacciatore per localizzare il cervo prima della battuta; con il declino delle cacce feudali nell'Ottocento confluì nell'Hanoverian Scenthound (e quindi nel Bavarian Mountain Scent Hound) e nella genesi storica attribuita al Weimaraner.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Nel caso del Weimaraner, la genetica moderna (clade pointer-setter in Parker 2017) mostra forte affinità coi bracchi continentali oltre al retaggio del Leithund."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "strebel-1904",
+        "storia-razze-moderne-sintesi"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-old-black-and-tan-terrier",
+      "denominazione": "Old English Black-and-Tan Terrier e White English Terrier",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XVIII - fine XIX sec.",
+      "area_geografica": "Inghilterra (Lancashire, Manchester, Londra, Galles)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Ceppi storici fondamentali dei terrier inglesi da ratting: il tipo nero-focato a pelo ruvido è il precursore diretto del Welsh Terrier e contribuì all'Airedale e al Jagdterrier; il tipo liscio (incrociato col Whippet) generò il Manchester Terrier; il tipo bianco (estinto entro ~1900 per sordità/fragilità dopo il divieto di taglio orecchie 1895) fu usato per creare Bull Terrier, Fox Terrier, Jack Russell e Boston Terrier.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Il White English Terrier si estinse poco dopo l'iscrizione nei primi Stud Book del Kennel Club."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "bewick-1790",
+        "stonehenge-1859",
+        "rawdon-lee-1893"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-paisley-clydesdale-terrier",
+      "denominazione": "Paisley Terrier / Clydesdale Terrier (terrier setoso dei tessitori scozzesi)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "XIX sec. - inizio XX sec. (estinto in Scozia dopo la WWI)",
+      "area_geografica": "Valle del Clyde / Glasgow / Paisley (Scozia) ed emigrazione nello Yorkshire",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Varietà scozzese dello Skye Terrier selezionata dagli operai tessili per mantello lungo, blu-acciaio e setoso; portata dagli immigrati scozzesi nelle filande dello Yorkshire (Huddersfield Ben, nato 1865), costituisce il predecessore diretto documentato dello Yorkshire Terrier (e tramite esso di Silky e Australian Terrier).",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Scomparve come razza autonoma quando lo Yorkshire Terrier ne assorbì la nicchia espositiva."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "rawdon-lee-1893",
+        "kc-stud-book-1874"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-tweed-water-spaniel",
+      "denominazione": "Tweed Water Spaniel (cane d'acqua color fegato dei confini anglo-scozzesi)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "Inizio-metà XIX sec. (estinto a fine XIX sec.)",
+      "area_geografica": "Fiume Tweed / Berwickshire (confine Scozia-Inghilterra)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da riporto acquatico a pelo riccio color fegato/sabbia chiaro; la femmina 'Belle' (incrociata nel 1868 con il retriever giallo 'Nous' nei registri manoscritti di Lord Tweedmouth a Guisachan) è uno dei due fondatori primari documentati del Golden Retriever.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Documentato nei registri genealogici di Guisachan (1868-1890, resi pubblici nel 1952 da Elma Stonex e dal conte di Ilchester)."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "stonehenge-1859",
+        "rawdon-lee-1893"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-vertragus-celtico-romano",
+      "denominazione": "Vertragus (levriero celtico-romano dell'antichità)",
+      "classificazione_sezione5": "tipo_storico_documentato",
+      "periodo": "I-VI sec. d.C. (Marziale 86 d.C.; Arriano ~140 d.C.; Lex Salica ~510 d.C.)",
+      "area_geografica": "Gallia, Hispania, Britannia romana",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Levriero veloce allevato dalle popolazioni celtiche per la caccia a vista alla lepre in pianura, descritto in dettaglio da Arriano (a pelo raso o irsuto) e tutelato come 'veltris' nelle leggi franche.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Documenta con certezza il tipo funzionale antico in Europa occidentale (e il ponte linguistico *vertragus -> veltro), ma il ponte genomico continuo verso Galgo/Greyhound è per ora dimostrato solo dal Medioevo (~1.000 BP, Botigué 2026)."
+      },
+      "livello_attendibilita": "moderato",
+      "fonti": [
+        "marziale-i-dc",
+        "arriano-ii-dc",
+        "lex-salica-vi",
+        "archeozoologia-classica-sintesi"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-segusius-gallo-romano",
+      "denominazione": "Canis segusius (segugio da traccia gallo-romano e franco)",
+      "classificazione_sezione5": "tipo_storico_documentato",
+      "periodo": "II-VII sec. d.C. (Arriano ~140 d.C.; Lex Salica ~510 d.C.; Leggi Bavaresi VII sec.)",
+      "area_geografica": "Gallia, arco alpino, regni franco-germanici",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Cane da caccia selezionato per finezza d'olfatto e vocalizzazione sulla pista della lepre e del cervo, già distinto giuridicamente e funzionalmente dal levriero veloce (veltris) nei codici barbarici.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Origine certa del termine 'segugio' e del tipo funzionale altomedievale; non dimostra discendenza lineare senza incroci verso una singola razza moderna."
+      },
+      "livello_attendibilita": "moderato",
+      "fonti": [
+        "arriano-ii-dc",
+        "lex-salica-vi",
+        "leggi-germaniche-vii"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-techichi-itzcuintli-precolombiani",
+      "denominazione": "Popolazioni canine precolombiane americane (lignaggio A2b: Itzcuintli, Xoloitzcuintli antico, Viringo)",
+      "classificazione_sezione5": "entita_storica_ricostruibile",
+      "periodo": "~10.000 BP - XVI sec. d.C. (quasi totale sostituzione genomica dopo il 1492)",
+      "area_geografica": "Mesoamerica e regione andina",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Popolazioni canine indigene delle Americhe appartenenti a un lignaggio sorella dei cani artici siberiani (mtDNA A2b), documentate da osteologia, aDNA, ceramiche Colima/Moche e cronache del XVI sec. (Sahagún).",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Quasi estinte sul piano genomico nucleare (>90-96% di sostituzione europea nei moderni Xoloitzcuintli, Chihuahua e Peruviano nudo, salvo l'allele della nudità FOXI3 e tracce residue pre-contatto)."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "bergstrom-2020",
+        "perri-2021-pnas",
+        "sahagun-1577"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    },
+    {
+      "entita_id": "ghost-turnspit-canis-vertigus",
+      "denominazione": "Turnspit Dog / Vernepator (cane da ruota del girarrosto)",
+      "classificazione_sezione5": "tipo_storico_documentato",
+      "periodo": "XVI sec. (Caius 1570) - metà XIX sec. (estinto con i girarrosti meccanici)",
+      "area_geografica": "Gran Bretagna (specialmente Galles e Inghilterra occidentale)",
+      "stato_estinzione_o_assorbimento": "Estinta o interamente assorbita/trasformata senza genomi campionati nello spazio v1.0",
+      "coordinate_genetiche": null,
+      "verifica_4_criteri_ammissione": {
+        "criterio_1_testimonianza_identificabile": true,
+        "criterio_2_ricostruzione_delimitata": "Piccolo cane lungo a zampe corte e storte selezionato esclusivamente per correre per ore dentro una ruota a parete azionando lo spiedo nelle grandi cucine. Esemplare tassidermizzato 'Whiskey' conservato ad Abergavenny Museum.",
+        "criterio_3_utilita_esplicativa_per_canis": "Spiega direttamente l'origine condivisa, un incrocio fondativo o un cambio di funzione/morfologia di uno o piu' record CANIS.",
+        "criterio_4_incertezza_esplicitata": "Caso storico paradigmatico di estinzione totale per obsolescenza tecnologica della funzione; spesso accostato per convergenza condrodisplasica a Corgi/Glen of Imaal senza prova genetica di continuità."
+      },
+      "livello_attendibilita": "alto",
+      "fonti": [
+        "caius-1570",
+        "linneo-1758",
+        "bewick-1790"
+      ],
+      "indicazione_flusso2": "Ammessa come nodo storico fantasma opzionale (Livello B) in timeline/grafo genealogico, SENZA coordinate genetiche 3D calcolate o interpolate."
+    }
+  ],
+  "attestazioni_escluse_dalla_visualizzazione_principale": [
+    {
+      "entita_id": "doc-melitaeus-classico",
+      "denominazione": "Melitaeus catulus (denominazione greco-romana di piccolo cane da grembo)",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Mantenere nelle note storiche di Maltese/Bichon, NON rappresentare come antenato genetico.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "marziale-i-dc",
+        "bartnik-2024",
+        "archeozoologia-classica-sintesi"
+      ]
+    },
+    {
+      "entita_id": "doc-tesem-egizio",
+      "denominazione": "Raffigurazioni egizie di cani tipo Tesem (levrieroidi/pariah a orecchie erette e coda arricciata)",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Solo riferimento storiografico per spiegare la genesi del mito moderno.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "brassard-2023",
+        "perini-2023",
+        "iconografia-mediterraneo-vicino-oriente"
+      ]
+    },
+    {
+      "entita_id": "doc-rilievi-assiri-ninive",
+      "denominazione": "Grandi molossoidi nei rilievi della caccia reale di Assurbanipal a Ninive",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Non usare come predecessore genealogico delle razze molossoidi moderne.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "iconografia-mediterraneo-vicino-oriente",
+        "archeozoologia-classica-sintesi"
+      ]
+    },
+    {
+      "entita_id": "doc-incisioni-shuwaymis-jubbah",
+      "denominazione": "Incisioni rupestri di cani da caccia di Shuwaymis e Jubbah",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Attesta caccia assistita e morfotipo pariah olocenico in Arabia, non la razza moderna Canaan Dog (selezionata nel 1934).",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "guagnin-perri-2017"
+      ]
+    },
+    {
+      "entita_id": "doc-monete-siceliote-segesta",
+      "denominazione": "Raffigurazioni canine sulle monete di Segesta, Erice e Panormo",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Simbolo numismatico antico, non prova di continuità di razza.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "perini-2023",
+        "talenti-2018",
+        "archeozoologia-classica-sintesi"
+      ]
+    },
+    {
+      "entita_id": "doc-cane-arnolfini-1434",
+      "denominazione": "Piccolo cane ispido nel Ritratto dei coniugi Arnolfini (Jan van Eyck, 1434)",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Singola testimonianza pittorica; non identificare anacronisticamente come Griffone di Bruxelles moderno.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "van-eyck-arnolfini-1434"
+      ]
+    },
+    {
+      "entita_id": "doc-camera-sposi-mantegna-1474",
+      "denominazione": "Cani di corte (molosso Rubino, levrieri e cagnolino riccio) nella Camera degli Sposi di Mantegna",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Attestazione visiva di morfotipi padani rinascimentali, non prova genealogica diretta per Lagotto o Mastino.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "mantegna-camera-sposi-1474"
+      ]
+    },
+    {
+      "entita_id": "doc-terrecotte-han-cina",
+      "denominazione": "Statuette funerarie canine in terracotta della dinastia Han",
+      "classificazione_sezione5": "singola_attestazione_iconografica_o_testuale",
+      "motivo_non_promozione_a_popolazione_fantasma": "Testimonianza archeologica di morfotipo antico.",
+      "destinazione": "Conservata in Livello C (archivio documentale e note critiche delle schede), esclusa dai punti/nodi dell'interfaccia principale.",
+      "fonti": [
+        "iconografia-est-asia-classica"
+      ]
+    }
+  ]
+}

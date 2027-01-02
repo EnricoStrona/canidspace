@@ -1,0 +1,1180 @@
+{
+ "voci": [
+  {
+   "id": "jrt",
+   "xyz": [
+    23.62,
+    5.09,
+    13.0
+   ],
+   "tipo": "misurata",
+   "motivo": {
+    "it": "Misurato dal DNA di 10 Jack Russell. Altri 12 cani, di un'altra raccolta, danno lo stesso posto.",
+    "en": "Measured from the DNA of 10 Jack Russells. Another 12 dogs, from a different collection, give the same place."
+   },
+   "fonte": "parker-2017",
+   "vicini": [
+    {
+     "id": "parson-russell",
+     "distance": 1.165
+    },
+    {
+     "id": "wire-fox",
+     "distance": 1.221
+    },
+    {
+     "id": "lakeland",
+     "distance": 1.239
+    },
+    {
+     "id": "fox-terrier",
+     "distance": 1.244
+    },
+    {
+     "id": "welsh-terrier",
+     "distance": 1.251
+    },
+    {
+     "id": "jagdterrier",
+     "distance": 1.278
+    },
+    {
+     "id": "patterdale",
+     "distance": 1.28
+    },
+    {
+     "id": "sealyham",
+     "distance": 1.32
+    },
+    {
+     "id": "border-terrier",
+     "distance": 1.35
+    },
+    {
+     "id": "staffordshire",
+     "distance": 1.351
+    }
+   ]
+  },
+  {
+   "id": "cane-newgrange",
+   "xyz": [
+    -5.24,
+    3.21,
+    6.3
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Calcolato da noi sul DNA di un solo cane di 4.800 anni fa, pubblicato in uno studio: sta fra i cani europei. I dati non bastano per dire quali razze di oggi gli sono più vicine.",
+    "en": "Calculated by us from the DNA of a single dog from 4,800 years ago, published in a study: it sits among European dogs. The data are not enough to say which of today's breeds are closest to it."
+   },
+   "fonte": "frantz-2016"
+  },
+  {
+   "id": "lupo-indiano",
+   "xyz": [
+    -46.61,
+    1.66,
+    21.02
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di un solo lupo indiano, confrontato con gli otto gruppi di lupi della mappa: il più simile è il lupo dell'Iran.",
+    "en": "Estimated from the DNA of one Indian wolf, compared with the map's eight wolf groups: the most similar is the wolf of Iran."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "lupo-arabo",
+   "xyz": [
+    -46.97,
+    -3.98,
+    21.07
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di un lupo di Israele, usato al posto di quello arabo: il più simile è il lupo dell'Iran.",
+    "en": "Estimated from the DNA of a wolf from Israel, used in place of the Arabian wolf: the most similar is the wolf of Iran."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "lupo-tibetano",
+   "xyz": [
+    -30.38,
+    8.63,
+    41.53
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di due lupi del Qinghai, sull'altopiano tibetano: sono ben distinti dagli altri lupi, e i più vicini sono quelli della Cina.",
+    "en": "Estimated from the DNA of two wolves from Qinghai, on the Tibetan plateau: they are clearly distinct from other wolves, and the closest are those of China."
+   },
+   "fonte": "meadows-2023"
+  },
+  {
+   "id": "lupo-nordoccidentale",
+   "xyz": [
+    -46.18,
+    19.83,
+    15.71
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di tre campioni di lupo di Yellowstone. La distanza dagli altri lupi viene dal DNA, la direzione è meno sicura.",
+    "en": "Estimated from the DNA of three wolf samples from Yellowstone. The distance from other wolves comes from DNA, the direction is less certain."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "lupo-messicano",
+   "xyz": [
+    -43.29,
+    -15.17,
+    54.27
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di un solo lupo messicano: è il più distante dagli altri lupi grigi, anche perché discende da pochissimi animali. La direzione è meno sicura della distanza.",
+    "en": "Estimated from the DNA of one Mexican wolf: it is the most distant from other grey wolves, partly because it descends from very few animals. The direction is less certain than the distance."
+   },
+   "fonte": "ni-leathlobhair-2018"
+  },
+  {
+   "id": "lupo-artico",
+   "xyz": [
+    -43.32,
+    28.77,
+    35.67
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dalle distanze fra 94 lupi nordamericani di uno studio: è messo alla distanza misurata dai lupi dell'ovest. La direzione è meno sicura.",
+    "en": "Estimated from the distances among 94 North American wolves in one study: it is placed at the measured distance from western wolves. The direction is less certain."
+   },
+   "fonte": "schweizer-2016"
+  },
+  {
+   "id": "lupo-orientale",
+   "xyz": [
+    -56.86,
+    16.37,
+    30.12
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato: il DNA lo mette fra il lupo grigio e il coyote. Qui è a metà strada, perché la quota esatta non è sicura.",
+    "en": "Estimated: DNA places it between the grey wolf and the coyote. Here it is halfway, because the exact share is uncertain."
+   },
+   "fonte": "rutledge-2015"
+  },
+  {
+   "id": "sciacallo-dorato",
+   "xyz": [
+    -76.47,
+    -0.9,
+    26.34
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Stimato dal DNA di due sciacalli dorati: è un'altra specie, più lontana dai cani di tutti i lupi grigi misurati. La direzione è meno sicura della distanza.",
+    "en": "Estimated from the DNA of two golden jackals: it is another species, farther from dogs than all the grey wolves measured. The direction is less certain than the distance."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "labradoodle",
+   "xyz": [
+    0.39,
+    7.33,
+    -15.2
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Accanto al Barbone, dal lato del Labrador: lo studio del DNA dei Labradoodle allevati da più generazioni trova quasi tutto Barbone e poco Labrador. Un cucciolo del primo incrocio, metà e metà, starebbe invece fra i due.",
+    "en": "Beside the Poodle, on the Labrador side: the DNA study of Labradoodles bred over several generations finds mostly Poodle and little Labrador. A first-cross puppy, half and half, would sit between the two instead."
+   },
+   "fonte": "ali-2020"
+  },
+  {
+   "id": "american-wolfdog",
+   "xyz": [
+    -55.24,
+    2.13,
+    9.53
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Calcolato come incrocio a metà fra il lupo di Yellowstone e Husky, Malamute e Pastore tedesco. Ogni cane ha una quota di lupo diversa, quindi il posto vero cambia.",
+    "en": "Calculated as a half-and-half cross between the Yellowstone wolf and Husky, Malamute and German Shepherd. Each dog has a different share of wolf, so the true place varies."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "ngsd",
+   "xyz": [
+    -64.45,
+    4.7,
+    -0.3
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Accanto al dingo: gli studi del DNA li mettono nella stessa linea dell'Oceania. Il piccolo distacco serve solo a vederli entrambi.",
+    "en": "Beside the dingo: DNA studies place them in the same Oceanian lineage. The small gap only keeps both visible."
+   },
+   "fonte": "zhang-2020"
+  },
+  {
+   "id": "altdeutsche-hutehunde",
+   "xyz": [
+    -14.34,
+    -23.38,
+    10.23
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Non c'è DNA confrontabile. Sta accanto al Pastore tedesco, che nasce dai cani da pastore tedeschi. Il piccolo distacco serve solo a vederli entrambi.",
+    "en": "There is no comparable DNA. It sits beside the German Shepherd, which comes from German herding dogs. The small gap only keeps both visible."
+   },
+   "fonte": "altdeutsche-wikipedia"
+  },
+  {
+   "id": "cane-kesslerloch",
+   "xyz": [
+    -6.13,
+    2.72,
+    -0.75
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Calcolato da noi sul suo DNA antico, pubblicato in uno studio. È più vicino ai cani europei di oggi che a quelli dell'Asia orientale; i cani del Vicino Oriente e dell'Africa gli sono quasi altrettanto vicini. Il punto esatto è incerto.",
+    "en": "Calculated by us from its ancient DNA, published in a study. It is closer to today's European dogs than to East Asian ones; dogs of the Near East and Africa are almost as close to it. The exact point is uncertain."
+   },
+   "fonte": "larson-2026"
+  },
+  {
+   "id": "cane-pinarbasi",
+   "xyz": [
+    -5.92,
+    3.79,
+    -4.6
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Accanto al cane di Kesslerloch: lo studio del suo DNA trova una sola popolazione di cani, molto uniforme, fra Europa e Anatolia.",
+    "en": "Beside the Kesslerloch dog: the study of its DNA finds a single, very uniform dog population across Europe and Anatolia."
+   },
+   "fonte": "marsh-2026"
+  },
+  {
+   "id": "cane-bonn-oberkassel",
+   "xyz": [
+    -9.23,
+    4.85,
+    -2.1
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto al cane di Kesslerloch, a cui somiglia nel DNA che passa solo dalla madre. Non basta per una distanza. Il punto esatto non è misurato.",
+    "en": "Beside the Kesslerloch dog, which it resembles in the DNA passed on only by the mother. That is not enough for a distance. The exact point is not measured."
+   },
+   "fonte": "marsh-2026"
+  },
+  {
+   "id": "cane-erralla",
+   "xyz": [
+    -8.31,
+    -0.37,
+    -2.06
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Accanto al cane di Kesslerloch, per epoca e luogo: del suo DNA restano solo brevi tratti, che non danno una distanza. Il punto esatto non è misurato.",
+    "en": "Beside the Kesslerloch dog, because of its age and place: only short stretches of its DNA remain, which give no distance. The exact point is not measured."
+   },
+   "fonte": "hervella-2022"
+  },
+  {
+   "id": "cane-basura",
+   "xyz": [
+    -4.68,
+    6.18,
+    0.64
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Conosciamo solo le impronte, non il DNA. Sta accanto al cane di Kesslerloch, per epoca e luogo. Il punto esatto non è misurato.",
+    "en": "We only know its footprints, not its DNA. It sits beside the Kesslerloch dog, because of its age and place. The exact point is not measured."
+   },
+   "fonte": "desario-2026"
+  },
+  {
+   "id": "cane-zhokhov",
+   "xyz": [
+    -51.87,
+    -3.98,
+    1.34
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Al centro di Groenlandese, Malamute e Husky: lo studio del suo DNA lo trova simile ai cani da slitta artici di oggi.",
+    "en": "At the centre of Greenland Dog, Malamute and Husky: the study of its DNA finds it similar to today's Arctic sled dogs."
+   },
+   "fonte": "sinding-2018-2020"
+  },
+  {
+   "id": "lupo-honshu",
+   "xyz": [
+    -47.19,
+    5.91,
+    11.07
+   ],
+   "tipo": "studio",
+   "motivo": {
+    "it": "Fra i lupi, dal lato dei cani giapponesi: gli studi lo trovano fra i lupi più vicini ai cani, con DNA in comune con i cani dell'Asia orientale. La distanza esatta non è misurata.",
+    "en": "Among wolves, on the side of Japanese dogs: studies find it among the wolves closest to dogs, sharing DNA with East Asian dogs. The exact distance is not measured."
+   },
+   "fonte": "niemann-2021"
+  },
+  {
+   "id": "aenocyon-dirus",
+   "xyz": [
+    -77.32,
+    7.05,
+    54.53
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Più lontano dai lupi di quanto lo sia lo sciacallo: il DNA antico mostra una linea separata da milioni di anni. La direzione e la distanza esatta sono una scelta grafica.",
+    "en": "Farther from wolves than the jackal is: ancient DNA shows a lineage separate for millions of years. The direction and exact distance are a graphic choice."
+   },
+   "fonte": "gedman-2026"
+  },
+  {
+   "id": "canis-lupus-spelaeus",
+   "xyz": [
+    -50.91,
+    4.97,
+    31.55
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Fra i lupi, perché le ossa sono di un lupo. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+    "en": "Among wolves, because the bones are those of a wolf. We have no DNA to compare: the place is only graphic."
+   },
+   "fonte": "marciszak-2023"
+  },
+  {
+   "id": "canis-variabilis",
+   "xyz": [
+    -59.47,
+    3.34,
+    35.16
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Vicino ai lupi, dal lato opposto ai cani, perché lo conosciamo solo dalle ossa. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+    "en": "Near wolves, on the side away from dogs, because we know it only from bones. We have no DNA to compare: the place is only graphic."
+   },
+   "fonte": "jiangzuo-2018"
+  },
+  {
+   "id": "canis-mosbachensis",
+   "xyz": [
+    -63.35,
+    6.05,
+    39.46
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Oltre i lupi di oggi, perché le ossa lo indicano come un loro parente più antico. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+    "en": "Beyond today's wolves, because its bones suggest an older relative of theirs. We have no DNA to compare: the place is only graphic."
+   },
+   "fonte": "marciszak-2023"
+  },
+  {
+   "id": "canis-etruscus",
+   "xyz": [
+    -73.15,
+    4.33,
+    43.4
+   ],
+   "tipo": "grafica",
+   "motivo": {
+    "it": "Ancora oltre, perché le ossa sono più antiche e meno simili a quelle dei lupi di oggi. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+    "en": "Farther still, because its bones are older and less like those of today's wolves. We have no DNA to compare: the place is only graphic."
+   },
+   "fonte": "marciszak-2023"
+  },
+  {
+   "id": "celtic-hounds",
+   "xyz": [
+    16.13,
+    -10.96,
+    -20.8
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "arriano-ii-dc"
+  },
+  {
+   "id": "earth-dogs",
+   "xyz": [
+    14.93,
+    -5.8,
+    -9.48
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto a Bassotto, l'unico discendente con il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "Beside Dachshund, the only descendant with DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "lex-baiuvariorum-748"
+  },
+  {
+   "id": "eastern-sighthounds",
+   "xyz": [
+    -31.56,
+    -3.25,
+    -10.12
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 4 discendenti che hanno il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "At the centre of the 4 descendants that have DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "saluki-wikipedia"
+  },
+  {
+   "id": "ent-bassetti-teckel-condrodisplasici",
+   "xyz": [
+    18.76,
+    -8.58,
+    -15.47
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 9 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 9 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "botigue-2026"
+  },
+  {
+   "id": "ent-bichon-barbichon-rinascimentali",
+   "xyz": [
+    3.57,
+    9.16,
+    -7.44
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 7 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 7 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "aldrovandi-1637"
+  },
+  {
+   "id": "ent-bovari-alpini-metzgerhund",
+   "xyz": [
+    3.21,
+    4.15,
+    23.48
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "stephanitz-1923"
+  },
+  {
+   "id": "ent-braccoidi-continentali-ferma",
+   "xyz": [
+    14.78,
+    4.47,
+    -20.3
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 21 discendenti che hanno il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "At the centre of the 21 descendants that have DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "alberto-magno-1260"
+  },
+  {
+   "id": "ent-cani-acqua-ricci-europei",
+   "xyz": [
+    10.6,
+    7.44,
+    -14.66
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro degli 8 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 8 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "caius-1570"
+  },
+  {
+   "id": "ent-cani-austronesiani-polinesiani",
+   "xyz": [
+    -6.39,
+    -3.19,
+    5.82
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "shannon-2015"
+  },
+  {
+   "id": "ent-cani-maculati-carrozza-dalmata",
+   "xyz": [
+    16.81,
+    7.83,
+    9.74
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "vasiliadis-2020"
+  },
+  {
+   "id": "ent-cani-palazzo-monastero-estasia",
+   "xyz": [
+    -26.7,
+    23.17,
+    -11.77
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 7 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 7 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "collier-1921"
+  },
+  {
+   "id": "ent-cani-rurali-asiatici-orientali",
+   "xyz": [
+    -52.74,
+    5.02,
+    -8.56
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "white-1789"
+  },
+  {
+   "id": "ent-cani-villaggio-pariah-eurasia-africa",
+   "xyz": [
+    -35.67,
+    -5.34,
+    -4.57
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 19 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 19 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "shannon-2015"
+  },
+  {
+   "id": "ent-cani-villaggio-postcoloniali-americhe",
+   "xyz": [
+    8.51,
+    -10.26,
+    -0.98
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 10 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 10 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "shannon-2015"
+  },
+  {
+   "id": "ent-continuum-artico-slitta",
+   "xyz": [
+    -43.03,
+    -4.14,
+    3.83
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 6 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 6 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "sinding-2018-2020"
+  },
+  {
+   "id": "ent-do-khyi-guardiani-asiatici",
+   "xyz": [
+    -40.34,
+    -0.6,
+    -6.66
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "marco-polo-1298"
+  },
+  {
+   "id": "ent-guardiani-transumanza-eurasiatica",
+   "xyz": [
+    -16.48,
+    -6.43,
+    -9.15
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 22 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 22 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "varrone-37-ac"
+  },
+  {
+   "id": "ent-levrieri-beduini-steppa",
+   "xyz": [
+    -34.21,
+    -3.35,
+    -7.93
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 6 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 6 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "tomba-zhanghuai-706"
+  },
+  {
+   "id": "ent-levrieri-europei-medievali-moderni",
+   "xyz": [
+    -4.54,
+    -5.92,
+    13.91
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro degli 11 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 11 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "botigue-2026"
+  },
+  {
+   "id": "ent-lignaggio-australasiatico-libero",
+   "xyz": [
+    -67.09,
+    5.71,
+    -0.3
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto a Dingo, l'unico discendente con il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "Beside Dingo, the only descendant with DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "wang-2016"
+  },
+  {
+   "id": "ent-matagi-inu-giapponesi",
+   "xyz": [
+    -57.65,
+    9.1,
+    -5.55
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 7 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 7 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "itagaki-1953"
+  },
+  {
+   "id": "ent-molossi-guardia-presa-europei",
+   "xyz": [
+    16.93,
+    -3.34,
+    26.92
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 16 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 16 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "edward-norwich-1406"
+  },
+  {
+   "id": "ent-pastori-britannici-collie-cur",
+   "xyz": [
+    8.54,
+    1.84,
+    10.56
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 12 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 12 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "leggi-gallesi-1285"
+  },
+  {
+   "id": "ent-pastori-carpatico-pannonici",
+   "xyz": [
+    -5.95,
+    7.78,
+    -9.27
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "ent-podenci-mediterranei-coniglio",
+   "xyz": [
+    -3.36,
+    -4.57,
+    -3.91
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 6 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 6 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "perini-2023"
+  },
+  {
+   "id": "ent-segugi-coloniali-nordamericani",
+   "xyz": [
+    25.46,
+    -14.87,
+    -6.46
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro degli 8 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 8 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "washington-journals-1785"
+  },
+  {
+   "id": "ent-segugi-muta-europei",
+   "xyz": [
+    16.21,
+    -12.62,
+    -15.44
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 35 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 35 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "gaston-phebus-1387"
+  },
+  {
+   "id": "ent-setting-spaniel-pointer-britannici",
+   "xyz": [
+    19.75,
+    3.9,
+    -15.45
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "caius-1570"
+  },
+  {
+   "id": "ent-spaniel-epagneul-cerca",
+   "xyz": [
+    22.1,
+    11.16,
+    -10.96
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 14 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 14 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "gaston-phebus-1387"
+  },
+  {
+   "id": "ent-spaniel-griffoni-nani-corti",
+   "xyz": [
+    9.78,
+    18.18,
+    -5.4
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 6 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 6 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "caius-1570"
+  },
+  {
+   "id": "ent-spitz-europei-fattoria-chiatta",
+   "xyz": [
+    -3.1,
+    17.43,
+    -3.01
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 9 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 9 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "buffon-1755"
+  },
+  {
+   "id": "ent-spitz-nordici-laika-caccia",
+   "xyz": [
+    -12.37,
+    10.37,
+    3.28
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro degli 11 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 11 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "olao-magno-1555"
+  },
+  {
+   "id": "ent-stallpinscher-rattieri-mitteleuropei",
+   "xyz": [
+    7.85,
+    16.6,
+    5.24
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 9 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 9 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "strebel-1904"
+  },
+  {
+   "id": "ent-stock-pastori-conduttori-continentali",
+   "xyz": [
+    -2.6,
+    -15.85,
+    9.49
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 30 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 30 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "jean-de-brie-1379"
+  },
+  {
+   "id": "ent-terrier-fattoria-americani",
+   "xyz": [
+    17.24,
+    4.96,
+    3.24
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "parker-2017"
+  },
+  {
+   "id": "ent-terrier-tana-isole-britanniche",
+   "xyz": [
+    19.04,
+    13.59,
+    14.01
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 27 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 27 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "edward-norwich-1406"
+  },
+  {
+   "id": "ghost-alaunt-medievale",
+   "xyz": [
+    15.92,
+    -5.11,
+    27.68
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 4 discendenti che hanno il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "At the centre of the 4 descendants that have DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "gaston-phebus-1387"
+  },
+  {
+   "id": "ghost-bull-and-terrier",
+   "xyz": [
+    17.42,
+    3.42,
+    24.22
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "leighton-1910"
+  },
+  {
+   "id": "ghost-bullenbeisser",
+   "xyz": [
+    11.5,
+    -4.39,
+    27.9
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "strebel-1904"
+  },
+  {
+   "id": "ghost-cane-ospizio-san-bernardo-antico",
+   "xyz": [
+    10.91,
+    -6.76,
+    20.46
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto a San Bernardo, l'unico discendente con il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "Beside Saint Bernard, the only descendant with DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "hamilton-smith-1840"
+  },
+  {
+   "id": "ghost-cane-palude-romagnolo",
+   "xyz": [
+    7.75,
+    4.65,
+    -19.9
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto a Lagotto romagnolo, l'unico discendente con il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "Beside Lagotto Romagnolo, the only descendant with DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "seppala-2011"
+  },
+  {
+   "id": "ghost-chien-gris-saint-louis",
+   "xyz": [
+    22.22,
+    -10.17,
+    -17.21
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "du-fouilloux-1561"
+  },
+  {
+   "id": "ghost-greater-newfoundland-pezzato",
+   "xyz": [
+    17.18,
+    -5.65,
+    16.28
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "bondeson-2015"
+  },
+  {
+   "id": "ghost-leithund-tedesco",
+   "xyz": [
+    10.58,
+    -2.84,
+    -16.83
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "lex-baiuvariorum-748"
+  },
+  {
+   "id": "ghost-old-black-and-tan-terrier",
+   "xyz": [
+    12.44,
+    12.34,
+    8.88
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "bewick-1790"
+  },
+  {
+   "id": "ghost-old-english-bulldog",
+   "xyz": [
+    18.07,
+    -2.19,
+    27.37
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 5 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 5 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "strebel-1904"
+  },
+  {
+   "id": "ghost-paisley-clydesdale-terrier",
+   "xyz": [
+    18.53,
+    15.92,
+    6.15
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "rawdon-lee-1893"
+  },
+  {
+   "id": "ghost-st-johns-water-dog",
+   "xyz": [
+    23.13,
+    -4.74,
+    8.61
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 6 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 6 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "hawker-1830"
+  },
+  {
+   "id": "ghost-talbot-chien-blanc",
+   "xyz": [
+    23.86,
+    -15.32,
+    -18.01
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "du-fouilloux-1561"
+  },
+  {
+   "id": "ghost-techichi-itzcuintli-precolombiani",
+   "xyz": [
+    5.35,
+    -10.2,
+    -4.3
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "ni-leathlobhair-2018"
+  },
+  {
+   "id": "ghost-tweed-water-spaniel",
+   "xyz": [
+    25.26,
+    -5.82,
+    10.06
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Accanto a Golden Retriever, l'unico discendente con il DNA: il suo DNA non è stato misurato. Il piccolo distacco serve solo a vederla.",
+    "en": "Beside Golden Retriever, the only descendant with DNA: its own DNA has not been measured. The small gap only keeps it visible."
+   },
+   "fonte": "stonehenge-1859"
+  },
+  {
+   "id": "melitaean-lapdogs",
+   "xyz": [
+    5.16,
+    10.91,
+    -6.73
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 3 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 3 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "maltese-wikipedia"
+  },
+  {
+   "id": "mesopotamian-shepherds",
+   "xyz": [
+    -28.35,
+    -2.45,
+    -12.33
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 4 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 4 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "sogno-di-dumuzi"
+  },
+  {
+   "id": "roman-molosser",
+   "xyz": [
+    20.66,
+    -4.93,
+    23.3
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 2 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 2 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "columella-i-dc"
+  },
+  {
+   "id": "vertragus",
+   "xyz": [
+    0.44,
+    -6.65,
+    17.32
+   ],
+   "tipo": "ipotizzata",
+   "motivo": {
+    "it": "Al centro dei 4 discendenti che hanno il DNA: il suo DNA non è stato misurato.",
+    "en": "At the centre of the 4 descendants that have DNA: its own DNA has not been measured."
+   },
+   "fonte": "arriano-ii-dc"
+  }
+ ]
+}

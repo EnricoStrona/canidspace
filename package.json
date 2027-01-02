@@ -1,47 +1,41 @@
 {
   "name": "canidspace",
-  "version": "1.16.0",
+  "version": "2.0.0",
   "private": true,
   "type": "module",
-  "description": "An interactive 3D atlas exploring genetic relationships and diversity among domestic dogs, village dogs and wolves.",
+  "scripts": {
+    "data:build": "node --experimental-strip-types scripts/build-dataset.mjs && node --experimental-strip-types scripts/unisci-1.16.mjs && node scripts/flusso3.mjs && node scripts/rifiniture.mjs && node scripts/revisione.mjs && node scripts/storia.mjs && node --experimental-strip-types scripts/preistoria.mjs && node scripts/foto.mjs && node scripts/genetica.mjs && node scripts/funzioni-e-date.mjs && node scripts/date-e-testi.mjs && node scripts/posizioni.mjs",
+    "data:verify": "node --experimental-strip-types scripts/verifica-dataset.mjs",
+    "data:export": "node scripts/export-catalog.mjs",
+    "data:all": "npm run data:build && npm run data:verify && npm run data:export",
+    "test": "node --test scripts/canis.test.mjs",
+    "dev": "vite",
+    "controllo": "node scripts/controllo.mjs",
+    "build": "npm run data:all && npm run controllo && tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.1.2",
+    "lucide-react": "^0.510.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "three": "^0.176.0",
+    "zustand": "^5.0.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.1.4",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@types/three": "^0.176.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "tailwindcss": "^4.1.4",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5"
+  },
   "license": "MIT",
   "engines": {
     "node": ">=22.12"
-  },
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview",
-    "typecheck": "tsc --noEmit",
-    "lint": "eslint .",
-    "verify": "node --experimental-strip-types scripts/verifica-catalogo.mjs && node --experimental-strip-types scripts/check-version.mjs",
-    "export": "node --experimental-strip-types scripts/export-catalog.mjs",
-    "catalogue": "python3 analysis/build_catalogue.py analysis src/data"
-  },
-  "dependencies": {
-    "@react-three/fiber": "^9.8.2",
-    "lucide-react": "^0.510.0",
-    "react": "^19.2.0",
-    "react-dom": "^19.2.0",
-    "three": "^0.188.0",
-    "zustand": "^5.0.0"
-  },
-  "devDependencies": {
-    "@eslint/js": "^9.20.0",
-    "@tailwindcss/vite": "^4.3.0",
-    "@types/node": "^22.16.5",
-    "@types/react": "^19.2.0",
-    "@types/react-dom": "^19.2.0",
-    "@types/three": "^0.188.0",
-    "@vitejs/plugin-react": "^5.2.0",
-    "eslint": "^9.20.0",
-    "eslint-config-prettier": "^10.1.1",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.20",
-    "globals": "^15.15.0",
-    "tailwindcss": "^4.3.0",
-    "typescript": "^5.7.0",
-    "typescript-eslint": "^8.56.1",
-    "vite": "^8.3.7"
   }
 }

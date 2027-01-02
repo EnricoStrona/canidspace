@@ -1,0 +1,1206 @@
+[
+ {
+  "id": "sciacallo-dorato",
+  "nome": "Sciacallo dorato (Canis aureus — outgroup)",
+  "nome_en": "Golden Jackal",
+  "presente_in_v1_16": false,
+  "livello_storico": "completo-3-ancore",
+  "coordinate_stato": "calcolate-da-plink-parker-2017",
+  "scientific_coords": {
+   "kind": "calculated",
+   "space_version": "canis-space-v1.0-parker2017-canfam31",
+   "xyz": [
+    24.711,
+    -5.731,
+    -0.216
+   ],
+   "method": "base_riferimento_canis-space-v1.0-parker2017-canfam31 (48.777 SNP autosomici Cosine-PCA)",
+   "references": [
+    "parker-2017"
+   ],
+   "uncertainty_note": null
+  },
+  "graphical_coords": {
+   "xyz": [
+    24.71,
+    -5.73,
+    -0.22
+   ],
+   "transform_kind": "identity-scientific",
+   "transform_note": "Identica alle coordinate scientifiche congelate (nessuno spostamento grafico).",
+   "reversible": true,
+   "alters_distances": false
+  },
+  "provenienza_genomica": [
+   "nhgri-parker-2017"
+  ],
+  "categoria": "selvatico",
+  "status_cinofilo": "selvatico",
+  "certezza_continuita": "non-applicabile-selvatico",
+  "x": 24.71,
+  "y": -5.73,
+  "z": -0.22,
+  "xg": 48.97,
+  "yg": -10.62,
+  "zg": -10.1,
+  "diversity": 0.37,
+  "ampiezza_fenotipica": 0.9,
+  "ampiezza_classe": "ampia-ancestrale",
+  "inbreeding_F": 0.061,
+  "plink": {
+   "fid_primario": "GDJK",
+   "n_campioni": 2,
+   "rappresentativita_campione": "bassa_n2_3",
+   "sorgente_spazio": "canis-space-v1.0-parker2017-canfam31",
+   "ho_osservata": 0.0797,
+   "he_attesa_unbiased": 0.085,
+   "fis_stimato": 0.0615,
+   "distanza_media_da_lupi_fst": 0.46699,
+   "distanza_da_sciacallo_fst": 0,
+   "dispersione_interna": {
+    "n_individui": 2,
+    "sd_xyz": [
+     0.003,
+     0.087,
+     0.157
+    ],
+    "raggio_medio_3d": 0.127,
+    "raggio_max_3d": 0.127
+   },
+   "vicini_genetici_top5": [
+    {
+     "fid": "WOLF-India",
+     "nome": "Grey Wolf (India)",
+     "affinita_genetica_coseno": 0.4546,
+     "hudson_fst": 0.36364,
+     "distanza_nei": 0.21157
+    },
+    {
+     "fid": "WOLF-Yellowstone",
+     "nome": "Grey Wolf (Yellowstone)",
+     "affinita_genetica_coseno": 0.4461,
+     "hudson_fst": 0.42637,
+     "distanza_nei": 0.2184
+    },
+    {
+     "fid": "WOLF-Croatia",
+     "nome": "Grey Wolf (Croatia)",
+     "affinita_genetica_coseno": 0.4341,
+     "hudson_fst": 0.43283,
+     "distanza_nei": 0.22496
+    },
+    {
+     "fid": "WOLF-China",
+     "nome": "Grey Wolf (China)",
+     "affinita_genetica_coseno": 0.4228,
+     "hudson_fst": 0.48025,
+     "distanza_nei": 0.23232
+    },
+    {
+     "fid": "WOLF-Israel",
+     "nome": "Grey Wolf (Israel)",
+     "affinita_genetica_coseno": 0.4163,
+     "hudson_fst": 0.3663,
+     "distanza_nei": 0.22482
+    }
+   ],
+   "distanti_genetici_top5": [
+    {
+     "fid": "BULT",
+     "nome": "Bull Terrier",
+     "affinita_genetica_coseno": -0.039,
+     "hudson_fst": 0.68852,
+     "distanza_nei": 0.38186
+    },
+    {
+     "fid": "BPIC",
+     "nome": "Berger Picard",
+     "affinita_genetica_coseno": -0.0329,
+     "hudson_fst": 0.66144,
+     "distanza_nei": 0.37493
+    },
+    {
+     "fid": "MBLT",
+     "nome": "Miniature Bull Terrier",
+     "affinita_genetica_coseno": -0.0378,
+     "hudson_fst": 0.6521,
+     "distanza_nei": 0.36494
+    },
+    {
+     "fid": "WOLF-Italy",
+     "nome": "Grey Wolf (Italy)",
+     "affinita_genetica_coseno": 0.3871,
+     "hudson_fst": 0.64885,
+     "distanza_nei": 0.25992
+    },
+    {
+     "fid": "AIRT",
+     "nome": "Airedale Terrier",
+     "affinita_genetica_coseno": -0.0238,
+     "hudson_fst": 0.64516,
+     "distanza_nei": 0.36825
+    }
+   ]
+  },
+  "origin": "Eurasia / Nord America",
+  "clade_parker": "selvatico",
+  "lignaggio_dutrow": "lupo-radice",
+  "popolazione_ancestrale": "pop-lupo-selvatico",
+  "lignaggio_olocenico": "radice-lupo",
+  "sottoramo": null,
+  "epoca_primaria": "plio-pleistocene",
+  "anno_principale": -1300000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -1300000,
+   "etichetta": "~1,3 Ma (divergenza Canis aureus vs C. lupus)",
+   "nota": "Specie selvatica sorella nel genere Canis, usata come outgroup filogenetico nei pannelli SNP (Parker 2017)."
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Specie selvatica eurasiatica (Canis aureus) divergente dal clade lupo-cane oltre 1 Ma fa; funge da outgroup nel dataset NHGRI Parker 2017 (ascertainment bias SNP spiega il basso Ho apparente sul chip canino).",
+  "note_extra": null,
+  "ponti": [],
+  "fonti": [
+   "parker-2017",
+   "bergstrom-2022",
+   "vonholdt-2010"
+  ]
+ },
+ {
+  "id": "aenocyon-dirus",
+  "nome": "Aenocyon dirus (Lupo terribile)",
+  "nome_en": "Dire Wolf (Aenocyon dirus)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (outgroup-estinto, 125.000-9.500 BP (divergenza ~5,7 Ma)) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "perri-2021-nature"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    52,
+    24,
+    -14
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "outgroup-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 52,
+  "y": 24,
+  "z": -14,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.55,
+  "ampiezza_fenotipica": 0.55,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Americhe (estinto)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "outgroup-estinto",
+  "epoca_primaria": "pleistocene-superiore",
+  "anno_principale": -125000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -125000,
+   "etichetta": "125.000-9.500 BP (divergenza ~5,7 Ma)",
+   "nota": "Fuori dal genere Canis e fuori da Cladi A-D"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Fuori dal genere Canis e fuori da Cladi A-D",
+  "note_extra": "Campione antico di riferimento (outgroup-estinto, 125.000-9.500 BP (divergenza ~5,7 Ma)).",
+  "ponti": [],
+  "fonti": [
+   "perri-2021-nature"
+  ]
+ },
+ {
+  "id": "canis-etruscus",
+  "nome": "Canis etruscus",
+  "nome_en": "Etruscan Wolf (Canis etruscus)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (antenato-fossile, 2,9-1,5 Ma) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "marciszak-2023",
+    "tedford-2009"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    46,
+    18,
+    -4
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "antenato-fossile",
+  "certezza_continuita": "campione-antico",
+  "x": 46,
+  "y": 18,
+  "z": -4,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.7,
+  "ampiezza_fenotipica": 0.7,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Eurasia (Plio-Pleistocene)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "antenato-fossile",
+  "epoca_primaria": "plio-pleistocene",
+  "anno_principale": -1800000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -1800000,
+   "etichetta": "2,9-1,5 Ma",
+   "nota": "Radice dei veri lupi eurasiatici (Wolf Event ~1,8 Ma)"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Radice dei veri lupi eurasiatici (Wolf Event ~1,8 Ma)",
+  "note_extra": "Campione antico di riferimento (antenato-fossile, 2,9-1,5 Ma).",
+  "ponti": [
+   "canis-mosbachensis"
+  ],
+  "fonti": [
+   "marciszak-2023",
+   "tedford-2009"
+  ]
+ },
+ {
+  "id": "canis-mosbachensis",
+  "nome": "Canis mosbachensis",
+  "nome_en": "Mosbach Wolf (Canis mosbachensis)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (antenato-fossile, 1,4-0,4 Ma) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "marciszak-2023",
+    "iurino-2022"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    40,
+    14,
+    -2
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "antenato-fossile",
+  "certezza_continuita": "campione-antico",
+  "x": 40,
+  "y": 14,
+  "z": -2,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.72,
+  "ampiezza_fenotipica": 0.72,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Eurasia (Pleistocene inf.-medio)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "antenato-fossile",
+  "epoca_primaria": "plio-pleistocene",
+  "anno_principale": -1000000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -1000000,
+   "etichetta": "1,4-0,4 Ma",
+   "nota": "Progenitore diretto di Canis lupus"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Progenitore diretto di Canis lupus",
+  "note_extra": "Campione antico di riferimento (antenato-fossile, 1,4-0,4 Ma).",
+  "ponti": [
+   "canis-variabilis",
+   "lupo-euroasiatico"
+  ],
+  "fonti": [
+   "marciszak-2023",
+   "iurino-2022"
+  ]
+ },
+ {
+  "id": "canis-variabilis",
+  "nome": "Canis variabilis",
+  "nome_en": "Canis variabilis (Zhoukoudian)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (antenato-fossile, 360.000-300.000 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "lee-2015",
+    "tedford-2009"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    35,
+    11,
+    -6
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "antenato-fossile",
+  "certezza_continuita": "campione-antico",
+  "x": 35,
+  "y": 11,
+  "z": -6,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.74,
+  "ampiezza_fenotipica": 0.74,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Zhoukoudian / Eurasia orientale",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "antenato-fossile",
+  "epoca_primaria": "pleistocene-superiore",
+  "anno_principale": -330000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -330000,
+   "etichetta": "360.000-300.000 BP",
+   "nota": "Nodo asiatico alla radice di S805 e Clade A"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Nodo asiatico alla radice di S805 e Clade A",
+  "note_extra": "Campione antico di riferimento (antenato-fossile, 360.000-300.000 BP).",
+  "ponti": [
+   "lupo-tibetano",
+   "lupo-euroasiatico"
+  ],
+  "fonti": [
+   "lee-2015",
+   "tedford-2009"
+  ]
+ },
+ {
+  "id": "canis-lupus-spelaeus",
+  "nome": "Canis lupus spelaeus (Lupo delle caverne)",
+  "nome_en": "Cave Wolf (Canis lupus spelaeus)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (ecomorfo-estinto, 320.000-12.000 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "marciszak-2023",
+    "perri-2016",
+    "larson-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    36,
+    15,
+    10
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "ecomorfo-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 36,
+  "y": 15,
+  "z": 10,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.68,
+  "ampiezza_fenotipica": 0.68,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Eurasia glaciale (estinto)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "ecomorfo-estinto",
+  "epoca_primaria": "pleistocene-superiore",
+  "anno_principale": -40000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -40000,
+   "etichetta": "320.000-12.000 BP",
+   "nota": "Lupo megafaunico (non progenitore di 'cani paleolitici' europei)"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Lupo megafaunico (non progenitore di 'cani paleolitici' europei)",
+  "note_extra": "Campione antico di riferimento (ecomorfo-estinto, 320.000-12.000 BP).",
+  "ponti": [
+   "lupo-euroasiatico"
+  ],
+  "fonti": [
+   "marciszak-2023",
+   "perri-2016",
+   "larson-2026"
+  ]
+ },
+ {
+  "id": "lupo-honshu",
+  "nome": "Lupo di Honshu (C. l. hodophilax)",
+  "nome_en": "Honshu / Japanese Wolf (C. l. hodophilax)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (sottospecie-estinta, Pleistocene - inizio XX sec.) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "niemann-2021"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    36,
+    7,
+    -14
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "sottospecie-estinta",
+  "certezza_continuita": "campione-antico",
+  "x": 36,
+  "y": 7,
+  "z": -14,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.48,
+  "ampiezza_fenotipica": 0.48,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Giappone (estinto inizio XX sec.)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "sottospecie-estinta",
+  "epoca_primaria": "pleistocene-superiore",
+  "anno_principale": -20000,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -20000,
+   "etichetta": "Pleistocene - inizio XX sec.",
+   "nota": "Radice Clade A siberiana, esteso flusso genico con cani giapponesi"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Radice Clade A siberiana, esteso flusso genico con cani giapponesi",
+  "note_extra": "Campione antico di riferimento (sottospecie-estinta, Pleistocene - inizio XX sec.).",
+  "ponti": [
+   "lupo-euroasiatico",
+   "akita",
+   "shiba"
+  ],
+  "fonti": [
+   "niemann-2021"
+  ]
+ },
+ {
+  "id": "cane-erralla",
+  "nome": "Cane di Erralla (Paesi Baschi)",
+  "nome_en": "Erralla Dog (Basque Country)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, 17.410-17.096 cal. BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "hervella-2022"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    21.74,
+    2.83,
+    4.91
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 21.74,
+  "y": 2.83,
+  "z": 4.91,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.62,
+  "ampiezza_fenotipica": 0.62,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Paesi Baschi (Spagna)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -15250,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -15250,
+   "etichetta": "17.410-17.096 cal. BP",
+   "nota": "Tra i piu antichi C. l. familiaris confermati in Europa"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Tra i piu antichi C. l. familiaris confermati in Europa",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, 17.410-17.096 cal. BP).",
+  "ponti": [
+   "lupo-euroasiatico",
+   "cane-kesslerloch"
+  ],
+  "fonti": [
+   "hervella-2022"
+  ]
+ },
+ {
+  "id": "cane-pinarbasi",
+  "nome": "Cane di Pinarbasi (Anatolia)",
+  "nome_en": "Pınarbaşı Dog (Anatolia)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, ~15.800 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "marsh-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    24.34,
+    -0.43,
+    12.89
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 24.34,
+  "y": -0.43,
+  "z": 12.89,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.64,
+  "ampiezza_fenotipica": 0.64,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Anatolia (Turchia)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -13800,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -13800,
+   "etichetta": "~15.800 BP",
+   "nota": "Popolazione paleolitica Eurasia occidentale"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Popolazione paleolitica Eurasia occidentale",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, ~15.800 BP).",
+  "ponti": [
+   "lupo-arabo",
+   "cane-kesslerloch"
+  ],
+  "fonti": [
+   "marsh-2026"
+  ]
+ },
+ {
+  "id": "cane-bonn-oberkassel",
+  "nome": "Cane di Bonn-Oberkassel (Germania)",
+  "nome_en": "Bonn-Oberkassel Dog (Germany)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, 14.700-14.200 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "janssens-2018",
+    "thalmann-2013",
+    "larson-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    16.02,
+    1.92,
+    9.44
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 16.02,
+  "y": 1.92,
+  "z": 9.44,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.6,
+  "ampiezza_fenotipica": 0.6,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Renania (Germania)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -12450,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -12450,
+   "etichetta": "14.700-14.200 BP",
+   "nota": "Clade C mtDNA, cure empatiche cimurro"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Clade C mtDNA, cure empatiche cimurro",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, 14.700-14.200 BP).",
+  "ponti": [
+   "cane-kesslerloch",
+   "cane-basura"
+  ],
+  "fonti": [
+   "janssens-2018",
+   "thalmann-2013",
+   "larson-2026"
+  ]
+ },
+ {
+  "id": "cane-basura",
+  "nome": "Cane della Grotta della Basura (Liguria)",
+  "nome_en": "Grotta della Bàsura Dog (Liguria)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (traccia-icnologica, ~14.400 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "desario-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    14.4,
+    -0.54,
+    14.48
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "traccia-icnologica",
+  "certezza_continuita": "campione-antico",
+  "x": 14.4,
+  "y": -0.54,
+  "z": 14.48,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.6,
+  "ampiezza_fenotipica": 0.6,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Toirano, Liguria (Italia)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "traccia-icnologica",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -12400,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -12400,
+   "etichetta": "~14.400 BP",
+   "nota": "25 orme (~39 kg) con 5 umani — attivita complessa condivisa"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "25 orme (~39 kg) con 5 umani — attivita complessa condivisa",
+  "note_extra": "Campione antico di riferimento (traccia-icnologica, ~14.400 BP).",
+  "ponti": [
+   "cane-kesslerloch"
+  ],
+  "fonti": [
+   "desario-2026"
+  ]
+ },
+ {
+  "id": "cane-kesslerloch",
+  "nome": "Cane di Kesslerloch (Svizzera)",
+  "nome_en": "Kesslerloch Dog (Switzerland)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, ~14.200 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "larson-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    15.47,
+    5.66,
+    2.45
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 15.47,
+  "y": 5.66,
+  "z": 2.45,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.54,
+  "ampiezza_fenotipica": 0.54,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Sciaffusa (Svizzera)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -12200,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -12200,
+   "etichetta": "~14.200 BP",
+   "nota": "Nucleo orientale + affinita europea + legame basale con Boncuklu"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Nucleo orientale + affinita europea + legame basale con Boncuklu",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, ~14.200 BP).",
+  "ponti": [
+   "cane-newgrange",
+   "cane-villaggio-europeo"
+  ],
+  "fonti": [
+   "larson-2026"
+  ]
+ },
+ {
+  "id": "cane-zhokhov",
+  "nome": "Cane dell'isola di Zhokhov (Siberia)",
+  "nome_en": "Zhokhov Island Sled Dog (Siberia)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, 9.500-8.700 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "sinding-2018-2020",
+    "feuerborn-2021",
+    "feuerborn-2025"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    45.2,
+    -6.77,
+    -21.86
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 45.2,
+  "y": -6.77,
+  "z": -21.86,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.66,
+  "ampiezza_fenotipica": 0.66,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Isola di Zhokhov (Siberia artica)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "paleolitico-finale-mesolitico",
+  "anno_principale": -7500,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -7500,
+   "etichetta": "9.500-8.700 BP",
+   "nota": "Capostipite diretto del lignaggio artico (Greenland/Qimmeq)"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Capostipite diretto del lignaggio artico (Greenland/Qimmeq)",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, 9.500-8.700 BP).",
+  "ponti": [
+   "greenland",
+   "husky",
+   "malamute"
+  ],
+  "fonti": [
+   "sinding-2018-2020",
+   "feuerborn-2021",
+   "feuerborn-2025"
+  ]
+ },
+ {
+  "id": "cane-newgrange",
+  "nome": "Cane di Newgrange (Irlanda)",
+  "nome_en": "Newgrange Neolithic Dog (Ireland)",
+  "presente_in_v1_16": false,
+  "livello_storico": "paleogenomico",
+  "coordinate_stato": "paleogenomico-riferimento",
+  "scientific_coords": {
+   "kind": "none",
+   "space_version": null,
+   "xyz": null,
+   "method": "Campione paleogenomico/fossile di riferimento (cane-antico-estinto, ~4.800 BP) non co-proiettato nello spazio SNP moderno v1.0.",
+   "references": [
+    "frantz-2016",
+    "larson-2026"
+   ],
+   "uncertainty_note": "Posizione schematica nel livello storico/paleogenomico; non confrontabile come distanza euclidea con i genotipi moderni."
+  },
+  "graphical_coords": {
+   "xyz": [
+    9.76,
+    6.2,
+    12.29
+   ],
+   "transform_kind": "historical-schematic",
+   "transform_note": "Posizione grafica schematica nel quadrante basale/lupo per il livello storico-paleogenomico.",
+   "reversible": true,
+   "alters_distances": true
+  },
+  "provenienza_genomica": [
+   "solo-letteratura"
+  ],
+  "categoria": "paleogenomico",
+  "status_cinofilo": "cane-antico-estinto",
+  "certezza_continuita": "campione-antico",
+  "x": 9.76,
+  "y": 6.2,
+  "z": 12.29,
+  "xg": null,
+  "yg": null,
+  "zg": null,
+  "diversity": 0.58,
+  "ampiezza_fenotipica": 0.58,
+  "ampiezza_classe": null,
+  "inbreeding_F": null,
+  "plink": null,
+  "origin": "Irlanda (Neolitico)",
+  "clade_parker": "paleogenomico",
+  "lignaggio_dutrow": "paleogenomico",
+  "popolazione_ancestrale": null,
+  "lignaggio_olocenico": "paleogenomico",
+  "sottoramo": "cane-antico-estinto",
+  "epoca_primaria": "neolitico",
+  "anno_principale": -2800,
+  "ancore_stato": {
+   "lignaggio_genetico": "present",
+   "predecessore": "N/A",
+   "tipo_storico": "N/A",
+   "standard_moderno": "N/A"
+  },
+  "ancora_1_lignaggio": {
+   "anno_ce_approx": -2800,
+   "etichetta": "~4.800 BP",
+   "nota": "Neolitico europeo (mescolanza mesolitico + Vicino Oriente, AMY2B)"
+  },
+  "ancora_predecessore": null,
+  "ancora_2_tipo_storico": null,
+  "ancora_3_standard_moderno": null,
+  "anno_standard_verificato": true,
+  "note": "Neolitico europeo (mescolanza mesolitico + Vicino Oriente, AMY2B)",
+  "note_extra": "Campione antico di riferimento (cane-antico-estinto, ~4.800 BP).",
+  "ponti": [
+   "cane-villaggio-europeo"
+  ],
+  "fonti": [
+   "frantz-2016",
+   "larson-2026"
+  ]
+ }
+]

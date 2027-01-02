@@ -1,0 +1,398 @@
+{
+ "nota": "Livello C del Flusso 3: immagini, nomi e leggende antiche. Non sono legami e non compaiono nello spazio 3D. Esito: dna = il DNA dice altro; aperto = discendenza non dimostrata; nome = in comune c'è il nome.",
+ "immagini": {
+  "tesem": {
+   "cosa": {
+    "it": "Immagini egizie di cani snelli con le orecchie dritte",
+    "en": "Egyptian pictures of slim dogs with upright ears"
+   },
+   "quando": {
+    "it": "fra il IV e il II millennio a.C.",
+    "en": "4th to 2nd millennium BC"
+   }
+  },
+  "ninive": {
+   "cosa": {
+    "it": "Grandi cani da caccia scolpiti nel palazzo di Assurbanipal a Ninive",
+    "en": "Large hunting dogs carved in Ashurbanipal's palace at Nineveh"
+   },
+   "quando": {
+    "it": "circa 645 a.C.",
+    "en": "about 645 BC"
+   }
+  },
+  "arabia": {
+   "cosa": {
+    "it": "Cani da caccia incisi sulle rocce di Shuwaymis e Jubbah, in Arabia",
+    "en": "Hunting dogs engraved on the rocks of Shuwaymis and Jubbah, in Arabia"
+   },
+   "quando": {
+    "it": "circa 9.000-8.000 anni fa",
+    "en": "about 9,000-8,000 years ago"
+   }
+  },
+  "segesta": {
+   "cosa": {
+    "it": "Cani sulle monete di Segesta, in Sicilia",
+    "en": "Dogs on the coins of Segesta, in Sicily"
+   },
+   "quando": {
+    "it": "V-IV secolo a.C.",
+    "en": "5th-4th century BC"
+   }
+  },
+  "melitaeus": {
+   "cosa": {
+    "it": "Il «Melitaeus», piccolo cane da compagnia di Greci e Romani",
+    "en": "The \"Melitaeus\", a small companion dog of Greeks and Romans"
+   },
+   "quando": {
+    "it": "dal V secolo a.C. al II d.C.",
+    "en": "5th century BC to 2nd century AD"
+   }
+  },
+  "vertragus": {
+   "cosa": {
+    "it": "Il «vertragus», cane veloce dei Celti descritto da Arriano",
+    "en": "The \"vertragus\", a fast dog of the Celts described by Arrian"
+   },
+   "quando": {
+    "it": "I-VI secolo d.C.",
+    "en": "1st-6th century AD"
+   }
+  },
+  "segusius": {
+   "cosa": {
+    "it": "I «segusii», cani da seguita della Gallia",
+    "en": "The \"segusii\", scent hounds of Gaul"
+   },
+   "quando": {
+    "it": "II-VII secolo d.C.",
+    "en": "2nd-7th century AD"
+   }
+  },
+  "arnolfini": {
+   "cosa": {
+    "it": "Il piccolo cane ispido nel ritratto dei coniugi Arnolfini, di Jan van Eyck",
+    "en": "The small rough-haired dog in Jan van Eyck's Arnolfini Portrait"
+   },
+   "quando": {
+    "it": "1434",
+    "en": "1434"
+   }
+  },
+  "mantegna": {
+   "cosa": {
+    "it": "I cani di corte dipinti da Mantegna nella Camera degli Sposi, a Mantova",
+    "en": "The court dogs painted by Mantegna in the Camera degli Sposi, in Mantua"
+   },
+   "quando": {
+    "it": "1465-1474",
+    "en": "1465-1474"
+   }
+  },
+  "han": {
+   "cosa": {
+    "it": "Statuette di cani da guardia nelle tombe cinesi della dinastia Han",
+    "en": "Guard dog figurines in Chinese tombs of the Han dynasty"
+   },
+   "quando": {
+    "it": "dal 206 a.C. al 220 d.C.",
+    "en": "206 BC to AD 220"
+   }
+  },
+  "tang": {
+   "cosa": {
+    "it": "Levrieri negli affreschi cinesi della dinastia Tang",
+    "en": "Sighthounds in Chinese murals of the Tang dynasty"
+   },
+   "quando": {
+    "it": "706 d.C.",
+    "en": "AD 706"
+   }
+  },
+  "turnspit": {
+   "cosa": {
+    "it": "Il «turnspit», cane che faceva girare lo spiedo in cucina",
+    "en": "The \"turnspit\", a dog that turned the kitchen spit"
+   },
+   "quando": {
+    "it": "XVI-XIX secolo",
+    "en": "16th-19th century"
+   }
+  },
+  "lupa": {
+   "cosa": {
+    "it": "La lupa appenninica all'origine della razza",
+    "en": "The Apennine she-wolf at the origin of the breed"
+   },
+   "quando": {
+    "it": "anni Sessanta, secondo il creatore della razza",
+    "en": "1960s, according to the breed's creator"
+   }
+  }
+ },
+ "voci": [
+  {
+   "razza": "pharaoh",
+   "immagine": "tesem",
+   "esito": "dna",
+   "testo": {
+    "it": "Il nome inglese «Pharaoh Hound» è moderno. Il DNA indica che si è separato dagli altri cani mediterranei da poco, circa negli ultimi 200 anni.",
+    "en": "The English name \"Pharaoh Hound\" is modern. DNA shows that it split from the other Mediterranean dogs recently, in about the last 200 years."
+   },
+   "fonti": [
+    "perini-2023",
+    "brassard-2023"
+   ]
+  },
+  {
+   "razza": "ibizan",
+   "immagine": "tesem",
+   "esito": "dna",
+   "testo": {
+    "it": "L'origine egizia o fenicia è una leggenda: il DNA indica una separazione recente dagli altri cani da coniglio del Mediterraneo.",
+    "en": "The Egyptian or Phoenician origin is a legend: DNA shows a recent split from the other Mediterranean rabbit dogs."
+   },
+   "fonti": [
+    "perini-2023",
+    "brassard-2023"
+   ]
+  },
+  {
+   "razza": "saluki",
+   "immagine": "tesem",
+   "esito": "aperto",
+   "testo": {
+    "it": "La forma somiglia, ma nessun DNA antico collega il Saluki di oggi ai cani dell'Egitto dei faraoni.",
+    "en": "The shape is similar, but no ancient DNA links today's Saluki to the dogs of the pharaohs' Egypt."
+   },
+   "fonti": [
+    "brassard-2023"
+   ]
+  },
+  {
+   "razza": "cirneco",
+   "immagine": "segesta",
+   "esito": "dna",
+   "testo": {
+    "it": "Le monete mostrano un cane simile, non un antenato. Uno studio sul DNA colloca verso il 1950 la separazione fra Cirneco e Pharaoh Hound.",
+    "en": "The coins show a similar dog, not an ancestor. A DNA study puts the split between the Cirneco and the Pharaoh Hound around 1950."
+   },
+   "fonti": [
+    "perini-2023",
+    "talenti-2018"
+   ]
+  },
+  {
+   "razza": "mastiff",
+   "immagine": "ninive",
+   "esito": "aperto",
+   "testo": {
+    "it": "Provano che in Mesopotamia esistevano cani grandi e pesanti. Nessuna prova li lega al Mastiff di oggi.",
+    "en": "They prove that large, heavy dogs existed in Mesopotamia. Nothing links them to today's Mastiff."
+   },
+   "fonti": [
+    "iconografia-mediterraneo-vicino-oriente"
+   ]
+  },
+  {
+   "razza": "neapolitan",
+   "immagine": "ninive",
+   "esito": "aperto",
+   "testo": {
+    "it": "La discendenza dai molossi assiri o romani non è dimostrata. La razza moderna nasce fra il 1946 e il 1949 da cani delle masserie campane.",
+    "en": "Descent from Assyrian or Roman molossers is not proven. The modern breed starts between 1946 and 1949 from farm dogs of Campania."
+   },
+   "fonti": [
+    "iconografia-mediterraneo-vicino-oriente",
+    "talenti-2018"
+   ]
+  },
+  {
+   "razza": "canaan",
+   "immagine": "arabia",
+   "esito": "aperto",
+   "testo": {
+    "it": "I cani incisi somigliano ai cani semiliberi del Medio Oriente. La selezione della razza è cominciata negli anni Trenta del Novecento, a partire da cani di quel tipo.",
+    "en": "The engraved dogs look like the half-free dogs of the Middle East. Selection of the breed began in the 1930s, from dogs of that type."
+   },
+   "fonti": [
+    "guagnin-perri-2017",
+    "menzel-1960"
+   ]
+  },
+  {
+   "razza": "maltese",
+   "immagine": "melitaeus",
+   "esito": "nome",
+   "testo": {
+    "it": "Il nome è antico, e così i cagnolini da compagnia. Non è dimostrato che il Maltese di oggi discenda da quelli.",
+    "en": "The name is ancient, and so are small companion dogs. It is not proven that today's Maltese descends from them."
+   },
+   "fonti": [
+    "marziale-i-dc"
+   ]
+  },
+  {
+   "razza": "bolognese",
+   "immagine": "melitaeus",
+   "esito": "nome",
+   "testo": {
+    "it": "Il richiamo ai cani antichi viene dagli studiosi del Rinascimento. I documenti sul Bolognese partono da quell'epoca.",
+    "en": "The reference to ancient dogs comes from Renaissance scholars. Documents on the Bolognese start from that time."
+   },
+   "fonti": [
+    "aldrovandi-1637"
+   ]
+  },
+  {
+   "razza": "greyhound",
+   "immagine": "vertragus",
+   "esito": "aperto",
+   "testo": {
+    "it": "Fa lo stesso lavoro, l'inseguimento a vista. Il DNA collega il Greyhound a cani del Medioevo, circa mille anni fa, non a quelli celtici.",
+    "en": "It did the same work, chasing by sight. DNA links the Greyhound to medieval dogs, about a thousand years ago, not to the Celtic ones."
+   },
+   "fonti": [
+    "arriano-ii-dc",
+    "botigue-2026"
+   ]
+  },
+  {
+   "razza": "galgo",
+   "immagine": "vertragus",
+   "esito": "aperto",
+   "testo": {
+    "it": "Fa lo stesso lavoro, l'inseguimento a vista. Il DNA collega il Galgo a cani del Medioevo, circa mille anni fa, non a quelli di età romana.",
+    "en": "It did the same work, chasing by sight. DNA links the Galgo to medieval dogs, about a thousand years ago, not to those of Roman times."
+   },
+   "fonti": [
+    "arriano-ii-dc",
+    "botigue-2026"
+   ]
+  },
+  {
+   "razza": "segugio-forte",
+   "immagine": "segusius",
+   "esito": "nome",
+   "testo": {
+    "it": "La parola «segugio» viene da lì. Una discendenza continua non è dimostrata.",
+    "en": "The Italian word \"segugio\" comes from there. A continuous descent is not proven."
+   },
+   "fonti": [
+    "arriano-ii-dc",
+    "lex-salica-vi"
+   ]
+  },
+  {
+   "razza": "segugio-raso",
+   "immagine": "segusius",
+   "esito": "nome",
+   "testo": {
+    "it": "La parola «segugio» viene da lì. Una discendenza continua non è dimostrata.",
+    "en": "The Italian word \"segugio\" comes from there. A continuous descent is not proven."
+   },
+   "fonti": [
+    "arriano-ii-dc",
+    "lex-salica-vi"
+   ]
+  },
+  {
+   "razza": "bracco",
+   "immagine": "segusius",
+   "esito": "nome",
+   "testo": {
+    "it": "Nell'alto Medioevo «bracco» indicava un cane da pista. Il lavoro di ferma compare fra il XIV e il XVI secolo.",
+    "en": "In the early Middle Ages \"bracco\" meant a tracking dog. Pointing work appears between the 14th and 16th centuries."
+   },
+   "fonti": [
+    "lex-salica-vi"
+   ]
+  },
+  {
+   "razza": "cane-corso",
+   "immagine": "mantegna",
+   "esito": "aperto",
+   "testo": {
+    "it": "Il grande cane dipinto mostra che cani da presa erano a corte. Non è una prova di discendenza.",
+    "en": "The large painted dog shows that catch dogs lived at court. It is not proof of descent."
+   },
+   "fonti": [
+    "mantegna-camera-sposi-1474"
+   ]
+  },
+  {
+   "razza": "lagotto",
+   "immagine": "mantegna",
+   "esito": "aperto",
+   "testo": {
+    "it": "Fra i cani dipinti ce n'è uno riccio, compatibile con un cane d'acqua. È un indizio, non una prova di discendenza.",
+    "en": "One of the painted dogs has a curly coat, compatible with a water dog. It is a clue, not proof of descent."
+   },
+   "fonti": [
+    "mantegna-camera-sposi-1474"
+   ]
+  },
+  {
+   "razza": "brussels-griffon",
+   "immagine": "arnolfini",
+   "esito": "aperto",
+   "testo": {
+    "it": "Mostra che nelle Fiandre c'erano piccoli cani ispidi. Il Griffone di Bruxelles nasce nell'Ottocento, con incroci con Carlino e King Charles.",
+    "en": "It shows that small rough-haired dogs lived in Flanders. The Brussels Griffon was made in the 19th century, with Pug and King Charles crosses."
+   },
+   "fonti": [
+    "van-eyck-arnolfini-1434"
+   ]
+  },
+  {
+   "razza": "chow",
+   "immagine": "han",
+   "esito": "aperto",
+   "testo": {
+    "it": "Mostrano cani robusti con la coda arrotolata, simili al Chow Chow. Non provano che la razza sia rimasta la stessa.",
+    "en": "They show sturdy dogs with a curled tail, similar to the Chow Chow. They do not prove that the breed stayed the same."
+   },
+   "fonti": [
+    "iconografia-est-asia-classica"
+   ]
+  },
+  {
+   "razza": "xigou",
+   "immagine": "tang",
+   "esito": "aperto",
+   "testo": {
+    "it": "Mostrano levrieri usati per la caccia nello Shaanxi. Non provano una discendenza continua di 1.300 anni.",
+    "en": "They show sighthounds used for hunting in Shaanxi. They do not prove 1,300 years of continuous descent."
+   },
+   "fonti": [
+    "iconografia-est-asia-classica"
+   ]
+  },
+  {
+   "razza": "lupo-italiano",
+   "immagine": "lupa",
+   "esito": "dna",
+   "testo": {
+    "it": "Lo studio di Talenti e colleghi non ha trovato tratti di DNA in comune significativi con i 7 lupi appenninici analizzati.",
+    "en": "The study by Talenti and colleagues found no significant shared DNA with the 7 Apennine wolves analysed."
+   },
+   "fonti": [
+    "talenti-2018"
+   ]
+  },
+  {
+   "razza": "glen-imaal",
+   "immagine": "turnspit",
+   "esito": "aperto",
+   "testo": {
+    "it": "Una tradizione irlandese dice che facesse questo lavoro. Nessun documento lo prova.",
+    "en": "An Irish tradition says it did this work. No document proves it."
+   },
+   "fonti": [
+    "caius-1570"
+   ]
+  }
+ ]
+}

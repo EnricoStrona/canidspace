@@ -1,0 +1,83 @@
+{
+  "schema_version": "1.0",
+  "fonte_id": "dutrow-2022",
+  "titolo": "Domestic dog lineages reveal genetic drivers of behavioral diversification",
+  "autori": "Emily V. Dutrow, James A. Serpell, Elaine A. Ostrander (2022)",
+  "rivista": "Cell, 185(25):4737-4755.e18",
+  "doi": "10.1016/j.cell.2022.11.003",
+  "url_cell": "https://www.cell.com/cell/fulltext/S0092-8674(22)01379-4",
+  "metodologia": "Analisi ad alta dimensionalita (>4.000 canidi domestici, semi-ferali e selvatici + 46.000 questionari comportamentali C-BARQ) con ricostruzione pseudotemporale a partire dal lupo grigio (Canis lupus).",
+  "utilizzo_per_3d": "Fornisce i 10 macro-assi / rami principali che si irradiano dal lupo grigio: ideali come scheletro di primo livello nello spazio 3D, all'interno dei quali collocare i 23 cladi di Parker 2017 e le popolazioni italiane di Talenti 2018.",
+  "lignaggi_ufficiali_10": [
+    {
+      "numero": 1,
+      "id": "dingo",
+      "nome": "Dingo",
+      "cladi_parker_correlati": ["villaggio-australasia"],
+      "tratti_funzionali": "Popolazioni semi-ferali / basali australasiatiche (Dingo, Cane canoro della Nuova Guinea); massima distanza dalle razze europee moderne."
+    },
+    {
+      "numero": 2,
+      "id": "asian-spitz",
+      "nome": "Asian spitz",
+      "cladi_parker_correlati": ["asian-spitz", "asian-toy"],
+      "tratti_funzionali": "Lignaggi basali est-asiatici e tibetani (Chow Chow, Shar Pei, Akita, Shiba, Mastino Tibetano, toy sino-tibetani)."
+    },
+    {
+      "numero": 3,
+      "id": "sled-dog",
+      "nome": "Sled dog",
+      "cladi_parker_correlati": ["asian-spitz", "nordic-spitz"],
+      "tratti_funzionali": "Cani da slitta artici (Greenland Dog/Qimmeq, Siberian Husky, Alaskan Malamute, Samoyed) con continuita fino a Zhokhov (~9,5 ka)."
+    },
+    {
+      "numero": 4,
+      "id": "african-middle-eastern",
+      "nome": "African and Middle Eastern",
+      "cladi_parker_correlati": ["basale-indipendente", "mediterranean"],
+      "tratti_funzionali": "Basenji, Cane di Canaan, cani di villaggio africani, levrieri desertici (Saluki, Afghan, Azawakh, Sloughi) e guardiani mediterranei-orientali."
+    },
+    {
+      "numero": 5,
+      "id": "sighthound",
+      "nome": "Sighthound",
+      "cladi_parker_correlati": ["mediterranean", "uk-rural"],
+      "tratti_funzionali": "Caccia a vista e inseguimento rapido (ramo mediterraneo + ramo europeo Greyhound/Whippet/Borzoi/Deerhound/Wolfhound; convergenza funzionale e radici medievali europee ~1.000 BP)."
+    },
+    {
+      "numero": 6,
+      "id": "herder",
+      "nome": "Herder",
+      "cladi_parker_correlati": ["uk-rural", "continental-herder", "new-world", "hungarian", "drover", "alpine", "european-mastiff"],
+      "tratti_funzionali": "Conduzione del bestiame, guardia e collaborazione ad alta guida visiva/motoria (Border Collie, Pastore Tedesco, Malinois, pastori italiani, bovari, molossoidi da lavoro)."
+    },
+    {
+      "numero": 7,
+      "id": "scent-hound",
+      "nome": "Scent hound",
+      "cladi_parker_correlati": ["scent-hound"],
+      "tratti_funzionali": "Segugi da pista olfattiva, tenacia su traccia e lavoro in muta (Bloodhound, Beagle, Basset, Bassotto, Segugio Italiano)."
+    },
+    {
+      "numero": 8,
+      "id": "terrier",
+      "nome": "Terrier",
+      "cladi_parker_correlati": ["terrier", "american-terrier", "schnauzer", "pinscher", "european-mastiff"],
+      "tratti_funzionali": "Caccia in tana, predazione su piccoli animali, tempra alta (Terrier britannici, Yorkshire, bull-and-terrier)."
+    },
+    {
+      "numero": 9,
+      "id": "retriever",
+      "nome": "Retriever",
+      "cladi_parker_correlati": ["retriever", "poodle", "alpine"],
+      "tratti_funzionali": "Riporto in acqua, bassa aggressivita, elevata cooperativita sociale (Labrador, Golden, Flatcoat, Barbone, cani d'acqua, Terranova)."
+    },
+    {
+      "numero": 10,
+      "id": "pointer-spaniel",
+      "nome": "Pointer-spaniel",
+      "cladi_parker_correlati": ["pointer-setter", "spaniel", "toy-spitz"],
+      "tratti_funzionali": "Ferma, cerca e riporto su selvaggina (Bracco Italiano, Spinone, Weimaraner, Springer, Cocker, e derivati spaniel da compagnia)."
+    }
+  ]
+}

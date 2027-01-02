@@ -1,0 +1,2552 @@
+{
+ "nota": "Parte storica, applicata da scripts/storia.mjs dopo revisione.mjs. preistorici = anno mostrato nella banda del tempo (per i fossili i resti, per sciacallo e Lupo di Honshu la linea). margini = incertezza della data di inizio delle popolazioni del passato, non nascita. funzioni = impieghi con un documento letto che nomina la razza; la data del documento non è l'inizio della funzione. popolazioni = una sola raccolta: le 48 popolazioni, 8 delle quali riunite con un tipo antico (unisce), più 7 testimonianze antiche (antiche). collegata_a.tipo: caso-particolare oppure precedente-possibile (non provato).",
+ "preistorici": {
+  "aenocyon-dirus": {
+   "anni_fa": [
+    250000,
+    12800
+   ],
+   "fonti": [
+    "gedman-2026",
+    "perri-2021-nature",
+    "hill-2025"
+   ]
+  },
+  "sciacallo-dorato": {
+   "anni_fa": [
+    1900000
+   ],
+   "fonti": [
+    "koepfli-2015"
+   ]
+  },
+  "lupo-honshu": {
+   "anni_fa": [
+    125000,
+    25000
+   ],
+   "anno": -23000,
+   "fonti": [
+    "matsumura-2014"
+   ]
+  },
+  "canis-variabilis": {
+   "anni_fa": [
+    360000
+   ],
+   "almeno": true,
+   "fonti": [
+    "jiangzuo-2018",
+    "lee-2015"
+   ]
+  },
+  "cane-bonn-oberkassel": {
+   "anni_fa": [
+    14200
+   ],
+   "fonti": []
+  },
+  "cane-erralla": {
+   "anni_fa": [
+    17400,
+    17100
+   ],
+   "fonti": []
+  },
+  "canis-etruscus": {
+   "anni_fa": [
+    2900000,
+    1500000
+   ],
+   "anno": -1800000,
+   "fonti": []
+  },
+  "canis-mosbachensis": {
+   "anni_fa": [
+    1700000,
+    400000
+   ],
+   "anno": -1000000,
+   "fonti": []
+  },
+  "canis-lupus-spelaeus": {
+   "anno": -40000,
+   "quando": {
+    "it": "nell'ultima era glaciale",
+    "en": "in the last Ice Age"
+   },
+   "fonti": []
+  },
+  "cane-pinarbasi": {
+   "anni_fa": [
+    15800
+   ],
+   "fonti": []
+  },
+  "cane-basura": {
+   "anni_fa": [
+    14400
+   ],
+   "fonti": []
+  },
+  "cane-kesslerloch": {
+   "anni_fa": [
+    14200
+   ],
+   "fonti": []
+  },
+  "cane-zhokhov": {
+   "anni_fa": [
+    9500
+   ],
+   "fonti": []
+  },
+  "cane-newgrange": {
+   "anni_fa": [
+    4800
+   ],
+   "fonti": []
+  }
+ },
+ "tappe": {
+  "canis-mosbachensis": {
+   "da_voci": [
+    "canis-mosbachensis"
+   ]
+  },
+  "erralla-17ka": {
+   "da_voci": [
+    "cane-erralla"
+   ]
+  },
+  "leggi-germaniche-vii": {
+   "anno_ce": 740,
+   "etichetta_data": "VIII secolo d.C.",
+   "sintesi": "Le leggi dei Bavari e degli Alamanni puniscono chi uccide un cane da pastore. È un cane che difende le pecore dal lupo, non che le guida. Nessuna razza di oggi è collegata: le leggi non dicono che aspetto avesse quel cane, e nessun documento lo lega a una razza precisa.",
+   "sintesi_en": "The laws of the Bavarians and the Alemanni punish those who kill a shepherd's dog. It is a dog that defends the sheep from the wolf, not one that drives them. No breed of today is linked: the laws do not say what that dog looked like, and no document ties it to a particular breed."
+  },
+  "crescenzi-gaston-phebus-kuhhund": {
+   "etichetta_data": "circa 1305 – 1387",
+   "sintesi": "Crescenzi descrive i cani da gregge, Gaston Phébus i cani da caccia.",
+   "sintesi_en": "Crescenzi describes flock dogs, Gaston Phébus hunting dogs.",
+   "fonti": [
+    "crescenzi-1300",
+    "gaston-phebus-1387"
+   ],
+   "anno_ce": 1387,
+   "en": "about 1305 – 1387"
+  },
+  "wolf-event-1-8ma": {
+   "da_voci": [
+    "canis-etruscus"
+   ]
+  },
+  "canis-variabilis-360ka": {
+   "da_voci": [
+    "canis-variabilis"
+   ]
+  },
+  "bonn-oberkassel-basura-kesslerloch": {
+   "da_voci": [
+    "cane-pinarbasi",
+    "cane-basura",
+    "cane-bonn-oberkassel",
+    "cane-kesslerloch"
+   ]
+  },
+  "saarloos-1935-clc-1955": {
+   "etichetta_data": "{anno:saarloos} / {anno:clc}",
+   "en": "{anno:saarloos} / {anno:clc}",
+   "anno_voce": "clc"
+  },
+  "lupo-italiano-1966": {
+   "etichetta_data": "circa {anno:lupo-italiano} / registro ASOLI 1988",
+   "en": "about {anno:lupo-italiano} / ASOLI registry 1988",
+   "anno_voce": "lupo-italiano"
+  },
+  "labradoodle-1988-extreme-breeding": {
+   "etichetta_data": "{anno:labradoodle}",
+   "en": "{anno:labradoodle}",
+   "anno_voce": "labradoodle"
+  }
+ },
+ "margini": {
+  "ent-cani-villaggio-pariah-eurasia-africa": {
+   "da": -9700,
+   "a": -6200,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 9700 a.C. e 6200 a.C. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 9,700 BC and 6,200 BC. We only know the period, not a year."
+  },
+  "ent-lignaggio-australasiatico-libero": {
+   "da": -6000,
+   "a": -1100,
+   "tipo": "resti",
+   "it": "Testimonianza più antica: fra 6000 a.C. e 1100 a.C. Le ossa di dingo più antiche datate con sicurezza in Australia hanno fra 3.350 e 3.080 anni; le stime dal DNA arrivano fino a 8.000 anni fa.",
+   "en": "Oldest evidence: between 6,000 BC and 1,100 BC. The oldest securely dated dingo bones in Australia are between 3,350 and 3,080 years old; DNA estimates go back to 8,000 years ago.",
+   "fonte": "balme-2018"
+  },
+  "ent-cani-villaggio-postcoloniali-americhe": {
+   "da": 1492,
+   "a": 1600,
+   "tipo": "evento",
+   "it": "Inizio indicativo: fra 1492 e 1600. Comincia con l'arrivo degli europei, dal 1492.",
+   "en": "Approximate start: between 1492 and 1600. It starts with the arrival of Europeans, from 1492."
+  },
+  "ghost-techichi-itzcuintli-precolombiani": {
+   "da": -8450,
+   "a": -7630,
+   "tipo": "resti",
+   "it": "Testimonianza più antica: fra 8450 a.C. e 7630 a.C. I cani più antichi trovati in Nord America hanno fra 10.400 e 9.600 anni circa.",
+   "en": "Oldest evidence: between 8,450 BC and 7,630 BC. The oldest dogs found in North America are between about 10,400 and 9,600 years old.",
+   "fonte": "coelho-2021"
+  },
+  "ent-cani-rurali-asiatici-orientali": {
+   "da": -200,
+   "a": 1789,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 200 a.C. e 1789. Il primo testo letto è di Gilbert White, del 1789, su due cani portati da Canton.",
+   "en": "Oldest evidence: between 200 BC and 1789. The first text we read is by Gilbert White, 1789, on two dogs brought from Canton."
+  },
+  "ent-matagi-inu-giapponesi": {
+   "da": 1185,
+   "a": 1600,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 1185 e 1600. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 1185 and 1600. We only know the period, not a year."
+  },
+  "ent-do-khyi-guardiani-asiatici": {
+   "da": 1298,
+   "a": 1299,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1298 e 1299, gli anni in cui si colloca il testo più antico che usiamo (Marco Polo).",
+   "en": "Oldest evidence: between 1298 and 1299, the years given to the oldest text we use (Marco Polo)."
+  },
+  "ent-levrieri-beduini-steppa": {
+   "da": 706,
+   "a": 706,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 706 d.C. Le pitture della tomba del principe Zhanghuai, in Cina, sono del 706 e mostrano cani portati a caccia.",
+   "en": "Oldest evidence: AD 706. The paintings in the tomb of Prince Zhanghuai, in China, date to 706 and show dogs taken hunting."
+  },
+  "ent-podenci-mediterranei-coniglio": {
+   "da": 1500,
+   "a": 1800,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 1500 e 1800. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 1500 and 1800. We only know the period, not a year."
+  },
+  "ent-levrieri-europei-medievali-moderni": {
+   "da": 950,
+   "a": 1387,
+   "tipo": "dna",
+   "it": "Inizio indicativo: fra 950 d.C. e 1387. Il DNA indica circa mille anni fa; il primo trattato che abbiamo è del 1387-1389.",
+   "en": "Approximate start: between AD 950 and 1387. DNA points to about a thousand years ago; the first treatise we have dates to 1387-1389."
+  },
+  "ent-continuum-artico-slitta": {
+   "da": -7550,
+   "a": -7450,
+   "tipo": "resti",
+   "it": "Testimonianza più antica: fra 7550 a.C. e 7450 a.C. I resti dell'isola di Zhokhov hanno circa 9.500 anni.",
+   "en": "Oldest evidence: between 7,550 BC and 7,450 BC. The remains from Zhokhov Island are about 9,500 years old."
+  },
+  "ent-spitz-nordici-laika-caccia": {
+   "da": 1200,
+   "a": 1555,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 1200 e 1555. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 1200 and 1555. We only know the period, not a year."
+  },
+  "ent-spitz-europei-fattoria-chiatta": {
+   "da": 1450,
+   "a": 1450,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 1450. La parola «Spitzhund» compare in un regolamento di quell'anno, come insulto: non descrive il cane.",
+   "en": "Oldest evidence: 1450. The word “Spitzhund” appears in house rules of that year, as an insult: it does not describe the dog."
+  },
+  "ent-pastori-britannici-collie-cur": {
+   "da": 1285,
+   "a": 1285,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 1285. Il manoscritto delle leggi gallesi è datato al 1285 circa.",
+   "en": "Oldest evidence: 1285. The manuscript of the Welsh laws is dated to about 1285."
+  },
+  "ent-stock-pastori-conduttori-continentali": {
+   "da": 1379,
+   "a": 1379,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 1379. È l'anno del trattato di Jean de Brie.",
+   "en": "Oldest evidence: 1379. It is the year of the treatise by Jean de Brie."
+  },
+  "ent-segugi-muta-europei": {
+   "da": 1387,
+   "a": 1389,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "en": "Oldest evidence: between 1387 and 1389, the years given to the oldest text we use (Gaston Phébus)."
+  },
+  "ent-bassetti-teckel-condrodisplasici": {
+   "da": 1000,
+   "a": 1561,
+   "tipo": "dna",
+   "it": "Inizio indicativo: fra 1000 e 1561. Il DNA indica circa mille anni fa; il primo testo che abbiamo è del 1561.",
+   "en": "Approximate start: between 1000 and 1561. DNA points to about a thousand years ago; the first text we have dates to 1561."
+  },
+  "ent-segugi-coloniali-nordamericani": {
+   "da": 1650,
+   "a": 1785,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1650 e 1785. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1650 and 1785. We have no document with an exact year."
+  },
+  "ent-terrier-tana-isole-britanniche": {
+   "da": 1406,
+   "a": 1413,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1406 e 1413, gli anni in cui si colloca il testo più antico che usiamo (The Master of Game).",
+   "en": "Oldest evidence: between 1406 and 1413, the years given to the oldest text we use (The Master of Game)."
+  },
+  "ghost-old-black-and-tan-terrier": {
+   "da": 1700,
+   "a": 1790,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1700 e 1790. Nel 1790 Bewick descrive già un terrier liscio nero con le zampe focate.",
+   "en": "Oldest evidence: between 1700 and 1790. In 1790 Bewick already describes a smooth black terrier with tan legs."
+  },
+  "ghost-bull-and-terrier": {
+   "da": 1790,
+   "a": 1859,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1790 e 1859. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1790 and 1859. We have no document with an exact year."
+  },
+  "ent-cani-maculati-carrozza-dalmata": {
+   "da": 500,
+   "a": 1500,
+   "tipo": "dna",
+   "it": "Inizio indicativo: fra 500 d.C. e 1500. Il DNA dà un intervallo largo, da circa 500 a quasi 1.500 anni fa.",
+   "en": "Approximate start: between AD 500 and 1500. DNA gives a wide range, from about 500 to almost 1,500 years ago."
+  },
+  "ent-cani-acqua-ricci-europei": {
+   "da": 1570,
+   "a": 1576,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1570 e 1576, gli anni in cui si colloca il testo più antico che usiamo (John Caius).",
+   "en": "Oldest evidence: between 1570 and 1576, the years given to the oldest text we use (John Caius)."
+  },
+  "ent-spaniel-epagneul-cerca": {
+   "da": 1387,
+   "a": 1389,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "en": "Oldest evidence: between 1387 and 1389, the years given to the oldest text we use (Gaston Phébus)."
+  },
+  "ghost-st-johns-water-dog": {
+   "da": 1700,
+   "a": 1830,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1700 e 1830. Il primo testo letto che lo nomina è di Hawker, nell'edizione del 1830.",
+   "en": "Oldest evidence: between 1700 and 1830. The first text we read that names it is by Hawker, in the 1830 edition."
+  },
+  "ghost-tweed-water-spaniel": {
+   "da": 1800,
+   "a": 1850,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1800 e 1850. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1800 and 1850. We have no document with an exact year."
+  },
+  "ent-molossi-guardia-presa-europei": {
+   "da": 1406,
+   "a": 1413,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1406 e 1413, gli anni in cui si colloca il testo più antico che usiamo (The Master of Game).",
+   "en": "Oldest evidence: between 1406 and 1413, the years given to the oldest text we use (The Master of Game)."
+  },
+  "ghost-alaunt-medievale": {
+   "da": 1387,
+   "a": 1389,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "en": "Oldest evidence: between 1387 and 1389, the years given to the oldest text we use (Gaston Phébus)."
+  },
+  "ent-bovari-alpini-metzgerhund": {
+   "da": 1600,
+   "a": 1699,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1600 and 1699. We have no document with an exact year."
+  },
+  "ghost-bullenbeisser": {
+   "da": 1500,
+   "a": 1599,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1500 e 1599. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1500 and 1599. We have no document with an exact year."
+  },
+  "ghost-cane-ospizio-san-bernardo-antico": {
+   "da": 1660,
+   "a": 1707,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1660 e 1707. I primi quadri sono datati di solito al 1695, la prima nota scritta dell'ospizio al 1707.",
+   "en": "Oldest evidence: between 1660 and 1707. The first paintings are usually dated to 1695, the first written note of the hospice to 1707."
+  },
+  "ghost-old-english-bulldog": {
+   "da": 1630,
+   "a": 1632,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1630 e 1632. La parola «bulldog» compare in una lettera che Strebel data al 1630 e altri al 1631 o al 1632.",
+   "en": "Oldest evidence: between 1630 and 1632. The word “bulldog” appears in a letter that Strebel dates to 1630 and others to 1631 or 1632."
+  },
+  "ent-cani-palazzo-monastero-estasia": {
+   "da": 624,
+   "a": 624,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 624 d.C. È l'anno del dono, raccontato da cronache successive.",
+   "en": "Oldest evidence: AD 624. It is the year of the gift, told by later chronicles."
+  },
+  "ent-bichon-barbichon-rinascimentali": {
+   "da": 1500,
+   "a": 1599,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1500 e 1599. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1500 and 1599. We have no document with an exact year."
+  },
+  "ent-spaniel-griffoni-nani-corti": {
+   "da": 1538,
+   "a": 1538,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 1538. È l'anno attribuito al dipinto di Tiziano citato nella scheda.",
+   "en": "Oldest evidence: 1538. It is the year given to the painting by Titian cited in the entry."
+  },
+  "ghost-paisley-clydesdale-terrier": {
+   "da": 1800,
+   "a": 1893,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1800 e 1893. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1800 and 1893. We have no document with an exact year."
+  },
+  "ent-guardiani-transumanza-eurasiatica": {
+   "da": -37,
+   "a": -36,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 37 a.C. e 36 a.C., gli anni in cui si colloca il testo più antico che usiamo (Varrone).",
+   "en": "Oldest evidence: between 37 BC and 36 BC, the years given to the oldest text we use (Varro)."
+  },
+  "ent-braccoidi-continentali-ferma": {
+   "da": 1250,
+   "a": 1280,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1250 e 1280. Alberto Magno, morto nel 1280, ne scrive verso il 1260.",
+   "en": "Oldest evidence: between 1250 and 1280. Albertus Magnus, who died in 1280, writes about them in about 1260."
+  },
+  "ghost-cane-palude-romagnolo": {
+   "da": 1600,
+   "a": 1699,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1600 and 1699. We have no document with an exact year."
+  },
+  "ghost-greater-newfoundland-pezzato": {
+   "da": 1766,
+   "a": 1766,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: 1766. L'anno viene dallo studio d'archivio citato fra le fonti.",
+   "en": "Oldest evidence: 1766. The year comes from the archive study listed in the sources."
+  },
+  "ghost-leithund-tedesco": {
+   "da": 740,
+   "a": 760,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 740 d.C. e 760 d.C. La legge dei Bavari, del 748 circa, nomina già il «leitihunt».",
+   "en": "Oldest evidence: between AD 740 and AD 760. The law of the Bavarians, of about 748, already names the “leitihunt”."
+  },
+  "ent-stallpinscher-rattieri-mitteleuropei": {
+   "da": 1600,
+   "a": 1699,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1600 and 1699. We have no document with an exact year."
+  },
+  "ent-setting-spaniel-pointer-britannici": {
+   "da": 1570,
+   "a": 1576,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 1570 e 1576, gli anni in cui si colloca il testo più antico che usiamo (John Caius).",
+   "en": "Oldest evidence: between 1570 and 1576, the years given to the oldest text we use (John Caius)."
+  },
+  "ent-pastori-carpatico-pannonici": {
+   "da": 1600,
+   "a": 1699,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1600 and 1699. We have no document with an exact year."
+  },
+  "ent-terrier-fattoria-americani": {
+   "da": 1800,
+   "a": 1899,
+   "tipo": "secolo",
+   "it": "Inizio indicativo: fra 1800 e 1899. Non abbiamo un documento con un anno preciso.",
+   "en": "Approximate start: between 1800 and 1899. We have no document with an exact year."
+  },
+  "ghost-talbot-chien-blanc": {
+   "da": 1400,
+   "a": 1561,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1400 e 1561. Il primo testo letto è quello di du Fouilloux, del 1561.",
+   "en": "Oldest evidence: between 1400 and 1561. The first text we read is by du Fouilloux, 1561."
+  },
+  "ghost-chien-gris-saint-louis": {
+   "da": 1201,
+   "a": 1561,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1201 e 1561. Il primo testo letto è quello di du Fouilloux, del 1561, che li dice usati anticamente dai re di Francia.",
+   "en": "Oldest evidence: between 1201 and 1561. The first text we read is by du Fouilloux, 1561, who says the kings of France used them long ago."
+  },
+  "ent-cani-austronesiani-polinesiani": {
+   "da": -2000,
+   "a": -1000,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 2000 a.C. e 1000 a.C. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 2,000 BC and 1,000 BC. We only know the period, not a year."
+  },
+  "eastern-sighthounds": {
+   "da": -2000,
+   "a": -1800,
+   "tipo": "epoca",
+   "it": "Inizio indicativo: fra 2000 a.C. e 1800 a.C. Conosciamo solo l'epoca, non un anno.",
+   "en": "Approximate start: between 2,000 BC and 1,800 BC. We only know the period, not a year."
+  },
+  "vertragus": {
+   "da": 130,
+   "a": 170,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 130 d.C. e 170 d.C. Arriano scrive verso il 150.",
+   "en": "Oldest evidence: between AD 130 and AD 170. Arrian writes in about 150."
+  },
+  "celtic-hounds": {
+   "da": 130,
+   "a": 170,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 130 d.C. e 170 d.C. Arriano scrive verso il 150.",
+   "en": "Oldest evidence: between AD 130 and AD 170. Arrian writes in about 150."
+  },
+  "roman-molosser": {
+   "da": 60,
+   "a": 65,
+   "tipo": "libro",
+   "it": "Testimonianza più antica: fra 60 d.C. e 65 d.C., gli anni in cui si colloca il testo più antico che usiamo (Columella).",
+   "en": "Oldest evidence: between AD 60 and AD 65, the years given to the oldest text we use (Columella)."
+  },
+  "earth-dogs": {
+   "da": 740,
+   "a": 760,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 740 d.C. e 760 d.C. La legge dei Bavari è del 748 circa.",
+   "en": "Oldest evidence: between AD 740 and AD 760. The law of the Bavarians dates to about 748."
+  },
+  "melitaean-lapdogs": {
+   "da": -525,
+   "a": -475,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 525 a.C. e 475 a.C. L'anfora che li mostrava, oggi perduta, era del 500 a.C. circa.",
+   "en": "Oldest evidence: between 525 BC and 475 BC. The amphora that showed them, now lost, dated to about 500 BC."
+  },
+  "mesopotamian-shepherds": {
+   "da": -1900,
+   "a": -1600,
+   "tipo": "documento",
+   "it": "Testimonianza più antica: fra 1900 a.C. e 1600 a.C. Sono gli anni delle tavolette con il poema.",
+   "en": "Oldest evidence: between 1,900 BC and 1,600 BC. These are the years of the tablets with the poem."
+  }
+ },
+ "funzioni": [
+  {
+   "razza": "bloodhound",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Seguiva la pista di ladri e bracconieri: nel 1805 un'associazione inglese ne addestrò uno contro i ladri di pecore.",
+   "en": "It trailed thieves and poachers: in 1805 an English association trained one against sheep-stealers."
+  },
+  {
+   "razza": "otterhound",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cacciava la lontra in muta, seguendone l'odore.",
+   "en": "It hunted the otter in packs, following its scent."
+  },
+  {
+   "razza": "harrier",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Segugio usato in muta per la lepre.",
+   "en": "A pack hound used for the hare."
+  },
+  {
+   "razza": "beagle",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cacciava in muta e spingeva la selvaggina verso i fucili.",
+   "en": "It hunted in packs and drove game to the guns."
+  },
+  {
+   "razza": "english-foxhound",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cacciava la volpe in muta.",
+   "en": "It hunted the fox in packs."
+  },
+  {
+   "razza": "deerhound",
+   "funzione": "caccia-vista-coursing",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Inseguiva il cervo.",
+   "en": "It coursed deer."
+  },
+  {
+   "razza": "borzoi",
+   "funzione": "caccia-vista-coursing",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "In Russia inseguiva e fermava il lupo, e cacciava volpi e lepri.",
+   "en": "In Russia it chased and held the wolf, and hunted foxes and hares."
+  },
+  {
+   "razza": "greyhound",
+   "funzione": "caccia-vista-coursing",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Inseguiva la lepre a vista; la gara più nota, la Waterloo Cup, nacque nel 1836.",
+   "en": "It coursed the hare by sight; the best-known contest, the Waterloo Cup, began in 1836."
+  },
+  {
+   "razza": "whippet",
+   "funzione": "corse-cinodromo-sport",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Correva gare di velocità di circa 200 iarde.",
+   "en": "It ran sprint races of about 200 yards."
+  },
+  {
+   "razza": "pointer",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Fermava la selvaggina da penna; partecipava alle prove sul campo.",
+   "en": "It pointed game birds and took part in field trials."
+  },
+  {
+   "razza": "english-setter",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Fermava la selvaggina da penna; partecipava alle prove sul campo.",
+   "en": "It pointed game birds and took part in field trials."
+  },
+  {
+   "razza": "irish-setter",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Fermava la selvaggina da penna; partecipava alle prove sul campo.",
+   "en": "It pointed game birds and took part in field trials."
+  },
+  {
+   "razza": "flatcoat",
+   "funzione": "caccia-riporto-terrestre",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Riportava la selvaggina abbattuta.",
+   "en": "It retrieved shot game."
+  },
+  {
+   "razza": "clumber",
+   "funzione": "caccia-cerca-scovo",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cercava la selvaggina nel folto per il cacciatore.",
+   "en": "It searched thick cover for game for the gun."
+  },
+  {
+   "razza": "sussex",
+   "funzione": "caccia-cerca-scovo",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cercava la selvaggina nel folto per il cacciatore.",
+   "en": "It searched thick cover for game for the gun."
+  },
+  {
+   "razza": "dachshund",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "In Germania affrontava il tasso sottoterra.",
+   "en": "In Germany it faced the badger underground."
+  },
+  {
+   "razza": "fox-terrier",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Entrava in tana e faceva uscire la volpe.",
+   "en": "It went to ground and bolted the fox."
+  },
+  {
+   "razza": "wire-fox",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Entrava in tana e faceva uscire la volpe.",
+   "en": "It went to ground and bolted the fox."
+  },
+  {
+   "razza": "bedlington",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Lavorava sulla lontra, tirava fuori il tasso e faceva uscire la volpe.",
+   "en": "It worked the otter, drew the badger and bolted the fox."
+  },
+  {
+   "razza": "bedlington",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Uccideva i topi.",
+   "en": "It killed rats."
+  },
+  {
+   "razza": "schipperke",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Era un buon cacciatore di topi.",
+   "en": "It was a good ratter."
+  },
+  {
+   "razza": "schipperke",
+   "funzione": "allarme-deterrenza-acustica",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Faceva la guardia sulle chiatte dei canali fiamminghi.",
+   "en": "It was the watchdog of the Flemish canal barges."
+  },
+  {
+   "razza": "rough-collie",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Aiutava il pastore con le pecore.",
+   "en": "It helped the shepherd with sheep."
+  },
+  {
+   "razza": "rough-collie",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Accompagnava il bestiame con i mandriani.",
+   "en": "It moved livestock with the drovers."
+  },
+  {
+   "razza": "bearded-collie",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Accompagnava il bestiame con i mandriani.",
+   "en": "It moved livestock with the drovers."
+  },
+  {
+   "razza": "bobtail",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Accompagnava il bestiame con i mandriani.",
+   "en": "It moved livestock with the drovers."
+  },
+  {
+   "razza": "poodle",
+   "funzione": "spettacolo-circo",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Faceva numeri di abilità: nel 1818 il barbone Munito era famoso a Parigi.",
+   "en": "It performed tricks: in 1818 the Poodle Munito was famous in Paris."
+  },
+  {
+   "razza": "pekingese",
+   "funzione": "compagnia-cortigiana-storica",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Viveva nei palazzi imperiali di Pechino; nel 1860 alcuni furono trovati nel Palazzo d'Estate.",
+   "en": "It lived in the imperial palaces of Beijing; in 1860 some were found in the Summer Palace."
+  },
+  {
+   "razza": "king-charles",
+   "funzione": "compagnia-cortigiana-storica",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "I suoi spaniel accompagnavano Carlo II d'Inghilterra.",
+   "en": "These spaniels kept King Charles II of England company."
+  },
+  {
+   "razza": "mastiff",
+   "funzione": "guardia-proprieta-insediamenti",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Era tenuto soprattutto per la guardia.",
+   "en": "It was kept above all as a guard dog."
+  },
+  {
+   "razza": "airedale",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "moderno",
+   "fonte": "richardson-1920",
+   "it": "Sentinella e portaordini dell'esercito britannico nella prima guerra mondiale.",
+   "en": "Sentry and messenger of the British army in the First World War."
+  },
+  {
+   "razza": "swedish-lapphund",
+   "funzione": "cond-renne",
+   "periodo": "storico",
+   "fonte": "wang-2024-lapphund",
+   "it": "Lavorava con le renne dei Sami.",
+   "en": "It worked with the reindeer of the Sami."
+  },
+  {
+   "razza": "elkhound",
+   "funzione": "caccia-albero-latrato",
+   "periodo": "moderno",
+   "fonte": "graesli-2020",
+   "it": "Trova l'alce e lo tiene fermo abbaiando: il suo lavoro è stato misurato in uno studio svedese.",
+   "en": "It finds the moose and holds it at bay by barking: a Swedish study measured its work."
+  },
+  {
+   "razza": "jamthund",
+   "funzione": "caccia-albero-latrato",
+   "periodo": "moderno",
+   "fonte": "graesli-2020",
+   "it": "Trova l'alce e lo tiene fermo abbaiando: il suo lavoro è stato misurato in uno studio svedese.",
+   "en": "It finds the moose and holds it at bay by barking: a Swedish study measured its work."
+  },
+  {
+   "razza": "bavarian-hound",
+   "funzione": "caccia-traccia-sangue",
+   "periodo": "moderno",
+   "fonte": "emond-2024",
+   "it": "Cerca la selvaggina ferita: è fra i cani usati per questo in Belgio.",
+   "en": "It tracks wounded game: it is among the dogs used for this in Belgium."
+  },
+  {
+   "razza": "hanoverian",
+   "funzione": "caccia-traccia-sangue",
+   "periodo": "moderno",
+   "fonte": "emond-2024",
+   "it": "Cerca la selvaggina ferita: è fra i cani usati per questo in Belgio.",
+   "en": "It tracks wounded game: it is among the dogs used for this in Belgium."
+  },
+  {
+   "razza": "dachshund",
+   "funzione": "caccia-traccia-sangue",
+   "periodo": "moderno",
+   "fonte": "emond-2024",
+   "it": "Cerca la selvaggina ferita: è fra i cani usati per questo in Belgio.",
+   "en": "It tracks wounded game: it is among the dogs used for this in Belgium."
+  },
+  {
+   "razza": "maremma",
+   "funzione": "guard-gregge-antipredatore",
+   "periodo": "moderno",
+   "fonte": "van-bommel-2014",
+   "it": "Vive con il gregge e lo protegge: uno studio lo ha seguito con il GPS in Australia.",
+   "en": "It lives with the flock and protects it: a study followed it with GPS in Australia."
+  },
+  {
+   "razza": "greenland",
+   "funzione": "trazione-slitta",
+   "periodo": "storico",
+   "fonte": "smith-2024",
+   "it": "Traina la slitta nell'Artico.",
+   "en": "It pulls sleds in the Arctic."
+  },
+  {
+   "razza": "husky",
+   "funzione": "trazione-slitta",
+   "periodo": "storico",
+   "fonte": "smith-2024",
+   "it": "Traina la slitta nell'Artico.",
+   "en": "It pulls sleds in the Arctic."
+  },
+  {
+   "razza": "malamute",
+   "funzione": "trazione-slitta",
+   "periodo": "storico",
+   "fonte": "thorsrud-2021",
+   "it": "Traina la slitta nell'Artico.",
+   "en": "It pulls sleds in the Arctic."
+  },
+  {
+   "razza": "gsd",
+   "funzione": "assistenza-guida-terapia",
+   "periodo": "moderno",
+   "fonte": "leighton-ea-2019",
+   "it": "Allevato come cane guida per persone cieche.",
+   "en": "Bred as a guide dog for blind people."
+  },
+  {
+   "razza": "labrador",
+   "funzione": "assistenza-guida-terapia",
+   "periodo": "moderno",
+   "fonte": "leighton-ea-2019",
+   "it": "Allevato come cane guida per persone cieche.",
+   "en": "Bred as a guide dog for blind people."
+  },
+  {
+   "razza": "golden",
+   "funzione": "assistenza-guida-terapia",
+   "periodo": "moderno",
+   "fonte": "leighton-ea-2019",
+   "it": "Allevato come cane guida per persone cieche.",
+   "en": "Bred as a guide dog for blind people."
+  },
+  {
+   "razza": "malinois",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "moderno",
+   "fonte": "alves-2022",
+   "it": "In servizio nella polizia portoghese.",
+   "en": "In service with the Portuguese police."
+  },
+  {
+   "razza": "gsd",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "moderno",
+   "fonte": "alves-2022",
+   "it": "In servizio nella polizia portoghese.",
+   "en": "In service with the Portuguese police."
+  },
+  {
+   "razza": "dutch-shepherd",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "moderno",
+   "fonte": "alves-2022",
+   "it": "In servizio nella polizia portoghese.",
+   "en": "In service with the Portuguese police."
+  },
+  {
+   "razza": "labrador",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "fonte": "zapata-2025",
+   "it": "Fra le razze più presenti in uno studio sui cani che cercano sostanze con l'olfatto.",
+   "en": "Among the most common breeds in a study of scent detection dogs."
+  },
+  {
+   "razza": "gsd",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "fonte": "zapata-2025",
+   "it": "Fra le razze più presenti in uno studio sui cani che cercano sostanze con l'olfatto.",
+   "en": "Among the most common breeds in a study of scent detection dogs."
+  },
+  {
+   "razza": "malinois",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "fonte": "zapata-2025",
+   "it": "Fra le razze più presenti in uno studio sui cani che cercano sostanze con l'olfatto.",
+   "en": "Among the most common breeds in a study of scent detection dogs."
+  },
+  {
+   "razza": "kurzhaar",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "fonte": "zapata-2025",
+   "it": "Fra le razze più presenti in uno studio sui cani che cercano sostanze con l'olfatto.",
+   "en": "Among the most common breeds in a study of scent detection dogs."
+  },
+  {
+   "razza": "border-collie",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "moderno",
+   "fonte": "jadhav-2024",
+   "it": "Guida le pecore: uno studio ne ha misurato i movimenti.",
+   "en": "It drives sheep: a study measured its movements."
+  },
+  {
+   "razza": "kelpie",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "moderno",
+   "fonte": "wilson-2022",
+   "it": "Conduce il bestiame nelle aziende australiane.",
+   "en": "It herds livestock on Australian farms."
+  },
+  {
+   "razza": "greyhound",
+   "funzione": "corse-cinodromo-sport",
+   "periodo": "moderno",
+   "fonte": "chang-2022",
+   "it": "Corre nei cinodromi, con problemi di benessere documentati.",
+   "en": "It races on tracks, with documented welfare problems."
+  },
+  {
+   "razza": "dingo",
+   "funzione": "predatore-selvatico-naturale",
+   "periodo": "moderno",
+   "fonte": "mclean-2023",
+   "it": "Caccia da solo la sua preda nelle foreste australiane.",
+   "en": "It hunts its own prey in Australian forests."
+  },
+  {
+   "razza": "cane-villaggio-africano",
+   "funzione": "commensale-villaggio-libero",
+   "periodo": "moderno",
+   "fonte": "car-2025",
+   "it": "In Marocco vive libero vicino alle persone e dipende in gran parte dal loro cibo.",
+   "en": "In Morocco it lives free near people and depends largely on their food."
+  },
+  {
+   "razza": "saint-bernard",
+   "funzione": "soccorso-alpino-valanghe",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "All'Ospizio del Gran San Bernardo cercava i viaggiatori dispersi sulle montagne.",
+   "en": "At the Great St Bernard Hospice it searched for travellers lost in the mountains."
+  },
+  {
+   "razza": "lagotto",
+   "funzione": "rilevamento-tartufi",
+   "periodo": "moderno",
+   "fonte": "seppala-2011",
+   "it": "Cerca il tartufo: in Italia è stato selezionato per questo lavoro.",
+   "en": "It searches for truffles: in Italy it was bred for this work."
+  },
+  {
+   "razza": "basset",
+   "funzione": "caccia-presa-grossa",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Fiutava e inseguiva cinghiali, lupi e cervi sul continente.",
+   "en": "On the continent it tracked boar, wolf and deer."
+  },
+  {
+   "razza": "irish-water",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Cacciava gli uccelli di palude nelle torbiere d'Irlanda e li riportava.",
+   "en": "It hunted wildfowl in the bogs of Ireland and retrieved them."
+  },
+  {
+   "razza": "newfoundland",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "fonte": "bewick-1790",
+   "it": "A Terranova tre o quattro cani attaccati a una slitta portavano la legna dall'interno alla costa.",
+   "en": "In Newfoundland three or four dogs yoked to a sledge carried wood from the interior to the coast."
+  },
+  {
+   "razza": "newfoundland",
+   "funzione": "soccorso-acquatico",
+   "periodo": "storico",
+   "fonte": "bewick-1790",
+   "it": "Bewick racconta di un cane che si tuffò nel Tyne e riportò a riva un bambino.",
+   "en": "Bewick tells of a dog that jumped into the Tyne and brought a child back to shore."
+  },
+  {
+   "razza": "westie",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Seguiva volpi, tassi e lontre sotto terra e fra le rocce.",
+   "en": "It followed foxes, badgers and otters underground and among rocks."
+  },
+  {
+   "razza": "skye",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Adatto a entrare in tana, secondo Shaw.",
+   "en": "Suited to going to earth, according to Shaw."
+  },
+  {
+   "razza": "skye",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Cacciatore di piccoli animali nocivi.",
+   "en": "A hunter of vermin."
+  },
+  {
+   "razza": "dandie-dinmont",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Uccideva ratti e piccoli animali nocivi.",
+   "en": "It killed rats and other vermin."
+  },
+  {
+   "razza": "dandie-dinmont",
+   "funzione": "caccia-tana",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Faceva uscire dalla tana volpi e lontre.",
+   "en": "It bolted foxes and otters from their dens."
+  },
+  {
+   "razza": "irish-terrier",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Shaw lo apprezza come cacciatore di ratti e altri nocivi.",
+   "en": "Shaw values it as a hunter of rats and other vermin."
+  },
+  {
+   "razza": "airedale",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "shaw-1881",
+   "it": "Nella valle dell'Aire cacciava ratti e uccelli lungo i fiumi.",
+   "en": "In the Aire valley it hunted rats and birds along the rivers."
+  },
+  {
+   "razza": "fox-terrier",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "rawdon-lee-1893",
+   "it": "I primi venivano addestrati anche a uccidere ratti.",
+   "en": "The early ones were also trained to kill rats."
+  },
+  {
+   "razza": "wire-fox",
+   "funzione": "controllo-nocivi-ratting",
+   "periodo": "storico",
+   "fonte": "rawdon-lee-1893",
+   "it": "I primi venivano addestrati anche a uccidere ratti.",
+   "en": "The early ones were also trained to kill rats."
+  },
+  {
+   "razza": "whippet",
+   "funzione": "caccia-vista-coursing",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Inseguiva conigli, come il Greyhound inseguiva lepri.",
+   "en": "It coursed rabbits, as the Greyhound coursed hares."
+  },
+  {
+   "razza": "poodle",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Un tempo era addestrato a riportare gli uccelli d'acqua.",
+   "en": "It was once trained to retrieve waterfowl."
+  },
+  {
+   "razza": "springer",
+   "funzione": "caccia-cerca-scovo",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Considerato molto abile sia nel trovare la selvaggina sia nel riportarla.",
+   "en": "Regarded as very skilled at both finding and retrieving game."
+  },
+  {
+   "razza": "springer",
+   "funzione": "caccia-riporto-terrestre",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Considerato molto abile sia nel trovare la selvaggina sia nel riportarla.",
+   "en": "Regarded as very skilled at both finding and retrieving game."
+  },
+  {
+   "razza": "cocker",
+   "funzione": "caccia-cerca-scovo",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Prende il nome dalla beccaccia (woodcock), che cacciava.",
+   "en": "It takes its name from the woodcock, which it hunted."
+  },
+  {
+   "razza": "basset",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "rawdon-lee-1893",
+   "it": "In Inghilterra se ne formarono mute per la lepre.",
+   "en": "In England packs of them were formed to hunt the hare."
+  },
+  {
+   "razza": "sheltie",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "storico",
+   "fonte": "leighton-1910",
+   "it": "Alle Shetland lavorava con le pecore.",
+   "en": "In Shetland it worked with the sheep."
+  },
+  {
+   "razza": "dobermann",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "storico",
+   "fonte": "strebel-1904",
+   "it": "I gendarmi tedeschi lo portavano con sé nei giri di servizio.",
+   "en": "German gendarmes took it along on their rounds."
+  },
+  {
+   "razza": "beauceron",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "storico",
+   "fonte": "stephanitz-1923",
+   "it": "Cane da pastore francese, usato per guidare le pecore e tenerle lontane dai campi.",
+   "en": "A French shepherd dog, used to tend the sheep and keep them off the fields."
+  },
+  {
+   "razza": "puli",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "storico",
+   "fonte": "stephanitz-1923",
+   "it": "Piccolo cane ungherese usato per il lavoro con le greggi.",
+   "en": "A small Hungarian dog used for work with the flocks."
+  },
+  {
+   "razza": "bouvier-flandres",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "fonte": "stephanitz-1923",
+   "it": "Cane da conduzione del bestiame, in Belgio e nel nord della Francia.",
+   "en": "A cattle-driving dog in Belgium and northern France."
+  },
+  {
+   "razza": "ariegeois",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello dell'Ariège.",
+   "en": "Le Couteulx lists it among the French pack hounds: the one from the Ariège."
+  },
+  {
+   "razza": "artois",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello dell'Artois.",
+   "en": "Le Couteulx lists it among the French pack hounds: the one from Artois."
+  },
+  {
+   "razza": "porcelaine",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello chiamato «Porcelaine».",
+   "en": "Le Couteulx lists it among the French pack hounds: the one called \"Porcelaine\"."
+  },
+  {
+   "razza": "grand-bleu",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello di Guascogna.",
+   "en": "Le Couteulx lists it among the French pack hounds: the one from Gascony."
+  },
+  {
+   "razza": "griffon-nivernais",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello del Nivernese.",
+   "en": "Le Couteulx lists it among the French pack hounds: the one from the Nivernais."
+  },
+  {
+   "razza": "griffon-fauve",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "fonte": "le-couteulx-1890",
+   "it": "Le Couteulx lo elenca tra i segugi francesi da muta: quello fulvo di Bretagna.",
+   "en": "Le Couteulx lists it among the French pack hounds: the fawn one from Brittany."
+  },
+  {
+   "razza": "mastiff",
+   "funzione": "esposizione-conformazione",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Nel 1871 se ne esposero 63 al Crystal Palace di Londra.",
+   "en": "In 1871, 63 were shown at the Crystal Palace in London."
+  },
+  {
+   "razza": "saint-bernard",
+   "funzione": "esposizione-conformazione",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Ebbe una classe tutta sua all'esposizione nazionale di Birmingham.",
+   "en": "It was given its own class at the National Show in Birmingham."
+  },
+  {
+   "razza": "great-dane",
+   "funzione": "esposizione-conformazione",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "I club inglesi ne fissarono l'aspetto adottando lo standard tedesco.",
+   "en": "English clubs fixed its looks by adopting the German standard."
+  },
+  {
+   "razza": "rough-collie",
+   "funzione": "esposizione-conformazione",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Leighton distingue il collie da esposizione da quello che lavora.",
+   "en": "Leighton tells the show collie from the working one."
+  },
+  {
+   "razza": "whippet",
+   "funzione": "esposizione-conformazione",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Entrò nelle esposizioni a Darlington.",
+   "en": "It entered dog shows at Darlington."
+  },
+  {
+   "razza": "pug",
+   "funzione": "compagnia-familiare-moderna",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Cane di casa molto amato: ne ebbe uno anche la regina Vittoria.",
+   "en": "A much-loved house dog: Queen Victoria had one too."
+  },
+  {
+   "razza": "king-charles",
+   "funzione": "compagnia-familiare-moderna",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Tenuto in casa come compagno.",
+   "en": "Kept in the home as a companion."
+  },
+  {
+   "razza": "pomeranian",
+   "funzione": "compagnia-familiare-moderna",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Leighton lo mette fra i cani di casa che avevano preso il posto del Carlino.",
+   "en": "Leighton lists it among the pets that had taken the Pug's place."
+  },
+  {
+   "razza": "pekingese",
+   "funzione": "compagnia-familiare-moderna",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Leighton lo mette fra i cani di casa che avevano preso il posto del Carlino.",
+   "en": "Leighton lists it among the pets that had taken the Pug's place."
+  },
+  {
+   "razza": "yorkshire",
+   "funzione": "compagnia-familiare-moderna",
+   "periodo": "moderno",
+   "fonte": "leighton-1910",
+   "it": "Lo standard del club lo chiama «cane di casa a pelo lungo».",
+   "en": "The club standard calls it a \"long-coated pet dog\"."
+  }
+ ],
+ "popolazioni": {
+  "ent-cani-villaggio-pariah-eurasia-africa": {
+   "nota": "Le popolazioni attuali presentano gradi variabili di flusso genico moderno con cani occidentali importati, soprattutto in America e Oceania. Inizio indicativo: fra 9700 a.C. e 6200 a.C. Conosciamo solo l'epoca, non un anno.",
+   "fonti": []
+  },
+  "ent-lignaggio-australasiatico-libero": {
+   "nota": "In Australia e Nuova Guinea è in corso introgressione moderna con cani domestici europei. Testimonianza più antica: fra 6000 a.C. e 1100 a.C. Le ossa di dingo più antiche datate con sicurezza in Australia hanno fra 3.350 e 3.080 anni; le stime dal DNA arrivano fino a 8.000 anni fa.",
+   "fonti": []
+  },
+  "ent-cani-villaggio-postcoloniali-americhe": {
+   "nota": "L'ascendenza precolombiana in Chihuahua e Xoloitzcuintle è al più di pochi punti percentuali negli studi genomici; il legame non va letto come discendenza diretta. Inizio indicativo: fra 1492 e 1600. Comincia con l'arrivo degli europei, dal 1492.",
+   "fonti": []
+  },
+  "ghost-techichi-itzcuintli-precolombiani": {
+   "nota": "Dopo l'arrivo degli europei questi cani scomparvero quasi del tutto. In Chihuahua, Xoloitzcuintle e Cane nudo peruviano ne resta nel DNA una traccia di pochi punti percentuali: il legame non va letto come discendenza diretta. Arrivarono dalla Siberia insieme alle persone. Testimonianza più antica: fra 8450 a.C. e 7630 a.C. I cani più antichi trovati in Nord America hanno fra 10.400 e 9.600 anni circa.",
+   "fonti": [
+    "ni-leathlobhair-2018"
+   ],
+   "unisce": [
+    "native-american-dogs"
+   ],
+   "certezza_unione": "certa"
+  },
+  "ent-cani-rurali-asiatici-orientali": {
+   "nota": "Lo Shar-Pei occidentale moderno non riflette il Tang Dog da lavoro tradizionale ma un collo di bottiglia estremo degli anni '70 su soggetti iper-rugosi. Testimonianza più antica: fra 200 a.C. e 1789. Il primo testo letto è di Gilbert White, del 1789, su due cani portati da Canton.",
+   "fonti": [
+    "white-1789"
+   ],
+   "togli_fonti": [
+    "bewick-1790"
+   ],
+   "epoca_etichetta": "1789 (Gilbert White) - XX sec."
+  },
+  "ent-matagi-inu-giapponesi": {
+   "nota": "Itagaki, uno dei fondatori del Nippo, scrive nel 1953 che a metà degli anni Venti quasi tutti i cani giapponesi erano incrociati con cani stranieri, salvo quelli delle montagne interne. Inizio indicativo: fra 1185 e 1600. Conosciamo solo l'epoca, non un anno.",
+   "fonti": [
+    "itagaki-1953"
+   ],
+   "togli_fonti": []
+  },
+  "ent-do-khyi-guardiani-asiatici": {
+   "nota": "Geneticamente il Mastino Tibetano appartiene al polo est-asiatico basale, mentre i guardiani centroasiatici/caucasici/anatolici fanno ponte verso il bacino mediterraneo-occidentale. Marco Polo parla di cani grandi come asini, bravi a prendere gli animali selvatici: descrive la caccia, non la guardia alle greggi. Testimonianza più antica: fra 1298 e 1299, gli anni in cui si colloca il testo più antico che usiamo (Marco Polo).",
+   "fonti": []
+  },
+  "ent-levrieri-beduini-steppa": {
+   "nota": "Nel DNA sono distinti dai levrieri britannici; nessuna continuità genetica dimostrata coi cani dell'Egitto faraonico. Testimonianza più antica: 706 d.C. Le pitture della tomba del principe Zhanghuai, in Cina, sono del 706 e mostrano cani portati a caccia.",
+   "fonti": [
+    "tomba-zhanghuai-706"
+   ],
+   "epoca_etichetta": "706 (tomba cinese) - XIX sec."
+  },
+  "ent-podenci-mediterranei-coniglio": {
+   "nota": "La genomica (Perini 2023; Larson 2012) smentisce l'origine fenicio-faraonica diretta: la divergenza fra Pharaoh Hound, Ibizan e Cirneco risale agli ultimi ~200 anni. Inizio indicativo: fra 1500 e 1800. Conosciamo solo l'epoca, non un anno.",
+   "fonti": []
+  },
+  "ent-levrieri-europei-medievali-moderni": {
+   "nota": "I giganti a pelo ruvido (Irish Wolfhound, in parte Deerhound e Borzoi) subirono forti ricostruzioni o incroci nell'Ottocento. Inizio indicativo: fra 950 d.C. e 1387. Il DNA indica circa mille anni fa; il primo trattato che abbiamo è del 1387-1389.",
+   "fonti": []
+  },
+  "ent-continuum-artico-slitta": {
+   "nota": "Mentre il Greenland Dog conserva alta continuità in situ, Siberian Husky e Alaskan Malamute derivano da sotto-campioni importati in Nord America durante la corsa all'oro del Nome/Yukon (1896-1910). Sull'isola di Zhokhov i resti dei cani erano insieme a parti di slitte. È l'età della linea, non delle razze: Husky e Malamute sono nati nel Novecento da cani già in parte mescolati. Testimonianza più antica: fra 7550 a.C. e 7450 a.C. I resti dell'isola di Zhokhov hanno circa 9.500 anni.",
+   "fonti": [],
+   "unisce": [
+    "sled-dogs"
+   ],
+   "certezza_unione": "certa"
+  },
+  "ent-spitz-nordici-laika-caccia": {
+   "nota": "La suddivisione in oltre dieci razze nazionali scandinave e finniche è frutto della cinofilia nazionale tra 1880 e 1950. Inizio indicativo: fra 1200 e 1555. Conosciamo solo l'epoca, non un anno.",
+   "fonti": []
+  },
+  "ent-spitz-europei-fattoria-chiatta": {
+   "nota": "La datazione IBD di Talenti (2018) colloca attorno al ~1876 la separazione genetica effettiva tra Pomerania e Volpino Italiano. Testimonianza più antica: 1450. La parola «Spitzhund» compare in un regolamento di quell'anno, come insulto: non descrive il cane.",
+   "fonti": []
+  },
+  "ent-pastori-britannici-collie-cur": {
+   "nota": "Le mostre vittoriane (dopo il 1860) crearono una frattura netta tra Rough Collie/Sheltie da esposizione e il working Border Collie registrato nell'ISDS (1906). Le leggi gallesi danno valore al cane che precede il bestiame al mattino e ne custodisce la coda la sera. Nel 1570 John Caius descrive il cane inglese che muove le pecore al fischio del pastore. Testimonianza più antica: 1285. Il manoscritto delle leggi gallesi è datato al 1285 circa.",
+   "fonti": [
+    "leggi-gallesi-1285"
+   ],
+   "unisce": [
+    "british-herders"
+   ],
+   "certezza_unione": "certa",
+   "epoca_etichetta": "1285 circa (leggi gallesi) - XIX sec."
+  },
+  "ent-stock-pastori-conduttori-continentali": {
+   "nota": "Talenti (2018) dimostra geneticamente che la condivisione IBD fra Pastore Tedesco e pastori conduttori italiani data proprio al 1859-1867, appena prima della chiusura dei libri. Jean de Brie spiega come addestrare il cane ad andare a fermare le pecore; in un altro capitolo parla del mastino che le difende. Sul continente condurre le pecore con il cane era forse raro: nel 1570 John Caius scrive che in Francia e nelle Fiandre seguivano il pastore. Testimonianza più antica: 1379. È l'anno del trattato di Jean de Brie.",
+   "fonti": [
+    "jean-de-brie-1379",
+    "stephanitz-1923"
+   ],
+   "togli_fonti": [
+    "leggi-germaniche-vii",
+    "nassauisches-weisthum-1465"
+   ],
+   "unisce": [
+    "european-herders"
+   ],
+   "certezza_unione": "certa",
+   "epoca_etichetta": "1379 (Jean de Brie) - fine XIX sec."
+  },
+  "ent-segugi-muta-europei": {
+   "nota": "Nell'Ottocento quasi tutte le mute francesi ed europee ricevettero innesti di Foxhound inglese per aumentare velocità e taglia. Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "fonti": []
+  },
+  "ent-bassetti-teckel-condrodisplasici": {
+   "nota": "L'ipertipo molto lungo e pesante del Basset Hound moderno nasce in Gran Bretagna a fine XIX-XX sec. (con incrocio Bloodhound), ben distinto dai Basset francesi da caccia. Inizio indicativo: fra 1000 e 1561. Il DNA indica circa mille anni fa; il primo testo che abbiamo è del 1561.",
+   "fonti": []
+  },
+  "ent-segugi-coloniali-nordamericani": {
+   "nota": "La separazione formale delle 6 razze Coonhound per colore/linea genealogica avviene nel registro UKC/AKC nel XX secolo. Inizio indicativo: fra 1650 e 1785. Non abbiamo un documento con un anno preciso.",
+   "fonti": []
+  },
+  "ent-terrier-tana-isole-britanniche": {
+   "nota": "Alcune razze (Yorkshire, Airedale, Bedlington, Kerry Blue, Cesky, Sealyham) nacquero da incroci documentati del XIX-XX sec. con segugi, cani d'acqua o bichon. The Master of Game nomina soltanto i «terrier», fra i cani piccoli. Nel 1570 John Caius descrive come entrano nelle tane di volpi e tassi. Testimonianza più antica: fra 1406 e 1413, gli anni in cui si colloca il testo più antico che usiamo (The Master of Game).",
+   "fonti": [
+    "edward-norwich-1406"
+   ],
+   "unisce": [
+    "terriers"
+   ],
+   "certezza_unione": "certa",
+   "epoca_etichetta": "1410 circa (The Master of Game) - XIX sec."
+  },
+  "ghost-old-black-and-tan-terrier": {
+   "nota": "Il White English Terrier si estinse poco dopo l'iscrizione nei primi Stud Book del Kennel Club. È un caso particolare di «Terrier da lavoro britannici»: è un tipo inglese preciso. Testimonianza più antica: fra 1700 e 1790. Nel 1790 Bewick descrive già un terrier liscio nero con le zampe focate.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-terrier-tana-isole-britanniche",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ghost-bull-and-terrier": {
+   "nota": "Il passaggio al Bull Terrier è documentato. Per Staffordshire Bull Terrier, Miniature Bull Terrier, Amstaff e Boston Terrier le fonti che abbiamo letto non bastano: il legame è probabile. Inizio indicativo: fra 1790 e 1859. Non abbiamo un documento con un anno preciso.",
+   "fonti": [
+    "leighton-1910"
+   ]
+  },
+  "ent-cani-maculati-carrozza-dalmata": {
+   "nota": "La selezione estetica ottocentesca sulla distribuzione uniforme delle macchie (e l'incrocio moderno backcross LUA 1973) ha profondamente segnato il pool genetico (Ne~69). Inizio indicativo: fra 500 d.C. e 1500. Il DNA dà un intervallo largo, da circa 500 a quasi 1.500 anni fa.",
+   "fonti": []
+  },
+  "ent-cani-acqua-ricci-europei": {
+   "nota": "Le bonifiche idrauliche e l'ascesa dei Retriever britannici nell'Ottocento ridussero quasi all'estinzione la maggior parte dei ceppi regionali. Testimonianza più antica: fra 1570 e 1576, gli anni in cui si colloca il testo più antico che usiamo (John Caius).",
+   "fonti": [],
+   "togli_fonti": [
+    "morsiani-lagotto-1996"
+   ]
+  },
+  "ent-spaniel-epagneul-cerca": {
+   "nota": "Il Cocker Americano e le linee da show del Cocker/Field/Clumber hanno subito severi restringimenti estetici nel XX sec. Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "fonti": []
+  },
+  "ghost-st-johns-water-dog": {
+   "nota": "Si è estinto alla fine del Novecento e il suo DNA non è nella mappa. Da lui vengono il Labrador e il Flat-Coated Retriever; per gli altri retriever il legame è solo probabile. Testimonianza più antica: fra 1700 e 1830. Il primo testo letto che lo nomina è di Hawker, nell'edizione del 1830.",
+   "fonti": [
+    "hawker-1830",
+    "rawdon-lee-1893",
+    "leighton-1910"
+   ],
+   "epoca_etichetta": "1830 (Hawker) - anni Ottanta del Novecento",
+   "togli_fonti": [
+    "bondeson-2015"
+   ]
+  },
+  "ghost-tweed-water-spaniel": {
+   "nota": "Documentato nei registri genealogici di Guisachan (1868-1890, resi pubblici nel 1952 da Elma Stonex e dal conte di Ilchester). È un caso particolare di «Cani d'acqua a pelo riccio»: è il ceppo dei confini scozzesi; il legame è di tipo, non di razze in comune. Inizio indicativo: fra 1800 e 1850. Non abbiamo un documento con un anno preciso.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-cani-acqua-ricci-europei",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ent-molossi-guardia-presa-europei": {
+   "nota": "Molte razze molossoidi moderne (English Mastiff post-WWII, Mastino Napoletano post-1946, Dogue de Bordeaux, Broholmer) sono passate per ricostruzioni da pochissimi individui. The Master of Game descrive il mastino che custodisce il bestiame e la casa del padrone. Testimonianza più antica: fra 1406 e 1413, gli anni in cui si colloca il testo più antico che usiamo (The Master of Game).",
+   "fonti": [
+    "edward-norwich-1406"
+   ]
+  },
+  "ghost-alaunt-medievale": {
+   "nota": "Documenta un morfotipo funzionale bassomedievale cruciale per capire la storia di molossi e alani europei, ma l'ipotesi etimologica della discendenza diretta dai nomadi Alani del V sec. non è provata geneticamente. È un caso particolare di «Molossi da guardia e da presa»: è un tipo medievale preciso, descritto nei trattati di caccia. Testimonianza più antica: fra 1387 e 1389, gli anni in cui si colloca il testo più antico che usiamo (Gaston Phébus).",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-molossi-guardia-presa-europei",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ent-bovari-alpini-metzgerhund": {
+   "nota": "L'origine diretta dai molossi delle legioni romane attraversanti le Alpi è una tradizione ottocentesca non dimostrata geneticamente. Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "fonti": [
+    "stephanitz-1923",
+    "hoerter-heim"
+   ],
+   "togli_fonti": []
+  },
+  "ghost-bullenbeisser": {
+   "nota": "Estinto come popolazione autonoma per assorbimento cinotecnico a fine Ottocento. È un caso particolare di «Molossi da guardia e da presa»: è il cane da presa tedesco e del Brabante. Inizio indicativo: fra 1500 e 1599. Non abbiamo un documento con un anno preciso.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-molossi-guardia-presa-europei",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ghost-cane-ospizio-san-bernardo-antico": {
+   "nota": "Non si sa quanto dei vecchi cani sia rimasto nel San Bernardo di oggi. Le fonti collocano la crisi in anni diversi: prima del 1820 per Hamilton Smith (1840), qualche decennio dopo per Lee (1893). Testimonianza più antica: fra 1660 e 1707. I primi quadri sono datati di solito al 1695, la prima nota scritta dell'ospizio al 1707.",
+   "fonti": [
+    "hamilton-smith-1840",
+    "leighton-1910"
+   ],
+   "funzione": "Cane da pista nella neve e da guardia dell'ospizio, più leggero e a pelo più corto del San Bernardo di oggi. Il più noto è Barry (1800-1814), conservato a Berna. Nell'Ottocento malattie e valanghe ridussero molto questi cani, e l'ospizio li ricostituì con incroci.",
+   "togli_fonti": [
+    "heim-1914"
+   ]
+  },
+  "ghost-old-english-bulldog": {
+   "nota": "Non va confuso con la moderna ricostruzione americana del 1971 ('Olde English Bulldogge' di David Leavitt, che è invece un incrocio moderno nel catalogo). È un caso particolare di «Molossi da guardia e da presa»: è il cane inglese da combattimento con i tori. Testimonianza più antica: fra 1630 e 1632. La parola «bulldog» compare in una lettera che Strebel data al 1630 e altri al 1631 o al 1632.",
+   "fonti": [
+    "strebel-1904"
+   ],
+   "collegata_a": {
+    "id": "ent-molossi-guardia-presa-europei",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ent-cani-palazzo-monastero-estasia": {
+   "nota": "I ritratti settecenteschi (es. Hogarth per il Carlino) mostrano musi e arti nettamente meno estremi degli ipertipi moderni. Nel 624 due cani alti circa 19 centimetri furono donati all'imperatore della Cina. Venivano da occidente e la cronaca ne dice la misura, non il muso corto: non sappiamo se siano antenati dei cani di palazzo. Testimonianza più antica: 624 d.C. È l'anno del dono, raccontato da cronache successive.",
+   "fonti": [
+    "collier-1921"
+   ],
+   "unisce": [
+    "chinese-lapdogs"
+   ],
+   "certezza_unione": "probabile",
+   "epoca_etichetta": "624 (dono alla corte Tang) - XIX sec."
+  },
+  "ent-bichon-barbichon-rinascimentali": {
+   "nota": "La distinzione moderna fra Maltese, Bolognese, Bichon Frisé, Havanese, Coton e Löwchen poggia su chiusure genealogiche novecentesche spesso da pochi superstiti. Inizio indicativo: fra 1500 e 1599. Non abbiamo un documento con un anno preciso.",
+   "fonti": []
+  },
+  "ent-spaniel-griffoni-nani-corti": {
+   "nota": "Il King Charles Spaniel subì nell'Ottocento incroci brachicefali con Carlino/Chin; il Cavalier fu poi ricreato artificialmente dal 1926. Testimonianza più antica: 1538. È l'anno attribuito al dipinto di Tiziano citato nella scheda.",
+   "fonti": []
+  },
+  "ghost-paisley-clydesdale-terrier": {
+   "nota": "Scomparve come razza autonoma quando lo Yorkshire Terrier ne assorbì la nicchia espositiva. È un caso particolare di «Terrier da lavoro britannici»: è una varietà scozzese. Inizio indicativo: fra 1800 e 1893. Non abbiamo un documento con un anno preciso.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-terrier-tana-isole-britanniche",
+    "tipo": "caso-particolare"
+   }
+  },
+  "ent-guardiani-transumanza-eurasiatica": {
+   "nota": "Condividono funzione antica e spesso affinità mediterranea, ma non discendono tutti da uno stesso ceppo: nello studio di Talenti (2018), per esempio, Kuvasz e Komondor formano un gruppo ungherese a parte. Il testo più antico è di Varrone, che li vuole di preferenza bianchi; un secolo dopo Columella ripete il consiglio. Sono prove dell'Italia romana, non dei Pirenei, dei Carpazi o dell'Anatolia. Fra Columella e Crescenzi (1305) abbiamo solo la legge degli Alamanni, che parla di un cane che difende le pecore dal lupo. Testimonianza più antica: fra 37 a.C. e 36 a.C., gli anni in cui si colloca il testo più antico che usiamo (Varrone).",
+   "fonti": [
+    "varrone-37-ac",
+    "leggi-germaniche-vii"
+   ],
+   "unisce": [
+    "white-guardians"
+   ],
+   "certezza_unione": "probabile",
+   "epoca_etichetta": "37 a.C. (Varrone) - XX sec."
+  },
+  "ent-braccoidi-continentali-ferma": {
+   "nota": "Nell'Ottocento quasi tutti i bracchi continentali (specialmente tedeschi e francesi) furono incrociati col Pointer e i Setter britannici per alleggerire la cerca. Alberto Magno racconta come si insegna ai cani a trovare le pernici con il fiuto e a fermarsi davanti a loro. Forse li conosceva dall'Italia. Testimonianza più antica: fra 1250 e 1280. Alberto Magno, morto nel 1280, ne scrive verso il 1260.",
+   "fonti": [
+    "alberto-magno-1260"
+   ],
+   "togli_fonti": [
+    "crescenzi-1300"
+   ],
+   "unisce": [
+    "bird-dogs"
+   ],
+   "certezza_unione": "certa",
+   "epoca_etichetta": "1260 circa (Alberto Magno) - XVIII sec."
+  },
+  "ghost-cane-palude-romagnolo": {
+   "nota": "Predecessore regionale diretto del Lagotto Romagnolo; durante la riconversione otto-novecentesca non si possono escludere sporadici incroci rurali con spinoni/barboni/bracchi prima della chiusura del recupero anni '70. È un caso particolare di «Cani d'acqua a pelo riccio»: è il ceppo romagnolo. Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "fonti": [
+    "seppala-2011"
+   ],
+   "collegata_a": {
+    "id": "ent-cani-acqua-ricci-europei",
+    "tipo": "caso-particolare"
+   },
+   "togli_fonti": [
+    "morsiani-lagotto-1996"
+   ]
+  },
+  "ghost-greater-newfoundland-pezzato": {
+   "nota": "Popolazione storica pre-biforcazione ricostruita su dati d'archivio coevi (Times Digital Archive 1785-1890). Testimonianza più antica: 1766. L'anno viene dallo studio d'archivio citato fra le fonti.",
+   "fonti": []
+  },
+  "ghost-leithund-tedesco": {
+   "nota": "Nel caso del Weimaraner, la genetica moderna (clade pointer-setter in Parker 2017) mostra forte affinità coi bracchi continentali oltre al retaggio del Leithund. Il nome e il lavoro sono gli stessi della legge; che la popolazione sia la stessa non è provato. È un caso particolare di «Segugi da muta europei»: è un segugio, ma lavorava al guinzaglio e non in muta. Testimonianza più antica: fra 740 d.C. e 760 d.C. La legge dei Bavari, del 748 circa, nomina già il «leitihunt».",
+   "fonti": [
+    "lex-baiuvariorum-748"
+   ],
+   "collegata_a": {
+    "id": "ent-segugi-muta-europei",
+    "tipo": "caso-particolare"
+   },
+   "epoca_etichetta": "748 circa (legge dei Bavari) - inizio XIX sec."
+  },
+  "ent-stallpinscher-rattieri-mitteleuropei": {
+   "nota": "Il Dobermann (anni 1890) e lo Schnauzer Gigante/Russo Nero includono incroci massicci con Rottweiler, Pastori, Alani e Greyhound/Airedale. Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "fonti": []
+  },
+  "ent-setting-spaniel-pointer-britannici": {
+   "nota": "Dal 1859 forte divergenza tra ceppi da Field Trial e ceppi da esposizione. Testimonianza più antica: fra 1570 e 1576, gli anni in cui si colloca il testo più antico che usiamo (John Caius).",
+   "fonti": []
+  },
+  "ent-pastori-carpatico-pannonici": {
+   "nota": "La tradizione dell'arrivo immutato con le tribù magiare nel IX secolo non è dimostrata da aDNA. Inizio indicativo: fra 1600 e 1699. Non abbiamo un documento con un anno preciso.",
+   "fonti": []
+  },
+  "ent-terrier-fattoria-americani": {
+   "nota": "Da questo pool aperto sono stati ritagliati Toy Fox Terrier, Teddy Roosevelt Terrier e, per singola mutazione nel 1972, l'American Hairless Terrier. Inizio indicativo: fra 1800 e 1899. Non abbiamo un documento con un anno preciso.",
+   "fonti": []
+  },
+  "ghost-talbot-chien-blanc": {
+   "nota": "Stirpe venatoria di corte ben descritta nei trattati, ma il contributo genetico preciso alle singole razze moderne è mediato dalle ricostruzioni ottocentesche. È un caso particolare di «Segugi da muta europei»: sono le mute reali bianche. Testimonianza più antica: fra 1400 e 1561. Il primo testo letto è quello di du Fouilloux, del 1561.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-segugi-muta-europei",
+    "tipo": "caso-particolare"
+   },
+   "epoca_etichetta": "1561 (du Fouilloux) - XVIII sec."
+  },
+  "ghost-chien-gris-saint-louis": {
+   "nota": "La tradizione che Luigi IX li avesse portati dalla Tartaria durante la Crociata è un racconto eziologico rinascimentale non verificabile. È un caso particolare di «Segugi da muta europei»: sono le mute reali grigie. Testimonianza più antica: fra 1201 e 1561. Il primo testo letto è quello di du Fouilloux, del 1561, che li dice usati anticamente dai re di Francia.",
+   "fonti": [],
+   "collegata_a": {
+    "id": "ent-segugi-muta-europei",
+    "tipo": "caso-particolare"
+   },
+   "epoca_etichetta": "1561 (du Fouilloux) - XVII sec."
+  },
+  "ent-cani-austronesiani-polinesiani": {
+   "nota": "Nei cani liberi di oggi l'introgressione europea è forte: il legame è indicativo. Inizio indicativo: fra 2000 a.C. e 1000 a.C. Conosciamo solo l'epoca, non un anno.",
+   "fonti": []
+  }
+ },
+ "antiche": {
+  "eastern-sighthounds": {
+   "nome": "Levrieri dell'antica Siria e dell'Egitto",
+   "nome_en": "Sighthounds of ancient Syria and Egypt",
+   "periodo": {
+    "da": -2000,
+    "a": -1800,
+    "inizio_incerto": false
+   },
+   "area": "Siria ed Egitto",
+   "funzione": "Cani snelli che inseguivano la preda a vista.",
+   "nota": "Li mostrano uno scheletro di Tell Brak, in Siria, e le tombe egizie: le due testimonianze sono citate da Wikipedia, non abbiamo letto gli originali. In Egitto cani da caccia snelli ci sono già verso il 3000 a.C., ma con orecchie dritte e coda arricciata: un tipo diverso. È un precedente possibile, non provato, di «Levrieri del deserto e della steppa»: fra le due testimonianze passano circa 2.500 anni senza prove. Inizio indicativo: fra 2000 a.C. e 1800 a.C. Conosciamo solo l'epoca, non un anno.",
+   "razze": [
+    "saluki",
+    "sloughi",
+    "afghan",
+    "tazi"
+   ],
+   "fonti": [
+    "saluki-wikipedia"
+   ],
+   "collegata_a": {
+    "id": "ent-levrieri-beduini-steppa",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "vertragus": {
+   "nome": "Vertragus, levriero dei Celti",
+   "nome_en": "Vertragus, the Celtic greyhound",
+   "periodo": {
+    "da": 150,
+    "a": 150,
+    "inizio_incerto": false
+   },
+   "area": "Europa celtica",
+   "funzione": "Cane velocissimo che inseguiva la lepre a vista.",
+   "nota": "Lo descrive Arriano. Il DNA riconosce i precursori dei levrieri europei solo da circa 1.000 anni fa. L'Irish Wolfhound di oggi è stato ricostruito nell'Ottocento. È un precedente possibile, non provato, di «Levrieri europei»: c'è una sola descrizione, poi circa 850 anni senza prove. Testimonianza più antica: fra 130 d.C. e 170 d.C. Arriano scrive verso il 150.",
+   "razze": [
+    "greyhound",
+    "galgo",
+    "deerhound",
+    "wolfhound"
+   ],
+   "fonti": [
+    "arriano-ii-dc",
+    "botigue-2026"
+   ],
+   "collegata_a": {
+    "id": "ent-levrieri-europei-medievali-moderni",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "celtic-hounds": {
+   "nome": "Segusi, segugi dei Celti",
+   "nome_en": "Segusians, Celtic scent hounds",
+   "periodo": {
+    "da": 150,
+    "a": 150,
+    "inizio_incerto": false
+   },
+   "area": "Europa celtica",
+   "funzione": "Cani che seguivano la traccia con il naso, bravi ma lenti.",
+   "nota": "Arriano li chiama «segusi», dal nome di un popolo celtico. La parola è rimasta nell'italiano «segugio». È un precedente possibile, non provato, di «Segugi da muta europei»: c'è una sola descrizione, poi oltre 1.200 anni senza prove. Testimonianza più antica: fra 130 d.C. e 170 d.C. Arriano scrive verso il 150.",
+   "razze": [
+    "segugio-raso",
+    "segugio-forte",
+    "swiss-hound",
+    "bruno-jura",
+    "grand-bleu"
+   ],
+   "fonti": [
+    "arriano-ii-dc"
+   ],
+   "collegata_a": {
+    "id": "ent-segugi-muta-europei",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "roman-molosser": {
+   "nome": "Cane da guardia delle fattorie romane",
+   "nome_en": "Roman farm guard dog",
+   "periodo": {
+    "da": 60,
+    "a": 65,
+    "inizio_incerto": false
+   },
+   "area": "Italia romana",
+   "funzione": "Cane di grande mole, dal latrato forte, che spaventava il ladro.",
+   "nota": "Lo descrive Columella. Nello stesso capitolo lo distingue dal cane bianco delle greggi. È un precedente possibile, non provato, di «Molossi da guardia e da presa»: Columella descrive un cane da guardia, non da presa, e poi mancano prove per circa 1.300 anni. Testimonianza più antica: fra 60 d.C. e 65 d.C., gli anni in cui si colloca il testo più antico che usiamo (Columella).",
+   "razze": [
+    "neapolitan",
+    "cane-corso"
+   ],
+   "fonti": [
+    "columella-i-dc"
+   ],
+   "collegata_a": {
+    "id": "ent-molossi-guardia-presa-europei",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "earth-dogs": {
+   "nome": "Bibarhunt, il cane che caccia sotto terra",
+   "nome_en": "Bibarhunt, the dog that hunts underground",
+   "periodo": {
+    "da": 748,
+    "a": 748,
+    "inizio_incerto": false
+   },
+   "area": "Baviera",
+   "funzione": "Cane che cacciava sotto terra.",
+   "nota": "Lo protegge la legge dei Bavari. Il nome vuol dire «cane da castori». Il primo cane vicino al Bassotto per il DNA è tedesco e del XVI o XVII secolo. È un precedente possibile, non provato, di «Bassetti e cani da tana»: la legge non parla di zampe corte, e poi mancano prove per circa 800 anni. Testimonianza più antica: fra 740 d.C. e 760 d.C. La legge dei Bavari è del 748 circa.",
+   "razze": [
+    "dachshund"
+   ],
+   "fonti": [
+    "lex-baiuvariorum-748",
+    "botigue-2026"
+   ],
+   "collegata_a": {
+    "id": "ent-bassetti-teckel-condrodisplasici",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "melitaean-lapdogs": {
+   "nome": "Cagnolini di Melita",
+   "nome_en": "Melitaean lapdogs",
+   "periodo": {
+    "da": -500,
+    "a": 100,
+    "inizio_incerto": false
+   },
+   "area": "Grecia e Roma",
+   "funzione": "Piccoli cani da compagnia.",
+   "nota": "Un cane «di Melita» era dipinto su un'anfora greca, oggi perduta. Verso l'84 d.C. Marziale dedica un epigramma a una cagnolina. Il Maltese di oggi non ha un legame documentato con quei cani. È un precedente possibile, non provato, di «Piccoli cani bianchi da compagnia»: mancano prove per circa 1.400 anni. Testimonianza più antica: fra 525 a.C. e 475 a.C. L'anfora che li mostrava, oggi perduta, era del 500 a.C. circa.",
+   "razze": [
+    "maltese",
+    "bolognese",
+    "bichon-frise"
+   ],
+   "fonti": [
+    "maltese-wikipedia"
+   ],
+   "collegata_a": {
+    "id": "ent-bichon-barbichon-rinascimentali",
+    "tipo": "precedente-possibile"
+   }
+  },
+  "mesopotamian-shepherds": {
+   "nome": "Cani dei pastori mesopotamici",
+   "nome_en": "Mesopotamian shepherds' dogs",
+   "periodo": {
+    "da": -1900,
+    "a": -1600,
+    "inizio_incerto": false
+   },
+   "area": "Mesopotamia",
+   "funzione": "Cane del pastore: non sappiamo se guidava o difendeva il gregge.",
+   "nota": "Nel poema sumero «Il sogno di Dumuzi» il pastore ha un cane nero, «il tuo cane da pastore». È un precedente possibile, non provato, di «Guardiani delle greggi»: il testo non dice se il cane guidava o difendeva il gregge, e poi mancano prove per circa 1.600 anni: è il legame più debole di tutti. Testimonianza più antica: fra 1900 a.C. e 1600 a.C. Sono gli anni delle tavolette con il poema.",
+   "razze": [
+    "kangal",
+    "anatolian",
+    "akbash",
+    "kars"
+   ],
+   "fonti": [
+    "sogno-di-dumuzi"
+   ],
+   "collegata_a": {
+    "id": "ent-guardiani-transumanza-eurasiatica",
+    "tipo": "precedente-possibile"
+   }
+  }
+ },
+ "singoli": {
+  "cane-zhokhov": {
+   "collegata_a": {
+    "id": "ent-continuum-artico-slitta",
+    "tipo": "caso-particolare"
+   },
+   "it": "È il singolo cane trovato, non la popolazione."
+  }
+ },
+ "testi": {
+  "leonberger": {
+   "it": {
+    "formed": "Razza creata intorno al 1846",
+    "ageKnown": "Il 1846 è l'anno indicato di solito, ma nelle fonti d'epoca lette non c'è. Nel 1876 la razza era già nota nelle esposizioni tedesche. L'età conta dal 1846, non dagli antenati, che sono più vecchi."
+   },
+   "en": {
+    "formed": "Breed created around 1846",
+    "ageKnown": "1846 is the year usually given, but the period sources we read do not state it. By 1876 the breed was already known at German shows. Its age is counted from 1846, not from its ancestors, which are older."
+   }
+  },
+  "pudelpointer": {
+   "it": {
+    "formed": "Razza creata intorno al 1881",
+    "about": "Cane da caccia tedesco nato da un incrocio voluto tra Barbone e Pointer.",
+    "ageKnown": "Il 1881 è l'anno indicato di solito. Strebel, nel 1904, racconta l'incrocio ma non dà l'anno. L'età conta dal 1881, non dagli antenati, che sono più vecchi."
+   },
+   "en": {
+    "formed": "Breed created around 1881",
+    "about": "A German hunting dog born from a planned cross between Poodle and Pointer.",
+    "ageKnown": "1881 is the year usually given. Strebel, in 1904, describes the cross but gives no year. Its age is counted from 1881, not from its ancestors, which are older."
+   }
+  },
+  "altdeutsche-hutehunde": {
+   "it": {
+    "formed": "Tipo tradizionale",
+    "about": "È un gruppo di cani da pastore tedeschi scelti per il lavoro con il gregge e non per l'aspetto, quindi non una razza sola. L'associazione che li registra è del 1989, ma i cani sono più vecchi: da alcuni di loro nacque il Pastore tedesco. Un testo del 1465 nominerebbe un cane dei bovari, ma non abbiamo trovato l'originale."
+   },
+   "en": {
+    "formed": "Traditional type",
+    "about": "It is a group of German herding dogs chosen for work with the flock, not for looks, so it is not a single breed. The association that registers them dates from 1989, but the dogs are older: the German Shepherd came from some of them. A text of 1465 is said to name a cowherds' dog, but we have not found the original."
+   }
+  },
+  "saint-bernard": {
+   "it": {
+    "ageGuess": "Tra quei cani e quelli di oggi una continuità è possibile, ma non dimostrata: un autore del 1840 racconta che i vecchi cani furono quasi distrutti da una malattia prima del 1820."
+   },
+   "en": {
+    "ageGuess": "Continuity between those dogs and today's is possible but not proven: an author of 1840 reports that the old dogs were nearly destroyed by a disease before 1820."
+   }
+  },
+  "lupo-italiano": {
+   "it": {
+    "ageKnown": "La fonte letta parla della metà degli anni Sessanta, senza un anno preciso: qui si usa il 1965. L'età conta da qui, non dagli antenati, che sono più vecchi."
+   },
+   "en": {
+    "ageKnown": "The source we read speaks of the mid-1960s, without an exact year: here we use 1965. The age counts from here, not from its ancestors, which are older."
+   }
+  },
+  "bulldog": {
+   "it": {
+    "ageKnown": "Una lettera inglese chiede due bulldog per i combattimenti con i tori. Strebel la data al 1630, altri al 1631 o al 1632: qui si usa il 1631."
+   },
+   "en": {
+    "ageKnown": "An English letter asks for two bulldogs for bull-baiting. Strebel dates it to 1630, others to 1631 or 1632: here we use 1631."
+   }
+  }
+ },
+ "classificazione": {
+  "altdeutsche-hutehunde": {
+   "categoria": "razza-moderna",
+   "status_cinofilo": "landrace",
+   "fonti": [
+    "altdeutsche-wikipedia"
+   ],
+   "togli_fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "fonte_testo": {
+    "label": "Altdeutsche Hütehunde (Wikipedia in tedesco)",
+    "url": "https://de.wikipedia.org/wiki/Altdeutsche_H%C3%BCtehunde"
+   }
+  }
+ },
+ "legami": [
+  {
+   "id": "rel-storia-01",
+   "source_id": "gsd",
+   "source_kind": "taxon",
+   "target_id": "chinook",
+   "target_kind": "taxon",
+   "nature": "genetica",
+   "certainty": "apparente-probabile",
+   "period_label": "dopo il 1917",
+   "note": "Parker e colleghi (2017) trovano nel DNA una mescolanza recente fra le due razze e la collocano verso il 1929, in accordo con la storia scritta, che la pone dopo il 1917. Trovano anche un apporto del Collie, prima sconosciuto. È uno studio su molte razze insieme, per questo il legame resta probabile.",
+   "fonti": [
+    "parker-2017"
+   ]
+  }
+ ],
+ "fonti_legami": {
+  "nota": "Fonti tolte dai legami perché nessuno le ha lette, e fonti lette messe al loro posto.",
+  "togliere": [
+   "heim-1914",
+   "nippo-1928",
+   "morsiani-lagotto-1996"
+  ],
+  "aggiungere": {
+   "rel-0047": [
+    "stephanitz-1923"
+   ],
+   "rel-0167": [
+    "stephanitz-1923",
+    "altdeutsche-wikipedia"
+   ],
+   "rel-0150": [
+    "seppala-2011"
+   ]
+  },
+  "eliminate": [
+   "morsiani-lagotto-1996"
+  ]
+ },
+ "celle": [
+  {
+   "razza": "bernese",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923) dice dei quattro bovari svizzeri che servono con le mandrie, e cita Heim: conducono il bestiame per istinto."
+  },
+  {
+   "razza": "greater-swiss",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923) dice dei quattro bovari svizzeri che servono con le mandrie, e cita Heim: conducono il bestiame per istinto."
+  },
+  {
+   "razza": "appenzeller",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923) dice dei quattro bovari svizzeri che servono con le mandrie, e cita Heim: conducono il bestiame per istinto."
+  },
+  {
+   "razza": "entlebucher",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923) dice dei quattro bovari svizzeri che servono con le mandrie, e cita Heim: conducono il bestiame per istinto."
+  },
+  {
+   "razza": "rottweiler",
+   "funzione": "cond-bovini-droving",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923): i cani di Rottweil accompagnavano i macellai del Württemberg in Tirolo a prendere il bestiame."
+  },
+  {
+   "razza": "greater-swiss",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "livello": "documentato-storicamente",
+   "fonti": [
+    "hoerter-heim"
+   ],
+   "nota": "Nel marzo 1913 a Langenthal si tennero prove di traino per il Grande Bovaro Svizzero, con Heim fra i giudici."
+  },
+  {
+   "razza": "bernese",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo dice lo standard di razza. Non abbiamo letto una fonte dell'epoca che lo confermi."
+  },
+  {
+   "razza": "rottweiler",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo dice lo standard di razza. Non abbiamo letto una fonte dell'epoca che lo confermi."
+  },
+  {
+   "razza": "appenzeller",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "heim-1914"
+   ],
+   "nota": "Non confermato: era attribuito al libretto di Heim (1914), che non abbiamo letto. Nessuna delle fonti lette parla del traino per questa razza."
+  },
+  {
+   "razza": "entlebucher",
+   "funzione": "trazione-carretto-soma",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "heim-1914"
+   ],
+   "nota": "Non confermato: era attribuito al libretto di Heim (1914), che non abbiamo letto. Nessuna delle fonti lette parla del traino per questa razza."
+  },
+  {
+   "razza": "akita",
+   "funzione": "caccia-presa-grossa",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza parla di cani Matagi di taglia media usati per l'orso. Non abbiamo letto una fonte dell'epoca."
+  },
+  {
+   "razza": "akita",
+   "funzione": "combattimento-arena-baiting",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza parla di combattimenti dal Seicento e di incroci con Tosa e Mastiff dal 1868. Non abbiamo letto una fonte dell'epoca."
+  },
+  {
+   "razza": "akita",
+   "funzione": "combattimento-arena-baiting",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Secondo lo standard di razza i combattimenti furono vietati nel 1908."
+  },
+  {
+   "razza": "shiba",
+   "funzione": "caccia-cerca-scovo",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza lo descrive come cane da caccia per piccoli animali e uccelli, nelle montagne verso il Mar del Giappone."
+  },
+  {
+   "razza": "shiba",
+   "funzione": "caccia-presa-grossa",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "itagaki-1953"
+   ],
+   "nota": "Non confermato: Itagaki (1953) parla di cani giapponesi da caccia nelle montagne, ma non dice quale selvaggina."
+  },
+  {
+   "razza": "lagotto",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "seppala-2011"
+   ],
+   "nota": "Uno studio del 2011 lo descrive come antico cane da acqua, un tipo usato per riportare la selvaggina caduta in acqua."
+  },
+  {
+   "razza": "lagotto",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Oggi è selezionato per la ricerca del tartufo, non per la caccia in acqua."
+  },
+  {
+   "razza": "lagotto",
+   "funzione": "rilevamento-tartufi",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "seppala-2011"
+   ],
+   "nota": "Uno studio del 2011 dice che in Italia fu selezionato per cercare il tartufo, ma non da quando."
+  },
+  {
+   "razza": "canaan",
+   "funzione": "allarme-deterrenza-acustica",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "menzel-1960"
+   ],
+   "nota": "Sentinella degli accampamenti beduini, secondo il libro di Menzel (1960), che non abbiamo potuto leggere."
+  },
+  {
+   "razza": "canaan",
+   "funzione": "difesa-personale-polizia-militare",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "menzel-1960"
+   ],
+   "nota": "Addestramento per guardia, mine e messaggi attribuito a R. Menzel: il libro del 1960 non è stato letto."
+  },
+  {
+   "razza": "altdeutsche-hutehunde",
+   "funzione": "cond-ovini-caprini",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "altdeutsche-wikipedia",
+    "stephanitz-1923"
+   ],
+   "nota": "Cani dei pastori tedeschi, usati per condurre e sorvegliare il gregge."
+  },
+  {
+   "razza": "altdeutsche-hutehunde",
+   "funzione": "allarme-deterrenza-acustica",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "stephanitz-1923"
+   ],
+   "nota": "Stephanitz (1923) scrive che i cani da pastore erano anche i guardiani leggeri della fattoria."
+  },
+  {
+   "razza": "xolo",
+   "funzione": "rituale-funerario-alimentare",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "sahagun-1577"
+   ],
+   "nota": "Sahagún racconta il cane ucciso e bruciato con il morto (libro III) e i cani venduti e mangiati (libro IV), e descrive lo xoloitzcuintle senza pelo (libro XI). Lo Xoloitzcuintle di oggi ha soprattutto antenati europei."
+  },
+  {
+   "razza": "xolo",
+   "funzione": "allarme-deterrenza-acustica",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo dice lo standard di razza. Non abbiamo letto una fonte dell'epoca che lo confermi."
+  },
+  {
+   "razza": "wolfhound",
+   "funzione": "caccia-vista-coursing",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "bewick-1790",
+    "buffon-1755"
+   ],
+   "nota": "Bewick (1790) dice che in Irlanda servì a liberare il paese dai lupi. Buffon (1755) mette il cane d'Irlanda fra quelli che cacciano più a vista che a fiuto."
+  },
+  {
+   "razza": "elkhound",
+   "funzione": "caccia-albero-latrato",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "strebel-1904"
+   ],
+   "nota": "Strebel (1904): segue la traccia dell'alce, e usato con l'orso lo scova, lo tiene a bada abbaiando e lo ferma."
+  },
+  {
+   "razza": "dachshund",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "strebel-1904",
+    "leighton-1910"
+   ],
+   "nota": "Strebel (1904) dice che segue con passione la traccia di cervi e caprioli. Leighton (1910) aggiunge che il suo vero lavoro è il tasso in tana."
+  },
+  {
+   "razza": "poodle",
+   "funzione": "rilevamento-tartufi",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "shaw-1881"
+   ],
+   "nota": "Shaw (1881) parla del tartufo solo per un barbone di taglia piccola."
+  },
+  {
+   "razza": "poodle-small",
+   "funzione": "rilevamento-tartufi",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "shaw-1881"
+   ],
+   "nota": "Shaw (1881): il cane da tartufi non è altro che un barbone di taglia piccola."
+  },
+  {
+   "razza": "poodle-small",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "leighton-1910"
+   ],
+   "nota": "Leighton (1910) dice che un tempo il barbone era addestrato a riportare gli uccelli acquatici. Parla del barbone in genere, non della taglia piccola."
+  },
+  {
+   "razza": "poodle-small",
+   "funzione": "spettacolo-circo",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "strebel-1904",
+    "leighton-1910"
+   ],
+   "nota": "Strebel (1904): il barbone accompagnava giocolieri e gente di viaggio. Parla del barbone in genere, non della taglia piccola."
+  },
+  {
+   "razza": "great-dane",
+   "funzione": "guardia-proprieta-insediamenti",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387"
+   ],
+   "nota": "Gaston Phébus dice che gli alani dei macellai guardano la casa del padrone. Sono cani medievali, non l'Alano di oggi."
+  },
+  {
+   "razza": "great-dane",
+   "funzione": "caccia-presa-grossa",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387"
+   ],
+   "nota": "Gaston Phébus dice che gli alani servono per orsi e cinghiali, perché tengono forte la presa. Sono cani medievali, non l'Alano di oggi."
+  },
+  {
+   "razza": "maltese",
+   "funzione": "compagnia-cortigiana-storica",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "caius-1570",
+    "buffon-1755"
+   ],
+   "nota": "Caius (1570) dice che questi piccoli cani servivano solo al diletto delle donne. Nel 1755 si legge che le donne li portavano nel manicotto."
+  },
+  {
+   "razza": "lowchen",
+   "funzione": "compagnia-cortigiana-storica",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard lo classifica come cane da compagnia. Nel tomo di Buffon (1755) il cane leone è descritto solo nell'aspetto."
+  },
+  {
+   "razza": "maremma",
+   "funzione": "guard-gregge-antipredatore",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "columella-i-dc",
+    "crescenzi-1300"
+   ],
+   "nota": "Columella (VII, 12) vuole il cane del gregge bianco e capace di respingere i lupi. Crescenzi (IX, 78) gli mette un collare di ferro chiodato. Nessuno dei due nomina questa razza."
+  },
+  {
+   "razza": "maremma",
+   "funzione": "guardia-proprieta-insediamenti",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "columella-i-dc"
+   ],
+   "nota": "Columella (VII, 12) descrive il guardiano della villa, ma come cane diverso da quello del gregge."
+  },
+  {
+   "razza": "segugio-forte",
+   "funzione": "caccia-pista-olfattiva",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "arriano-ii-dc"
+   ],
+   "nota": "Arriano (cap. 3) descrive segugi celtici a pelo ispido che cacciano a fiuto. Non sappiamo se siano antenati di questa razza."
+  },
+  {
+   "razza": "bracco",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "beckmann-1894"
+   ],
+   "nota": "Beckmann (1894) lo considera una delle più antiche razze da ferma, e lo riconosce in un quadro di Antonio Tempesta."
+  },
+  {
+   "razza": "bracco",
+   "funzione": "caccia-riporto-terrestre",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza lo dice ottimo nel riporto. Non abbiamo letto una fonte dell'epoca che lo confermi."
+  },
+  {
+   "razza": "braque-francais",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "beckmann-1894"
+   ],
+   "nota": "Beckmann (1894) lo descrive fra i cani da ferma francesi."
+  },
+  {
+   "razza": "braque-francais",
+   "funzione": "caccia-riporto-terrestre",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "beckmann-1894"
+   ],
+   "nota": "Non confermato: Beckmann (1894) parla della ferma, non del riporto."
+  },
+  {
+   "razza": "epagneul-francais",
+   "funzione": "caccia-ferma",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387",
+    "beckmann-1894"
+   ],
+   "nota": "Gaston Phébus: il cane da uccelli, addestrato a stare a terra, serve a prendere pernici e quaglie con la rete. Beckmann (1894) lo collega all'épagneul da ferma."
+  },
+  {
+   "razza": "epagneul-francais",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387"
+   ],
+   "nota": "Gaston Phébus: il cane da uccelli si può addestrare per il fiume, quando l'uccello si è tuffato."
+  },
+  {
+   "razza": "great-pyrenees",
+   "funzione": "guard-gregge-antipredatore",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387"
+   ],
+   "nota": "Gaston Phébus, conte di Foix: i mastini hanno il compito di guardare il bestiame del padrone. Non nomina questa razza."
+  },
+  {
+   "razza": "great-pyrenees",
+   "funzione": "guardia-proprieta-insediamenti",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "gaston-phebus-1387"
+   ],
+   "nota": "Gaston Phébus, conte di Foix: i mastini guardano anche la casa del padrone. Non nomina questa razza."
+  },
+  {
+   "razza": "peruvian",
+   "funzione": "rituale-funerario-alimentare",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "sahagun-1577"
+   ],
+   "nota": "Non confermato: Sahagún descrive riti e cibo del Messico, non del Perù."
+  },
+  {
+   "razza": "barbet",
+   "funzione": "caccia-riporto-acquatico",
+   "periodo": "storico",
+   "livello": "probabile",
+   "fonti": [
+    "strebel-1904",
+    "buffon-1755"
+   ],
+   "nota": "Strebel (1904) lo dice quasi solo cane da riporto e da acqua. Già Buffon (1755) scrive che va volentieri in acqua."
+  },
+  {
+   "razza": "swedish-lapphund",
+   "funzione": "allarme-deterrenza-acustica",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza lo dice cane da guardia dei Sami nomadi. Non abbiamo letto una fonte dell'epoca che lo confermi."
+  },
+  {
+   "razza": "villaggio-mongolian-bankhar-dog",
+   "funzione": "guard-gregge-antipredatore",
+   "periodo": "storico",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "marco-polo-1298"
+   ],
+   "nota": "Non confermato: Marco Polo (II, 46) parla di grandi cani del Tibet che prendono le bestie selvatiche, non di greggi né di Mongolia."
+  },
+  {
+   "razza": "husky",
+   "funzione": "corse-cinodromo-sport",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza lo dice cane da slitta, ma non parla di gare."
+  },
+  {
+   "razza": "bloodhound",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Lo standard di razza dice che cerca persone scomparse con la polizia."
+  },
+  {
+   "razza": "springer",
+   "funzione": "rilevamento-sostanze-forense",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Non confermato: lo standard di razza non parla di ricerca di droga o esplosivi."
+  },
+  {
+   "razza": "wolfhound",
+   "funzione": "corse-cinodromo-sport",
+   "periodo": "moderno",
+   "livello": "attitudine-dichiarata",
+   "fonti": [
+    "archivi-fci-kc-akc-enci"
+   ],
+   "nota": "Non confermato: lo standard di razza non parla di corse."
+  }
+ ],
+ "testi_antichi": {
+  "nota": "Un testo antico non può parlare di una funzione di oggi: nelle funzioni moderne lascia il posto al registro.",
+  "fonti": [
+   "columella-i-dc",
+   "arriano-ii-dc",
+   "crescenzi-1300",
+   "gaston-phebus-1387",
+   "marco-polo-1298",
+   "sahagun-1577",
+   "buffon-1755"
+  ],
+  "al_posto": "archivi-fci-kc-akc-enci"
+ }
+}

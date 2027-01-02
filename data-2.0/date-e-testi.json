@@ -1,0 +1,764 @@
+{
+ "dove": [
+  {
+   "frase": "Madura Cave",
+   "dove": {
+    "it": "Australia",
+    "en": "Australia"
+   }
+  },
+  {
+   "frase": "tombe Han",
+   "dove": {
+    "it": "Cina",
+    "en": "China"
+   }
+  },
+  {
+   "frase": "haniwa",
+   "dove": {
+    "it": "Giappone",
+    "en": "Japan"
+   }
+  },
+  {
+   "frase": "Marco Polo",
+   "dove": {
+    "it": "Tibet",
+    "en": "Tibet"
+   }
+  },
+  {
+   "frase": "Zhokhov",
+   "dove": {
+    "it": "Siberia artica",
+    "en": "Arctic Siberia"
+   }
+  },
+  {
+   "frase": "Ust'-Poluj",
+   "dove": {
+    "it": "Siberia",
+    "en": "Siberia"
+   }
+  },
+  {
+   "frase": "Olao Magno",
+   "dove": {
+    "it": "Scandinavia",
+    "en": "Scandinavia"
+   }
+  },
+  {
+   "frase": "corte Tang",
+   "dove": {
+    "it": "Cina",
+    "en": "China"
+   }
+  },
+  {
+   "frase": "Nanguanli",
+   "dove": {
+    "it": "Taiwan",
+    "en": "Taiwan"
+   }
+  },
+  {
+   "frase": "Bali",
+   "dove": {
+    "it": "Bali",
+    "en": "Bali"
+   }
+  },
+  {
+   "frase": "imperatori Qing",
+   "dove": {
+    "it": "Cina",
+    "en": "China"
+   }
+  },
+  {
+   "frase": "Khok Phanom Di",
+   "dove": {
+    "it": "Thailandia",
+    "en": "Thailand"
+   }
+  },
+  {
+   "frase": "rilievi Han",
+   "dove": {
+    "it": "Cina",
+    "en": "China"
+   }
+  },
+  {
+   "frase": "Basenji in Egitto",
+   "dove": {
+    "it": "Egitto",
+    "en": "Egypt"
+   }
+  },
+  {
+   "frase": "Shuwaymis",
+   "dove": {
+    "it": "Arabia",
+    "en": "Arabia"
+   }
+  },
+  {
+   "frase": "tombe egizie",
+   "dove": {
+    "it": "Siria ed Egitto",
+    "en": "Syria and Egypt"
+   }
+  },
+  {
+   "frase": "Epiro",
+   "dove": {
+    "it": "Epiro, in Grecia",
+    "en": "Epirus, Greece"
+   }
+  },
+  {
+   "frase": "Spitzhund",
+   "dove": {
+    "it": "Germania",
+    "en": "Germany"
+   }
+  },
+  {
+   "frase": "Carpaccio",
+   "dove": {
+    "it": "Venezia",
+    "en": "Venice"
+   }
+  },
+  {
+   "frase": "Segesta",
+   "dove": {
+    "it": "Sicilia",
+    "en": "Sicily"
+   }
+  },
+  {
+   "frase": "Ribacôa",
+   "dove": {
+    "it": "Portogallo",
+    "en": "Portugal"
+   }
+  },
+  {
+   "frase": "gallesi",
+   "dove": {
+    "it": "Galles",
+    "en": "Wales"
+   }
+  },
+  {
+   "frase": "Jean de Brie",
+   "dove": {
+    "it": "Francia",
+    "en": "France"
+   }
+  },
+  {
+   "frase": "Gaston Phébus",
+   "dove": {
+    "it": "Francia",
+    "en": "France"
+   }
+  },
+  {
+   "frase": "Senofonte",
+   "dove": {
+    "it": "Grecia",
+    "en": "Greece"
+   }
+  },
+  {
+   "frase": "Varrone",
+   "dove": {
+    "it": "Italia",
+    "en": "Italy"
+   }
+  },
+  {
+   "frase": "Columella, I secolo",
+   "dove": {
+    "it": "Italia",
+    "en": "Italy"
+   }
+  },
+  {
+   "frase": "Tschudi",
+   "dove": {
+    "it": "Svizzera",
+    "en": "Switzerland"
+   }
+  },
+  {
+   "frase": "Alamanni",
+   "dove": {
+    "it": "Germania",
+    "en": "Germany"
+   }
+  },
+  {
+   "frase": "Joseph Banks",
+   "dove": {
+    "it": "Terranova",
+    "en": "Newfoundland"
+   }
+  },
+  {
+   "frase": "Claudiano",
+   "dove": {
+    "it": "Britannia",
+    "en": "Britain"
+   }
+  },
+  {
+   "frase": "Prestwich",
+   "dove": {
+    "it": "Inghilterra",
+    "en": "England"
+   }
+  },
+  {
+   "frase": "Veli Lošinj",
+   "dove": {
+    "it": "Croazia",
+    "en": "Croatia"
+   }
+  },
+  {
+   "frase": "Master of Game",
+   "dove": {
+    "it": "Inghilterra",
+    "en": "England"
+   }
+  },
+  {
+   "frase": "Götz",
+   "dove": {
+    "it": "Germania",
+    "en": "Germany"
+   }
+  },
+  {
+   "frase": "Robert Bruce",
+   "dove": {
+    "it": "Scozia",
+    "en": "Scotland"
+   }
+  },
+  {
+   "frase": "lontra del re",
+   "dove": {
+    "it": "Inghilterra",
+    "en": "England"
+   }
+  },
+  {
+   "frase": "agasseo",
+   "dove": {
+    "it": "Britannia",
+    "en": "Britain"
+   }
+  },
+  {
+   "frase": "monastero tedesco",
+   "dove": {
+    "it": "Germania",
+    "en": "Germany"
+   }
+  },
+  {
+   "frase": "John Lawson",
+   "dove": {
+    "it": "Carolina, Stati Uniti",
+    "en": "Carolina, United States"
+   }
+  },
+  {
+   "frase": "Jacques du Fouilloux",
+   "dove": {
+    "it": "Francia",
+    "en": "France"
+   }
+  },
+  {
+   "frase": "Bavari",
+   "dove": {
+    "it": "Baviera",
+    "en": "Bavaria"
+   }
+  },
+  {
+   "frase": "Herberstein",
+   "dove": {
+    "it": "Russia",
+    "en": "Russia"
+   }
+  },
+  {
+   "frase": "Mantegna",
+   "dove": {
+    "it": "Italia",
+    "en": "Italy"
+   }
+  },
+  {
+   "frase": "Colima",
+   "dove": {
+    "it": "Messico",
+    "en": "Mexico"
+   }
+  },
+  {
+   "frase": "Hernán Cortés",
+   "dove": {
+    "it": "Messico",
+    "en": "Mexico"
+   }
+  },
+  {
+   "frase": "anfora greca",
+   "dove": {
+    "it": "Grecia",
+    "en": "Greece"
+   }
+  },
+  {
+   "frase": "Tiziano",
+   "dove": {
+    "it": "Venezia",
+    "en": "Venice"
+   }
+  },
+  {
+   "frase": "costa del Perù",
+   "dove": {
+    "it": "Perù",
+    "en": "Peru"
+   }
+  },
+  {
+   "frase": "Merimde",
+   "dove": {
+    "it": "Egitto",
+    "en": "Egypt"
+   }
+  },
+  {
+   "frase": "Oceania",
+   "dove": {
+    "it": "Oceania",
+    "en": "Oceania"
+   }
+  },
+  {
+   "frase": "Arriano",
+   "dove": {
+    "it": "terre dei Celti, Europa occidentale",
+    "en": "Celtic lands, western Europe"
+   }
+  },
+  {
+   "frase": "ospizio",
+   "dove": {
+    "it": "Gran San Bernardo, Alpi",
+    "en": "Great St Bernard, Alps"
+   }
+  },
+  {
+   "frase": "small bull-terrier",
+   "dove": {
+    "it": "Inghilterra",
+    "en": "England"
+   }
+  },
+  {
+   "frase": "portati in Svezia",
+   "dove": {
+    "it": "Svezia",
+    "en": "Sweden"
+   }
+  },
+  {
+   "frase": "Alberto Magno",
+   "dove": {
+    "it": "Germania",
+    "en": "Germany"
+   }
+  },
+  {
+   "frase": "Tarso",
+   "dove": {
+    "it": "Turchia",
+    "en": "Turkey"
+   }
+  },
+  {
+   "frase": "Acadia",
+   "dove": {
+    "it": "Acadia, oggi in Canada",
+    "en": "Acadia, now in Canada"
+   }
+  },
+  {
+   "frase": "John Caius",
+   "dove": {
+    "it": "Inghilterra",
+    "en": "England"
+   }
+  },
+  {
+   "frase": "Marziale",
+   "dove": {
+    "it": "Roma",
+    "en": "Rome"
+   }
+  },
+  {
+   "frase": "van Eyck",
+   "dove": {
+    "it": "Fiandre",
+    "en": "Flanders"
+   }
+  },
+  {
+   "frase": "Dopo il 1492",
+   "dove": {
+    "it": "Americhe",
+    "en": "the Americas"
+   }
+  }
+ ],
+ "creazione": {
+  "regola": {
+   "it": "intorno al {anno}, indicativo",
+   "en": "about {anno}, indicative"
+  },
+  "voci": {
+   "aussie": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   },
+   "bullmastiff": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   },
+   "brazilian-terrier": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   },
+   "drahthaar": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   },
+   "pont-audemer": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   },
+   "american-water": {
+    "it": "nell'Ottocento, anno non noto",
+    "en": "19th century, exact year unknown"
+   }
+  }
+ },
+ "selvatici": {
+  "nota": {
+   "it": "Animale selvatico: vive di caccia e non ha un lavoro con le persone. Lo studio citato lo tratta come specie selvatica.",
+   "en": "Wild animal: it lives by hunting and has no job with people. The study cited treats it as a wild species."
+  },
+  "regolare": "bergstrom-2022",
+  "eccezioni": {
+   "lupo-orientale": "rutledge-2015",
+   "sciacallo-dorato": "koepfli-2015"
+  }
+ },
+ "periodo_riempitivo": "Fine XIX - inizio XX sec.",
+ "testi": {
+  "villaggio-afghanistan": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi vicino alle persone, in Afghanistan. Non abbiamo trovato documenti sulla loro storia prima del Novecento.",
+    "en": "Dogs that live free near people in Afghanistan. We found no documents on their history before the 20th century."
+   }
+  },
+  "villaggio-alaska": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani dei villaggi rurali dell'Alaska. Discendono in parte dai cani da slitta artici e in parte da cani portati da europei e americani fra Ottocento e Novecento.",
+    "en": "Dogs of rural villages in Alaska. They descend partly from Arctic sled dogs and partly from dogs brought by Europeans and Americans in the 19th and 20th centuries."
+   }
+  },
+  "villaggio-azerbaijan": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Azerbaigian, nella stessa regione dei grandi cani da gregge del Caucaso. Non hanno un registro di razza.",
+    "en": "Dogs that live free in Azerbaijan, in the same region as the large livestock dogs of the Caucasus. They have no breed register."
+   }
+  },
+  "villaggio-belize": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nei villaggi del Belize. Discendono quasi del tutto da cani arrivati dall'Europa dopo il 1492.",
+    "en": "Dogs that live free in the villages of Belize. They descend almost entirely from dogs that came from Europe after 1492."
+   }
+  },
+  "villaggio-bulgaria": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle campagne della Bulgaria. Nel DNA sono molto vari fra loro.",
+    "en": "Dogs that live free in the Bulgarian countryside. Their DNA varies a lot from dog to dog."
+   }
+  },
+  "villaggio-cambodia": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi vicino alle persone, in Cambogia. Nel Sud-Est asiatico i cani sono fra i più vari del mondo nel DNA.",
+    "en": "Dogs that live free near people in Cambodia. Dogs in Southeast Asia are among the most diverse in the world in their DNA."
+   }
+  },
+  "villaggio-china": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle campagne della Cina, chiamati anche Tugou. Nel DNA sono vicini a Chow Chow e Shar Pei.",
+    "en": "Dogs that live free in the Chinese countryside, also called Tugou. In their DNA they are close to the Chow Chow and the Shar Pei."
+   }
+  },
+  "villaggio-congo": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nei villaggi dell'Africa centrale. Dalla stessa regione vennero, negli anni Trenta, i primi Basenji allevati in Occidente.",
+    "en": "Dogs that live free in the villages of Central Africa. The first Basenjis bred in the West came from the same region in the 1930s."
+   }
+  },
+  "villaggio-costa-rica": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Costa Rica. Discendono soprattutto da cani arrivati dall'Europa dopo il 1492.",
+    "en": "Dogs that live free in Costa Rica. They descend mostly from dogs that came from Europe after 1492."
+   }
+  },
+  "villaggio-cuba": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi a Cuba. Discendono da cani portati dall'Europa a partire dal Cinquecento.",
+    "en": "Dogs that live free in Cuba. They descend from dogs brought from Europe from the 16th century on."
+   }
+  },
+  "villaggio-fiji": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle isole Figi. I primi arrivarono con i navigatori del Pacifico; dal Settecento si sono molto mescolati con cani europei.",
+    "en": "Dogs that live free in the Fiji islands. The first came with Pacific seafarers; since the 18th century they have mixed heavily with European dogs."
+   }
+  },
+  "villaggio-french-polynesia": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nella Polinesia Francese. I cani polinesiani di un tempo vivevano con le persone, avevano un posto nei riti e venivano anche mangiati. Nell'Ottocento si mescolarono molto con cani europei.",
+    "en": "Dogs that live free in French Polynesia. The Polynesian dogs of the past lived with people, had a place in rituals and were also eaten. In the 19th century they mixed heavily with European dogs."
+   }
+  },
+  "villaggio-iran": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Iran.",
+    "en": "Dogs that live free in Iran."
+   }
+  },
+  "villaggio-kenya": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nei villaggi del Kenya. Nel DNA sono molto vari fra loro.",
+    "en": "Dogs that live free in the villages of Kenya. Their DNA varies a lot from dog to dog."
+   }
+  },
+  "villaggio-liberia": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi vicino alle persone, in Liberia, nell'Africa occidentale.",
+    "en": "Dogs that live free near people in Liberia, West Africa."
+   }
+  },
+  "villaggio-mexico": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Messico. Vivono dove un tempo c'erano gli antichi cani messicani, ma discendono quasi del tutto da cani europei.",
+    "en": "Dogs that live free in Mexico. They live where the ancient Mexican dogs once did, but they descend almost entirely from European dogs."
+   }
+  },
+  "villaggio-mongolian-bankhar-dog": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cane da guardia dei pastori nomadi della Mongolia: protegge greggi e tende da lupi e leopardi delle nevi. Diminuì molto in epoca sovietica e oggi si cerca di recuperarlo. Lo studio sul DNA lo mette fra i cani di villaggio, ma è un cane da lavoro.",
+    "en": "Guard dog of Mongolia's nomadic herders: it protects flocks and tents from wolves and snow leopards. Its numbers fell sharply in the Soviet era, and today people are trying to bring it back. The DNA study lists it with village dogs, but it is a working dog."
+   }
+  },
+  "villaggio-myanmar": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle campagne del Myanmar.",
+    "en": "Dogs that live free in the countryside of Myanmar."
+   }
+  },
+  "villaggio-nepal": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Nepal, fra i grandi cani da guardia dell'Himalaya e i cani di villaggio dell'India.",
+    "en": "Dogs that live free in Nepal, between the large guard dogs of the Himalaya and the village dogs of India."
+   }
+  },
+  "villaggio-peru": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Perù. Discendono soprattutto da cani europei, arrivati dopo il 1532.",
+    "en": "Dogs that live free in Peru. They descend mostly from European dogs, which came after 1532."
+   }
+  },
+  "villaggio-philippines": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle Filippine, chiamati Askal o Aspin. I primi arrivarono con i popoli austronesiani; in epoca coloniale si mescolarono con altri cani.",
+    "en": "Dogs that live free in the Philippines, called Askal or Aspin. The first came with Austronesian peoples; in colonial times they mixed with other dogs."
+   }
+  },
+  "villaggio-sri-lanka": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi vicino alle persone, in Sri Lanka. Sono chiamati anche Sinhala Hound.",
+    "en": "Dogs that live free near people in Sri Lanka. They are also called Sinhala Hounds."
+   }
+  },
+  "villaggio-tajikistan": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Tagikistan.",
+    "en": "Dogs that live free in Tajikistan."
+   }
+  },
+  "villaggio-thailand": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Thailandia. Nel DNA sono vicini ai cani dell'Asia orientale.",
+    "en": "Dogs that live free in Thailand. In their DNA they are close to the dogs of East Asia."
+   }
+  },
+  "villaggio-turks-and-caicos-islands": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi nelle isole Turks e Caicos, nei Caraibi, chiamati Potcake. Discendono da cani europei e nordamericani arrivati in epoca coloniale.",
+    "en": "Dogs that live free in the Turks and Caicos Islands, in the Caribbean, called Potcakes. They descend from European and North American dogs that came in colonial times."
+   }
+  },
+  "villaggio-uzbekistan": {
+   "motivo": "Testo tecnico riscritto in parole semplici, uguale in italiano e in inglese.",
+   "about": {
+    "it": "Cani che vivono liberi in Uzbekistan, lungo le antiche vie delle carovane.",
+    "en": "Dogs that live free in Uzbekistan, along the old caravan routes."
+   }
+  },
+  "old-german": {
+   "motivo": "La scheda descriveva gli Altdeutsche Hütehunde, che hanno già la loro voce. Il nome, la foto e il DNA indicano il Pastore tedesco a pelo lungo.",
+   "about": {
+    "it": "Pastore tedesco a pelo lungo, allevato come razza a sé. Non va confuso con i cani da gregge tedeschi antichi (Altdeutsche Hütehunde), che hanno una voce propria. Lo studio chiama i cani analizzati solo «Old German Shepherd».",
+    "en": "Long-haired German Shepherd, bred as a breed of its own. It is not the same as the old German herding dogs (Altdeutsche Hütehunde), which have their own entry. The study calls the dogs it analysed only \"Old German Shepherd\"."
+   }
+  },
+  "bearded-collie": {
+   "motivo": "Diceva «Età non ancora verificata».",
+   "formed": {
+    "it": "Razza moderna: l'anno di nascita non è documentato",
+    "en": "Modern breed: the year it was born is not documented"
+   },
+   "ageKnown": {
+    "it": "La prima descrizione scritta che conosciamo è del 1891, in un libro sui cani della Scozia di D. J. Thomson Gray. La razza di oggi riparte nel 1944 da due cani, Jeannie e Bailie.",
+    "en": "The first written description we know of dates from 1891, in a book on the dogs of Scotland by D. J. Thomson Gray. Today's breed starts again in 1944 from two dogs, Jeannie and Bailie."
+   },
+   "ageGuess": {
+    "it": "Lo riporta Wikipedia: non abbiamo letto il libro. I cani sono certamente più vecchi della descrizione, ma non sappiamo di quanto.",
+    "en": "Wikipedia reports this: we have not read the book. The dogs are certainly older than the description, but we do not know by how much."
+   },
+   "fonte_eta": {
+    "label": "Wikipedia, Bearded Collie",
+    "url": "https://en.wikipedia.org/wiki/Bearded_Collie"
+   }
+  },
+  "komondor": {
+   "motivo": "Diceva «Età non ancora verificata».",
+   "formed": {
+    "it": "Razza moderna: l'anno di nascita non è documentato",
+    "en": "Modern breed: the year it was born is not documented"
+   },
+   "ageKnown": {
+    "it": "Il nome Komondor compare per la prima volta in un testo ungherese del 1544.",
+    "en": "The name Komondor first appears in a Hungarian text from 1544."
+   },
+   "ageGuess": {
+    "it": "Lo riporta Wikipedia: non abbiamo visto il testo. Un nome non prova che quel cane fosse uguale a quello di oggi.",
+    "en": "Wikipedia reports this: we have not seen the text. A name does not prove that the dog was the same as today's."
+   },
+   "fonte_eta": {
+    "label": "Wikipedia, Komondor",
+    "url": "https://en.wikipedia.org/wiki/Komondor"
+   }
+  },
+  "saarloos": {
+   "motivo": "La scheda diceva una lupa, gli eventi due. Bacova e colleghi (2025): una all'inizio, poi probabilmente altre quattro, numero esatto ignoto.",
+   "about": {
+    "it": "Razza olandese nata negli anni Trenta dall'incrocio tra un Pastore tedesco e una lupa. In seguito furono usate probabilmente altre quattro lupe, l'ultima nel 1963: il numero esatto non si sa.",
+    "en": "A Dutch breed that began in the 1930s with a cross between a German Shepherd and a female wolf. Probably four more female wolves were used later, the last in 1963: the exact number is unknown."
+   },
+   "fonte": "bacova-2025"
+  }
+ },
+ "storia": {
+  "chinook": {
+   "motivo": "«11 esemplari, di cui 3-4 fertili» contraddiceva la scheda. La fonte citata nella scheda dice che 11 erano adatti alla riproduzione.",
+   "eventi": [
+    {
+     "prima": "Nel 1981 restavano al mondo appena 11",
+     "anno": 1981,
+     "periodo": "1981",
+     "testo": {
+      "it": "Nel 1981 restavano solo 11 cani adatti alla riproduzione. Da loro è ripartita la razza.",
+      "en": "In 1981 only 11 dogs fit for breeding were left. The breed started again from them."
+     }
+    }
+   ],
+   "fondatori": {
+    "n": 11,
+    "anno": 1981
+   }
+  },
+  "saarloos": {
+   "motivo": "Polizia fu un tentativo non riuscito, mai un mestiere: la trasformazione «da polizia a compagnia» è tolta. Numero delle lupe ignoto (Bacova e colleghi, 2025): tolto «fondatori documentati: 3».",
+   "eventi": [
+    {
+     "prima": "Abbandono dell'uso di polizia",
+     "anno": 1935,
+     "periodo": "1935 - 1975",
+     "testo": {
+      "it": "Doveva diventare un cane da polizia migliore, ma risultò poco adatto: davanti a un pericolo tendeva a scappare, non ad attaccare. Alcuni furono usati come cani guida per ciechi. Lo riporta Wikipedia in olandese: non abbiamo trovato documenti dell'epoca.",
+      "en": "It was meant to become a better police dog, but it proved poorly suited: faced with danger it tended to flee, not to attack. Some were used as guide dogs for the blind. Dutch Wikipedia reports this: we found no documents from the time."
+     }
+    },
+    {
+     "prima": "Fondato a Dordrecht",
+     "anno": 1935,
+     "periodo": "dagli anni Trenta",
+     "testo": {
+      "it": "Leendert Saarloos incrociò un Pastore tedesco con una lupa dello zoo di Rotterdam. Poi usò probabilmente altre quattro lupe, l'ultima nel 1963 (Bacova e colleghi, 2025).",
+      "en": "Leendert Saarloos crossed a German Shepherd with a female wolf from Rotterdam Zoo. He then probably used four more female wolves, the last in 1963 (Bacova and colleagues, 2025)."
+     }
+    }
+   ],
+   "fondatori": null,
+   "trasformazioni": []
+  }
+ }
+}

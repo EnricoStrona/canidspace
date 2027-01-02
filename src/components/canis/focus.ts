@@ -1,59 +1,62 @@
-import { descendants } from "@/data/ancient-types";
-import { BREEDS } from "@/data/breeds";
-import { isHidden, isMatch, type ViewFilter } from "@/components/canis/filter";
-import { isConfirmed, linkedBreeds } from "@/components/canis/links";
+// Selezione come in CanidSpace 1.16: la razza scelta piena, le collegate un po' attenuate,
+// il resto sullo sfondo ma visibile. Valgono solo i legami della razza scelta.
+import { DATASET, TAXA, TAXON_INDEX } from "@/data/dataset";
 
-/** Quanto si vede una razza, da 0 (non disegnata) a 1. */
-const FULL = 1;
-/** Collegata a quella selezionata: evidente, ma meno. */
-const LINKED = 0.75;
-/** Collegata, ma con un legame non confermato. */
-const LINKED_WEAK = 0.55;
-/** Fuori dai gruppi o dalla ricerca, con gli altri attenuati. */
-const DIM = 0.26;
-/** Né selezionata né collegata: resta sullo sfondo, per non perdere l'insieme. */
-const FADED = 0.24;
-
-export type FocusState = ViewFilter & {
-  selected: number | null;
-  /** Antenato o tipo antico aperto. */
-  ancient: string | null;
-  hovered: number | null;
-  linkMode: "nascosti" | "discreti" | "evidenti";
+/** Che cosa vuol dire una linea fra due razze. */
+export const LINE_MEANING = {
+  it: "Linea piena fra due razze: la parentela è confermata dalle nostre misure del DNA. Linea tratteggiata: non l'abbiamo confermata, anche se uno studio o un documento ne parla.",
+  en: "Solid line between two breeds: our DNA measures confirm the kinship. Dashed line: we have not confirmed it, even if a study or a document reports it.",
 };
 
-/** Razze collegate a quella selezionata, o derivate dal tipo antico aperto, e visibili con i filtri attuali. */
-export function connected(state: Omit<FocusState, "hovered" | "query">): number[] {
-  if (state.selected == null) return descendants(state.ancient).filter((index) => !isHidden(index, state));
-  if (state.linkMode === "nascosti") return [];
-  return linkedBreeds(state.selected)
-    .map(({ index }) => index)
-    .filter((index) => !isHidden(index, state));
+/** Quanto si vede una razza (1 = piena). */
+export const FULL = 1;
+export const LINKED = 0.78;
+export const LINKED_WEAK = 0.48;
+export const FADED = 0.17;
+
+export type Link = { a: number; b: number; sure: boolean };
+
+const pairs = new Map<string, Link>();
+function add(a: number | undefined, b: number | undefined, sure: boolean) {
+  if (a === undefined || b === undefined || a === b) return;
+  const key = a < b ? `${a}-${b}` : `${b}-${a}`;
+  if (!pairs.has(key)) pairs.set(key, { a, b, sure });
+}
+// legami del catalogo, poi la più vicina nel DNA dentro lo stesso gruppo (non confermata)
+for (const e of DATASET.edges) add(TAXON_INDEX[e.a], TAXON_INDEX[e.b], e.certainty === "certo");
+TAXA.forEach((t, i) => {
+  const near = t.vicini.map((v) => TAXON_INDEX[v.id]).find((j) => j !== undefined && TAXA[j]!.gruppo === t.gruppo);
+  add(i, near, false);
+});
+
+const byTaxon = new Map<number, { index: number; sure: boolean }[]>();
+for (const { a, b, sure } of pairs.values()) {
+  byTaxon.set(a, [...(byTaxon.get(a) ?? []), { index: b, sure }]);
+  byTaxon.set(b, [...(byTaxon.get(b) ?? []), { index: a, sure }]);
+}
+// le voci senza legami genetici (senza DNA) usano le relazioni storiche, sempre come non confermate
+for (const r of DATASET.relations) {
+  if (r.source_kind !== "taxon" || r.target_kind !== "taxon") continue;
+  const a = TAXON_INDEX[r.source_id];
+  const b = TAXON_INDEX[r.target_id];
+  if (a === undefined || b === undefined || a === b) continue;
+  for (const [from, to] of [[a, b], [b, a]] as const) {
+    if (TAXA[from]!.scientific_coords.kind === "calculated") continue;
+    const list = byTaxon.get(from) ?? [];
+    if (!list.some((l) => l.index === to)) byTaxon.set(from, [...list, { index: to, sure: false }]);
+  }
 }
 
-/** Visibilità di ogni razza, nell'ordine di BREEDS. Senza una selezione si vede tutto l'insieme. */
-export function visibility(state: FocusState): number[] {
-  const near = new Set(connected(state));
-  const sure = new Set(
-    state.selected == null
-      ? []
-      : linkedBreeds(state.selected)
-          .filter(isConfirmed)
-          .map(({ index }) => index),
-  );
-  return BREEDS.map((_, index) => {
-    if (isHidden(index, state)) return 0;
-    if (index === state.selected) return FULL;
-    if (state.selected == null && near.size > 0) return near.has(index) ? FULL : index === state.hovered ? LINKED : FADED;
-    if (state.selected == null) return index === state.hovered || isMatch(index, state) ? FULL : DIM;
-    if (index === state.hovered) return LINKED;
-    if (!near.has(index)) return FADED;
-    return sure.has(index) ? LINKED : LINKED_WEAK;
-  });
+const edgeOf = new Map(DATASET.edges.map((e) => [[e.a, e.b].sort().join("|"), e]));
+
+/** Da dove viene la linea fra due voci; senza un legame del catalogo è la più vicina nel gruppo, o una relazione storica. */
+export function linkOrigin(a: number, b: number): { kind: "misurato" | "studio" | "stima" | "vicino" | "storia" | "preistorico"; studio?: { label: string; url: string }; motivo?: string } {
+  const ta = TAXA[a]!, tb = TAXA[b]!;
+  const e = edgeOf.get([ta.id, tb.id].sort().join("|"));
+  if (e) return e.kind === "preistorico" ? { kind: "preistorico" } : { kind: e.prova ?? "stima", studio: e.studio, motivo: e.motivo };
+  return { kind: pairs.has(a < b ? `${a}-${b}` : `${b}-${a}`) ? "vicino" : "storia" };
 }
 
-/** Con una selezione rispondono al puntatore solo le razze che si vedono. */
-export function reachable(state: FocusState): Set<number> {
-  if (state.selected != null) return new Set([state.selected, ...connected(state)]);
-  return new Set(BREEDS.map((_, index) => index).filter((index) => !isHidden(index, state)));
+export function linkedTaxa(index: number): readonly { index: number; sure: boolean }[] {
+  return byTaxon.get(index) ?? [];
 }

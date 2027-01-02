@@ -1,0 +1,1350 @@
+{
+ "nota": "Correzioni al catalogo delle fonti dopo il controllo del 2027-01-01 (DOI risolti uno per uno, titoli confrontati, link aperti). null toglie un campo. generico = il link portava solo alla pagina principale di una biblioteca o di un ente: nell'app l'opera resta citata, senza link. sintesi = testo prodotto da un assistente AI: non è una fonte e nell'app non viene mostrato come tale.",
+ "sintesi": [
+  "storia-razze-moderne-sintesi",
+  "storia-concetto-razza-ottocento-xxi",
+  "archeozoologia-classica-sintesi",
+  "cognizione-coevoluzione-sintesi",
+  "randagismo-dispersione-sintesi",
+  "crepaldi-lupo-italiano-2018"
+ ],
+ "generico": [
+  "marco-polo-1298",
+  "stradano-1578",
+  "uk-cruelty-act-1835",
+  "lex-salica-vi",
+  "solaro-1939",
+  "mantegna-camera-sposi-1474",
+  "arriano-ii-dc",
+  "gaston-phebus-1387"
+ ],
+ "correzioni": {
+  "bovenkerk-2021-lundehund": {
+   "titolo": "Genetic Rescue of the Highly Inbred Norwegian Lundehund",
+   "autori": "Claudia Melis, Cino Pertoldi, William Basil Ludington, Carol Beuchat, Gunnar Qvigstad, Astrid Vik Stronen",
+   "anno": 2022,
+   "doi": "10.3390/genes13010163",
+   "url_diretto": "https://www.mdpi.com/2073-4425/13/1/163"
+  },
+  "brassard-2023": {
+   "titolo": "Wild or domestic? A 3D approach applied to crania to revisit the identification of mummified canids from ancient Egypt",
+   "sede": "Archaeological and Anthropological Sciences, 15"
+  },
+  "dog10k-nar-2025": {
+   "titolo": "Dog10K: an integrated Dog10K database summarizing canine multi-omics",
+   "autori": "Zhou et al.",
+   "anno": 2024
+  },
+  "larson-2026": {
+   "autori": "Anders Bergström et al.",
+   "sede": "Nature, 651(8107):986-994"
+  },
+  "sinding-2018-2020": {
+   "titolo": "Arctic-adapted dogs emerged at the Pleistocene–Holocene transition",
+   "anno": 2020,
+   "doi": "10.1126/science.aaz8599",
+   "url_diretto": null
+  },
+  "edward-norwich-1406": {
+   "url_diretto": "https://www.gutenberg.org/ebooks/43452"
+  },
+  "alberto-magno-1260": {
+   "url_diretto": "https://archive.org/details/albertusmagnusde00albe"
+  },
+  "burns-1786": {
+   "url_diretto": "https://www.gutenberg.org/ebooks/1279"
+  },
+  "olao-magno-1555": {
+   "url_diretto": "https://runeberg.org/olmagnus/"
+  },
+  "crescenzi-1300": {
+   "url_diretto": "https://archive.org/details/trattatodellagr00cresgoog",
+   "dati_chiave": [
+    "Libro IX, cap. 78: i cani del gregge, con collari di ferro chiodati contro le ferite delle bestie, svegli di notte e chiusi di giorno."
+   ]
+  },
+  "aldrovandi-1637": {
+   "url_diretto": "https://archive.org/details/bub_gb_4cJYgtQtu0sC"
+  },
+  "buffon-1755": {
+   "url_diretto": "https://archive.org/details/BIUSante_pharma_006262x05",
+   "dati_chiave": [
+    "Tomo V, pp. 217-219: diciassette razze principali e tredici meticce. Levriero, grande danese e cane d'Irlanda cacciano più a vista che a fiuto; segugi, bracchi, bassetti, épagneul e barbet sono i veri cani da caccia, e il barbet va più volentieri in acqua.",
+    "Pagine 250-252, descrizione di Daubenton: i bichon erano stati di moda, così piccoli che le donne li portavano nel manicotto; del cane leone descrive solo l'aspetto."
+   ]
+  },
+  "du-fouilloux-1561": {
+   "url_diretto": "https://archive.org/details/laveneriedejacqu00foui"
+  },
+  "valvasone-1591": {
+   "url_diretto": "https://archive.org/details/dellacacciapoema00eras"
+  },
+  "le-couteulx-1890": {
+   "url_diretto": "https://archive.org/details/manueldevnerief00penngoog"
+  },
+  "strebel-1904": {
+   "url_diretto": "https://archive.org/details/diedeutschenhund00stre"
+  },
+  "stephanitz-1901": {
+   "url_diretto": "https://archive.org/details/derdeutschesc00step"
+  },
+  "rawdon-lee-1893": {
+   "url_diretto": "https://archive.org/details/historydescripti00leer2"
+  },
+  "nippo-1928": {
+   "titolo": "Lettera del Nihon Ken Hozonkai (Nippo) ai kennel club, 1935",
+   "autori": "Nihon Ken Hozonkai",
+   "anno": 1935,
+   "sede": "Tokyo, 1935 (traduzione inglese)",
+   "url_diretto": "https://northlandakitas.com/35letter.htm",
+   "dati_chiave": [
+    "Dice che la società nacque nel giugno 1928 per iniziativa di Saito. Non parla di caccia, guardia, combattimenti o incroci."
+   ],
+   "valutazione_critica_flusso3": null
+  },
+  "archivi-fci-kc-akc-enci": {
+   "titolo": "Registri e standard di razza: FCI, The Kennel Club, American Kennel Club, ENCI",
+   "autori": "FCI, KC, AKC, ENCI"
+  },
+  "castiglione-shi-junquan-1747": {
+   "url_diretto": "https://theme.npm.edu.tw/exh104/giuseppecastiglione/en/page-6.html",
+   "titolo": "Shi Junquan Tu (Dieci Cani Pregiati, ciclo di dieci rotoli dipinti)"
+  },
+  "kc-stud-book-1874": {
+   "url_diretto": "https://libcat.library.tamu.edu/Record/in00004518938"
+  },
+  "heim-1914": {
+   "url_diretto": "https://upload.recherche.histoirerurale.ch/view.php?ID=297",
+   "titolo": "Die Schweizer Sennenhunde (libretto non letto: citato da Stephanitz 1923, Schiedt 2021 e Hörter)",
+   "dati_chiave": [
+    "Passi letti solo in altri autori. Per Heim i quattro bovari svizzeri conducono il bestiame per istinto (in Stephanitz e Hörter). A p. 5 sostiene che le altre razze presenti in Svizzera sono più recenti (in Schiedt): è la sua opinione."
+   ],
+   "valutazione_critica_flusso3": null
+  },
+  "nassauisches-weisthum-1465": {
+   "url_diretto": "https://de.wikipedia.org/wiki/Kuhhund",
+   "titolo": "Nassauisches Weisthum (menzione del Kuhhund, citata da Wikipedia in tedesco; testo originale non trovato)",
+   "dati_chiave": [
+    "Citazione di seconda mano: secondo Wikipedia in tedesco nomina un cane dei bovari (Kuhhund). Nessuno ha trovato il testo originale, quindi non sostiene nessun legame."
+   ],
+   "valutazione_critica_flusso3": null
+  },
+  "iconografia-mediterraneo-vicino-oriente": {
+   "url_diretto": "https://www.worldhistory.org/image/6965/assyrian-huntsmen-with-hounds/"
+  },
+  "iconografia-est-asia-classica": {
+   "url_diretto": "https://www.metmuseum.org/art/collection/search/44319"
+  },
+  "columella-i-dc": {
+   "url_diretto": "https://www.thelatinlibrary.com/columella/columella.rr7.shtml",
+   "dati_chiave": [
+    "De re rustica, libro VII, cap. 12: il guardiano della villa, grosso, dal latrato forte e meglio se nero; il cane del gregge, meglio se bianco, che respinge i lupi e li insegue."
+   ]
+  },
+  "leggi-germaniche-vii": {
+   "titolo": "Lex Baiuvariorum e Lex Alamannorum (norme sul cane del pastore, che difende le pecore dal lupo)"
+  },
+  "megnin-1896": {
+   "titolo": "Le chien et ses races",
+   "anno": 1897,
+   "sede": "Parigi (scheda del libro: testo non consultabile, citato da Strebel 1904)",
+   "url_diretto": "https://books.google.com/books?id=yh5HAQAAMAAJ"
+  },
+  "menzel-1960": {
+   "titolo": "Pariahunde (libro non letto: conosciuta solo la scheda di biblioteca)",
+   "valutazione_critica_flusso3": null,
+   "dati_chiave": [
+    "Al libro si attribuiscono la selezione dei cani beduini dal 1934 e il loro uso per guardia e servizio. Non l'abbiamo letto, quindi non lo usiamo come prova."
+   ]
+  },
+  "arriano-ii-dc": {
+   "dati_chiave": [
+    "Cinegetico, cap. 3 (trad. Dansey 1831): i segugi celtici detti Segusii, a pelo ispido, cacciano a fiuto; i Vertragi sono i veloci levrieri celtici."
+   ]
+  },
+  "gaston-phebus-1387": {
+   "dati_chiave": [
+    "Edizione Lavallée 1854. Alani: tengono forte cinghiali e orsi, e quelli da macellaio guardano anche la casa. Cani da uccelli: pernice e quaglia, rete e fiume. Mastini: guardano il bestiame e la casa del padrone."
+   ],
+   "url_diretto": "https://archive.org/details/LaChasseDeGastonPhoebusLavallee"
+  },
+  "marco-polo-1298": {
+   "dati_chiave": [
+    "Libro II, cap. 46 (trad. Yule): in Tibet cani grandi come asini, capaci di prendere le bestie selvatiche. Non parla di greggi. Altrove descrive i grandi cani da caccia del Gran Khan."
+   ]
+  },
+  "sahagun-1577": {
+   "dati_chiave": [
+    "Ed. Bustamante 1829-1830. Appendice del libro III: il cane ucciso e bruciato con il morto per passare il fiume. Libro IV: cani venduti al mercato e mangiati. Libro XI: lo xoloitzcuintle senza pelo e il tlalchichi, buono da mangiare. Parla del Messico."
+   ],
+   "url_diretto": "https://archive.org/details/historiagenerald13bern"
+  },
+  "desario-2026": {
+   "sede": "Quaternary Science Reviews"
+  }
+ },
+ "aggiunte": {
+  "caniglia-2018": {
+   "id": "caniglia-2018",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Wolf outside, dog inside? The genomic make-up of the Czechoslovakian Wolfdog",
+   "autori": "Romolo Caniglia et al.",
+   "anno": 2018,
+   "sede": "BMC Genomics",
+   "doi": "10.1186/s12864-018-4916-2",
+   "url_doi": "https://doi.org/10.1186/s12864-018-4916-2",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "ali-2020": {
+   "id": "ali-2020",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Genetic analysis of the modern Australian labradoodle dog breed reveals an excess of the poodle genome",
+   "autori": "Muhammad Basil Ali et al.",
+   "anno": 2020,
+   "sede": "PLOS Genetics",
+   "doi": "10.1371/journal.pgen.1008956",
+   "url_doi": "https://doi.org/10.1371/journal.pgen.1008956",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "smetanova-2015": {
+   "id": "smetanova-2015",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "From Wolves to Dogs, and Back: Genetic Composition of the Czechoslovakian Wolfdog",
+   "autori": "Milena Smetanová et al.",
+   "anno": 2015,
+   "sede": "PLOS ONE",
+   "doi": "10.1371/journal.pone.0143807",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0143807",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "loog-2020": {
+   "id": "loog-2020",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Ancient DNA suggests modern wolves trace their origin to a Late Pleistocene expansion from Beringia",
+   "autori": "Liisa Loog et al.",
+   "anno": 2020,
+   "sede": "Molecular Ecology",
+   "doi": "10.1111/mec.15329",
+   "url_doi": "https://doi.org/10.1111/mec.15329",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "leathlobhair-2018": {
+   "id": "leathlobhair-2018",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "The evolutionary history of dogs in the Americas",
+   "autori": "Máire Ní Leathlobhair et al.",
+   "anno": 2018,
+   "sede": "Science",
+   "doi": "10.1126/science.aao4776",
+   "url_doi": "https://doi.org/10.1126/science.aao4776",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "greig-2018": {
+   "id": "greig-2018",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Complex history of dog (Canis familiaris) origins and translocations in the Pacific revealed by ancient mitogenomes",
+   "autori": "Karen Greig et al.",
+   "anno": 2018,
+   "sede": "Scientific Reports",
+   "doi": "10.1038/s41598-018-27363-8",
+   "url_doi": "https://doi.org/10.1038/s41598-018-27363-8",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "sebbag-2023": {
+   "id": "sebbag-2023",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "The pandemic of ocular surface disease in brachycephalic dogs: The brachycephalic ocular syndrome",
+   "autori": "Lionel Sebbag, Rick F. Sanchez",
+   "anno": 2023,
+   "sede": "Veterinary Ophthalmology",
+   "doi": "10.1111/vop.13054",
+   "url_doi": "https://doi.org/10.1111/vop.13054",
+   "url_diretto": null,
+   "dati_chiave": []
+  },
+  "fecava-olanda": {
+   "id": "fecava-olanda",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Dutch prohibition of the breeding of dogs with too short muzzles",
+   "autori": "FECAVA",
+   "anno": 2019,
+   "sede": "Federation of European Companion Animal Veterinary Associations",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://www.fecava.org/dutch-prohibition-of-the-breeding-of-dogs-with-too-short-muzzles/",
+   "dati_chiave": []
+  },
+  "leighton-1910": {
+   "id": "leighton-1910",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Dogs and All About Them",
+   "autori": "Robert Leighton et al.",
+   "anno": 1910,
+   "sede": "Cassell, Londra",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://www.gutenberg.org/ebooks/10991",
+   "dati_chiave": [
+    "Capitoli razza per razza scritti da specialisti inglesi: impiego di oltre trenta razze all'inizio del Novecento."
+   ]
+  },
+  "richardson-1920": {
+   "id": "richardson-1920",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "British War Dogs: Their Training and Psychology",
+   "autori": "Edwin Hautenville Richardson",
+   "anno": 1920,
+   "sede": "Skeffington, Londra",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/britishwardogsth00richrich",
+   "dati_chiave": [
+    "Cani da sentinella, pattuglia e portaordini dell'esercito britannico, 1914-1918."
+   ]
+  },
+  "gedman-2026": {
+   "id": "gedman-2026",
+   "categoria": "paleontologia",
+   "stato_locale": "consultato",
+   "titolo": "On the ancestry and evolution of the extinct dire wolf",
+   "autori": "Gregory L. Gedman et al.",
+   "anno": 2026,
+   "sede": "Cell Genomics",
+   "doi": "10.1016/j.xgen.2026.101306",
+   "url_doi": "https://doi.org/10.1016/j.xgen.2026.101306",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Separazione stimata circa 4,5 milioni di anni fa (da 5,84 a 2,89)."
+   ]
+  },
+  "hill-2025": {
+   "id": "hill-2025",
+   "categoria": "paleontologia",
+   "stato_locale": "consultato",
+   "titolo": "An update on Aenocyon dirus in the interior of North America",
+   "autori": "Matthew G. Hill et al.",
+   "anno": 2025,
+   "sede": "PeerJ",
+   "doi": "10.7717/peerj.19219",
+   "url_doi": "https://doi.org/10.7717/peerj.19219",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Resti e date al radiocarbonio del Lupo terribile."
+   ]
+  },
+  "jiangzuo-2018": {
+   "id": "jiangzuo-2018",
+   "categoria": "paleontologia",
+   "stato_locale": "consultato",
+   "titolo": "Taxonomical revision of fossil Canis in Middle Pleistocene sites of Zhoukoudian",
+   "autori": "Qigao Jiangzuo et al.",
+   "anno": 2018,
+   "sede": "Quaternary International",
+   "doi": "10.1016/j.quaint.2018.04.003",
+   "url_doi": "https://doi.org/10.1016/j.quaint.2018.04.003",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Tratta il canide di Zhoukoudian come Canis mosbachensis variabilis."
+   ]
+  },
+  "matsumura-2014": {
+   "id": "matsumura-2014",
+   "categoria": "paleogenomica",
+   "stato_locale": "consultato",
+   "titolo": "Reconstructing the colonization history of lost wolf lineages by the analysis of the mitochondrial genome",
+   "autori": "Shuichi Matsumura et al.",
+   "anno": 2014,
+   "sede": "Molecular Phylogenetics and Evolution",
+   "doi": "10.1016/j.ympev.2014.08.004",
+   "url_doi": "https://doi.org/10.1016/j.ympev.2014.08.004",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Arrivo dei lupi giapponesi: circa 25.000-125.000 anni fa."
+   ]
+  },
+  "koepfli-2015": {
+   "id": "koepfli-2015",
+   "categoria": "filogenesi-canidi",
+   "stato_locale": "consultato",
+   "titolo": "Genome-wide Evidence Reveals that African and Eurasian Golden Jackals Are Distinct Species",
+   "autori": "Klaus-Peter Koepfli et al.",
+   "anno": 2015,
+   "sede": "Current Biology",
+   "doi": "10.1016/j.cub.2015.06.060",
+   "url_doi": "https://doi.org/10.1016/j.cub.2015.06.060",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Lo sciacallo dorato eurasiatico si separa circa 1,9 milioni di anni fa."
+   ]
+  },
+  "balme-2018": {
+   "id": "balme-2018",
+   "categoria": "archeologia",
+   "stato_locale": "consultato",
+   "titolo": "New dates on dingo bones from Madura Cave provide oldest firm evidence for arrival of the species in Australia",
+   "autori": "Jane Balme et al.",
+   "anno": 2018,
+   "sede": "Scientific Reports",
+   "doi": "10.1038/s41598-018-28324-x",
+   "url_doi": "https://doi.org/10.1038/s41598-018-28324-x",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Ossa di dingo di 3.348-3.081 anni fa."
+   ]
+  },
+  "coelho-2021": {
+   "id": "coelho-2021",
+   "categoria": "archeologia",
+   "stato_locale": "consultato",
+   "titolo": "An early dog from southeast Alaska supports a coastal route for the first dog migration into the Americas",
+   "autori": "Flavio Augusto da Silva Coelho et al.",
+   "anno": 2021,
+   "sede": "Proceedings of the Royal Society B",
+   "doi": "10.1098/rspb.2020.3103",
+   "url_doi": "https://doi.org/10.1098/rspb.2020.3103",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cane dell'Alaska: 10.150 anni fa, più o meno 260. Illinois: 10.190-9.630."
+   ]
+  },
+  "wang-2024-lapphund": {
+   "id": "wang-2024-lapphund",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Historic dog Furs Unravel the Origin and Artificial Selection of Modern Nordic Lapphund and Elkhound dog Breeds",
+   "autori": "Shi-Zhi Wang et al.",
+   "anno": 2024,
+   "sede": "Molecular Biology and Evolution",
+   "doi": "10.1093/molbev/msae108",
+   "url_doi": "https://doi.org/10.1093/molbev/msae108",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Lapphund con le renne, Elkhound per la caccia."
+   ]
+  },
+  "graesli-2020": {
+   "id": "graesli-2020",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Physiological and behavioural responses of moose to hunting with dogs",
+   "autori": "Anne Randi Græsli et al.",
+   "anno": 2020,
+   "sede": "Conservation Physiology",
+   "doi": "10.1093/conphys/coaa122",
+   "url_doi": "https://doi.org/10.1093/conphys/coaa122",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Caccia all'alce con Elkhound norvegesi e Jämthund."
+   ]
+  },
+  "emond-2024": {
+   "id": "emond-2024",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "The Hunt for Kinder Practices: Minimising Harm to Wild Boar Welfare",
+   "autori": "Pauline Emond, Dorothée Denayer",
+   "anno": 2024,
+   "sede": "Animals",
+   "doi": "10.3390/ani14233370",
+   "url_doi": "https://doi.org/10.3390/ani14233370",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani usati per trovare la selvaggina ferita in Vallonia."
+   ]
+  },
+  "van-bommel-2014": {
+   "id": "van-bommel-2014",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Where Do Livestock Guardian Dogs Go? Movement Patterns of Free-Ranging Maremma Sheepdogs",
+   "autori": "Linda van Bommel, Chris N. Johnson",
+   "anno": 2014,
+   "sede": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0111444",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0111444",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Maremmani con il GPS fra le greggi in Australia."
+   ]
+  },
+  "smith-2024": {
+   "id": "smith-2024",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Comparative Population Genomics of Arctic Sled Dogs Reveals a Deep and Complex History",
+   "autori": "Tracy A. Smith et al.",
+   "anno": 2024,
+   "sede": "Genome Biology and Evolution",
+   "doi": "10.1093/gbe/evae190",
+   "url_doi": "https://doi.org/10.1093/gbe/evae190",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani da slitta: Siberian Husky, Groenlandese."
+   ]
+  },
+  "thorsrud-2021": {
+   "id": "thorsrud-2021",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Description of breed ancestry and genetic health traits in arctic sled dog breeds",
+   "autori": "Joseph A. Thorsrud, Heather J. Huson",
+   "anno": 2021,
+   "sede": "Canine Medicine and Genetics",
+   "doi": "10.1186/s40575-021-00108-z",
+   "url_doi": "https://doi.org/10.1186/s40575-021-00108-z",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Siberian Husky e Alaskan Malamute fra i cani da slitta."
+   ]
+  },
+  "leighton-ea-2019": {
+   "id": "leighton-ea-2019",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Genetic improvement of hip-extended scores in 3 breeds of guide dogs using estimated breeding values",
+   "autori": "Eldin A. Leighton et al.",
+   "anno": 2019,
+   "sede": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0212544",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0212544",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani guida: Pastore tedesco, Labrador, Golden."
+   ]
+  },
+  "alves-2022": {
+   "id": "alves-2022",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "A survey on the orthopedic and functional assessment in a Portuguese population of police working dogs",
+   "autori": "João C. A. Alves et al.",
+   "anno": 2022,
+   "sede": "BMC Veterinary Research",
+   "doi": "10.1186/s12917-022-03221-8",
+   "url_doi": "https://doi.org/10.1186/s12917-022-03221-8",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani di polizia: 60 Malinois, 52 Pastori tedeschi, 29 Labrador, 14 Pastori olandesi."
+   ]
+  },
+  "zapata-2025": {
+   "id": "zapata-2025",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "The behavioral profile of a detection dog is tuned for the dog's role and their environment",
+   "autori": "Isain Zapata et al.",
+   "anno": 2025,
+   "sede": "Scientific Reports",
+   "doi": "10.1038/s41598-025-33408-6",
+   "url_doi": "https://doi.org/10.1038/s41598-025-33408-6",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani da ricerca di sostanze: 214 Labrador, 172 Pastori tedeschi, 123 Malinois, 85 Kurzhaar."
+   ]
+  },
+  "jadhav-2024": {
+   "id": "jadhav-2024",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Collective responses of flocking sheep (Ovis aries) to a herding dog (border collie)",
+   "autori": "Vivek Jadhav et al.",
+   "anno": 2024,
+   "sede": "Communications Biology",
+   "doi": "10.1038/s42003-024-07245-8",
+   "url_doi": "https://doi.org/10.1038/s42003-024-07245-8",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Un Border Collie al lavoro con le pecore."
+   ]
+  },
+  "wilson-2022": {
+   "id": "wilson-2022",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Valued personality traits in livestock herding Kelpies",
+   "autori": "Bethany J. Wilson et al.",
+   "anno": 2022,
+   "sede": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0267266",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0267266",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Kelpie da lavoro in Australia."
+   ]
+  },
+  "chang-2022": {
+   "id": "chang-2022",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Greyhound morbidity and mortality in Australia",
+   "autori": "Vanessa Chang et al.",
+   "anno": 2022,
+   "sede": "Frontiers in Veterinary Science",
+   "doi": "10.3389/fvets.2022.925948",
+   "url_doi": "https://doi.org/10.3389/fvets.2022.925948",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Corse di Greyhound in Australia."
+   ]
+  },
+  "mclean-2023": {
+   "id": "mclean-2023",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Diet of the Dingo in Subtropical Australian Forests",
+   "autori": "Dusty McLean et al.",
+   "anno": 2023,
+   "sede": "Animals",
+   "doi": "10.3390/ani13142257",
+   "url_doi": "https://doi.org/10.3390/ani13142257",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il dingo come predatore selvatico."
+   ]
+  },
+  "car-2025": {
+   "id": "car-2025",
+   "categoria": "studi-funzioni",
+   "stato_locale": "consultato",
+   "titolo": "Mating system of free-ranging domestic dogs and its consequences for dog evolution",
+   "autori": "Clément Car et al.",
+   "anno": 2025,
+   "sede": "PNAS",
+   "doi": "10.1073/pnas.2421756122",
+   "url_doi": "https://doi.org/10.1073/pnas.2421756122",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Cani liberi in Marocco, Italia e Ucraina."
+   ]
+  },
+  "varrone-37-ac": {
+   "id": "varrone-37-ac",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "De re rustica, libro II, 9",
+   "autori": "Marco Terenzio Varrone",
+   "anno": -37,
+   "sede": "Trattato agricolo romano",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Varro/De_Re_Rustica/2*.html",
+   "dati_chiave": [
+    "Cani da gregge di buona taglia, di preferenza bianchi."
+   ]
+  },
+  "leggi-gallesi-1285": {
+   "id": "leggi-gallesi-1285",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Welsh Medieval Law (Harleian MS 4353)",
+   "autori": "Arthur W. Wade-Evans (a cura di)",
+   "anno": 1285,
+   "sede": "Manoscritto del 1285 circa, edizione 1909",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/welshmedievallaw00howeuoft",
+   "dati_chiave": [
+    "Valore del cane che precede il bestiame al mattino e ne custodisce la coda la sera."
+   ]
+  },
+  "jean-de-brie-1379": {
+   "id": "jean-de-brie-1379",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Le bon berger, cap. VIII e XLVII",
+   "autori": "Jean de Brie",
+   "anno": 1379,
+   "sede": "Trattato francese di pastorizia",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/lebonbergeroulev00brie",
+   "dati_chiave": [
+    "Il cane addestrato ad andare a fermare le pecore; a parte, il mastino che le difende."
+   ]
+  },
+  "ni-leathlobhair-2018": {
+   "id": "ni-leathlobhair-2018",
+   "categoria": "paleogenomica",
+   "stato_locale": "consultato",
+   "titolo": "The evolutionary history of dogs in the Americas",
+   "autori": "Máire Ní Leathlobhair et al.",
+   "anno": 2018,
+   "sede": "Science",
+   "doi": "10.1126/science.aao4776",
+   "url_doi": "https://doi.org/10.1126/science.aao4776",
+   "url_diretto": null,
+   "dati_chiave": [
+    "I cani precolombiani scomparvero quasi del tutto dopo l'arrivo degli europei."
+   ]
+  },
+  "alberto-magno-1260": {
+   "id": "alberto-magno-1260",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "De animalibus, citato in The Pointer and his Predecessors",
+   "autori": "Alberto Magno, in William Arkwright (1902)",
+   "anno": 1260,
+   "sede": "Trattato latino del Duecento",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/pointerhispredec00arkw",
+   "dati_chiave": [
+    "Cani addestrati a trovare le pernici con il fiuto e a fermarsi."
+   ]
+  },
+  "collier-1921": {
+   "id": "collier-1921",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Dogs of China and Japan in Nature and Art",
+   "autori": "Vernon W. F. Collier",
+   "anno": 1921,
+   "sede": "Heinemann, Londra",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/dogsofchinajapan00coll",
+   "dati_chiave": [
+    "Il dono di due piccoli cani all'imperatore Tang nel 624."
+   ]
+  },
+  "lex-baiuvariorum-748": {
+   "id": "lex-baiuvariorum-748",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Lex Baiuvariorum, titolo XX",
+   "autori": "Legge dei Bavari (banca dati LegIT, Università di Bamberga)",
+   "anno": 748,
+   "sede": "Codice dell'alto Medioevo",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://legit.germ-ling.uni-bamberg.de/passages/171",
+   "dati_chiave": [
+    "Nomina il leitihunt e il bibarhunt, che caccia sotto terra."
+   ]
+  },
+  "saluki-wikipedia": {
+   "id": "saluki-wikipedia",
+   "categoria": "enciclopedia",
+   "stato_locale": "consultato",
+   "titolo": "Saluki (cita Clutton-Brock 1989 e Allsen 2006)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Voce in inglese; originali non letti",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Saluki",
+   "dati_chiave": [
+    "Scheletro di Tell Brak e tombe egizie."
+   ]
+  },
+  "maltese-wikipedia": {
+   "id": "maltese-wikipedia",
+   "categoria": "enciclopedia",
+   "stato_locale": "consultato",
+   "titolo": "Maltese dog",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Voce in inglese",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Maltese_dog",
+   "dati_chiave": [
+    "Anfora perduta con un cane di Melita, 500 a.C. circa."
+   ]
+  },
+  "sogno-di-dumuzi": {
+   "id": "sogno-di-dumuzi",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Il sogno di Dumuzi",
+   "autori": "ETCSL, Università di Oxford",
+   "anno": -1600,
+   "sede": "Tavolette del 1900-1600 a.C.",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://etcsl.orinst.ox.ac.uk/section1/tr143.htm",
+   "dati_chiave": [
+    "Il cane nero del pastore."
+   ]
+  },
+  "tomba-zhanghuai-706": {
+   "id": "tomba-zhanghuai-706",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Pitture della tomba del principe Zhanghuai",
+   "autori": "Corte dei Tang",
+   "anno": 706,
+   "sede": "Qianling, Cina",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://quod.lib.umich.edu/h/hart/x-796461/1",
+   "dati_chiave": [
+    "Scena di caccia con cani."
+   ]
+  },
+  "white-1789": {
+   "id": "white-1789",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "The Natural History of Selborne, lettera LVIII",
+   "autori": "Gilbert White",
+   "anno": 1789,
+   "sede": "Londra",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://www.gutenberg.org/ebooks/1408",
+   "dati_chiave": [
+    "Due cani cinesi portati da Canton."
+   ]
+  },
+  "hawker-1830": {
+   "id": "hawker-1830",
+   "categoria": "storia-primaria",
+   "stato_locale": "consultato",
+   "titolo": "Instructions to Young Sportsmen",
+   "autori": "Peter Hawker",
+   "anno": 1830,
+   "sede": "Londra, edizione del 1830",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/instructionstoy06hawkgoog",
+   "dati_chiave": [
+    "Distingue i cani di St. John's dagli altri cani di Terranova."
+   ]
+  },
+  "guisachan-1868": {
+   "id": "guisachan-1868",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Guisachan Dogs (registro di Lord Tweedmouth, 1865-1890)",
+   "autori": "Friends of Guisachan",
+   "anno": 1890,
+   "sede": "Registro noto dal 1952",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://friendsofguisachan.org/main/?p=2988",
+   "dati_chiave": [
+    "Nous e Belle, 1868."
+   ]
+  },
+  "bacova-2025": {
+   "id": "bacova-2025",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "Genomic Rewilding of Domestic Animals: The Role of Hybridization and Selection in Wolfdog Breeds",
+   "autori": "Anna Báčová et al.",
+   "anno": 2025,
+   "sede": "Genes",
+   "doi": "10.3390/genes16010102",
+   "url_doi": "https://doi.org/10.3390/genes16010102",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Storia e genoma del Cane lupo di Saarloos e di quello cecoslovacco."
+   ]
+  },
+  "seppala-2011": {
+   "id": "seppala-2011",
+   "categoria": "filogenesi-razze",
+   "stato_locale": "consultato",
+   "titolo": "LGI2 Truncation Causes a Remitting Focal Epilepsy in Dogs",
+   "autori": "Eija H. Seppälä et al.",
+   "anno": 2011,
+   "sede": "PLoS Genetics",
+   "doi": "10.1371/journal.pgen.1002194",
+   "url_doi": "https://doi.org/10.1371/journal.pgen.1002194",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Lagotto: cane d'acqua selezionato in Italia per cercare tartufi."
+   ]
+  },
+  "gojobori-2024": {
+   "id": "gojobori-2024",
+   "categoria": "paleogenomica",
+   "stato_locale": "remoto",
+   "titolo": "Japanese wolves are most closely related to dogs and share DNA with East Eurasian dogs",
+   "autori": "Jun Gojobori et al.",
+   "anno": 2024,
+   "sede": "Nature Communications",
+   "doi": "10.1038/s41467-024-46124-y",
+   "url_doi": "https://doi.org/10.1038/s41467-024-46124-y",
+   "url_diretto": "https://www.nature.com/articles/s41467-024-46124-y",
+   "dati_chiave": [
+    "Il lupo giapponese ha DNA in comune con i cani dell'Asia orientale."
+   ]
+  },
+  "bartolini-lucenti-2020": {
+   "id": "bartolini-lucenti-2020",
+   "categoria": "paleontologia",
+   "stato_locale": "remoto",
+   "titolo": "The Wolf From Dmanisi and Augmented Reality: Review, Implications, and Opportunities",
+   "autori": "Saverio Bartolini Lucenti et al.",
+   "anno": 2020,
+   "sede": "Frontiers in Earth Science",
+   "doi": "10.3389/feart.2020.00131",
+   "url_doi": "https://doi.org/10.3389/feart.2020.00131",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il lupo di Dmanisi somiglia di più al lupo di Mosbach che a Canis etruscus."
+   ]
+  },
+  "shaw-1881": {
+   "id": "shaw-1881",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "The Illustrated Book of the Dog",
+   "autori": "Vero Shaw",
+   "anno": 1881,
+   "sede": "Londra, Cassell",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/illustratedbooko00shawrich",
+   "dati_chiave": [
+    "Riporta due lettere del 1878 circa sull'origine del Leonberger."
+   ]
+  },
+  "beckmann-1894": {
+   "id": "beckmann-1894",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Geschichte und Beschreibung der Rassen des Hundes, vol. 1",
+   "autori": "Ludwig Beckmann",
+   "anno": 1894,
+   "sede": "Braunschweig, Vieweg",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/11517188bsb",
+   "dati_chiave": [
+    "Cani da traccia di Hannover e di Baviera."
+   ]
+  },
+  "stephanitz-1923": {
+   "id": "stephanitz-1923",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "The German Shepherd Dog in Word and Picture",
+   "autori": "Max von Stephanitz",
+   "anno": 1923,
+   "sede": "Jena (edizione inglese)",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/CAT10506117",
+   "dati_chiave": [
+    "Descrive anche cani da pastore e da conduzione di altri paesi."
+   ]
+  },
+  "hsu-2023": {
+   "id": "hsu-2023",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "Identification of Genomic Signatures in Bullmastiff Dogs Using Composite Selection Signals Analysis of 23 Purebred Clades",
+   "autori": "Hsu, Williamson, Khatkar",
+   "anno": 2023,
+   "sede": "Animals",
+   "doi": "10.3390/ani13071149",
+   "url_doi": "https://doi.org/10.3390/ani13071149",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Bullmastiff nasce da Mastiff (60%) e Bulldog (40%)."
+   ]
+  },
+  "gerber-2015": {
+   "id": "gerber-2015",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "A Deletion in the VLDLR Gene in Eurasier Dogs with Cerebellar Hypoplasia Resembling a Dandy-Walker-Like Malformation (DWLM)",
+   "autori": "Gerber et al.",
+   "anno": 2015,
+   "sede": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0108917",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0108917",
+   "url_diretto": null,
+   "dati_chiave": [
+    "L'Eurasier nasce negli anni Sessanta da Wolfsspitz, Chow Chow e Samoiedo."
+   ]
+  },
+  "pedersen-2016": {
+   "id": "pedersen-2016",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "A genetic assessment of the English bulldog",
+   "autori": "Pedersen, Pooch, Liu",
+   "anno": 2016,
+   "sede": "Canine Genetics and Epidemiology",
+   "doi": "10.1186/s40575-016-0036-y",
+   "url_doi": "https://doi.org/10.1186/s40575-016-0036-y",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Storia del Bulldog dopo il 1835 e delle razze ricostruite a partire da lui."
+   ]
+  },
+  "hadji-rasouliha-2019": {
+   "id": "hadji-rasouliha-2019",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "A RAPGEF6 variant constitutes a major risk factor for laryngeal paralysis in dogs",
+   "autori": "Hadji Rasouliha et al.",
+   "anno": 2019,
+   "sede": "PLoS Genetics",
+   "doi": "10.1371/journal.pgen.1008416",
+   "url_doi": "https://doi.org/10.1371/journal.pgen.1008416",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Bull Terrier miniatura deriva dal Bull Terrier."
+   ]
+  },
+  "klutsch-2010": {
+   "id": "klutsch-2010",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "The IGF1 small dog haplotype is derived from Middle Eastern grey wolves: a closer look at statistics, sampling, and the alleged Middle Eastern origin of small dogs",
+   "autori": "Klütsch, de Caprona",
+   "anno": 2010,
+   "sede": "BMC Biology",
+   "doi": "10.1186/1741-7007-8-119",
+   "url_doi": "https://doi.org/10.1186/1741-7007-8-119",
+   "url_diretto": null,
+   "dati_chiave": [
+    "L'American Akita deriva dall'Akita giapponese."
+   ]
+  },
+  "lin-2025": {
+   "id": "lin-2025",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "A legacy of genetic entanglement with wolves shapes modern dogs",
+   "autori": "Lin et al.",
+   "anno": 2025,
+   "sede": "PNAS",
+   "doi": "10.1073/pnas.2421768122",
+   "url_doi": "https://doi.org/10.1073/pnas.2421768122",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Tamaskan nasce nel Regno Unito negli anni Ottanta da Husky, Malamute e altre razze."
+   ]
+  },
+  "radko-2021": {
+   "id": "radko-2021",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "Microsatellite DNA Analysis of Genetic Diversity and Parentage Testing in the Popular Dog Breeds in Poland",
+   "autori": "Radko, Podbielska",
+   "anno": 2021,
+   "sede": "Genes",
+   "doi": "10.3390/genes12040485",
+   "url_doi": "https://doi.org/10.3390/genes12040485",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Biewer nasce in Germania nel 1984; il suo DNA sta insieme a quello dello Yorkshire."
+   ]
+  },
+  "parker-2017-nudi": {
+   "id": "parker-2017-nudi",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "The bald and the beautiful: hairlessness in domestic dog breeds",
+   "autori": "Parker et al.",
+   "anno": 2017,
+   "sede": "Philosophical Transactions of the Royal Society B",
+   "doi": "10.1098/rstb.2015.0488",
+   "url_doi": "https://doi.org/10.1098/rstb.2015.0488",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Rat Terrier è il predecessore dell'American Hairless Terrier."
+   ]
+  },
+  "beckers-2022": {
+   "id": "beckers-2022",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "The prevalence of the ABCB1-1Δ variant in a clinical veterinary setting: The risk of not genotyping",
+   "autori": "Beckers et al.",
+   "anno": 2022,
+   "sede": "PLoS ONE",
+   "doi": "10.1371/journal.pone.0273706",
+   "url_doi": "https://doi.org/10.1371/journal.pone.0273706",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Pastore svizzero bianco nasce dai Pastori tedeschi bianchi."
+   ]
+  },
+  "buckley-2025": {
+   "id": "buckley-2025",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "Analysis of canine gene constraint identifies new variants for orofacial clefts and stature",
+   "autori": "Buckley et al.",
+   "anno": 2025,
+   "sede": "Genome Research",
+   "doi": "10.1101/gr.280092.124",
+   "url_doi": "https://doi.org/10.1101/gr.280092.124",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Elo ed Eurasier hanno antenati Chow Chow."
+   ]
+  },
+  "pegram-2020": {
+   "id": "pegram-2020",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "Staffordshire Bull Terriers in the UK: their disorder predispositions and protections",
+   "autori": "Pegram et al.",
+   "anno": 2020,
+   "sede": "Canine Medicine and Genetics",
+   "doi": "10.1186/s40575-020-00092-w",
+   "url_doi": "https://doi.org/10.1186/s40575-020-00092-w",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Si ritiene che lo Staffordshire Bull Terrier nasca da bulldog e terrier inglesi."
+   ]
+  },
+  "segert-2019": {
+   "id": "segert-2019",
+   "categoria": "genetica-popolazioni",
+   "stato_locale": "consultato",
+   "titolo": "vWDI is inherited in an autosomal dominant manner with incomplete penetrance, in the Kromfohrländer breed",
+   "autori": "Segert et al.",
+   "anno": 2019,
+   "sede": "Canine Genetics and Epidemiology",
+   "doi": "10.1186/s40575-019-0073-4",
+   "url_doi": "https://doi.org/10.1186/s40575-019-0073-4",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Due cani fondatori; le loro razze restano incerte."
+   ]
+  },
+  "dizionario-veterinario-2021": {
+   "id": "dizionario-veterinario-2021",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Saunders Comprehensive Veterinary Dictionary, voce «Cesky terrier»",
+   "autori": "Studdert, Gay, Hinchcliff (a cura di)",
+   "anno": 2021,
+   "sede": "Elsevier, 5ª edizione",
+   "doi": "10.1016/B978-0-7020-7463-9.50011-2",
+   "url_doi": "https://doi.org/10.1016/B978-0-7020-7463-9.50011-2",
+   "url_diretto": null,
+   "dati_chiave": [
+    "Il Cesky Terrier nasce da Scottish e Sealyham Terrier."
+   ]
+  },
+  "brt-wikipedia": {
+   "id": "brt-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Black Russian Terrier (voce di Wikipedia in inglese)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Black_Russian_Terrier",
+   "dati_chiave": [
+    "Elenca le razze usate nel canile Stella Rossa."
+   ]
+  },
+  "hovawart-wikipedia": {
+   "id": "hovawart-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Hovawart (voce di Wikipedia in tedesco)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://de.wikipedia.org/wiki/Hovawart",
+   "dati_chiave": [
+    "Elenca le razze usate da König dal 1922."
+   ]
+  },
+  "elo-wikipedia": {
+   "id": "elo-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Elo (Hunderasse) (voce di Wikipedia in tedesco)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://de.wikipedia.org/wiki/Elo_(Hunderasse)",
+   "dati_chiave": [
+    "Elenca le razze usate dal 1987."
+   ]
+  },
+  "silken-wikipedia": {
+   "id": "silken-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Silken Windhound (voce di Wikipedia in inglese)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Silken_Windhound",
+   "dati_chiave": [
+    "Nomina Borzoi e Lurcher."
+   ]
+  },
+  "east-european-wikipedia": {
+   "id": "east-european-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "East-European Shepherd (voce di Wikipedia in inglese)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/East-European_Shepherd",
+   "dati_chiave": [
+    "Deriva dai Pastori tedeschi importati negli anni Venti."
+   ]
+  },
+  "olde-bulldogge-wikipedia": {
+   "id": "olde-bulldogge-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Olde English Bulldogge (voce di Wikipedia in inglese)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Olde_English_Bulldogge",
+   "dati_chiave": [
+    "Dà le quote delle razze usate da Leavitt."
+   ]
+  },
+  "tamaskan-wikipedia": {
+   "id": "tamaskan-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Tamaskan Dog (voce di Wikipedia in inglese)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://en.wikipedia.org/wiki/Tamaskan_Dog",
+   "dati_chiave": [
+    "Dice che i registri dell'epoca erano tenuti male."
+   ]
+  },
+  "altdeutsche-wikipedia": {
+   "id": "altdeutsche-wikipedia",
+   "categoria": "storia-razze-web",
+   "stato_locale": "consultato",
+   "titolo": "Altdeutsche Hütehunde (voce di Wikipedia in tedesco)",
+   "autori": "Wikipedia",
+   "anno": 2027,
+   "sede": "Wikipedia, letta il 2 gennaio 2027",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://de.wikipedia.org/wiki/Altdeutsche_H%C3%BCtehunde",
+   "dati_chiave": [
+    "Gruppo di ceppi da lavoro, non una razza; associazione nata nel 1989."
+   ]
+  },
+  "hamilton-smith-1840": {
+   "id": "hamilton-smith-1840",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Dogs, vol. 2 (The Naturalist's Library)",
+   "autori": "Charles Hamilton Smith",
+   "anno": 1840,
+   "sede": "Edimburgo, Lizars",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://archive.org/details/naturalhistoryd02smitgoog",
+   "dati_chiave": [
+    "Racconta, per sentito dire dai contadini valdesi, che i vecchi cani del Gran San Bernardo furono quasi distrutti da una malattia prima del 1820."
+   ]
+  },
+  "itagaki-1953": {
+   "id": "itagaki-1953",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "The Preservation and Development of Japanese Dogs (traduzione inglese da Nihonken Taikan)",
+   "autori": "Shiro Itagaki",
+   "anno": 1953,
+   "sede": "Nihonken Taikan, pp. 11-13",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://w.northlandakitas.com/pdf/preserv_of_japan_dogs.pdf",
+   "dati_chiave": [
+    "A metà degli anni Venti quasi tutti i cani giapponesi erano incrociati con cani stranieri, salvo nelle montagne interne. Scrive uno dei fondatori del Nippo."
+   ]
+  },
+  "hoerter-heim": {
+   "id": "hoerter-heim",
+   "categoria": "storia-razze-archivio",
+   "stato_locale": "consultato",
+   "titolo": "Albert Heim (articolo della rivista olandese Onze Hond)",
+   "autori": "Ria Hörter",
+   "anno": null,
+   "sede": "Onze Hond",
+   "doi": null,
+   "url_doi": null,
+   "url_diretto": "https://riahorter.com/index_htm_files/Albert%20Heim.pdf",
+   "dati_chiave": [
+    "Riporta passi di Heim sui quattro bovari svizzeri e le prove di traino del 1913 per il Grande Bovaro Svizzero."
+   ]
+  }
+ },
+ "tappe": {
+  "3": [
+   "iurino-2022"
+  ],
+  "18": [
+   "bondeson-2015"
+  ],
+  "19": [
+   "talenti-2018"
+  ],
+  "21": [
+   "stephanitz-1901",
+   "talenti-2018"
+  ],
+  "22": [
+   "caniglia-2018"
+  ],
+  "23": [
+   "talenti-2018"
+  ],
+  "24": [
+   "ali-2020"
+  ],
+  "25": [
+   "fecava-olanda",
+   "sebbag-2023"
+  ]
+ },
+ "togliere": [
+  "bartnik-2024",
+  "solaro-1939"
+ ],
+ "associazioni": [
+  "archivi-fci-kc-akc-enci",
+  "nippo-1928",
+  "morsiani-lagotto-1996",
+  "kc-stud-book-1874"
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "american-wolfdog": {
+  "nome": "Cane lupo americano",
+  "nome_en": "American Wolfdog",
+  "origin": "Nord America",
+  "origin_en": "North America",
+  "about": "Nasce da incroci fra lupi nordamericani e cani simili ai lupi, come Pastore tedesco, Husky e Malamute. Non è una razza uniforme: la quota di lupo cambia molto da un cane all'altro.",
+  "about_en": "It comes from crosses between North American wolves and wolf-like dogs, such as German Shepherd, Husky and Malamute. It is not a uniform breed: the share of wolf varies a lot from dog to dog.",
+  "eta": "",
+  "eta_en": "",
+  "fonte": "caniglia-2018"
+ },
+ "altdeutsche-hutehunde": {
+  "nome": "Cani da pastore tedeschi antichi (Altdeutsche Hutehunde)",
+  "nome_en": "Old German Herding Dogs (Altdeutsche Hutehunde)",
+  "origin": "Germania",
+  "origin_en": "Germany",
+  "about": "È un insieme di cani da pastore tedeschi scelti per il lavoro con il gregge e non per l'aspetto. Un testo tedesco del 1465 nominerebbe un cane dei bovari, ma non abbiamo trovato l'originale. In ogni caso non direbbe che quei cani sono gli antenati di questi.",
+  "about_en": "It is a set of German herding dogs chosen for work with the flock, not for looks. A German text of 1465 is said to name a cowherds' dog, but we have not found the original. In any case it would not show that those dogs are the ancestors of these.",
+  "eta": "",
+  "eta_en": "",
+  "fonte": "nassauisches-weisthum-1465"
+ },
+ "sciacallo-dorato": {
+  "nome": "Sciacallo dorato",
+  "nome_en": "Golden jackal",
+  "origin": "Eurasia",
+  "origin_en": "Eurasia",
+  "about": "È un canide selvatico (Canis aureus), parente del lupo ma di un'altra specie. Negli studi sul DNA delle razze serve da termine di paragone esterno.",
+  "about_en": "It is a wild canid (Canis aureus), related to the wolf but a different species. In studies of breed DNA it serves as an outside term of comparison.",
+  "eta": "La sua linea si è separata da quella del lupo {quando}. È una stima dal DNA.",
+  "eta_en": "Its lineage split from that of the wolf {quando}. It is an estimate from DNA.",
+  "fonte": "koepfli-2015"
+ },
+ "aenocyon-dirus": {
+  "nome": "Lupo terribile",
+  "nome_en": "Dire wolf",
+  "origin": "Americhe",
+  "origin_en": "Americas",
+  "about": "Grande canide americano oggi estinto (Aenocyon dirus). Sembrava un lupo, ma il DNA antico mostra che apparteneva a una linea a parte.",
+  "about_en": "A large American canid, now extinct (Aenocyon dirus). It looked like a wolf, but ancient DNA shows that it belonged to a separate lineage.",
+  "eta": "Sono due date diverse. I fossili vanno da almeno {da} a circa {a} anni fa. La sua linea invece si è separata da quella dei lupi molto prima: due studi del DNA stimano 5,7 e 4,5 milioni di anni fa.",
+  "eta_en": "These are two different dates. The fossils run from at least {da} to about {a} years ago. Its lineage split from that of wolves much earlier: two DNA studies estimate 5.7 and 4.5 million years ago.",
+  "fonte": "gedman-2026"
+ },
+ "canis-etruscus": {
+  "nome": "Lupo etrusco (Canis etruscus)",
+  "nome_en": "Etruscan wolf (Canis etruscus)",
+  "origin": "Eurasia",
+  "origin_en": "Eurasia",
+  "about": "Canide fossile simile a un piccolo lupo, conosciuto solo dalle ossa. Per molti studiosi è vicino all'origine dei lupi.",
+  "about_en": "A fossil canid like a small wolf, known only from bones. Many scholars place it close to the origin of wolves.",
+  "eta": "Data dei fossili: {quando}.",
+  "eta_en": "Date of the fossils: {quando}.",
+  "fonte": "marciszak-2023"
+ },
+ "canis-mosbachensis": {
+  "nome": "Lupo di Mosbach (Canis mosbachensis)",
+  "nome_en": "Mosbach wolf (Canis mosbachensis)",
+  "origin": "Eurasia",
+  "origin_en": "Eurasia",
+  "about": "Piccolo lupo fossile. Molti studiosi lo considerano l'antenato del lupo grigio, ma la discendenza si ricava dalla forma delle ossa, non dal DNA.",
+  "about_en": "A small fossil wolf. Many scholars consider it the ancestor of the grey wolf, but the descent is inferred from the shape of the bones, not from DNA.",
+  "eta": "Data dei fossili: {quando}.",
+  "eta_en": "Date of the fossils: {quando}.",
+  "fonte": "iurino-2022"
+ },
+ "canis-variabilis": {
+  "nome": "Canis variabilis",
+  "nome_en": "Canis variabilis",
+  "origin": "Cina",
+  "origin_en": "China",
+  "about": "Canide fossile di Zhoukoudian, in Cina, più piccolo dei lupi di oggi. Una revisione del 2018 lo considera una forma orientale di Canis mosbachensis. Il suo legame con i cani è discusso e non dimostrato.",
+  "about_en": "A fossil canid from Zhoukoudian, in China, smaller than today's wolves. A 2018 revision treats it as an eastern form of Canis mosbachensis. Its tie with dogs is debated and not proven.",
+  "eta": "I resti datati vengono dalla Siberia e sono attribuiti a questa forma con dubbio: {quando}. Per quelli di Zhoukoudian non abbiamo letto una data precisa.",
+  "eta_en": "The dated remains come from Siberia and are assigned to this form with doubt: {quando}. For those from Zhoukoudian we have not read a precise date.",
+  "fonte": "jiangzuo-2018"
+ },
+ "canis-lupus-spelaeus": {
+  "nome": "Lupo delle caverne",
+  "nome_en": "Cave wolf",
+  "origin": "Europa",
+  "origin_en": "Europe",
+  "about": "Grande lupo europeo dell'era glaciale, oggi estinto. Nessuna prova lo indica come antenato dei cani: il lupo da cui vengono non è ancora stato trovato.",
+  "about_en": "A large European wolf of the Ice Age, now extinct. Nothing shows it to be the ancestor of dogs: the wolf they come from has not been found yet.",
+  "eta": "Visse nelle fasi fredde dell'ultima era glaciale e scomparve verso la sua fine.",
+  "eta_en": "It lived in the cold phases of the last Ice Age and disappeared towards its end.",
+  "fonte": "marciszak-2023"
+ },
+ "lupo-honshu": {
+  "nome": "Lupo di Honshu",
+  "nome_en": "Honshu wolf",
+  "origin": "Giappone",
+  "origin_en": "Japan",
+  "about": "Piccolo lupo giapponese, estinto all'inizio del Novecento. Il DNA mostra che apparteneva a una linea di lupi siberiani antichi, altrove già scomparsa.",
+  "about_en": "A small Japanese wolf, extinct since the early 20th century. DNA shows that it belonged to a lineage of ancient Siberian wolves that had already vanished elsewhere.",
+  "eta": "L'ultimo esemplare conosciuto è del 1905. I suoi antenati arrivarono in Giappone fra circa {da} e {a} anni fa: è una stima dal DNA.",
+  "eta_en": "The last known animal dates to 1905. Its ancestors reached Japan between about {da} and {a} years ago: it is an estimate from DNA.",
+  "fonte": "niemann-2021"
+ },
+ "cane-erralla": {
+  "nome": "Cane di Erralla",
+  "nome_en": "Erralla dog",
+  "origin": "Paesi Baschi (Spagna)",
+  "origin_en": "Basque Country (Spain)",
+  "about": "Un osso della zampa trovato nella grotta di Erralla. La misura e il DNA lo attribuiscono a un cane, fra i più antichi d'Europa.",
+  "about_en": "A leg bone found in Erralla cave. Its size and its DNA assign it to a dog, among the oldest in Europe.",
+  "eta": "Data dell'osso: {quando}.",
+  "eta_en": "Date of the bone: {quando}.",
+  "fonte": "hervella-2022"
+ },
+ "cane-pinarbasi": {
+  "nome": "Cane di Pınarbaşı",
+  "nome_en": "Pınarbaşı dog",
+  "origin": "Anatolia (Turchia)",
+  "origin_en": "Anatolia (Turkey)",
+  "about": "Resti di cane trovati in Anatolia. Il DNA mostra che cani simili vivevano già in gran parte dell'Eurasia occidentale.",
+  "about_en": "Dog remains found in Anatolia. The DNA shows that similar dogs already lived across much of western Eurasia.",
+  "eta": "Data dei resti: {quando}.",
+  "eta_en": "Date of the remains: {quando}.",
+  "fonte": "marsh-2026"
+ },
+ "cane-bonn-oberkassel": {
+  "nome": "Cane di Bonn-Oberkassel",
+  "nome_en": "Bonn-Oberkassel dog",
+  "origin": "Germania",
+  "origin_en": "Germany",
+  "about": "Un cane giovane sepolto con due persone. I denti mostrano che ebbe una malattia grave, forse il cimurro: senza cure non sarebbe sopravvissuto così a lungo.",
+  "about_en": "A young dog buried with two people. Its teeth show a serious illness, perhaps distemper: without care it would not have survived so long.",
+  "eta": "Data della sepoltura: {quando}.",
+  "eta_en": "Date of the burial: {quando}.",
+  "fonte": "janssens-2018"
+ },
+ "cane-basura": {
+  "nome": "Cane della grotta della Bàsura",
+  "nome_en": "Bàsura cave dog",
+  "origin": "Liguria (Italia)",
+  "origin_en": "Liguria (Italy)",
+  "about": "Di questo cane restano solo le orme, accanto a quelle di un gruppo di persone, nella grotta della Bàsura a Toirano.",
+  "about_en": "Only the footprints of this dog remain, beside those of a group of people, in Bàsura cave at Toirano.",
+  "eta": "Data delle orme: {quando}.",
+  "eta_en": "Date of the footprints: {quando}.",
+  "fonte": "desario-2026"
+ },
+ "cane-kesslerloch": {
+  "nome": "Cane di Kesslerloch",
+  "nome_en": "Kesslerloch dog",
+  "origin": "Svizzera",
+  "origin_en": "Switzerland",
+  "about": "Resti di cane trovati nella grotta di Kesslerloch. Il DNA mostra antenati in comune con i cani venuti dopo in tutto il mondo, e una somiglianza maggiore con quelli europei.",
+  "about_en": "Dog remains found in Kesslerloch cave. Its DNA shows ancestry shared with later dogs worldwide, and a closer likeness to European ones.",
+  "eta": "Data dei resti: {quando}.",
+  "eta_en": "Date of the remains: {quando}.",
+  "fonte": "larson-2026"
+ },
+ "cane-zhokhov": {
+  "nome": "Cane dell'isola di Zhokhov",
+  "nome_en": "Zhokhov Island dog",
+  "origin": "Siberia",
+  "origin_en": "Siberia",
+  "about": "Cane di un'isola artica siberiana. Il DNA lo lega ai cani da slitta di oggi, soprattutto al Groenlandese.",
+  "about_en": "A dog from an Arctic island of Siberia. Its DNA ties it to today's sled dogs, above all the Greenland Dog.",
+  "eta": "Data dei resti: {quando}.",
+  "eta_en": "Date of the remains: {quando}.",
+  "fonte": "sinding-2018-2020"
+ },
+ "cane-newgrange": {
+  "nome": "Cane di Newgrange",
+  "nome_en": "Newgrange dog",
+  "origin": "Irlanda",
+  "origin_en": "Ireland",
+  "about": "Cane dell'età della pietra trovato nella tomba di Newgrange. È stato uno dei primi cani antichi con il DNA letto per intero.",
+  "about_en": "A Stone Age dog found in the Newgrange tomb. It was one of the first ancient dogs to have its whole DNA read.",
+  "eta": "Data dei resti: {quando}.",
+  "eta_en": "Date of the remains: {quando}.",
+  "fonte": "frantz-2016"
+ }
+}

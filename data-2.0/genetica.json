@@ -1,0 +1,401 @@
+{
+ "nota": "Legami dei canidi selvatici rimasti senza linee. Piena: confermata dal nostro DNA con più animali. Tratteggiata: lo dice uno studio. Fonti in fonti.json o qui sotto.",
+ "legami": [
+  {
+   "a": "lupo-indiano",
+   "b": "lupo-iraniano",
+   "prova": "studio",
+   "fonte": "hennelly-2025",
+   "motivo": "Il solo lupo indiano di cui abbiamo il DNA somiglia soprattutto ai lupi dell'Iran, e lo studio trova in Asia sud-occidentale una parte di origine comune. Un animale solo non basta per una linea piena."
+  },
+  {
+   "a": "lupo-arabo",
+   "b": "lupo-iraniano",
+   "prova": "studio",
+   "fonte": "hennelly-2025",
+   "motivo": "I lupi dall'Iran alla penisola arabica sono trattati come una sola regione, con origini in comune. Il nostro unico animale viene da Israele e somiglia soprattutto ai lupi dell'Iran: uno solo non basta per una linea piena."
+  },
+  {
+   "a": "lupo-arabo",
+   "b": "lupo-indiano",
+   "prova": "studio",
+   "fonte": "hennelly-2025",
+   "motivo": "I lupi dell'Asia sud-occidentale condividono una parte di origine con il lupo indiano."
+  },
+  {
+   "a": "lupo-tibetano",
+   "b": "lupo-cinese",
+   "prova": "studio",
+   "fonte": "hennelly-2025",
+   "motivo": "I lupi dell'Asia orientale condividono una parte di origine con la linea tibetana."
+  },
+  {
+   "a": "lupo-tibetano",
+   "b": "tibetan-mastiff",
+   "prova": "studio",
+   "fonte": "wang-2020",
+   "motivo": "Cani e lupi tibetani hanno in comune la variante del gene EPAS1 che aiuta a vivere in alta quota. Riguarda un gene, non l'intera origine."
+  },
+  {
+   "a": "lupo-artico",
+   "b": "lupo-nordoccidentale",
+   "prova": "studio",
+   "fonte": "sinding-2018",
+   "motivo": "Tutti i lupi grigi nordamericani discendono da un antenato comune."
+  },
+  {
+   "a": "lupo-messicano",
+   "b": "lupo-nordoccidentale",
+   "prova": "studio",
+   "fonte": "sinding-2018",
+   "motivo": "Tutti i lupi grigi nordamericani, compreso il messicano, discendono da un antenato comune."
+  },
+  {
+   "a": "lupo-orientale",
+   "b": "lupo-nordoccidentale",
+   "prova": "studio",
+   "fonte": "vilaca-2023",
+   "motivo": "Il lupo orientale si è mescolato con i lupi grigi e con il coyote. Se sia una specie a sé è ancora discusso."
+  },
+  {
+   "a": "sciacallo-dorato",
+   "b": "lupo-arabo",
+   "prova": "studio",
+   "fonte": "freedman-2014",
+   "motivo": "Lo studio trova uno scambio di geni fra lo sciacallo dorato e un lupo di Israele. Sono specie diverse: non è discendenza."
+  },
+  {
+   "a": "jrt",
+   "b": "parson-russell",
+   "prova": "misurato",
+   "fonte": "parker-2017",
+   "motivo": "Nei dati di Parker 2017 (10 Jack Russell) il Parson Russell è la razza con la differenza genetica minore (Fst 0,019)."
+  },
+  {
+   "a": "lupo-iberico",
+   "b": "lupo-euroasiatico",
+   "prova": "misurato",
+   "fonte": null,
+   "motivo": "Nelle nostre misure il lupo grigio euroasiatico è il suo parente più vicino, davanti al lupo dei Balcani."
+  },
+  {
+   "a": "american-wolfdog",
+   "b": "husky",
+   "prova": "studio",
+   "fonte": "caniglia-2018",
+   "motivo": "Lo studio cita il cane da pastore tedesco, l'husky e il malamute fra le razze incrociate con i lupi per creare i cani lupo, compreso quello americano. Non misura quanto pesa ognuna."
+  },
+  {
+   "a": "american-wolfdog",
+   "b": "malamute",
+   "prova": "studio",
+   "fonte": "caniglia-2018",
+   "motivo": "Lo studio cita il cane da pastore tedesco, l'husky e il malamute fra le razze incrociate con i lupi per creare i cani lupo, compreso quello americano. Non misura quanto pesa ognuna."
+  }
+ ],
+ "fonti": {
+  "hennelly-2025": {
+   "titolo": "Continent-wide view of genomic diversity and divergence in the wolves of Asia",
+   "autori": "Hennelly et al.",
+   "anno": 2025,
+   "sede": "Communications Biology",
+   "doi": "10.1038/s42003-025-09379-9",
+   "dati_chiave": [
+    "98 genomi di lupo: linee indiana, tibetana e olartica."
+   ]
+  },
+  "wang-2020": {
+   "titolo": "Ancient Hybridization with an Unknown Population Facilitated High-Altitude Adaptation of Canids",
+   "autori": "Wang et al.",
+   "anno": 2020,
+   "sede": "Molecular Biology and Evolution",
+   "doi": "10.1093/molbev/msaa113",
+   "dati_chiave": [
+    "Lupi tibetani e himalayani sono strettamente imparentati; circa il 39% del genoma viene da una linea non ancora identificata."
+   ]
+  },
+  "sinding-2018": {
+   "titolo": "Population genomics of grey wolves and wolf-like canids in North America",
+   "autori": "Sinding et al.",
+   "anno": 2018,
+   "sede": "PLoS Genetics",
+   "doi": "10.1371/journal.pgen.1007745",
+   "dati_chiave": [
+    "I lupi grigi nordamericani, messicano compreso, hanno un antenato comune."
+   ]
+  },
+  "vilaca-2023": {
+   "titolo": "Tracing Eastern Wolf Origins From Whole-Genome Data in Context of Extensive Hybridization",
+   "autori": "Vilaça et al.",
+   "anno": 2023,
+   "sede": "Molecular Biology and Evolution",
+   "doi": "10.1093/molbev/msad055",
+   "dati_chiave": [
+    "Lupo orientale distinto dal lupo grigio, con mescolanze antiche e recenti."
+   ]
+  },
+  "schweizer-2016": {
+   "titolo": "Genetic subdivision and candidate genes under selection in North American grey wolves",
+   "autori": "Schweizer et al.",
+   "anno": 2016,
+   "sede": "Molecular Ecology",
+   "doi": "10.1111/mec.13364",
+   "dati_chiave": [
+    "Distanze genetiche fra 94 lupi nordamericani, artici compresi."
+   ]
+  },
+  "rutledge-2015": {
+   "titolo": "RAD sequencing and genomic simulations resolve hybrid origins within North American Canis",
+   "autori": "Rutledge et al.",
+   "anno": 2015,
+   "sede": "Biology Letters",
+   "doi": "10.1098/rsbl.2015.0303",
+   "dati_chiave": [
+    "Lupo orientale, lupo grigio e coyote a confronto."
+   ]
+  },
+  "zhang-2020": {
+   "titolo": "Genomic regions under selection in the feralization of the dingoes",
+   "autori": "Zhang et al.",
+   "anno": 2020,
+   "sede": "Nature Communications",
+   "doi": "10.1038/s41467-020-14515-6",
+   "dati_chiave": [
+    "Genomi di 10 dinghi e 2 cani canori della Nuova Guinea."
+   ]
+  }
+ },
+ "testi": {
+  "lupo-arabo": {
+   "it": "Stimato dal DNA di un lupo di Israele, usato al posto di quello arabo: il più simile è il lupo dell'Iran.",
+   "en": "Estimated from the DNA of a wolf from Israel, used in place of the Arabian wolf: the most similar is the wolf of Iran."
+  },
+  "lupo-indiano": {
+   "it": "Stimato dal DNA di un solo lupo indiano, confrontato con gli otto gruppi di lupi della mappa: il più simile è il lupo dell'Iran.",
+   "en": "Estimated from the DNA of one Indian wolf, compared with the map's eight wolf groups: the most similar is the wolf of Iran."
+  },
+  "lupo-nordoccidentale": {
+   "it": "Stimato dal DNA di tre campioni di lupo di Yellowstone. La distanza dagli altri lupi viene dal DNA, la direzione è meno sicura.",
+   "en": "Estimated from the DNA of three wolf samples from Yellowstone. The distance from other wolves comes from DNA, the direction is less certain."
+  },
+  "jrt": {
+   "it": "Misurato dal DNA di 10 Jack Russell. Altri 12 cani, di un'altra raccolta, danno lo stesso posto.",
+   "en": "Measured from the DNA of 10 Jack Russells. Another 12 dogs, from a different collection, give the same place."
+  },
+  "sciacallo-dorato": {
+   "it": "Stimato dal DNA di due sciacalli dorati: è un'altra specie, più lontana dai cani di tutti i lupi grigi misurati. La direzione è meno sicura della distanza.",
+   "en": "Estimated from the DNA of two golden jackals: it is another species, farther from dogs than all the grey wolves measured. The direction is less certain than the distance."
+  },
+  "cane-newgrange": {
+   "it": "Calcolato da noi sul DNA di un solo cane di 4.800 anni fa, pubblicato in uno studio: sta fra i cani europei. I dati non bastano per dire quali razze di oggi gli sono più vicine.",
+   "en": "Calculated by us from the DNA of a single dog from 4,800 years ago, published in a study: it sits among European dogs. The data are not enough to say which of today's breeds are closest to it."
+  },
+  "lupo-tibetano": {
+   "it": "Stimato dal DNA di due lupi del Qinghai, sull'altopiano tibetano: sono ben distinti dagli altri lupi, e i più vicini sono quelli della Cina.",
+   "en": "Estimated from the DNA of two wolves from Qinghai, on the Tibetan plateau: they are clearly distinct from other wolves, and the closest are those of China."
+  },
+  "lupo-messicano": {
+   "it": "Stimato dal DNA di un solo lupo messicano: è il più distante dagli altri lupi grigi, anche perché discende da pochissimi animali. La direzione è meno sicura della distanza.",
+   "en": "Estimated from the DNA of one Mexican wolf: it is the most distant from other grey wolves, partly because it descends from very few animals. The direction is less certain than the distance."
+  },
+  "lupo-artico": {
+   "it": "Stimato dalle distanze fra 94 lupi nordamericani di uno studio: è messo alla distanza misurata dai lupi dell'ovest. La direzione è meno sicura.",
+   "en": "Estimated from the distances among 94 North American wolves in one study: it is placed at the measured distance from western wolves. The direction is less certain."
+  },
+  "lupo-orientale": {
+   "it": "Stimato: il DNA lo mette fra il lupo grigio e il coyote. Qui è a metà strada, perché la quota esatta non è sicura.",
+   "en": "Estimated: DNA places it between the grey wolf and the coyote. Here it is halfway, because the exact share is uncertain."
+  },
+  "labradoodle": {
+   "it": "Accanto al Barbone, dal lato del Labrador: lo studio del DNA dei Labradoodle allevati da più generazioni trova quasi tutto Barbone e poco Labrador. Un cucciolo del primo incrocio, metà e metà, starebbe invece fra i due.",
+   "en": "Beside the Poodle, on the Labrador side: the DNA study of Labradoodles bred over several generations finds mostly Poodle and little Labrador. A first-cross puppy, half and half, would sit between the two instead."
+  },
+  "american-wolfdog": {
+   "it": "Calcolato come incrocio a metà fra il lupo di Yellowstone e Husky, Malamute e Pastore tedesco. Ogni cane ha una quota di lupo diversa, quindi il posto vero cambia.",
+   "en": "Calculated as a half-and-half cross between the Yellowstone wolf and Husky, Malamute and German Shepherd. Each dog has a different share of wolf, so the true place varies."
+  },
+  "ngsd": {
+   "it": "Accanto al dingo: gli studi del DNA li mettono nella stessa linea dell'Oceania. Il piccolo distacco serve solo a vederli entrambi.",
+   "en": "Beside the dingo: DNA studies place them in the same Oceanian lineage. The small gap only keeps both visible."
+  },
+  "altdeutsche-hutehunde": {
+   "it": "Non c'è DNA confrontabile. Sta accanto al Pastore tedesco, che nasce dai cani da pastore tedeschi. Il piccolo distacco serve solo a vederli entrambi.",
+   "en": "There is no comparable DNA. It sits beside the German Shepherd, which comes from German herding dogs. The small gap only keeps both visible."
+  },
+  "cane-kesslerloch": {
+   "it": "Calcolato da noi sul suo DNA antico, pubblicato in uno studio. È più vicino ai cani europei di oggi che a quelli dell'Asia orientale; i cani del Vicino Oriente e dell'Africa gli sono quasi altrettanto vicini. Il punto esatto è incerto.",
+   "en": "Calculated by us from its ancient DNA, published in a study. It is closer to today's European dogs than to East Asian ones; dogs of the Near East and Africa are almost as close to it. The exact point is uncertain."
+  },
+  "cane-pinarbasi": {
+   "it": "Accanto al cane di Kesslerloch: lo studio del suo DNA trova una sola popolazione di cani, molto uniforme, fra Europa e Anatolia.",
+   "en": "Beside the Kesslerloch dog: the study of its DNA finds a single, very uniform dog population across Europe and Anatolia."
+  },
+  "cane-bonn-oberkassel": {
+   "it": "Accanto al cane di Kesslerloch, a cui somiglia nel DNA che passa solo dalla madre. Non basta per una distanza. Il punto esatto non è misurato.",
+   "en": "Beside the Kesslerloch dog, which it resembles in the DNA passed on only by the mother. That is not enough for a distance. The exact point is not measured."
+  },
+  "cane-erralla": {
+   "it": "Accanto al cane di Kesslerloch, per epoca e luogo: del suo DNA restano solo brevi tratti, che non danno una distanza. Il punto esatto non è misurato.",
+   "en": "Beside the Kesslerloch dog, because of its age and place: only short stretches of its DNA remain, which give no distance. The exact point is not measured."
+  },
+  "cane-basura": {
+   "it": "Conosciamo solo le impronte, non il DNA. Sta accanto al cane di Kesslerloch, per epoca e luogo. Il punto esatto non è misurato.",
+   "en": "We only know its footprints, not its DNA. It sits beside the Kesslerloch dog, because of its age and place. The exact point is not measured."
+  },
+  "cane-zhokhov": {
+   "it": "Al centro di Groenlandese, Malamute e Husky: lo studio del suo DNA lo trova simile ai cani da slitta artici di oggi.",
+   "en": "At the centre of Greenland Dog, Malamute and Husky: the study of its DNA finds it similar to today's Arctic sled dogs."
+  },
+  "lupo-honshu": {
+   "it": "Fra i lupi, dal lato dei cani giapponesi: gli studi lo trovano fra i lupi più vicini ai cani, con DNA in comune con i cani dell'Asia orientale. La distanza esatta non è misurata.",
+   "en": "Among wolves, on the side of Japanese dogs: studies find it among the wolves closest to dogs, sharing DNA with East Asian dogs. The exact distance is not measured."
+  },
+  "aenocyon-dirus": {
+   "it": "Più lontano dai lupi di quanto lo sia lo sciacallo: il DNA antico mostra una linea separata da milioni di anni. La direzione e la distanza esatta sono una scelta grafica.",
+   "en": "Farther from wolves than the jackal is: ancient DNA shows a lineage separate for millions of years. The direction and exact distance are a graphic choice."
+  },
+  "canis-lupus-spelaeus": {
+   "it": "Fra i lupi, perché le ossa sono di un lupo. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+   "en": "Among wolves, because the bones are those of a wolf. We have no DNA to compare: the place is only graphic."
+  },
+  "canis-variabilis": {
+   "it": "Vicino ai lupi, dal lato opposto ai cani, perché lo conosciamo solo dalle ossa. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+   "en": "Near wolves, on the side away from dogs, because we know it only from bones. We have no DNA to compare: the place is only graphic."
+  },
+  "canis-mosbachensis": {
+   "it": "Oltre i lupi di oggi, perché le ossa lo indicano come un loro parente più antico. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+   "en": "Beyond today's wolves, because its bones suggest an older relative of theirs. We have no DNA to compare: the place is only graphic."
+  },
+  "canis-etruscus": {
+   "it": "Ancora oltre, perché le ossa sono più antiche e meno simili a quelle dei lupi di oggi. Non abbiamo DNA da confrontare: il posto è solo grafico.",
+   "en": "Farther still, because its bones are older and less like those of today's wolves. We have no DNA to compare: the place is only graphic."
+  }
+ },
+ "consanguineita": {
+  "nota": "Talenti et al. 2018, Tabella 2, letta sull'articolo il 2027-01-02. F medio e lunghezza media dei tratti uguali (LnH, in Mb) di un cane.",
+  "correggi": {
+   "cane-paratore": 0.081
+  },
+  "togli": {
+   "american-wolfdog": "non è nello studio",
+   "altdeutsche-hutehunde": "non è nello studio",
+   "sciacallo-dorato": "non è nello studio"
+  }
+ },
+ "divNote": {
+  "lupo-arabo": {
+   "it": "È una stima nostra: il DNA di un solo animale non basta per dire quanto è varia questa popolazione.",
+   "en": "This is our estimate: the DNA of a single animal is not enough to say how varied this population is."
+  },
+  "lupo-indiano": {
+   "it": "È una stima nostra: il DNA di un solo animale non basta per dire quanto è varia questa popolazione.",
+   "en": "This is our estimate: the DNA of a single animal is not enough to say how varied this population is."
+  },
+  "lupo-nordoccidentale": {
+   "it": "È una stima nostra: il DNA di un solo animale non basta per dire quanto è varia questa popolazione.",
+   "en": "This is our estimate: the DNA of a single animal is not enough to say how varied this population is."
+  },
+  "jrt": {
+   "it": "È una stima nostra. Le misure fatte su 10 cani vengono da un altro studio.",
+   "en": "This is our estimate. The measures made on 10 dogs come from another study."
+  }
+ },
+ "popolazioni_ancestrali": {
+  "nota": "Popolazione del passato corretta per singole voci (revisione del 2027-01-02, punto 2.5). Nessun posto sulla mappa dipende da questo.",
+  "voci": {
+   "mini-bull": {
+    "va_in": "pop-terrier-tana-britannici",
+    "motivo": "Nasce dal Bull Terrier (legame documentato), che sta qui; nel DNA sono quasi la stessa razza (0,68)."
+   },
+   "amstaff": {
+    "va_in": "pop-terrier-tana-britannici",
+    "motivo": "Stessa origine dello Staffordshire Bull Terrier dai bull-and-terrier; nel DNA sono vicinissimi (1,23)."
+   },
+   "biewer": {
+    "va_in": "pop-terrier-tana-britannici",
+    "motivo": "Nasce dallo Yorkshire Terrier (legame documentato) ed è il suo parente più stretto (1,07)."
+   },
+   "wire-fox": {
+    "va_in": "pop-terrier-tana-britannici",
+    "motivo": "Era senza popolazione: a lungo una sola razza con il Fox Terrier a pelo liscio, che sta qui."
+   },
+   "kuvasz": {
+    "va_in": "pop-guardiani-transumanza-mediterranea",
+    "motivo": "È un guardiano del gregge, non un cane da conduzione, ed è già legato ai guardiani della transumanza come il Čuvač, suo parente più stretto (1,36)."
+   },
+   "komondor": {
+    "va_in": "pop-guardiani-transumanza-mediterranea",
+    "motivo": "Stesso caso del Kuvasz: guardiano del gregge, già legato ai guardiani della transumanza."
+   },
+   "altdeutsche-hutehunde": {
+    "va_in": "pop-stock-agrario-pastori-continentali",
+    "motivo": "Era senza popolazione: la descrizione di questa popolazione li nomina già."
+   },
+   "lupo-balcanico": {
+    "va_in": "pop-lupo-selvatico",
+    "motivo": "Era senza popolazione: è un lupo grigio, come gli altri di questo insieme."
+   },
+   "lupo-scandinavo": {
+    "va_in": "pop-lupo-selvatico",
+    "motivo": "Era senza popolazione: è un lupo grigio, come gli altri di questo insieme."
+   },
+   "lupo-iraniano": {
+    "va_in": "pop-lupo-selvatico",
+    "motivo": "Era senza popolazione: è un lupo grigio, come gli altri di questo insieme."
+   },
+   "lupo-pamir": {
+    "va_in": "pop-lupo-selvatico",
+    "motivo": "Era senza popolazione: è un lupo grigio, come gli altri di questo insieme."
+   },
+   "lupo-cinese": {
+    "va_in": "pop-lupo-selvatico",
+    "motivo": "Era senza popolazione: è un lupo grigio, come gli altri di questo insieme."
+   },
+   "zerdava": {
+    "va_in": null,
+    "motivo": "Stava con gli spitz nordici solo per assegnazione di gruppo, senza una fonte; nel DNA i più vicini sono cani turchi e del Caucaso (Kangal 1,28), gli spitz nordici sono lontani (1,41)."
+   }
+  }
+ },
+ "passato": {
+  "togli": [
+   {
+    "da": "ent-spitz-nordici-laika-caccia",
+    "a": "zerdava",
+    "motivo": "Stava con gli spitz nordici solo per assegnazione di gruppo, senza una fonte; nel DNA i più vicini sono cani turchi e del Caucaso (Kangal 1,28), gli spitz nordici sono lontani (1,41)."
+   }
+  ],
+  "aggiungi": [
+   {
+    "da": "ent-levrieri-europei-medievali-moderni",
+    "a": "italian-greyhound",
+    "fonti": [
+     "meadows-2023"
+    ],
+    "nota": "Nelle nostre misure del DNA i suoi parenti più vicini sono levrieri europei: Whippet, Greyhound e Deerhound. Le linee precise non sono documentate."
+   }
+  ]
+ },
+ "gruppi": {
+  "molosso": {
+   "nota": [
+    "Qualche terrier è qui perché lo dice il DNA, non il nome",
+    "Airedale, Rhodesian Ridgeback e qualche altro sono qui perché lo dice il DNA, non il mestiere. Il Dalmata è al limite: nel DNA somiglia altrettanto ai cani da ferma"
+   ],
+   "nota_en": [
+    "A few terriers are here because their DNA says so, not their name",
+    "The Airedale, the Rhodesian Ridgeback and a few others are here because their DNA says so, not their job. The Dalmatian is borderline: in its DNA it is just as similar to pointing dogs"
+   ]
+  },
+  "basale": {
+   "nota": [
+    "cani da slitta, dingo",
+    "cani da slitta, dingo. Ci sono anche razze europee recenti nate in parte da cani di questo gruppo, come Elo, Eurasier e Bolonka"
+   ],
+   "nota_en": [
+    "sled dogs, the dingo",
+    "sled dogs, the dingo. It also holds recent European breeds partly made from dogs of this group, such as Elo, Eurasier and Bolonka"
+   ]
+  }
+ }
+}
